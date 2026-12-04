@@ -1,0 +1,260 @@
+# Rapport över träffarna från pilotsökningen och första veckobevakningen 2026-12-04.
+# Varje grupp samlar träffar som hör ihop, förklarar vad de är och värderar dem.
+# Vikt: 5 = mycket stort (okänt manuskript/fäktbok, detaljerad okänd uppgift om gille,
+# Fechtschule eller fäktmästare), 4 = stort (ny namngiven fäktmästare eller ny
+# institution), 3 = intressant (ny detalj om känd person eller miljö), 2 = bakgrund,
+# 1 = brus. Träffar anges med de första tecknen i sitt id.
+
+rapporter:
+  - id: r-2026-12-04-pilot
+    titel: "Pilot: fäktargillen och Fechtschulen 1400–1700"
+    typ: projekt
+    kalla: pilot-gillen
+    datum: "2026-12-04"
+    syfte: >-
+      Hitta spår av fäktargillen (Marxbrüder, Federfechter) och Fechtschulen i Sverige
+      1400–1700, och i förlängningen fäktmästare och fäktundervisning.
+    sammanfattning: |-
+      Sökningen hittade inga fäktargillen och inga Fechtschulen i svenska handskrifter före 1700. Alla träffar på "Marcusbroder" är en person (Marcus Broen) eller ett bruk. Det är i sig ett resultat: om gillen fanns i Sverige syns de inte i det som hittills AI-tolkats.
+
+      I stället kom ett trettiotal träffar om namngivna fäktmästare, från Thomas Bellenden 1618 till Johan Daniel Fick vid hovet 1771. Det viktigaste nya är tre saker. Bellendens rättegång om ett stenhus i Stockholm 1619–1629 ger detaljer om den förste kände fäktmästaren i Sverige. Ett kungligt brev 1638 ordnar en lokal där en mästare ska öva studenterna i fäktning och voltige, 25 år före Uppsalas exercitiemästartjänster 1663. Ett rådsbeslut på 1680-talet låter Olof Rudbeck ta fäkt- och dansmästarlönerna i Uppsala till sitt botaniska verk, vilket kan förklara varför tjänsterna stod tomma.
+
+      Dessutom finns en sammanhängande rad fäktmästare i Stockholm: Charlier (1661–64), Grubbe (1669–75), Porath (1686–1712, och sonen Carl 1782), de Maret (1712–1739) och Fick (1771–74). Uppsala har Boy/Bojie 1716–1724. Flera av dessa finns i spridd litteratur (Tersmeden om Porath), men de flesta detaljer här verkar inte vara publicerade i HEMA-sammanhang. Det räcker till en artikel om fäktmästare i stormaktstidens Sverige.
+
+      Resten är bakgrund (dansmästare, adliga exercitier) eller brus (militär exercis, fältmarskalkar, franska diplomatbrev).
+    grupper:
+      - rubrik: "Thomas Bellenden, fäktmästare, i rättegång om ett stenhus i Stockholm 1618–1629"
+        vikt: 4
+        forklaring: >-
+          Gustav II Adolf ger 1618 sin "Fächtmästare" Thomas Ballentin (Bellenden) ett hus i Stockholm
+          med ärftlig rätt, och 1620 får köksmästaren Itell Mörner betalt för huset som han upplät åt
+          fäktmästaren. I Svea hovrätt 1619–1629 stämmer Israel Olofsson och en änkas barn honom om
+          samma stenhus (vid Bolenbyn?), och kungen beslutar själv 1629 att saken ska ransakas. En
+          inlaga är daterad 25 oktober 1618.
+        hema: >-
+          Bellenden är känd som skotsk fäktmästare hos Gustav II Adolf (SSNE 8267), men
+          rättegången, husets läge och kungens personliga inblandning verkar inte vara beskrivna i
+          HEMA-litteraturen. Det är de tidigaste detaljerade uppgifterna om en fäktmästare i Sverige.
+        uppfoljning: "Läs hela akten Svea hovrätt E VI a 2 aa/22 och /34; leta efter husets läge och om han hade elever."
+        traffar: [a56feb, 0ae066, b59e4b, ae30c7, 219f5e, 75159b, 9d5de0, c68992, 5468dd]
+
+      - rubrik: "Kungligt brev 1638: lokal åt en mästare som ska öva studenterna i fäktning och voltige"
+        vikt: 4
+        forklaring: >-
+          Riksregistraturet 1638 (B/194): en mästare ska "exercera den studerande ungdomen, som
+          därtill lust hava, uti fechtan och voltigerande", och behöver ett tjänligt rum. Han är
+          okunnig om staden och vet inte var han ska hålla till, så mottagaren beordras att anvisa
+          honom en lokal av lämplig storlek där han kan hålla exercitierna och gärna bo.
+        hema: >-
+          Det är 25 år före de fasta exercitiemästartjänsterna i Uppsala 1663 och visar att
+          fäktundervisning för studenter ordnades på kunglig order redan under förmyndarregeringen.
+          Mästarens namn och staden (Uppsala eller Dorpat?) syns inte i utdraget.
+        uppfoljning: "Läs hela brevet i B/194 för namn och stad."
+        traffar: [6ca488, 2372a3]
+
+      - rubrik: "Rudbeck får fäkt- och dansmästarlönerna i Uppsala till sitt botaniska verk (1680-talet)"
+        vikt: 4
+        forklaring: >-
+          Register till rådsprotokollen 1680–1690: "Till Upsala Academie at låtha Profess: O: Rudbeck
+          upbära Dantzmästare och fächtmästare löhningarne till sitt Botaniske wärckz förfärdigande."
+        hema: >-
+          Förklarar troligen varför fäktmästartjänsten i Uppsala stod vakant eller dåligt betald i
+          slutet av 1600-talet, och är en konkret uppgift om hur exercitietjänsterna finansierades.
+          Bra underlag för frågan om varför tjänsterna uppstod och försvann.
+        uppfoljning: "Leta upp själva rådsprotokollet med datum."
+        traffar: [29a19c]
+
+      - rubrik: "Fäktlektioner och fäktskor för en ung adelsman i Uppsala 1667"
+        vikt: 4
+        forklaring: >-
+          Räkenskap i Svea hovrätts arkiv 1667: "Betalt olaff pärson i Ubsala för jonas Fäktarskor",
+          därefter poster till "Fäcktmestaren" och en guldlås som Jonas skänkte.
+        hema: >-
+          Sällsynt konkret uppgift om vad fäktundervisning kostade och att det fanns särskilda
+          fäktskor. Ger vardagen bakom exercitiemästarna.
+        uppfoljning: "Ta reda på vem Jonas är och vems räkenskap det är (E VI a 2 aa/237)."
+        traffar: [f237a1]
+
+      - rubrik: "Fäktmästaren Charles i en räkenskap 1661"
+        vikt: 3
+        forklaring: >-
+          En räkenskap 1661 nämner en växel på 1000 RD och "Fächtmästaren Charles".
+        hema: >-
+          Om det är Aegidius de Charlier visar det att han var verksam i Stockholm två år före
+          fullmakten i Uppsala 1663.
+        traffar: [328c26]
+
+      - rubrik: "Charlier i Uppsala och Stockholm 1663–1684 (hör till befintliga fynd)"
+        vikt: 3
+        forklaring: >-
+          Fler sidor ur Charliers fullmakt 1663, hans lönekrav 1664, och hela rättegången om gården
+          på Norrmalm vid Drottninggatan 1664 där bokhållaren Oluf Klint och kaptenen Christian
+          Clambök är motparter. 1684 nämns "Fechtmästaren Carlo".
+        hema: "Kompletterar fynden om Charlier med fler detaljer om hans ekonomi och bostad."
+        traffar: [add445, 5ebaca, 427406, 84bbc6, c5191f, aaba2d, 41930e, 15eeb1, b3df9f, 2a1bf9, 2a5345, 562c18, 3c413a, 976643, 474d0d, 7b7dc9, 9a365f, bc3544, b3cc50]
+
+      - rubrik: "Fäktmästaren Grubbe i Stockholm 1669–1675 (hör till befintligt fynd)"
+        vikt: 3
+        forklaring: >-
+          Stockholms rådhusrätt: 1669 skickas en korpral efter "Fäcktmestaren Grubben" när det blir
+          bråk på Malmtorget, och fäktmästaren försöker hindra en man som vill tvinga en annan att
+          slåss. 1675 vittnar "fächtmestaren Johan Gruth". 1674 köps hö av fäktmästaren.
+        hema: "Visar fäktmästaren som en person som ingriper i dueller och slagsmål i staden."
+        traffar: [92084e, af96d8, 26f5b8, 8a5b61]
+
+      - rubrik: "Släkten Porath, fäktmästare i Stockholm 1686–1782"
+        vikt: 3
+        forklaring: >-
+          1686–1695 stjäl en piga tenntallrikar från "Fächtmästaren Pourat/Porath", och 1695 känner
+          "fächtmästaren Borat" igen ett stulet sidentyg. 1712 rånas "sal. fächtmästaren Poratz" lilla
+          dotter, 8 år, på en guldkedja, alltså var han död 1712. 1756 dömer ständernas kommission
+          löjtnanten och fäktmästaren Christopher Borath (tryck i Libris). 1782 vittnar "Kongl. hof och
+          Academie Fäktmästaren Carl Porath".
+        hema: >-
+          Bröderna Porath i Lund är kända genom Tersmeden 2012, men Stockholmsuppgifterna och den
+          fyra generationer långa raden verkar inte sammanställda. Ger en fäktmästarsläkt över 100 år.
+        uppfoljning: "Jämför med Tersmeden; sök Porath i bouppteckningar 1710–1712."
+        traffar: [1375b4, 6793c9, c55cf8, 290949, ee5cbc, 445ddf, af7a6f, e69a68, d6e0d9, acc301, 09ced9]
+
+      - rubrik: "Hovfäktmästaren Pierre de Maret i Stockholm 1712–1739"
+        vikt: 3
+        forklaring: >-
+          1712 noteras att "en fächtmästare benämd P: de Maret" uppehåller sig i staden. 1736–1739
+          driver hovfäktmästaren Pierre (Petter) de Maret och hustrun Helena mål mot hennes bror,
+          snickaren Johan Holm, i Svea hovrätt.
+        hema: "Ny hovfäktmästare för oss; kontrollera om han finns i tidigare forskning."
+        traffar: [31fbe4, 5c95ac, cc818d, 2c8c9e, c947f1, 0bdd2e, 5d4864, 902cf5]
+
+      - rubrik: "Johan Boy (Bojie), fäktmästare vid Uppsala universitet 1716–1724"
+        vikt: 3
+        forklaring: >-
+          1716 ber rådet konsistoriet i Uppsala att förfältaren Boy ska antas som fäktmästare.
+          1721–1724 kallas han "Fäcktmästaren wid Kong. Academien i Upsala, Johan Bojie" och tar
+          emot pengar från kollekten för Härnösands stifts brända kyrkor.
+        hema: "Fyller luckan i Uppsalas fäktmästarlängd efter Charlier."
+        traffar: [305bad, c7d51e]
+
+      - rubrik: "Johan Daniel Fick, hovfäktmästare från 1771"
+        vikt: 3
+        forklaring: >-
+          Svea hovrätt 1774: Fick visar upp fullmakt av 8 juli 1771 att vara "Hof Fäcktmästare" med
+          lön på stat, i en tvist med kammarskrivaren Wettersten.
+        hema: "Ger exakt datum och lönestatus för hovets fäktmästare under Gustav III."
+        traffar: [b245c0, dd63ce, 6ca83e, 92132d]
+
+      - rubrik: "Fechtboden i en garnisonsrätt efter 1748 (hör till befintligt fynd)"
+        vikt: 3
+        forklaring: "Fler sidor av målet där ett ord fälldes på fäktsalen (Fechtboden) i en tysk garnison."
+        hema: "Visar att det fanns en fäktsal i garnisonen."
+        traffar: [fb58fc, ffe2c8, 6b34fc, 7e13f6, 0feee9]
+
+      - rubrik: "Dansmästare i Uppsala 1642, före de fasta tjänsterna"
+        vikt: 3
+        forklaring: "En skuld 1642 till \"dantzmestaren i Upsale\"."
+        hema: "Visar att exercitiemästare fanns i Uppsala 20 år före tjänsterna 1663."
+        traffar: [0804ce]
+
+      - rubrik: "Dansmästare och andra exercitiemästare 1600–1713"
+        vikt: 2
+        forklaring: >-
+          Ett tjugotal träffar på dansmästare: Bölliell, Daniel N. (balett vid landgrevens bröllop
+          1646), Rennat Crampo 1669, Pierre Verdier 1688, Johan Bennebruk (dömd till döden omkring
+          1700–1712), Christian Berndt 1703, Anders Tolpo 1713 och flera utan namn.
+        hema: >-
+          Dans- och fäktmästare anställdes ofta tillsammans och rörde sig i samma kretsar. Bakgrund
+          för en artikel, inte fäktning i sig.
+        traffar: [e98590, 0f7f64, ded4ac, 53b090, e107b4, b5b6ba, 85b2d0, e8932a, f7ea78, caf8a3, 78c8b9, d42488, dad783, efd26d, 94b187, 6f7fa4, faef63, 78ced6, c9072e]
+
+      - rubrik: "Adlig uppfostran och exercitier i undervisning"
+        vikt: 2
+        forklaring: >-
+          Brev om unga adelsmän som ska lära sig "adeliche exercitien" och språk, en ort som saknar
+          någon som kan undervisa i exercitierna (1681), Härnösands gymnasium 1693 och 1732, och
+          kostnader för exercitier för en löjtnants son 1787.
+        hema: "Bakgrund till varför fäktmästare behövdes."
+        traffar: [bf00ba, f1a54f, 88c2da, cfba48, 05461d, 224860, e6f50c, cc03a1, f3fffb]
+
+      - rubrik: "Tryckta fäktböcker i svenska bibliotek (kända verk)"
+        vikt: 2
+        forklaring: >-
+          Libris-poster för kända tryck: Fabris 1619, Schöffer 1620, Fabri/Capoferro 1630, L'Ange
+          1708, Martin 1737, Kahn 1739 och 1761, Angelo 1763, Ranis 1771, Lonnergan 1771, Temlich 1776,
+          Haspelmacher 1783, Encyclopédie méthodique 1786, Schmidt 1797 och 1800-talsböcker.
+        hema: >-
+          Verken är kända, men exemplaren i svenska bibliotek kan ha proveniens (ägare,
+          anteckningar) som visar vem i Sverige som läste fäktböcker. Det är värt att kolla för de
+          äldsta.
+        uppfoljning: "Beställ proveniensuppgifter för Fabris 1619 och Schöffer 1620."
+        traffar: [35596f, 4434bc, f55039, f77f91, 4501ee, eae31c, 9ce55c, 682af6, e5b765, 149090, 4b57e2]
+
+      - rubrik: "Brus: ordet betyder något annat"
+        vikt: 1
+        forklaring: >-
+          Marcus Broen och Marcusbruk (inte Marxbrüder), fältmarskalkar som AI-tolkningen läst som
+          "fäktmarskalk", "fechtmässig", "fechtmodighet", militär exercis med gevär, franska
+          diplomatbrev med "notre Maître", ett trolldomsmål med "dansmästare i Blåkulla" och adelsbrev
+          med formeln "ritterliche Exercitien".
+        traffar: [f6bc17, 03772c, d56aed, cb7f97, 19a3b2, ba7e7d, 3333f1, 58d902, 201168, 188984, 207bfe, 31bb9e, 83a7b9, 458ee3, b1a981, 0d153b, 3f2df1, 526f2a, 0cfef2, ecfe9f, 0eeb69, fc90f9, 4c6031, 3bab64, 80db31, e34fe6, b50a6f, b78b7b, 135bb3, 40e4c4, b8bc1d, 22aafa, 4fa6ba, 7c4e57, 5af52c, e2b98e, d2b7c0, 3203a6, fbca20, d04e90, 98fbe1, f4f370, 504e4d, b7d77a, f3a715, 4376f2, 6514d7, f1c4b8, a6c93a, b0cda1, 52e27e, bf9c35, 415625, e3aeb9, 06ff56, 57411e, 9d4fef]
+
+  - id: r-2026-12-04-fechtbocker
+    titel: "Okända fäktböcker och fäktlitteratur, första körningen"
+    typ: bevakning
+    kalla: fechtbocker
+    datum: "2026-12-04"
+    syfte: "Hitta fäktböcker och fäktmanuskript i svenska samlingar som HEMA-forskningen inte känner till."
+    sammanfattning: |-
+      Ingen okänd fäktbok hittades. Libris ger kända tryckta fäktböcker från 1500-talet till 1800-talet, och K-samsök ger mest sablar av modell 1852 i Postmuseet, eftersom ordet fäktkonst står i föremålsbeskrivningen.
+
+      Det mest intressanta är att Joachim Meyers Gründtliche Beschreibung (1570) finns i en svensk samling och är digitaliserad i Alvin. Svenska exemplar av Meyer, Schöffer och Fabris kan ha ägaranteckningar som visar vem som läste fäktböcker här. Det är nästa steg, inte ett fynd ännu.
+
+      Bevakningen bör justeras: K-samsök med fäktkonst ger nästan bara brus, så den bör söka på fechtbuch och fäktbok men inte fäktkonst i K-samsök.
+    grupper:
+      - rubrik: "Joachim Meyers fäktbok i en svensk samling (Alvin)"
+        vikt: 3
+        forklaring: >-
+          Libris/Alvin-post för Meyers "Gründtliche Beschreibung des Fechtens" (Strassburg 1570),
+          digitaliserad i Alvin.
+        hema: >-
+          Boken är välkänd, men ett svenskt exemplar kan ha proveniens från 1500- eller 1600-talet
+          som visar att den lästes i Sverige. Kontrollera ägaranteckningar i Alvin.
+        uppfoljning: "Öppna Alvin-posten och titta på pärmar och försättsblad."
+        traffar: [b98bc9]
+
+      - rubrik: "Tryckta fäktböcker 1620–1850 i svenska bibliotek"
+        vikt: 2
+        forklaring: >-
+          Schöffer 1620, Fabri/Capoferro 1630, Kahn 1739 och 1761, Ranis, Temlich, Haspelmacher,
+          Venturini, Roux, Lüscher, Werner, Novali, Sutor 1849, Köthe och Montag.
+        hema: "Kända verk. Svenska exemplar kan visa vilka fäktsystem som spreds hit."
+        traffar: [4a432b, 4e68cd, b27eaa, 91f1b7, 875990, d0f41f, 053769, 0fcf1a, 3b1a55, c95b77, c6db3c, 309d56, c20170, 44ce28, 937474, ddfa15, 59e856, ef35ea]
+
+      - rubrik: "Svensk fäktning på 1800-talet"
+        vikt: 2
+        forklaring: >-
+          Föreningen för fäktkonstens främjande (trycksaker 1807–1969), Per Henrik Lings första
+          gymnastik- och fäktsal, och fäktkonstnären Samoa Callippi från Kapstaden som uppträdde i
+          Sverige omkring 1900.
+        hema: "Utanför perioden men relevant för svensk fäkthistoria."
+        traffar: [0a19ef, c5c112, 1b811c, d43ee9]
+
+      - rubrik: "Brus: sablar, cirkus och moderna böcker"
+        vikt: 1
+        forklaring: >-
+          21 sablar m/1852 i Postmuseet, kenjutsu, en cirkusaffisch, tomma poster från Statens
+          historiska museer, brottaren Anders Ahlgren, moderna franska böcker om käppfäktning och
+          en barnbok.
+        traffar: [367a51, a548a5, 890d43, 90feec, 08f6b9, 4ce681, 79f42d, 8d5ec5, 7dd973, 129808, a993fa, 40d81c, 580e2c, 540d80, d796db, 6b3193, 657448, e88708, 332f72, 8fa822, 2c9e2d, 7a8352, d20063, 195d70, 3afa2c, 84d3c4, b4d4d3, 454788, 53bd1b, c47b07, e574bc, 148a68, f86ad1, 667b8d, c2288a, 3efdd3, c49b58, 4f6304, 204eef]
+
+  - id: r-2026-12-04-gillen
+    titel: "Fäktargillen och Fechtschulen, första körningen"
+    typ: bevakning
+    kalla: gillen-fechtschulen
+    datum: "2026-12-04"
+    syfte: "Bevaka nya spår av fäktargillen och Fechtschulen 1400–1799."
+    sammanfattning: |-
+      Två nya träffar, båda brus: ett företag (Luxbright AB) och en församlingstidning (Markusbrevet). Bevakningen fortsätter varje måndag och rapporterar när Riksarkivet tolkat nya volymer.
+    grupper:
+      - rubrik: "Brus"
+        vikt: 1
+        forklaring: "Luxbright AB (trycksaker) och Markusbrevet från Sigtuna folkhögskola träffas av sökorden luxbr* och markusbr*."
+        traffar: [4e8829, 50d2cc]
