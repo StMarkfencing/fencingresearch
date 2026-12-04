@@ -380,7 +380,13 @@ function vArtikel() {
         <div class="row"><button class="btn red" data-do="utkast" ${sample ? '' : 'disabled title="Claude är inte tillgänglig i den här vyn"'}>Skriv utkast</button><button class="btn" data-do="disposition" ${sample ? '' : 'disabled'}>Bara disposition</button></div>
         <p class="hint">Claude väljer underlag bland alla fynd och rapporter, lägger sökningar i kön där underlaget är tunt och markerar påståenden utan källa med [källa?]. När sökningarna är klara kan du skriva om utkastet med det nya underlaget.</p>
         ${valda.length ? `<h2 style="font-size:20px">Underlag (${valda.length})</h2><div class="pick">${valda.map(id => { const x = kat.get(id); return `<label><input type="checkbox" name="aund" value="${esc(id)}" checked><span>${viktTag(x.vikt)} <b>${esc(x.ar)}</b> ${esc(x.rubrik)}</span></label>`; }).join('')}</div><p class="hint">Bocka ur det som inte ska med. Nästa utkast använder det som är ibockat.</p>` : ''}
-        ${a.luckor?.length ? `<h2 style="font-size:20px">Luckor i underlaget</h2><ul class="meta">${a.luckor.map(l => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}
+        <h2 style="font-size:20px">Luckor i underlaget</h2>
+        ${(a.luckor || []).map((l, i) => { const sk = S.sokningar.filter(x => x.artikel === route.id && x.lucka === l).sort((x, y) => String(y.skapad).localeCompare(String(x.skapad)))[0];
+          return `<div class="row" style="margin:6px 0;align-items:flex-start;flex-wrap:nowrap"><p class="meta" style="flex:1;margin:0">${esc(l)}${sk ? `<br><span class="st ${esc(sk.status)}">${sk.status === 'klar' ? 'Sökt: ' + esc(sk.antal ?? 0) + ' träffar' + (sk.rapport ? ', se Rapporter' : '') : sk.status === 'väntar' ? 'I kön' : sk.status === 'pågår' ? 'Claude söker nu' : esc(sk.status)}</span>` : ''}</p>
+            ${sk && sk.status !== 'klar' && sk.status !== 'fel' ? '' : `<button class="btn" data-do="sokLucka" data-i="${i}">Sök i arkiven</button>`}<button class="btn quiet" data-do="taBortLucka" data-i="${i}" title="Ta bort luckan">✕</button></div>`; }).join('') || '<p class="meta">Inga luckor noterade.</p>'}
+        <div class="row"><input type="text" id="nyLucka" style="flex:1" placeholder="Lägg till en lucka, t.ex. Vem var fäktmästare i Åbo 1690?"><button class="btn" data-do="laggLucka">Lägg till</button></div>
+        ${(a.luckor || []).length > 1 ? '<div class="row"><button class="btn red" data-do="sokAllaLuckor">Sök på alla luckor</button></div>' : ''}
+        <p class="hint">Sökningen körs i arkiven och litteraturen, normalt inom en timme (kl. 08–22). Resultatet blir en rapport och nytt underlag för artikeln.</p>
         ${sok.length ? `<h2 style="font-size:20px">Sökningar för artikeln</h2>${sok.map(x => `<p class="meta"><b>${esc(x.namn)}</b> · <span class="st ${esc(x.status)}">${x.status === 'klar' ? 'Klar, ' + esc(x.antal ?? 0) + ' träffar' : x.status === 'väntar' ? 'Väntar på körning' : esc(x.status)}</span>${x.varfor ? '<br>' + esc(x.varfor) : ''}</p>`).join('')}` : ''}
       </div>
       <div>
@@ -405,7 +411,7 @@ function vKallor() {
 }
 function vOm() {
   return `<h1>Så fungerar det</h1><div class="prose">
-    <p><b>Sökningar och bevakningar</b> sparas här på sidan. Claude hämtar nya sökningar från kön flera gånger om dagen, kör dem mot arkiven och skriver en rapport. Bevakningar körs varje måndag morgon och rapporterar bara nya träffar.</p>
+    <p><b>Sökningar och bevakningar</b> sparas här på sidan. Claude hämtar nya sökningar från kön varje timme mellan 08 och 22, kör dem mot arkiven och skriver en rapport. Bevakningar körs varje måndag morgon och rapporterar bara nya träffar.</p>
     <p><b>Rapporterna</b> grupperar träffarna, förklarar vad de är och värderar dem på en skala från 1 till 5, både utifrån sökningens syfte och utifrån var HEMA-forskningen står. 5 är ett okänt manuskript eller en detaljerad okänd uppgift om ett fäktgille eller en fäktmästare, 4 en ny namngiven fäktmästare eller institution, 3 en ny detalj om något känt, 2 bakgrund och 1 brus. Det som är värt att behålla sparar du i fyndarkivet med en knapp.</p>
     <p><b>Riksarkivets AI-tolkning</b> innehåller fel. Kontrollera därför citaten mot originalbilden via länken under Visa källorna. Sparade fynd är märkta att verifiera tills det är gjort.</p>
     <p><b>Artiklar</b> skrivs med Claude utifrån de fynd du väljer. Utkastet ska ses som en start, inte en färdig text.</p>
@@ -497,6 +503,21 @@ $('#view').addEventListener('click', async e => {
   if (d === 'nyArt') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: [], brief: '', text: ''}; go('artiklar', id); }
   if (d === 'sparaArt') sparaArt();
   if (d === 'chatta') chatta();
+  if (d === 'laggLucka' || d === 'taBortLucka' || d === 'sokLucka' || d === 'sokAllaLuckor') {
+    const a = artFromForm();
+    if (d === 'laggLucka') { const v = $('#nyLucka').value.trim(); if (!v) return; a.luckor = [...a.luckor, v]; }
+    if (d === 'taBortLucka') a.luckor = a.luckor.filter((_, i) => i !== Number(el.dataset.i));
+    if (d === 'sokLucka' || d === 'sokAllaLuckor') {
+      const ls = d === 'sokLucka' ? [a.luckor[Number(el.dataset.i)]] : a.luckor.filter(l => !S.sokningar.some(x => x.artikel === route.id && x.lucka === l && ['väntar', 'pågår'].includes(x.status)));
+      for (const [n, l] of ls.entries()) {
+        const id = 's' + Date.now().toString(36) + n;
+        const uppdrag = `Lucka i artikeln "${a.titel || 'utan rubrik'}": ${l}\n\nArtikelns brief: ${a.brief}\n\nSök brett i arkiven och litteraturen efter belägg som fyller luckan. Säg tydligt om luckan går att fylla, vad som redan är känt och vilka källor som borde sökas härnäst.`;
+        if (await skriv(`sokningar/${id}`, {namn: ('Lucka: ' + l).slice(0, 80), uppdrag, lucka: l, artikel: route.id, sokord: [], kallor: [], begrepp: [], fran: null, till: null, status: 'väntar', skapad: idag()}, false)) a.sokningar = [...a.sokningar, id];
+      }
+      $('#artStatus').textContent = ls.length ? `${ls.length} sökning${ls.length > 1 ? 'ar' : ''} i kön.` : 'Alla luckor är redan i kön.';
+    }
+    artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true); return;
+  }
   if (d === 'kopiera') { try { await navigator.clipboard.writeText($('#artText').value); $('#artStatus').textContent = 'Texten är kopierad.'; } catch(e) { $('#artText').select(); $('#artStatus').textContent = 'Markerad, tryck Ctrl+C.'; } }
   if (d === 'angra') { const a = artFromForm(), f = (artDraft || S.artiklar.find(x => x.id === route.id) || {}).foregaende; if (f != null) { a.text = f; a.foregaende = ''; artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true); } }
   if (d === 'utkast' || d === 'disposition') skrivUtkast(d === 'disposition');
@@ -565,7 +586,7 @@ SOKNINGAR: <JSON-lista, högst 3, med {"namn","varfor","sokord":[...],"kallor":[
     }
     if (ny.length > 200 && !r.truncated) { a.foregaende = fore; a.text = ny; } else { a.text = fore; ta.value = fore; }
     a.underlag = [...new Set([...a.underlag, ...und])]; a.sokningar = [...a.sokningar, ...nya];
-    const extra = [und.length ? `${und.length} underlag tillagda.` : '', nya.length ? `${nya.length} sökningar köade (körs kl. 12, 16 eller 20).` : '', r.truncated ? 'Svaret blev avkortat, så texten ändrades inte.' : ''].filter(Boolean).join(' ');
+    const extra = [und.length ? `${und.length} underlag tillagda.` : '', nya.length ? `${nya.length} sökningar köade (körs inom en timme).` : '', r.truncated ? 'Svaret blev avkortat, så texten ändrades inte.' : ''].filter(Boolean).join(' ');
     a.samtal = [...a.samtal, {vem: 'claude', text: svar + (extra ? '\n' + extra : ''), tid: new Date().toLocaleString('sv-SE').slice(0,16)}].slice(-40);
     artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true);
     $('#artStatus').textContent = 'Sparat.'; const b2 = $('#msgs'); if (b2) b2.scrollTop = b2.scrollHeight;

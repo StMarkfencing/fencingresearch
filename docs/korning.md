@@ -47,7 +47,7 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
 
-## A. Sökkön (kl. 12, 16 och 20)
+## A. Sökkön (varje timme 08–22)
 
 1. Exportera `sokningar`. Om ingen har `status: "väntar"`, avsluta utan att skriva något.
 2. Sätt varje väntande sökning till `status: "pågår"` (update med if_version).
@@ -59,7 +59,9 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
 5. Skriv en rapport (se nedan) med `kalla` = sökningens id och publicera den.
 6. Uppdatera sökningen: `status: "klar"`, `klar` (dagens datum), `antal`, `rapport` (rapportens id).
    Vid fel: `status: "fel"` och `fel` med en kort förklaring. Har sökningen fältet
-   `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen.
+   `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen. Har den fältet
+   `lucka` ska rapportens sammanfattning börja med om luckan gick att fylla, och de
+   relevanta grupperna läggs till i artikelns `underlag` (id `g:<rapport-id>:<index>`).
 
 ## B. Veckobevakningen (måndagar)
 
