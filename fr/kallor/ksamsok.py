@@ -10,6 +10,8 @@ NAMN = "ksamsok"
 
 
 def _txt(v):
+    if isinstance(v, (int, float)):
+        return str(v)
     if isinstance(v, dict):
         return v.get("content", "") or v.get("$", "")
     if isinstance(v, list):
@@ -22,12 +24,16 @@ def sok(monster: str, max_poster: int = 50, **_) -> list[Traff]:
     d = hamta(API, params={"method": "search", "query": f'text="{q}"', "hitsPerPage": max_poster,
                            "recordSchema": "presentation"},
               headers={"Accept": "application/json"}).json()
-    recs = d.get("result", {}).get("records", {}).get("record", []) or []
+    res = d.get("result") if isinstance(d.get("result"), dict) else {}
+    rr = res.get("records") if isinstance(res.get("records"), dict) else {}
+    recs = rr.get("record") or []
     if isinstance(recs, dict):
         recs = [recs]
     ut = []
     for rec in recs:
-        it = rec.get("pres:item", {})
+        it = rec.get("pres:item", {}) if isinstance(rec, dict) else {}
+        if not isinstance(it, dict) or not it:
+            continue
         bild = it.get("pres:image") or {}
         if isinstance(bild, list):
             bild = bild[0] if bild else {}

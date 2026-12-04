@@ -44,7 +44,7 @@ def monster_for(begrepp: list[str] | None = None, extra: list[str] | None = None
 
 
 def _ar(datum: str) -> int | None:
-    m = re.search(r"\d{4}", datum or "")
+    m = re.search(r"\d{4}", str(datum or ""))
     return int(m.group()) if m else None
 
 

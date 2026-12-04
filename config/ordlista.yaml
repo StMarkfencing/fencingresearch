@@ -39,6 +39,10 @@ begrepp:
       - "fäktsal*"
       - "fechtplatz*"
       - "fäktplats*"
+      - "fechtspiel*"     # offentliga uppvisningar
+      - "fäktarspel*"
+      - "fäktspel*"
+      - "kämpalek*"
 
   gillen:
     beskrivning: Fäktargillen och brödraskap (Marxbrüder, Federfechter m.fl.)
