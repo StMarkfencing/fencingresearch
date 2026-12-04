@@ -1,0 +1,89 @@
+# Sökning på Anders begäran 2026-12-04: brottmål som rör Porath och hans släkt,
+# särskilt brorsonen som drog en hirschfänger i ett slagsmål.
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-04-porath-brottsmal
+    titel: "Brottmål kring släkten Porath"
+    typ: sokning
+    kalla: porath-brottsmal
+    bevakningar: []
+    datum: "2026-12-04"
+    syfte: >-
+      Ta reda på mer om brottmålen som rör hovfäktmästaren Diederich Porath (Palaestra Svecana 1693)
+      och hans släkt, särskilt fallet där hans brorson drog en hirschfänger i ett slagsmål.
+    sammanfattning: |-
+      Brorsonen är Christoffer Porath den yngre (1689–1745), son till Diederichs bror Christoffer, Lunds förste fäktmästare. Enligt Fredrik Tersmeden ("Fäktmästarna vid Lunds universitet", 2012, s. 64) deltog han 1744, som fäktmästare i Uppsala, i ett vilt slagsmål i samband med ett nationskonvent och hotade folk med sin dragna hirschfängare. Han dog året efter. Redan 1708, som ung i Lund, hade han under en marknadsnatt varit med om att sticka värjor i och välta handelsmännens bodar och dömts till universitetets arrest. Ryktena om dessa "ungdomliga eskapader" gjorde Uppsala tveksamt när han sökte tjänsten där 1732. Tersmeden anger ingen arkivkälla för 1744; originalet bör ligga i Uppsala universitets konsistorieprotokoll (eller nationens protokoll), som inte finns bland Riksarkivets AI-tolkade handskrifter. Fallet finns alltså i litteraturen men primärkällan är inte läst.
+
+      Riksarkivets AI-text gav ingen träff där en Porath och en hirschfänger möts (cirka 1 100 träffar på tjugofem stavningar av Porath och hirschfänger 1650–1800 genomgångna). Hirschfängar-målen som kom upp gäller andra personer, till exempel kaptenlöjtnant von der Noth i Stockholm 1691.
+
+      Det nya är i stället en tidigare okänd fäktmästare i Stockholm: "Fächtmästaren H:r Hans Porat" och hustrun Catharina Möller avlägger ed i Stockholms kriminalprotokoll i maj och juli 1710. Eftersom Diederich dog 1703 är det troligen Hans, inte Diederich, som är den "sal. fächtmästaren Porath" vars åttaåriga dotter rånades på en guldkedja 1712. Det ger en Porath till i Stockholm och flyttar dödsåret för den fäktmästare som tidigare antagits vara Diederich. Dessutom bekräftas att "Fecktmästaren Dürath" var vittne vid ett gatuslagsmål mellan bokhållaren Jacob Ruuth och handelsmannen Petter Munck 1681.
+    grupper:
+      - rubrik: "Brorsonen Christoffer Porath d.y. drar hirschfängare vid ett nationskonvent i Uppsala 1744"
+        vikt: 3
+        forklaring: >-
+          Christoffer Porath d.y. (1689–1745) var son till Christoffer Porath d.ä. (fäktmästare i Lund 1684–1714)
+          och därmed brorson till hovfäktmästaren Diederich Porath. Han efterträdde fadern i Lund 1714 och blev
+          fäktmästare i Uppsala 1732. Tersmeden (2012, s. 63–64): 1708 deltog han i ett nattligt uppträde under
+          en marknad i Lund, där han och andra "under vrål och skrål" stack sina värjor i och välte omkull
+          handelsmännens bodar; han dömdes till en tid i universitetets egen arrest. 1744 deltog han i ett vilt
+          slagsmål i samband med ett nationskonvent i Uppsala och "hotade där folk med sin dragna hirschfängare".
+          Tersmeden anger ingen källa för 1744 års händelse. Ingen av händelserna finns i Riksarkivets AI-tolkade
+          handskrifter.
+        hema: >-
+          Känt i litteraturen (Tersmeden 2012) men knappt använt i HEMA-sammanhang. Visar att en akademisk
+          fäktmästare bar och drog hirschfängare, inte värja, i en civil konflikt på 1740-talet, och hur
+          fäktmästarnas våldsamma rykte påverkade tillsättningar. Primärkällan kan ge detaljer om vapnet,
+          vittnen och straff.
+        uppfoljning: >-
+          Läs Uppsala universitets akademiska konsistoriums protokoll 1744 (Uppsala universitetsarkiv) och
+          berörd nations protokoll, samt Lunds universitets konsistorieprotokoll 1708 (Lunds universitetsarkiv).
+          Fråga Tersmeden om hans källa.
+        traffar: []
+
+      - rubrik: "Hans Porat, fäktmästare i Stockholm 1710, troligen den döde fäktmästaren 1712"
+        vikt: 4
+        forklaring: >-
+          Stockholms kriminalprotokoll 21 maj 1710 (SE/SSA/0138/A 2 a/41, bildid A0054839_00248–00249):
+          "efter Justitiæ Collegii Resol. af d. 10 hujus, erböd sig Fächtmästaren H:r Hans Porat tillijka med
+          sin hustru Mad:e Catharina Möller" att avlägga den ed som resolutionen ålagt dem. Den 4 juli 1710
+          (A0054839_00368) verifierar de med ed ett inventarium daterat 16 januari 1707, och de undertecknar
+          "Hans Porat, C: Müller" (A0054839_00371). AI-tolkningen läser yrket som "förstmästaren"; på bilden
+          står Fächtmästaren. 1712 rånas "fächtmästarens sahl. H:r Poratz lilla dotter" om 8 år på en
+          guldkedja (A 2 a/42, A0054840_00947–00948). Diederich dog i februari 1703, så dottern, född
+          omkring 1704, är troligen Hans Porats, och Hans dog mellan juli 1710 och 1712.
+        hema: >-
+          Ny namngiven fäktmästare i Stockholm. Runebergs sportlexikon nämner bara att Åbo "skall ha" haft en
+          fäktmästare Hans P., och Nuorteva att Porath-släkten dominerade i Åbo kring 1700; detta kan vara samme
+          man, nu flyttad till Stockholm. Uppgiften att "sal. fächtmästaren Porath" 1712 var Diederich bör
+          rättas i pilotrapporten och artikeln.
+        uppfoljning: >-
+          Läs hela målet i A 2 a/41 för maj till juli 1710 (vad eden gällde, vem Catharina Möller var änka efter).
+          Sök Hans Porat i Stockholms bouppteckningar 1710–1712 och i Åbo akademis konsistorieprotokoll.
+          Klarlägg släktskapen: bror till Diederich eller brorson.
+        traffar: [081da4, 078f03, 74ef59, ce2c2a, 445ddf, ee5cbc]
+
+      - rubrik: "Fäktmästaren Dürath (Porath) vittne vid slagsmålet Ruuth mot Munck i Stockholm 1681"
+        vikt: 3
+        forklaring: >-
+          Stockholms kriminalprotokoll juli 1681 (SE/SSA/0138/A 2 a/16, bildid A0054814_00131–00132).
+          Bokhållaren Jacob Ruuth och handelsmannen Petter Munck har slagits med hugg och slag den 14 juni.
+          Munck har skällt Ruuth för "hundfott, skälm och ärotjuv", vilket enligt protokollet bekräftades av
+          "Fecktmästaren Dürath, som följdt Ruuth, då Munck kommit, och tagit honom i handen, gåendes afsijdes
+          medh Ruuth". Namnformen tolkas som Porath; Diederich var hovfäktmästare från 1677.
+        hema: >-
+          Tidigt belägg för Porath i Stockholms vardag, som vittne till ett gatuslagsmål. Inte publicerat
+          tidigare. Visar fäktmästaren i sällskap med en bokhållare och mitt i en äretvist.
+        uppfoljning: "Läs hela målet och domen; se om Porath själv agerade eller bara vittnade."
+        traffar: [11e31d]
+
+      - rubrik: "Christopher Porath (1717–1804) dömd efter hovpartiets kuppförsök 1756"
+        vikt: 2
+        forklaring: >-
+          Sonson till Christoffer d.ä. och kusin i nästa generation. Som hovfäktmästare för pagerna drogs han in
+          i hovpartiets kuppförsök 1756 och dömdes att schavottera på Stortorget och till livstids fängelse på
+          Marstrand; straffet kortades till ett par år och han blev fäktmästare i Lund 1763 (Tersmeden 2012,
+          s. 66). Ständernas kommissions dom finns tryckt (Libris), redan med i pilotrapporten.
+        hema: "Känt. Tas med för att ge hela bilden av släktens brottmål."
+        uppfoljning: "Inget nytt steg; domen finns tryckt."
+        traffar: []
