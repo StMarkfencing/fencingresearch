@@ -299,8 +299,19 @@ function vBevakningar() {
     <div class="list">${S.bevakningar.map(b => { const t = bevTraffar(b), nya = rapporterFor(b.id).length, fy = fyndFor(new Set(t.map(x => x.id)), b.id).length;
       return `<button class="item" data-open="bevakningar" data-id="${esc(b.id)}"><div><h3>${esc(b.namn)}</h3>
       <p class="meta">${esc(SCHEMA[b.aktiv === false ? 'pausad' : (b.schema||'veckovis')])}${b.uppdrag ? ' · ' + esc(String(b.uppdrag).slice(0,140)) + (String(b.uppdrag).length > 140 ? '…' : '') : ''}</p>
-      <p class="meta">${nya ? `<span class="tag">${nya} rapport${nya > 1 ? 'er' : ''}</span>` : ''}${fy ? `<span class="tag hog">${fy} fynd</span>` : ''}${b.senast ? 'Senast körd ' + esc(b.senast) : 'Inte körd ännu'}</p>
+      <p class="meta">${nya ? `<span class="tag">${nya} rapport${nya > 1 ? 'er' : ''}</span>` : ''}${fy ? `<span class="tag hog">${fy} fynd</span>` : ''}${b.kor_nu ? `<span class="tag hog">${b.kor_nu === 'pågår' ? 'Körs nu' : 'Körs ' + nastaKorning()}</span>` : ''}${b.senast ? 'Senast körd ' + esc(b.senast) : 'Inte körd ännu'}</p>
       </div><div class="num">${esc(b.totalt ?? '–')}<small>träffar totalt</small></div></button>`; }).join('')}</div>`;
+}
+function nastaKorning(fran) {
+  const d = fran ? new Date(fran) : new Date(), h = d.getHours(), m = d.getMinutes();
+  if (h < 8) return 'i dag kl. 08:07';
+  if (h < 22 || (h === 22 && m < 7)) { const t = m < 7 ? h : h + 1; return t > 22 ? 'i morgon kl. 08:07' : `i dag kl. ${String(t).padStart(2,'0')}:07`; }
+  return 'i morgon kl. 08:07';
+}
+function korStatus(b) {
+  if (!b.kor_nu) return '';
+  if (b.kor_nu === 'pågår') return `<div class="why"><b>Claude kör bevakningen nu</b>Körningen startade ${esc(b.kor_nu_start || '')}. En hel körning tar ofta 20 till 60 minuter. Rapporten och det nya arbetet dyker upp här när den är klar.</div>`;
+  return `<div class="why"><b>Körning beställd ${esc(b.kor_nu_begard || '')}</b>Claude startar den ${nastaKorning()}. Sajten kan inte själv starta Claude, så beställda körningar plockas upp av körningen som går sju minuter över varje hel timme mellan 08 och 22. Är det bråttom kan du också skriva till Claude i projektet.</div>`;
 }
 function arbete(b) {
   const w = b.arbete || {}, lista = (rub, l, f) => l?.length ? `<h3 style="font:600 15px Inter,sans-serif;margin:16px 0 6px">${rub}</h3>${f(l)}` : '';
@@ -332,7 +343,8 @@ function vBevakning(b) {
       <div><b>Träffar</b>${esc(b.totalt ?? 0)} totalt, ${rapporterFor(b.id).length} rapport${rapporterFor(b.id).length === 1 ? '' : 'er'}, ${fy.length} fynd</div>
     </div>
     ${b.uppdrag ? `<div class="why" style="border-color:var(--ink)"><b style="color:var(--ink)">Uppdrag</b>${esc(b.uppdrag)}</div>` : '<p class="meta">Bevakningen saknar uppdrag. Tryck på Ändra och beskriv vad den ska hitta.</p>'}
-    <div class="row"><button class="btn" data-do="redigera">Ändra</button><button class="btn" data-do="paus" data-id="${esc(b.id)}">${b.aktiv === false ? 'Starta igen' : 'Pausa'}</button></div>
+    <div class="row"><button class="btn" data-do="redigera">Ändra</button><button class="btn" data-do="paus" data-id="${esc(b.id)}">${b.aktiv === false ? 'Starta igen' : 'Pausa'}</button>${b.kor_nu ? '' : `<button class="btn red" data-do="korNu" data-id="${esc(b.id)}">Kör nu</button>`}</div>
+    ${korStatus(b)}
     ${arbete(b)}
     <h2>Fynd från bevakningen</h2>${fy.length ? fy.map(slipFynd).join('') : '<p class="meta">Inga sparade fynd ännu.</p>'}
     <h2>Rapporter</h2><div class="list">${rapporterFor(b.id).map(rapportRad).join('') || '<p class="meta">Ingen rapport ännu. Den skrivs efter nästa körning.</p>'}</div>`;
@@ -487,6 +499,7 @@ $('#view').addEventListener('click', async e => {
   if (d === 'avbryt') { window._edit = false; window._ny = false; render(); }
   if (d === 'nyBevSida') { window._ny = true; render(); }
   if (d === 'redigera') { window._edit = true; render(); }
+  if (d === 'korNu') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) { const n = new Date(); skriv(`bevakningar/${b.id}`, {kor_nu: 'väntar', kor_nu_begard: idag() + ' ' + n.toTimeString().slice(0,5)}); } }
   if (d === 'paus') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) skriv(`bevakningar/${b.id}`, {aktiv: b.aktiv === false}); }
   if (d === 'sparaGrupp' || d === 'artGrupp') {
     const r = S.rapporter.find(x => x.id === el.dataset.r), i = Number(el.dataset.i), g = r?.grupper?.[i]; if (!g) return;

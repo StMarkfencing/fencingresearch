@@ -49,7 +49,10 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
 
 ## A. Sökkön (varje timme 08–22)
 
-1. Exportera `sokningar`. Om ingen har `status: "väntar"`, avsluta utan att skriva något.
+1. Exportera `sokningar` och `bevakningar`. Om ingen sökning har `status: "väntar"` och
+   ingen bevakning har `kor_nu: "väntar"`, avsluta utan att skriva något.
+   Bevakningar med `kor_nu: "väntar"` har Anders beställt med knappen Kör nu: se avsnittet
+   *Kör nu* nedan. Ta dem först.
 2. Sätt varje väntande sökning till `status: "pågår"` (update med if_version).
 3. Arbeta med uppdraget enligt grundprincipen ovan. Startorden kan köras med
    `python -m fr.motor --sokningar-fil /tmp/dbx/sokningar` (skriver `data/sokningar/<id>.json`).
@@ -62,6 +65,15 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen. Har den fältet
    `lucka` ska rapportens sammanfattning börja med om luckan gick att fylla, och de
    relevanta grupperna läggs till i artikelns `underlag` (id `g:<rapport-id>:<index>`).
+
+### Kör nu
+
+För varje bevakning med `kor_nu: "väntar"`:
+
+1. Sätt `kor_nu: "pågår"` och `kor_nu_start` (datum och klockslag, svensk tid) med if_version.
+2. Kör bevakningen precis som i B (steg 2 till 6), även om den är pausad eller nyss körd.
+3. Sätt `kor_nu: null` (ta bort beställningen), `senast`, `totalt` och `arbete`. Vid fel:
+   `kor_nu: null` och en rad i `arbete.logg` som säger vad som gick fel.
 
 ## B. Veckobevakningen (måndagar)
 
