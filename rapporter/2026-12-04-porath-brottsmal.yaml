@@ -17,7 +17,7 @@ rapporter:
 
       Riksarkivets AI-text gav ingen träff där en Porath och en hirschfänger möts (cirka 1 100 träffar på tjugofem stavningar av Porath och hirschfänger 1650–1800 genomgångna). Hirschfängar-målen som kom upp gäller andra personer, till exempel kaptenlöjtnant von der Noth i Stockholm 1691.
 
-      Det nya är i stället en tidigare okänd fäktmästare i Stockholm: "Fächtmästaren H:r Hans Porat" och hustrun Catharina Möller avlägger ed i Stockholms kriminalprotokoll i maj och juli 1710. Eftersom Diederich dog 1703 är det troligen Hans, inte Diederich, som är den "sal. fächtmästaren Porath" vars åttaåriga dotter rånades på en guldkedja 1712. Det ger en Porath till i Stockholm och flyttar dödsåret för den fäktmästare som tidigare antagits vara Diederich. Dessutom bekräftas att "Fecktmästaren Dürath" var vittne vid ett gatuslagsmål mellan bokhållaren Jacob Ruuth och handelsmannen Petter Munck 1681.
+      Det nya är i stället en tidigare okänd fäktmästare i Stockholm: "Fächtmästaren H:r Hans Porat" och hustrun Catharina Möller avlägger ed i Stockholms kriminalprotokoll i maj och juli 1710. Eftersom Diederich dog 1703 är det troligen Hans, inte Diederich, som är den "sal. fächtmästaren Boratz" vars åttaåriga dotter rånades på en guldkedja 1712. Det ger en Porath till i Stockholm och flyttar dödsåret för den fäktmästare som tidigare antagits vara Diederich. Dessutom bekräftas att "Fechtmästaren Bůrath" (AI-texten: Dürath) var vittne vid ett gatuslagsmål mellan bokhållaren Jacob Ruuth och handelsmannen Petter Munck 1681.
     grupper:
       - rubrik: "Brorsonen Christoffer Porath d.y. drar hirschfängare vid ett nationskonvent i Uppsala 1744"
         vikt: 3
@@ -49,7 +49,7 @@ rapporter:
           sin hustru Mad:e Catharina Möller" att avlägga den ed som resolutionen ålagt dem. Den 4 juli 1710
           (A0054839_00368) verifierar de med ed ett inventarium daterat 16 januari 1707, och de undertecknar
           "Hans Porat, C: Müller" (A0054839_00371). AI-tolkningen läser yrket som "förstmästaren"; på bilden
-          står Fächtmästaren. 1712 rånas "fächtmästarens sahl. H:r Poratz lilla dotter" om 8 år på en
+          står Fächtmästaren. 1712 rånas "fächtmästarens sahl. H:r Boratz lilla dotter" om 8 år på en
           guldkedja (A 2 a/42, A0054840_00947–00948). Diederich dog i februari 1703, så dottern, född
           omkring 1704, är troligen Hans Porats, och Hans dog mellan juli 1710 och 1712.
         hema: >-
@@ -63,14 +63,16 @@ rapporter:
           Klarlägg släktskapen: bror till Diederich eller brorson.
         traffar: [081da4, 078f03, 74ef59, ce2c2a, 445ddf, ee5cbc]
 
-      - rubrik: "Fäktmästaren Dürath (Porath) vittne vid slagsmålet Ruuth mot Munck i Stockholm 1681"
+      - rubrik: "Fäktmästaren Bůrath (Porath) vittne vid slagsmålet Ruuth mot Munck i Stockholm 1681"
         vikt: 3
         forklaring: >-
           Stockholms kriminalprotokoll juli 1681 (SE/SSA/0138/A 2 a/16, bildid A0054814_00131–00132).
           Bokhållaren Jacob Ruuth och handelsmannen Petter Munck har slagits med hugg och slag den 14 juni.
           Munck har skällt Ruuth för "hundfott, skälm och ärotjuv", vilket enligt protokollet bekräftades av
-          "Fecktmästaren Dürath, som följdt Ruuth, då Munck kommit, och tagit honom i handen, gåendes afsijdes
-          medh Ruuth". Namnformen tolkas som Porath; Diederich var hovfäktmästare från 1677.
+          "Fechtmästaren Bůrath, som följdt Ruuth, då Munck kommit, och tagit honom i handen, gåendes afsijdes
+          medh Ruuth". AI-texten läser Dürath, men bilden (utsnitt i hög upplösning) har en versal B med
+          överslinga och ett u med ring: Bůrath. Samma B-stavning används om fäktmästaren 1695 (Borat) och
+          1712 (Boratz), så det är Porath; Diederich var hovfäktmästare från 1677.
         hema: >-
           Tidigt belägg för Porath i Stockholms vardag, som vittne till ett gatuslagsmål. Inte publicerat
           tidigare. Visar fäktmästaren i sällskap med en bokhållare och mitt i en äretvist.
