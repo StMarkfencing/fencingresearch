@@ -315,31 +315,46 @@ function vProjekt() {
 function vArtiklar() {
   if (route.id) return vArtikel();
   const l = [...S.artiklar].sort((a,b) => String(b.andrad).localeCompare(String(a.andrad)));
-  return `<h1>Artiklar</h1><p class="lead">Skriv artiklar utifrån fynden. Claude gör ett utkast som bara använder de fynd och anteckningar du väljer, och du redigerar vidare här.</p>
+  return `<h1>Artiklar</h1><p class="lead">Skriv en brief om vad artikeln ska handla om. Claude letar själv upp de fynd och rapporter som passar, lägger nya sökningar i kön där underlaget är tunt och skriver ett utkast som du redigerar vidare här.</p>
     <div class="row" style="margin:0 0 12px"><button class="btn red" data-do="nyArt">Ny artikel</button></div>
     <div class="list">${l.length ? l.map(a => `<button class="item" data-open="artiklar" data-id="${esc(a.id)}"><div><h3>${esc(a.titel || 'Utan rubrik')}</h3>
-      <p class="meta">${esc(a.tidskrift || '')} · ${esc(a.sprak || '')} · ${(a.fynd||[]).length} fynd · ändrad ${esc(a.andrad||'')}</p></div>
-      <div class="num">${esc(String((a.text||'').split(/\s+/).filter(Boolean).length))}<small>ord</small></div></button>`).join('') : empty('Inga artiklar ännu', 'Börja med Ny artikel, eller tryck på Skriv artikel om detta under ett fynd.')}</div>`;
+      <p class="meta">${esc(a.tidskrift || '')} · ${esc(a.sprak || '')} · ${(a.underlag||a.fynd||[]).length} underlag · ändrad ${esc(a.andrad||'')}</p></div>
+      <div class="num">${esc(String((a.text||'').split(/\s+/).filter(Boolean).length))}<small>ord</small></div></button>`).join('') : empty('Inga artiklar ännu', 'Börja med Ny artikel och skriv en brief.')}</div>`;
+}
+function underlagKatalog() {
+  const fy = S.fynd.map(f => ({id: 'f:' + f.id, typ: 'fynd', ar: f.ar || '', rubrik: f.titel, text: String(f.varfor||'').slice(0,240), vikt: f.vikt || ''}));
+  const gr = S.rapporter.flatMap(r => (r.grupper||[]).map((g,i) => ({id: 'g:' + r.id + ':' + i, typ: 'rapport', ar: '', rubrik: g.rubrik, text: String(g.forklaring||'').slice(0,240), vikt: g.vikt})).filter(x => x.vikt >= 2));
+  return [...fy, ...gr];
+}
+function underlagDetalj(id) {
+  if (id.startsWith('f:')) { const f = S.fynd.find(x => x.id === id.slice(2)); return f && {typ: 'fynd', rubrik: f.titel, ar: f.ar, transkription: f.transkription, varfor: f.varfor, personer: f.personer, tidigare_publicerat: f.tidigare, kallhanvisning: f.kallhanvisning || f.referens, lank: f.url}; }
+  const [, rid, i] = id.split(':'), r = S.rapporter.find(x => x.id === rid), g = r?.grupper?.[Number(i)]; if (!g) return null;
+  const T = new Map(S.traffar.map(t => [t.id, t]));
+  return {typ: 'rapportgrupp', rubrik: g.rubrik, vikt: g.vikt, forklaring: g.forklaring, betydelse: g.hema, oppna_fragor: g.uppfoljning,
+    kallor: (g.traffar||[]).slice(0,8).map(id => T.get(id)).filter(Boolean).map(t => ({referens: t.referens, datum: t.datum, ai_text: String(t.text||'').replace(/\*/g,'').slice(0,300), lank: t.url}))};
 }
 function vArtikel() {
   const a = artDraft || S.artiklar.find(x => x.id === route.id);
   if (!a) return empty('Artikeln finns inte', '');
-  const valda = new Set(a.fynd || []);
+  const kat = new Map(underlagKatalog().map(x => [x.id, x])), valda = (a.underlag || []).filter(id => kat.has(id));
+  const sok = (a.sokningar || []).map(id => S.sokningar.find(x => x.id === id)).filter(Boolean);
   return `<button class="crumb" data-go="artiklar">‹ Alla artiklar</button>
     <h1>${esc(a.titel || 'Ny artikel')}</h1>
     <div class="two">
       <div>
-        <div class="field"><label for="aTitel">Arbetsrubrik</label><input type="text" id="aTitel" style="width:100%" value="${esc(a.titel||'')}"></div>
+        <div class="field"><label for="aBrief">Brief</label><textarea id="aBrief" style="min-height:200px" placeholder="Vad ska artikeln handla om? Vad vet du redan, vad tror du, vilka frågor är öppna? Claude letar själv upp det underlag som passar.">${esc(a.brief || a.vinkel || '')}</textarea></div>
+        <div class="field"><label for="aTitel">Arbetsrubrik (valfri)</label><input type="text" id="aTitel" style="width:100%" value="${esc(a.titel||'')}"></div>
         <div class="field row"><div><label class="flabel" for="aTid">Tänkt för</label><select id="aTid">${['The Historical Fencer','HROARR','Acta Periodica Duellatorum','Egen blogg','Föredrag'].map(x => `<option ${a.tidskrift===x?'selected':''}>${x}</option>`).join('')}</select></div>
           <div><label class="flabel" for="aSprak">Språk</label><select id="aSprak">${['engelska','svenska'].map(x => `<option ${a.sprak===x?'selected':''}>${x}</option>`).join('')}</select></div></div>
-        <div class="field"><span class="flabel">Fynd att bygga på</span><div class="pick">${S.fynd.slice().sort((x,y)=>(x.ar||0)-(y.ar||0)).map(f => `<label><input type="checkbox" name="afynd" value="${esc(f.id)}" ${valda.has(f.id)?'checked':''}><span><b>${esc(f.ar||'')}</b> ${esc(f.titel)}</span></label>`).join('')}</div></div>
-        <div class="field"><label for="aVinkel">Vinkel och egna anteckningar</label><textarea id="aVinkel" placeholder="Vad vill du säga? Vad vet du redan? Vilka frågor är öppna?">${esc(a.vinkel||'')}</textarea></div>
-        <div class="row"><button class="btn red" data-do="utkast" ${sample ? '' : 'disabled title="Claude är inte tillgänglig i den här vyn"'}>Skriv utkast med Claude</button><button class="btn" data-do="disposition" ${sample ? '' : 'disabled'}>Bara disposition</button></div>
-        <p class="hint">Claude får bara de valda fynden och dina anteckningar. Påståenden utan källa markeras med [källa?].</p>
+        <div class="row"><button class="btn red" data-do="utkast" ${sample ? '' : 'disabled title="Claude är inte tillgänglig i den här vyn"'}>Skriv utkast</button><button class="btn" data-do="disposition" ${sample ? '' : 'disabled'}>Bara disposition</button></div>
+        <p class="hint">Claude väljer underlag bland alla fynd och rapporter, lägger sökningar i kön där underlaget är tunt och markerar påståenden utan källa med [källa?]. När sökningarna är klara kan du skriva om utkastet med det nya underlaget.</p>
+        ${valda.length ? `<h2 style="font-size:20px">Underlag (${valda.length})</h2><div class="pick">${valda.map(id => { const x = kat.get(id); return `<label><input type="checkbox" name="aund" value="${esc(id)}" checked><span>${viktTag(x.vikt)} <b>${esc(x.ar)}</b> ${esc(x.rubrik)}</span></label>`; }).join('')}</div><p class="hint">Bocka ur det som inte ska med. Nästa utkast använder det som är ibockat.</p>` : ''}
+        ${a.luckor?.length ? `<h2 style="font-size:20px">Luckor i underlaget</h2><ul class="meta">${a.luckor.map(l => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}
+        ${sok.length ? `<h2 style="font-size:20px">Sökningar för artikeln</h2>${sok.map(x => `<p class="meta"><b>${esc(x.namn)}</b> · <span class="st ${esc(x.status)}">${x.status === 'klar' ? 'Klar, ' + esc(x.antal ?? 0) + ' träffar' : x.status === 'väntar' ? 'Väntar på körning' : esc(x.status)}</span>${x.varfor ? '<br>' + esc(x.varfor) : ''}</p>`).join('')}` : ''}
       </div>
       <div>
         <div class="field"><label for="artText">Text</label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
-        <div class="row"><button class="btn red" data-do="sparaArt">Spara</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt utkastet</button><span class="hint" id="artStatus"></span></div>
+        <div class="row"><button class="btn red" data-do="sparaArt">Spara</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt</button><span class="hint" id="artStatus"></span></div>
       </div>
     </div>`;
 }
@@ -359,13 +374,13 @@ function vOm() {
     <p><b>Koden</b> finns i repot StMarkfencing/fencingresearch. Ordlistan med historiska stavningar ligger i config/ordlista.yaml.</p></div>`;
 }
 
-function render() {
+function render(force) {
   const nya = S.rapporter.filter(r => (r.hogsta_vikt||0) >= 4 && !S.fynd.some(f => String(f.grupp_id||'').startsWith(r.id + ':'))).length;
   $('#nNya').textContent = nya || ''; $('#nFynd').textContent = S.fynd.length || ''; $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
   $('#nProj').textContent = S.projekt.length || ''; $('#nArt').textContent = S.artiklar.length || '';
   document.querySelectorAll('aside button[data-v]').forEach(b => { if (b.dataset.v === route.v) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
   const active = document.activeElement, aid = active?.id, pos = active?.selectionStart;
-  if (route.v === 'artiklar' && route.id && $('#artText')) return; // skriv inte över pågående redigering
+  if (!force && route.v === 'artiklar' && route.id && $('#artText')) return; // skriv inte över pågående redigering
   if (route.v === 'granska') route.v = 'rapporter';
   const V = {fynd: vFynd, rapporter: vRapporter, sok: vSok, bevakningar: vBevakningar, projekt: vProjekt, artiklar: vArtiklar, kallor: vKallor, om: vOm}[route.v] || vFynd;
   $('#view').innerHTML = V();
@@ -403,7 +418,7 @@ $('#view').addEventListener('click', async e => {
   }
   e.preventDefault();
   const act = el.dataset.act, d = el.dataset.do;
-  if (act === 'artikel') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', fynd: [el.dataset.id], vinkel: '', text: ''}; return go('artiklar', id); }
+  if (act === 'artikel') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: ['f:' + el.dataset.id], brief: '', text: ''}; return go('artiklar', id); }
   if (act) {
     const id = el.closest('[data-id]').dataset.id, t = S.traffar.find(x => x.id === id); if (!t) return;
     return skriv(`traffar/${id}`, {status: act});
@@ -438,41 +453,74 @@ $('#view').addEventListener('click', async e => {
       arkivplats_kort: t.arkivplats_kort || '', url: t.url || '', post: t.post || '', kallhanvisning: t.kallhanvisning || '', bild: '', bild_iiif: t.bild_url || '',
       projekt: r.typ === 'projekt' ? r.kalla : '', taggar: ['att verifiera'], vikt: g.vikt, traff: t.id || '', traffar: g.traffar || [], grupp_id: r.id + ':' + i, uppfoljning: g.uppfoljning || '', sparad: idag()};
     if (d === 'sparaGrupp') { const fid = slug(g.rubrik).slice(0,30) + '-' + Date.now().toString(36).slice(-4); if (await skriv(`fynd/${fid}`, fynd, false)) status('Sparat i fyndarkivet.'); return; }
-    const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', fynd: [], vinkel: g.rubrik + '\n\n' + fynd.varfor + '\n\nKällor: ' + fynd.referens, text: ''}; return go('artiklar', id);
+    const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: ['g:' + r.id + ':' + i], brief: g.rubrik + '\n\n' + fynd.varfor, text: ''}; return go('artiklar', id);
   }
   if (d === 'projFynd') { window._p = el.dataset.id; go('fynd'); }
-  if (d === 'nyArt') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', fynd: [], vinkel: '', text: ''}; go('artiklar', id); }
+  if (d === 'nyArt') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: [], brief: '', text: ''}; go('artiklar', id); }
   if (d === 'sparaArt') sparaArt();
   if (d === 'utkast' || d === 'disposition') skrivUtkast(d === 'disposition');
   if (d === 'avbrytUtkast') artCtl?.abort();
 });
 function artFromForm() {
-  return {titel: $('#aTitel').value.trim(), tidskrift: $('#aTid').value, sprak: $('#aSprak').value, vinkel: $('#aVinkel').value,
-    fynd: [...document.querySelectorAll('input[name=afynd]:checked')].map(x => x.value), text: $('#artText').value, andrad: idag()};
+  const bas = artDraft || S.artiklar.find(x => x.id === route.id) || {};
+  const rutor = [...document.querySelectorAll('input[name=aund]')];
+  return {titel: $('#aTitel').value.trim(), tidskrift: $('#aTid').value, sprak: $('#aSprak').value, brief: $('#aBrief').value,
+    underlag: rutor.length ? rutor.filter(x => x.checked).map(x => x.value) : (bas.underlag || []), sokningar: bas.sokningar || [], luckor: bas.luckor || [],
+    text: $('#artText').value, andrad: idag()};
 }
-async function sparaArt() {
-  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
+async function sparaArt(tyst) {
+  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; if (!tyst) $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
 }
+const jsonUr = t => { const a = t.indexOf('{'), b = t.lastIndexOf('}'); return JSON.parse(t.slice(a, b + 1)); };
 async function skrivUtkast(bara) {
   if (!sample) return;
-  const a = artFromForm(), fy = S.fynd.filter(f => a.fynd.includes(f.id));
-  if (!fy.length) { $('#artStatus').textContent = 'Välj minst ett fynd.'; return; }
-  const underlag = fy.map(f => ({rubrik: f.titel, ar: f.ar, transkription: f.transkription, varfor: f.varfor, personer: f.personer, tidigare_publicerat: f.tidigare, kallhanvisning: f.kallhanvisning, lank: f.url}));
-  const prompt = `Du hjälper en fäkthistoriker (HEMA) att skriva en artikel för ${a.tidskrift}. Skriv på ${a.sprak}.
-${bara ? 'Skriv bara en disposition: rubrikförslag, ingress i en mening och 5–8 avsnitt med punkter om vad varje avsnitt ska innehålla och vilka fynd det bygger på.' : 'Skriv ett fullständigt utkast på cirka 1800–2500 ord med rubrik, ingress, avsnitt med mellanrubriker, och en avslutande lista med källor och litteratur.'}
-Regler: Använd bara fakta ur underlaget och anteckningarna nedan. Hitta inte på namn, datum, citat eller litteratur. Där en slutsats behöver mer stöd, skriv [källa?]. Citera originaltexterna ordagrant när det passar och översätt citaten. Ange arkivreferens för varje fynd. Skriv i ren text med enkla mellanrubriker, utan markdown-tecken.
-Arbetsrubrik: ${a.titel || '(ingen)'}
-Forskarens vinkel och anteckningar: ${a.vinkel || '(inga)'}
-Underlag (fynd ur arkiven, JSON): ${JSON.stringify(underlag)}`;
-  artCtl = new AbortController(); $('#stopBtn').hidden = false; $('#artStatus').textContent = 'Claude skriver…';
+  const a = artFromForm(), st = $('#artStatus');
+  if (!a.brief.trim()) { st.textContent = 'Skriv en brief först.'; return; }
+  artCtl = new AbortController(); $('#stopBtn').hidden = false;
   const ta = $('#artText'), fore = ta.value;
   try {
-    const r = await sample(prompt, {modelTier: 'complex', cache: false, signal: artCtl.signal, onText: ({text}) => { ta.value = text; }});
-    ta.value = r.text; $('#artStatus').textContent = r.truncated ? 'Utkastet blev avkortat. Spara och be om resten.' : 'Klart. Glöm inte att spara.';
+    // 1. Välj underlag och föreslå sökningar
+    st.textContent = 'Claude läser fynd och rapporter…';
+    const kat = underlagKatalog(), finns = new Set(kat.map(x => x.id));
+    const tidigare = a.sokningar.map(id => S.sokningar.find(x => x.id === id)).filter(Boolean).map(x => x.namn);
+    const p1 = `Du hjälper en fäkthistoriker (HEMA) att förbereda en artikel. Brief:\n${a.brief}\n\nHär är allt underlag i forskningsarkivet (JSON, id, år, rubrik, kort text, vikt 1-5):\n${JSON.stringify(kat)}\n
+Uppgift: 1) Välj alla underlag som är relevanta för briefen (hellre med än utan). 2) Lista de viktigaste luckorna: påståenden i briefen som underlaget inte stöder. 3) Föreslå högst 5 nya arkivsökningar som kan fylla luckorna. Sökorden är sökmönster för AI-tolkad handskrift i Riksarkivet och för bibliotekskataloger, med * som jokertecken, i 1600- och 1700-talets stavning (till exempel "fächtm*", "fechtm*", "exercitiem*", "Porath*", "riddarhus*"). Ett ord per mönster. Källor att välja bland: ${KALLOR.filter(k => k[0] !== 'korp').map(k => k[0]).join(', ')}. ${tidigare.length ? 'Redan köade sökningar (föreslå inte samma igen): ' + tidigare.join('; ') : ''}
+Svara bara med JSON: {"underlag":["id",...],"luckor":["..."],"sokningar":[{"namn":"kort namn på svenska","varfor":"vilken lucka den ska fylla","sokord":["..."],"kallor":["riksarkivet"],"fran":1600,"till":1720}]}`;
+    const r1 = await sample(p1, {modelTier: 'complex', cache: false, signal: artCtl.signal});
+    const plan = jsonUr(r1.text);
+    const egna = new Set(a.underlag.filter(id => finns.has(id)));
+    (plan.underlag || []).filter(id => finns.has(id)).forEach(id => egna.add(id));
+    a.underlag = [...egna]; a.luckor = (plan.luckor || []).slice(0, 8);
+    // 2. Lägg sökningarna i kön
+    const nya = [];
+    for (const [n, x] of (plan.sokningar || []).slice(0, 5).entries()) {
+      const sokord = (x.sokord || []).map(String).map(t => t.trim()).filter(t => t && t.length < 40).slice(0, 12);
+      const kallor = (x.kallor || ['riksarkivet']).filter(k => KALLOR.some(q => q[0] === k && k !== 'korp'));
+      if (!sokord.length) continue;
+      const id = 's' + Date.now().toString(36) + n;
+      if (await skriv(`sokningar/${id}`, {namn: String(x.namn || sokord.join(', ')).slice(0, 80), varfor: String(x.varfor || '').slice(0, 300), sokord, kallor: kallor.length ? kallor : ['riksarkivet'],
+        fran: Number(x.fran) || null, till: Number(x.till) || null, begrepp: [], status: 'väntar', skapad: idag(), artikel: route.id}, false)) nya.push(id);
+    }
+    a.sokningar = [...a.sokningar, ...nya];
+    // 3. Skriv
+    st.textContent = `${a.underlag.length} underlag valda${nya.length ? ', ' + nya.length + ' sökningar köade' : ''}. Claude skriver…`;
+    const underlag = a.underlag.map(underlagDetalj).filter(Boolean);
+    const p2 = `Du hjälper en fäkthistoriker (HEMA) att skriva en artikel för ${a.tidskrift}. Skriv på ${a.sprak}.
+${bara ? 'Skriv bara en disposition: rubrikförslag, ingress i en mening och 5–8 avsnitt med punkter om vad varje avsnitt ska innehålla och vilka källor det bygger på.' : 'Skriv ett fullständigt utkast på cirka 2000–3000 ord med rubrik, ingress, avsnitt med mellanrubriker, och en avslutande lista med arkivkällor och litteratur.'}
+Regler: Använd bara fakta ur underlaget och briefen. Hitta inte på namn, datum, citat eller litteratur. Där briefen påstår något som underlaget inte stöder, skriv det försiktigt och markera [källa?]. Riksarkivets texter är AI-tolkade och kan innehålla läsfel: citera dem bara kort och markera [kontrollera mot originalet]. Ange arkivreferens för varje belägg. Skriv i ren text med enkla mellanrubriker, utan markdown-tecken.
+Arbetsrubrik: ${a.titel || '(ingen)'}
+Brief: ${a.brief}
+Kända luckor (sökningar pågår): ${JSON.stringify(a.luckor)}
+Underlag (JSON): ${JSON.stringify(underlag)}`;
+    const r2 = await sample(p2, {modelTier: 'complex', cache: false, signal: artCtl.signal, onText: ({text}) => { ta.value = text; }});
+    a.text = r2.text; artDraft = {...a, id: route.id};
+    await sparaArt(true);
+    artDraft = {...a, id: route.id}; render(true);
+    $('#artStatus').textContent = (r2.truncated ? 'Utkastet blev avkortat. ' : 'Klart och sparat. ') + (nya.length ? `${nya.length} nya sökningar ligger i kön och körs inom några timmar.` : '');
   } catch(err) {
     if (!ta.value) ta.value = fore;
-    $('#artStatus').textContent = err?.code === 'not_granted' ? 'Claude fick inte tillåtelse här.' : err?.code === 'rate_limited' ? 'För många förfrågningar just nu, försök om en stund.' : 'Utkastet avbröts.';
-  } finally { $('#stopBtn').hidden = true; }
+    st.textContent = err?.name === 'SyntaxError' ? 'Claude svarade inte i rätt format. Försök igen.' : err?.code === 'not_granted' ? 'Claude fick inte tillåtelse här.' : err?.code === 'rate_limited' ? 'För många förfrågningar just nu, försök om en stund.' : 'Avbröts.';
+  } finally { const b = $('#stopBtn'); if (b) b.hidden = true; }
 }
 readHash(); render();
 const timer = setTimeout(() => status('Arkivet svarar inte just nu. Ladda om sidan om en stund.'), 10000);
