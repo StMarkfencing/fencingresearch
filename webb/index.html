@@ -174,7 +174,22 @@ document.querySelectorAll('aside button[data-v]').forEach(b => b.addEventListene
 window.addEventListener('hashchange', () => { readHash(); render(); });
 
 const bevTraffar = b => S.traffar.filter(t => t.bevakning === b.id || t.bevakning === b.namn);
-const fyndFor = (ids, bid) => S.fynd.filter(f => ids.has(f.traff) || (bid && ((f.bevakningar || []).includes(bid) || rapporterFor(bid).some(r => String(f.grupp_id || '').startsWith(r.id + ':')))));
+function grupFynd(r, i) {
+  const g = r.grupper[i], T = new Map(S.traffar.map(t => [t.id, t])), tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean), t = tr[0] || {};
+  const ar = tr.map(x => x.ar).filter(Boolean);
+  return {id: 'g:' + r.id + ':' + i, auto: true, titel: g.rubrik, varfor: [g.forklaring, g.hema].filter(Boolean).join('\n\n'), transkription: (t.text||'').replace(/\*/g,''),
+    referens: [...new Set(tr.map(x => x.referens))].slice(0,4).join('; '), datum: t.datum || '', ar: ar.length ? Math.min(...ar) : null,
+    arkivplats_kort: t.arkivplats_kort || '', url: t.url || '', post: t.post || '', kallhanvisning: t.kallhanvisning || '', bild: '',
+    projekt: r.typ === 'projekt' ? r.kalla : '', taggar: ['att verifiera'], vikt: g.vikt, traff: t.id || '', traffar: g.traffar || [], grupp_id: r.id + ':' + i,
+    uppfoljning: g.uppfoljning || '', bevakningar: r.bevakningar || (r.typ === 'bevakning' ? [r.kalla] : []), sparad: r.datum || '', rapport: r.id};
+}
+/* Allt som hittats och inte är brus är ett fynd: sparade fynd plus rapportgrupper med vikt 2 eller mer. */
+function allaFynd() {
+  const lagrade = new Set(S.fynd.map(f => f.grupp_id).filter(Boolean)), ut = S.fynd.filter(f => !f.brus);
+  S.rapporter.forEach(r => (r.grupper||[]).forEach((g, i) => { if (g.vikt >= 2 && !g.brus && !lagrade.has(r.id + ':' + i)) ut.push(grupFynd(r, i)); }));
+  return ut;
+}
+const fyndFor = (ids, bid) => allaFynd().filter(f => ids.has(f.traff) || (bid && ((f.bevakningar || []).includes(bid) || rapporterFor(bid).some(r => String(f.grupp_id || '').startsWith(r.id + ':')))));
 const status = t => { $('#status').textContent = t || ''; };
 const empty = (h, p) => `<div class="empty"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`;
 const sig = o => `<div class="sig">${esc(o.arkivplats_kort || o.kalla || '')}${o.referens ? ' · ' + esc(o.referens) : ''}${o.datum ? ' · ' + esc(o.datum) : ''}</div>`;
@@ -191,8 +206,8 @@ function slipFynd(f) {
       ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
       ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
       ${f.kallhanvisning ? `<p class="meta"><b>Källhänvisning:</b> ${esc(f.kallhanvisning)}</p>` : ''}
-      <p class="meta">${links.map(([l,u]) => `<a href="${esc(safeUrl(u))}">${l}</a>`).join(' · ')}${f.sparad ? ' · sparad ' + esc(f.sparad) : ''}</p>
-      <div class="row"><button class="btn" data-act="artikel" data-id="${esc(f.id)}">Skriv artikel om detta</button></div>
+      <p class="meta">${links.map(([l,u]) => `<a href="${esc(safeUrl(u))}">${l}</a>`).join(' · ')}${f.sparad ? (f.auto ? ' · hittad ' : ' · sparad ') + esc(f.sparad) : ''}</p>
+      <div class="row"><button class="btn" data-act="artikel" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Skriv artikel om detta</button>${f.rapport ? `<button class="btn" data-open="rapporter" data-id="${esc(f.rapport)}">Rapporten</button>` : ''}<button class="btn quiet" data-do="markBrus" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Markera som brus</button></div>
     </div></article>`;
 }
 const VIKT = {5:'Mycket stort',4:'Stort',3:'Intressant',2:'Bakgrund',1:'Brus'};
@@ -214,18 +229,18 @@ function slipTraff(t, knappar = true) {
       ${t.status === 'ny' ? '<span class="tag ny">ny</span>' : `<span class="tag">${esc(t.status)}</span>`}<span class="tag">${esc(t.sokord)}</span>
       <p class="quote">${quote(t.text)}</p>
       <p class="meta">${u ? `<a href="${esc(u)}">Öppna originalet</a> · ` : ''}${t.kalla === 'riksarkivet' ? 'AI-tolkad text, kontrollera mot bilden.' : esc(kallNamn(t.kalla))}</p>
-      ${knappar && t.status !== 'fynd' ? `<div class="row"><button class="btn red" data-act="fynd">Spara som fynd</button><button class="btn" data-act="senare">Senare</button><button class="btn quiet" data-act="brus">Brus</button></div>` : ''}
+      
     </div></article>`;
 }
 
 /* ---------- vyer ---------- */
 function vFynd() {
   const q = (window._q || '').toLowerCase(), p = window._p || '';
-  const l = S.fynd.filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort((a,b) => (a.ar||9999) - (b.ar||9999));
-  return `<h1>Fyndarkiv</h1><p class="lead">Granskade fynd med arkivplats, utsnitt ur originalet och motivering.</p>
+  const l = allaFynd().filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort((a,b) => (a.ar||9999) - (b.ar||9999));
+  return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat, med arkivplats och motivering. Det som Claude bedömt som brus syns inte här. Ser du något som ändå är brus kan du markera det.</p>
     <div class="tools"><input type="search" id="q" placeholder="Sök i namn, platser, text" value="${esc(window._q||'')}">
     <select id="p"><option value="">Alla projekt</option>${S.projekt.map(x => `<option value="${esc(x.id)}" ${p===x.id?'selected':''}>${esc(x.namn)}</option>`).join('')}</select></div>
-    ${l.length ? l.map(slipFynd).join('') : empty('Inga fynd', 'Spara ett spår ur en rapport så hamnar det här.')}`;
+    ${l.length ? l.map(slipFynd).join('') : empty('Inga fynd', 'Fynden dyker upp här när sökningar och bevakningar har hittat något.')}`;
 }
 function vRapporter() {
   if (route.id) return vRapport(S.rapporter.find(r => r.id === route.id));
@@ -237,7 +252,7 @@ function vRapporter() {
 }
 function vRapport(r) {
   if (!r) return empty('Rapporten finns inte', '');
-  const T = new Map(S.traffar.map(t => [t.id, t])), sparad = new Set(S.fynd.map(f => f.grupp_id).filter(Boolean));
+  const T = new Map(S.traffar.map(t => [t.id, t]));
   const grp = (g, i) => {
     const gid = r.id + ':' + i, tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean);
     return `<section class="grp">${viktTag(g.vikt)}<h3>${esc(g.rubrik)}</h3>
@@ -245,17 +260,17 @@ function vRapport(r) {
       ${g.hema ? `<div class="hema"><b>Betydelse för HEMA-forskningen</b>${esc(g.hema)}</div>` : ''}
       ${g.uppfoljning ? `<p class="meta"><b>Nästa steg:</b> ${esc(g.uppfoljning)}</p>` : ''}
       <details><summary>Visa källorna (${tr.length})</summary>${tr.map(t => slipTraff(t, false)).join('')}</details>
-      ${g.vikt >= 2 ? `<div class="row">${sparad.has(gid) ? '<span class="tag hog">Sparad i fyndarkivet</span>' : `<button class="btn red" data-do="sparaGrupp" data-r="${esc(r.id)}" data-i="${i}">Spara i fyndarkivet</button>`}<button class="btn" data-do="artGrupp" data-r="${esc(r.id)}" data-i="${i}">Skriv artikel om detta</button></div>` : ''}
+      ${g.vikt >= 2 && !g.brus ? `<div class="row"><span class="tag hog">I fyndarkivet</span><button class="btn" data-do="artGrupp" data-r="${esc(r.id)}" data-i="${i}">Skriv artikel om detta</button><button class="btn quiet" data-do="markBrus" data-u="g:${esc(gid)}">Markera som brus</button></div>` : ''}
     </section>`;
   };
-  const alla = (r.grupper||[]).map((g,i) => [g,i]), viktiga = alla.filter(([g]) => g.vikt >= 2), brus = alla.filter(([g]) => g.vikt < 2);
+  const alla = (r.grupper||[]).map((g,i) => [g,i]), viktiga = alla.filter(([g]) => g.vikt >= 2 && !g.brus), brus = alla.filter(([g]) => g.vikt < 2 || g.brus);
   return `<button class="crumb" data-go="rapporter">‹ Alla rapporter</button>
     <h1>${esc(r.titel)}</h1>
     <p class="meta">${esc(r.datum||'')} · ${esc(r.antal ?? 0)} träffar${r.syfte ? ' · Syfte: ' + esc(r.syfte) : ''}</p>
     <div class="why" style="border-color:var(--ink)"><b style="color:var(--ink)">Sammanfattning</b>${String(r.sammanfattning||'').split(/\n\s*\n/).map(p => `<p style="margin:6px 0">${esc(p)}</p>`).join('')}</div>
     <div class="legend">${[5,4,3,2,1].map(v => viktTag(v)).join('')}<span>5 = okänt manuskript eller detaljerad okänd uppgift om gille eller fäktmästare</span></div>
     ${viktiga.map(([g,i]) => grp(g,i)).join('')}
-    ${brus.length ? `<details class="grp"><summary>Brus (${brus.reduce((n,[g]) => n + (g.traffar||[]).length, 0)} träffar som inte handlar om fäktning)</summary>${brus.map(([g,i]) => grp(g,i)).join('')}</details>` : ''}`;
+    ${brus.length ? `<details class="grp"><summary>Brus (${brus.reduce((n,[g]) => n + (g.traffar||[]).length, 0)} träffar som inte handlar om fäktning eller som markerats som brus)</summary>${brus.map(([g,i]) => grp(g,i)).join('')}</details>` : ''}`;
 }
 function sokForm(b) {
   b = b || {};
@@ -351,7 +366,7 @@ function vBevakning(b) {
 }
 function vProjekt() {
   return `<h1>Projekt</h1><p class="lead">Avgränsade forskningsfrågor med egna fynd och slutsatser.</p>` + (S.projekt.length ? S.projekt.map(p => `<section class="panel"><h2 style="margin-top:0">${esc(p.namn)}</h2>
-    <p class="meta">${esc(p.period||'')} · ${esc(p.status||'')} · ${S.fynd.filter(x => x.projekt === p.id).length} fynd</p>
+    <p class="meta">${esc(p.period||'')} · ${esc(p.status||'')} · ${allaFynd().filter(x => x.projekt === p.id).length} fynd</p>
     <div class="prose" style="white-space:pre-wrap">${esc(p.sammanfattning||'')}</div>
     <div class="row"><button class="btn" data-do="projFynd" data-id="${esc(p.id)}">Visa fynden</button></div></section>`).join('') : empty('Inga projekt', ''));
 }
@@ -424,15 +439,15 @@ function vKallor() {
 function vOm() {
   return `<h1>Så fungerar det</h1><div class="prose">
     <p><b>Sökningar och bevakningar</b> sparas här på sidan. Claude hämtar nya sökningar från kön varje timme mellan 08 och 22, kör dem mot arkiven och skriver en rapport. Bevakningar körs varje måndag morgon och rapporterar bara nya träffar.</p>
-    <p><b>Rapporterna</b> grupperar träffarna, förklarar vad de är och värderar dem på en skala från 1 till 5, både utifrån sökningens syfte och utifrån var HEMA-forskningen står. 5 är ett okänt manuskript eller en detaljerad okänd uppgift om ett fäktgille eller en fäktmästare, 4 en ny namngiven fäktmästare eller institution, 3 en ny detalj om något känt, 2 bakgrund och 1 brus. Det som är värt att behålla sparar du i fyndarkivet med en knapp.</p>
+    <p><b>Rapporterna</b> grupperar träffarna, förklarar vad de är och värderar dem på en skala från 1 till 5, både utifrån sökningens syfte och utifrån var HEMA-forskningen står. 5 är ett okänt manuskript eller en detaljerad okänd uppgift om ett fäktgille eller en fäktmästare, 4 en ny namngiven fäktmästare eller institution, 3 en ny detalj om något känt, 2 bakgrund och 1 brus. Allt med vikt 2 eller mer hamnar automatiskt i fyndarkivet. Ser du något som ändå är brus markerar du det, så försvinner det därifrån men ligger kvar i rapporten.</p>
     <p><b>Riksarkivets AI-tolkning</b> innehåller fel. Kontrollera därför citaten mot originalbilden via länken under Visa källorna. Sparade fynd är märkta att verifiera tills det är gjort.</p>
     <p><b>Artiklar</b> skrivs med Claude utifrån de fynd du väljer. Utkastet ska ses som en start, inte en färdig text.</p>
     <p><b>Koden</b> finns i repot StMarkfencing/fencingresearch. Ordlistan med historiska stavningar ligger i config/ordlista.yaml.</p></div>`;
 }
 
 function render(force) {
-  const nya = S.rapporter.filter(r => (r.hogsta_vikt||0) >= 4 && !S.fynd.some(f => String(f.grupp_id||'').startsWith(r.id + ':'))).length;
-  $('#nNya').textContent = nya || ''; $('#nFynd').textContent = S.fynd.length || ''; $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
+  const vecka = new Date(Date.now() - 7*864e5).toLocaleDateString('sv-SE'), nya = S.rapporter.filter(r => (r.hogsta_vikt||0) >= 4 && String(r.datum||'') >= vecka).length;
+  $('#nNya').textContent = nya || ''; $('#nFynd').textContent = allaFynd().length || ''; $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
   $('#nProj').textContent = S.projekt.length || ''; $('#nArt').textContent = S.artiklar.length || '';
   document.querySelectorAll('aside button[data-v]').forEach(b => { if (b.dataset.v === route.v) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
   const active = document.activeElement, aid = active?.id, pos = active?.selectionStart;
@@ -474,7 +489,7 @@ $('#view').addEventListener('click', async e => {
   }
   e.preventDefault();
   const act = el.dataset.act, d = el.dataset.do;
-  if (act === 'artikel') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: ['f:' + el.dataset.id], brief: '', text: ''}; return go('artiklar', id); }
+  if (act === 'artikel') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: [el.dataset.u], brief: '', text: ''}; return go('artiklar', id); }
   if (act) {
     const id = el.closest('[data-id]').dataset.id, t = S.traffar.find(x => x.id === id); if (!t) return;
     return skriv(`traffar/${id}`, {status: act});
@@ -501,16 +516,16 @@ $('#view').addEventListener('click', async e => {
   if (d === 'redigera') { window._edit = true; render(); }
   if (d === 'korNu') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) { const n = new Date(); skriv(`bevakningar/${b.id}`, {kor_nu: 'väntar', kor_nu_begard: idag() + ' ' + n.toTimeString().slice(0,5)}); } }
   if (d === 'paus') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) skriv(`bevakningar/${b.id}`, {aktiv: b.aktiv === false}); }
-  if (d === 'sparaGrupp' || d === 'artGrupp') {
+  if (d === 'markBrus') {
+    const u = el.dataset.u;
+    if (u.startsWith('f:')) { if (await skriv(`fynd/${u.slice(2)}`, {brus: true})) status('Markerat som brus.'); return; }
+    const [, rid, i] = u.match(/^g:(.*):(\d+)$/) || [], r = S.rapporter.find(x => x.id === rid); if (!r) return;
+    const grupper = (r.grupper || []).map((g, j) => j === Number(i) ? {...g, brus: true} : g);
+    if (await skriv(`rapporter/${r.id}`, {grupper})) status('Markerat som brus. Det ligger kvar i rapporten under Brus.'); return;
+  }
+  if (d === 'artGrupp') {
     const r = S.rapporter.find(x => x.id === el.dataset.r), i = Number(el.dataset.i), g = r?.grupper?.[i]; if (!g) return;
-    const T = new Map(S.traffar.map(t => [t.id, t])), tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean), t = tr[0] || {};
-    const ar = tr.map(x => x.ar).filter(Boolean);
-    const fynd = {titel: g.rubrik, varfor: [g.forklaring, g.hema].filter(Boolean).join('\n\n'), transkription: (t.text||'').replace(/\*/g,''),
-      referens: [...new Set(tr.map(x => x.referens))].slice(0,4).join('; '), datum: t.datum || '', ar: ar.length ? Math.min(...ar) : null,
-      arkivplats_kort: t.arkivplats_kort || '', url: t.url || '', post: t.post || '', kallhanvisning: t.kallhanvisning || '', bild: '', bild_iiif: t.bild_url || '',
-      projekt: r.typ === 'projekt' ? r.kalla : '', taggar: ['att verifiera'], vikt: g.vikt, traff: t.id || '', traffar: g.traffar || [], grupp_id: r.id + ':' + i, uppfoljning: g.uppfoljning || '', sparad: idag()};
-    if (d === 'sparaGrupp') { const fid = slug(g.rubrik).slice(0,30) + '-' + Date.now().toString(36).slice(-4); if (await skriv(`fynd/${fid}`, fynd, false)) status('Sparat i fyndarkivet.'); return; }
-    const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: ['g:' + r.id + ':' + i], brief: g.rubrik + '\n\n' + fynd.varfor, text: ''}; return go('artiklar', id);
+    const fynd = grupFynd(r, i), id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: ['g:' + r.id + ':' + i], brief: g.rubrik + '\n\n' + fynd.varfor, text: ''}; return go('artiklar', id);
   }
   if (d === 'projFynd') { window._p = el.dataset.id; go('fynd'); }
   if (d === 'nyArt') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: [], brief: '', text: ''}; go('artiklar', id); }

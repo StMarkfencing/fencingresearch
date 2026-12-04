@@ -87,8 +87,11 @@ För varje bevakning med `kor_nu: "väntar"`:
    `bevakningar` = alla bevakningar rapporten rör. Skriv rapport även när det inte finns
    nya arkivträffar men litteraturen eller spåren gav något.
 5. Uppdatera varje körd bevakning: `senast`, `totalt` och `arbete`.
-6. Fynd som Anders sparar kopplas till bevakningar via `bevakningar` på fyndet. Sätt det
-   fältet på fynd som saknar det när du ser vilken bevakning de hör till.
+6. Fyndarkivet byggs automatiskt: varje rapportgrupp med vikt 2 eller mer räknas som ett fynd
+   på sajten, utan att någon sparar det. Därför ska rapporten sätta `bevakningar` rätt.
+   Grupper som Anders markerat som brus har `brus: true`; ta inte upp dem igen i senare
+   rapporter, och sänk vikten för liknande träffar. Äldre fynd i samlingen `fynd` med
+   `brus: true` visas inte heller.
 
 ## Rapporter
 
