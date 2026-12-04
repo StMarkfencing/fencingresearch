@@ -1,0 +1,117 @@
+Fencing masters in seventeenth-century Sweden
+
+Introduction
+
+Around 1600 Sweden had perhaps one fencing master, and he served the king. By 1700 the realm had salaried fencing masters at the universities of Uppsala, Åbo and Lund, a court fencing master who had just published the first fencing book in Swedish, and a private market for lessons in Stockholm. This article traces that growth through archival evidence, much of it unknown to historical fencing research.
+
+The sources come from a systematic search of the Swedish National Archives' AI-transcribed manuscripts: the royal chancery register (riksregistraturet), the Svea Court of Appeal, and the criminal court records of Stockholm. They add new names, among them the first fencing master of the 1663 Uppsala establishment, and an earlier royal order of 1638 to provide a fencing master with a room to teach students.
+
+Three forces drove the growth. The crown wanted its nobility trained at home rather than abroad. The court needed teachers for princes and pages. And in the capital, a wider circle of officers, officials and burghers' sons was willing to pay for lessons.
+
+The king's fencer: the court before 1630
+
+Fencing first appears in Sweden as a court art. Olaus Magnus wrote in 1555 of fencing schools held weekly at the court of Gustav Vasa, and a 1548 inventory of the king's wardrobe lists twelve rapiers (Österberg 1997). A later tradition, based on Karl IX's own Exegesis historica (1610), claims that Salvator Fabris was among the Italians in King Sigismund's entourage at Uppsala in 1594, hired to kill Duke Karl. Andersson notes that Swedish archives cannot confirm that Fabris served Sigismund at all, so the story is best treated as propaganda.
+
+The first fencing master in Sweden documented beyond doubt is Thomas Bellenden (Ballentin, Valentin), possibly a Scot. The SSNE database knows him from the Stockholm city court books through a dispute over a house in 1618–1629. The royal register adds the gift itself: in 1618 Gustav II Adolf granted "wår treo Tienare och Fächtmästare Edle och welbördige Thomas Ballentin" a house in Stockholm with hereditary right (RA, Riksregistraturet 1618, B/129, image A0038624_00209). In 1620 the court's kitchen master Itell Mörner was paid for the house he had handed over to the fencing master on royal orders (B/135, image A0038630_00096). The former owners' heirs sued in the Svea Court of Appeal, and in March 1629 the king himself ordered the case investigated (E VI a 2 aa/34, image A0067953_00192). A fencing master who received a confiscated townhouse, was called noble and well-born, and had the king intervene in his lawsuit was a trusted member of the household.
+
+Educating the nobility at home
+
+From the 1620s the crown tried to train young nobles for state service without the expense and religious risk of years abroad. Tersmeden (2012) names three motives: noble families "skickade sina söner utrikes", the state feared "den farliga katolicismen och andra villoläror på kontinenten", and rich noble students brought income to professors and poor students who served as tutors. The model was the continental knightly academy, such as Christian IV's Sorø in Denmark (1623), where the fencing masters were foreign (Sørensen 2016).
+
+Riddarhuset, 1625–1629
+
+When the Swedish nobility organised itself in 1625, its agreement called for "exercitier" and a school for noble children in the new House of Nobility. The Collegium illustre opened in September 1626 and closed about three years later. As a 1928 review of Lundgren's history of Riddarhuset puts it, the realm's finances did not allow a separate knightly academy, so Uppsala had to take over the nobles' education. [verifiera: senare fäktmästare vid Riddarhuset]
+
+Uppsala: from a room in 1638 to an establishment in 1663
+
+In spring 1638 the regency for Queen Christina ordered that a master who was to exercise "den Studerande Ungdommen, som der till lust haffue uthi [F]echtan, och Wåltizerande" be given a room. He was a stranger to the town, so the recipient was to find him a space "aff behörligh Capacitet och stoorheet i Staden", ideally with lodgings (Riksregistraturet 1638, B/194, image A0038689_00163). This is probably the documentary basis for Tersmeden's statement that Uppsala had exercise posts in the 1630s. A debt of 1642 to "dantzmestaren i Upsale" shows a dancing master there too (E VI a 2 aa/98, image A0068017_00565). [verifiera: brevets mottagare, stad och mästarens namn]
+
+The permanent system came in 1663, under chancellor Magnus Gabriel De la Gardie and Olof Rudbeck the Elder. The royal register lists five exercise masters to be paid from the university's revenues: "1. Een frantzösisk Språkmestare. 2. Een Italienisk och Spanisk Språkmestare. 3. Een Fechtmestare. 4. Een Dantzmestare, 5. och sidst een Voltiger Mästare" (B/350, image A0038845_00321). In December the same year the register records a "Fullmacht för Capiten … de Charlier, at wara Fechtmästare i Upsala", to promote "den studerande ungdomens förkofring i lofflige konster" (B/358, image A0038853_00083). Tersmeden mentions only an unnamed fencing master. [verifiera: förnamnet läses Jacob i fullmakten men Aegidius/Heigidius i hovrätten]
+
+Charlier was not new to Stockholm. A 1661 account mentions "Fächtmästaren Charles" next to a bill of exchange for 1,000 riksdaler (E VI a 2 aa/183, image A0068102_00528). In 1664 he was the defendant in the Svea Court of Appeal in a suit brought by the bookkeeper Oluf Klint over repairs to a property on Norrmalm (E VI a 3 aa/46, images A0068445_00640, _00669). He was also owed salary. In 1667 a family account records "Betalt olaff pärson i Ubsala för jonas Fäktarskor" and a payment to "Fäcktmestaren" (E VI a 2 aa/237, image A0068156_00799): students paid the master directly, and fencing had its own shoes.
+
+The salaried post was fragile. In the 1680s the crown let Rudbeck "upbära Dantzmästare och fächtmästare löhningarne till sitt Botaniske wärckz förfärdigande" (register to riksregistraturet 1680–1690, image 71000590_00072). [verifiera: datum] The next named Uppsala fencing master appears only in 1716, when the council asked the university to accept the army quartermaster (förfältare) Johan Boy (Bojie), who held the post until at least 1724 (register 1716, image 71000593_00203; Härnösand chapter records, image A0015415_00163).
+
+Åbo, Lund and Dorpat
+
+Åbo received posts for language, dancing and fencing masters in the 1660s, but no holder before 1700 is known (Tersmeden 2012). On 18 September 1684 the crown answered chancellor Bengt Oxenstierna's request for exercise masters, "uti synnerhet till en Fächt- och en Dantzmästares underhåld" (B/487, fol. 355v–356, image A0038982_00362). Lund was founded in 1666–68 on the Uppsala model; the chancellor resolved to hire a fencing master in 1672, but the Scanian War intervened, and the first holder, Christoffer Porath, arrived only in 1684. Dorpat (founded 1632) has not yet been searched. [verifiera]
+
+The court fencing master and the first Swedish fencing book
+
+Diedrich Porath (1645–1703) came from Mecklenburg with his brother Christoffer. He became court fencing master in Stockholm, taught Karl XI and Karl XII, and was ennobled in 1699. The Stockholm court records place him in the city as a householder: in 1686 a maid confessed to stealing eight pewter plates from "Fächtmästaren Pourat", in 1695 "fächtmästaren Borat" identified a stolen piece of silk, and in 1712 a girl was robbed of a gold chain belonging to "Sahl. fächtmästaren Boratz lilla dåtter om 8 åhr" (SE/SSA/0138/A 2 a/21, 29, 42). A "Fechtmästaren Durath" who witnessed a quarrel in 1681 may be an earlier trace of him (A 2 a/16, image A0054814_00132). [verifiera]
+
+In 1693 Porath published Palæstra Svecana eller Den adelige Fächtare-Konsten, the first fencing book in Swedish. Its title names its readers: the nobility. Van Noort has shown that much of it is taken from Fabris, with debts also to Capoferro and Giganti. The book thus brought the Italian rapier tradition into Swedish at the end of a century in which that tradition had arrived with foreign teachers.
+
+The post continued after him. Pierre (Petter) de Maret, noted in 1712 as "en fächtmästare benämd P: de Maret, som här i Staden sig för tijden uppehåller", appears as court fencing master in lawsuits of 1736–1739 (E VI a 2 aa/475, image A0068394_00484; A II b/37, image 40006493_00190).
+
+Beyond the nobility: fencing in the town
+
+Not every fencing master held a royal or academic post. The Stockholm criminal court records show at least one master active in the city without any known office.
+
+- Johan Grubbe, 1669–1675. In 1669 a corporal was sent for "Fäcktmestaren Grubben" after a fight at Malmtorget, where a fencing master tried to stop a man forcing another to duel (A 2 a/4, images A0054802_00112, _00115). In 1670 "Fechtmestaren Hr Johan Grubbe" appeared when his brother Hindrich stood trial for manslaughter (A 2 a/5, image A0054803_00152). In 1675 "fächtmestaren Johan Gruth" gave a statement for the castle bailiff (E VI a 2 aa/302). [verifiera: Grubbe/Gratten/Gruth]
+- Lessons by recommendation, 1672. In a case about rapiers and fencing, a witness said Wahman had proposed a fencing master to Bergström, "at han skulle lära hoos honom fechta" (A 2 a/7, image A0054805_00140). Lessons were found by word of mouth. [verifiera: Bergströms stånd]
+- Officers as masters. Charlier was a captain, Boy a quartermaster, and a later Christopher Porath a lieutenant. Fencing masters were often recruited from the army, which tied fencing teaching to military careers as much as to noble manners.
+
+The crown meanwhile tried to separate fencing from duelling. The regency issued a placard against duels and "otwungne Slagsmål" in 1662, a year before the Uppsala establishment, and a stricter edict followed in 1682 (Österberg 1997). Grubbe stepping between two men at Malmtorget is a glimpse of the fencing master on the right side of that line.
+
+International masters
+
+Most seventeenth-century fencing masters in Sweden came from abroad, or had names that suggest it. The pattern matches Denmark, where Sorø's masters were Italian, French and German.
+
+Master | Years in Sweden | Role | Origin | New in this article
+Thomas Bellenden | 1618–1629 | Royal fencing master | Scottish? | Gift letter and royal resolution
+Unnamed master | 1638 | Teacher of students | Unknown | Yes
+Aegidius (Jacob?) de Charlier | 1661–1664 | Uppsala fencing master | French or Walloon name [verifiera] | Yes
+Balthasar Schneider | 1664 (letter) | Fencing master at Rostock | Mecklenburg | Yes
+Johan Grubbe | 1669–1675 | Stockholm | Unknown | Yes
+Diedrich Porath | 1681?–1703 | Court fencing master | Mecklenburg | Stockholm details
+Christoffer Porath | 1684–1714 | Lund fencing master | Mecklenburg | No
+Pierre de Maret | 1712–1739 | Court fencing master | French name | Yes
+Johan Boy | 1716–1724 | Uppsala fencing master | Unknown | Yes
+
+Schneider illustrates the networks. On 18 June 1664 the regency wrote to the councils of Reval and Riga for "Balthasar Schneider, des Herzogs zu Mecklenburg Gustav Adolph gewesener Diener und jetzo Fechtmeister bey der Universität Rostock", who was trying to recover a loan from two men in the Baltic provinces (B/360, images A0038855_00034–35). Rostock and the Mecklenburg court were the world the Poraths came from. North German university fencing was a recruiting ground for Sweden.
+
+Conclusion
+
+Sweden's fencing masters multiplied in the seventeenth century because the crown wanted a nobility trained at home for war and administration. The posts followed the institutions: the court from the Vasa period, Riddarhuset's short-lived school in 1626, a room for a master at Uppsala in 1638, the five exercise masters of 1663, Åbo and Lund by 1684. Founding a post was not the same as paying for it, and salaries were in arrears, diverted to botany or delayed by war.
+
+Around the institutions grew a wider market. Officers, officials and townsmen took lessons in Stockholm from masters such as Grubbe, and foreign masters followed patrons and money from Mecklenburg, France and perhaps Scotland. Porath's Palæstra Svecana of 1693 is the end point of that century, not its beginning: by then fencing had been taught in Sweden, by named masters, for at least seventy-five years.
+
+Sources
+
+Archival (Riksarkivet and Stockholms stadsarkiv, via sok.riksarkivet.se)
+
+- Riksregistraturet 1618, SE/RA/1112.1/B/129, A0038624_00209 (Bellenden's house)
+- Riksregistraturet 1620, B/135, A0038630_00096 (payment to Itell Mörner)
+- Svea hovrätt, E VI a 2 aa/34 (1621–1629), A0067953_00192 (Bellenden case, 1629)
+- Riksregistraturet 1638, B/194, A0038689_00163 (room for a master teaching students fencing and vaulting)
+- Svea hovrätt, E VI a 2 aa/98 (1642), A0068017_00565 (dancing master in Uppsala)
+- Svea hovrätt, E VI a 2 aa/183 (1661), A0068102_00528 ("Fächtmästaren Charles")
+- Riksregistraturet 1663, B/350, A0038845_00321 (five exercise masters at Uppsala)
+- Riksregistraturet 1663, B/358, A0038853_00083 (commission for Charlier)
+- Svea hovrätt, E VI a 3 aa/46 (1664), A0068445_00640, A0068445_00669 (Klint v. Charlier)
+- Riksregistraturet 1664, B/360, A0038855_00034 (Balthasar Schneider)
+- Svea hovrätt, E VI a 2 aa/237 (1667), A0068156_00799 (fencing shoes)
+- Stockholms rådhusrätt, kriminalmålsprotokoll, SE/SSA/0138/A 2 a/4 (1669), A0054802_00112; A 2 a/5 (1670), A0054803_00152 (Grubbe)
+- Same series, A 2 a/7 (1672), A0054805_00140 (lessons)
+- Same series, A 2 a/16 (1681), A0054814_00132 ("Durath")
+- Same series, A 2 a/21 (1686), A0054819_00082; A 2 a/42 (1712), A0054840_00947 (Porath)
+- Adressatregister till riksregistraturet 1680–1690, SE/RA/1112.3/1/65, 71000590_00072 (Rudbeck), 71000590_00179 (Åbo)
+- Riksregistraturet 1684, B/487, fol. 355v–356, image A0038982_00362 (Åbo resolution)
+- Svea hovrätt, E VI a 2 aa/475 (1712), A0068394_00484; A II b/37 (1737–41), 40006493_00190 (de Maret)
+- Adressatregister 1716, SE/RA/1112.3/1/99, 71000593_00203 (Boy)
+
+Literature
+
+- Andersson, Henrik. "Salvatore Fabris as a Hired Assassin in Sweden." ARMA (thearma.org/essays/Fabris_the_Assassin.htm). See also Andersson 2004, Fäktning vid Vasahovet och en mordkomplott i Uppsala. [verifiera]
+- "Bellenden, Thomas [SSNE 8267]." Scotland, Scandinavia and Northern European Biographical Database. St Andrews.
+- Persson, Fabian. Servants of Fortune: The Swedish Court between 1598 and 1721. Lund, 1999.
+- Porath, Diedrich. Palæstra Svecana eller Den adelige Fächtare-Konsten. Stockholm, 1693.
+- Review of Ruben Lundgren, Sveriges Riddarhus. Pedagogisk tidskrift 64 (1928): 161.
+- Sørensen, Claus Frederik. "A Look Behind the Scenes: Danish Renaissance Martial Arts during the Reign of Christian IV." Acta Periodica Duellatorum 4:2 (2016): 31–45.
+- Tersmeden, Fredrik. "Fäktmästarna vid Lunds universitet." In LUGI Fäktförening 100 år 1912–2012, ed. M. Erenius et al., 55–75. Lund, 2012.
+- Uppsala University. "Exercitia." uu.se.
+- van Noort, Reinier. "Compiling a fencing legacy rooted in the teachings of Salvator Fabris." Acta Periodica Duellatorum. [verifiera årgång]
+- Österberg, Henning. "Fäktkonsten i Sverige." Fäktning 2/1997.
+
+Checked for prior publication: Tersmeden 2012, Österberg 1997, van Noort, Sørensen 2016, SSNE, and web searches for Charlier, Grubbe and Schneider with fencing terms. Only Bellenden and the Poraths appear there.

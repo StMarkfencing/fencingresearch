@@ -20,15 +20,22 @@ Webbplatsen: https://claude.ai/artifact/JTZeqAgK2ZM9YGwDb8M97v (privat).
 
 ## Arbetsflöde
 
-1. **Sök** – `python -m fr.motor -b fäktmästare -k riksarkivet korp --till 1700`
+Bevakningar och sökningar skapas på webbplatsen (menyn Sök och Bevakningar) och
+sparas i dess databas. Schemalagda Claude-körningar hämtar dem, kör dem mot arkiven och
+skriver tillbaka träffar och rapporter. Se `docs/korning.md`.
+
+1. **Sök** – på webbplatsen, eller lokalt: `python -m fr.motor -b fäktmästare -k riksarkivet --till 1700`
    eller egna mönster: `python -m fr.motor "fechtm*" "marxbr*"`.
-2. **Bevaka** – `python -m fr.motor --bevakningar` kör alla aktiva bevakningar
-   och sparar nya träffar i `data/korningar/<datum>.json`.
-3. **Granska** – nya träffar läggs i webbplatsens lista *Att granska*.
-   AI-tolkad handskrift innehåller fel, så varje träff kontrolleras mot bilden.
-4. **Dokumentera** – ett fynd får rubrik, rättad transkription, motivering
-   (varför det är viktigt), personer, källhänvisning, bildutsnitt av originalet
-   och en kontroll av om det redan är publicerat.
+   Sökkön: `python -m fr.motor --sokningar-fil <export>`.
+2. **Bevaka** – `python -m fr.motor --bevakningar-fil <export>` kör sidans bevakningar
+   (utan argument används `config/bevakningar.yaml`) och sparar nya träffar i
+   `data/korningar/<datum>.json`.
+3. **Rapportera** – Claude grupperar träffarna, förklarar dem och värderar dem 1–5 i en
+   rapport (`rapporter/*.yaml`, `python -m fr.rapport`). Rapporterna visas under Rapporter.
+4. **Spara fynd** – det som är värt att behålla sparas i fyndarkivet med en knapp.
+   AI-tolkad handskrift innehåller fel, så fynd märks *att verifiera* tills de kontrollerats
+   mot bilden.
+5. **Skriva** – under Artiklar gör Claude utkast utifrån valda fynd.
 
 ## Lägga till en källa
 

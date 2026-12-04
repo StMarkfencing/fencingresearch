@@ -83,17 +83,44 @@ def spara_sedda(ids: set[str]):
     SEDDA.write_text(json.dumps(sorted(ids), indent=0))
 
 
-def kor_bevakningar(namn: str | None = None, logg=print) -> dict:
-    """Kör bevakningar och returnerar endast nya träffar per bevakning."""
+def las_db_fil(fil: str | Path) -> list[dict]:
+    """Läser dokument exporterade ur sidans databas: en lista med {id, ...fält},
+    en lista med {id, data}, eller en katalog med en JSON-fil per dokument."""
+    p = Path(fil)
+    if p.is_dir():
+        rader = []
+        for f in sorted(p.glob("*.json")):
+            d = json.loads(f.read_text())
+            rader.append({"id": d.get("id", f.stem), **d.get("data", d)})
+        return rader
+    d = json.loads(p.read_text())
+    return [{"id": x["id"], **x.get("data", x)} for x in d]
+
+
+def _monster(b: dict) -> list[tuple[str, str]]:
+    """Sökord från en bevakning eller sökning. Sidan sparar färdiga sokord;
+    YAML-filen anger begrepp och egna monster."""
+    if b.get("sokord"):
+        ol = ordlista()
+        till_begrepp = {m: namn for namn, v in ol.items() for m in v["monster"]}
+        return [(till_begrepp.get(m, "eget"), m) for m in b["sokord"]]
+    return monster_for(b.get("begrepp"), b.get("monster"))
+
+
+def kor_bevakningar(namn: str | None = None, logg=print, lista: list[dict] | None = None) -> dict:
+    """Kör bevakningar och returnerar endast nya träffar per bevakning.
+    lista = bevakningar exporterade ur sidans databas; annars config/bevakningar.yaml."""
     sedda = las_sedda()
     resultat = {}
-    for b in bevakningar():
+    for b in (lista if lista is not None else bevakningar()):
         if namn and b["id"] != namn:
             continue
         if not b.get("aktiv", True):
             continue
         logg(f"Bevakning: {b['namn']}")
-        tr = kor(monster_for(b.get("begrepp"), b.get("monster")), b["kallor"],
+        if b.get("schema") == "pausad":
+            continue
+        tr = kor(_monster(b), b["kallor"],
                  b.get("fran"), b.get("till"), b.get("max_poster", 100), logg)
         nya = [t for t in tr if t.id not in sedda]
         sedda |= {t.id for t in tr}
@@ -104,6 +131,20 @@ def kor_bevakningar(namn: str | None = None, logg=print) -> dict:
     ut.parent.mkdir(parents=True, exist_ok=True)
     ut.write_text(json.dumps(resultat, ensure_ascii=False, indent=1))
     return resultat
+
+
+def kor_sokning(s: dict, logg=print) -> Path:
+    """Kör en sökning från sidans kö. Alla träffar sparas, även sådana som setts förut."""
+    logg(f"Sökning: {s.get('namn') or s['id']}")
+    tr = kor(_monster(s), s.get("kallor") or ["riksarkivet"], s.get("fran"), s.get("till"),
+             s.get("max_poster", 100), logg)
+    tr.sort(key=lambda t: (_ar(t.datum) or 9999))
+    ut = ROT / "data" / "sokningar" / f"{s['id']}.json"
+    ut.parent.mkdir(parents=True, exist_ok=True)
+    ut.write_text(json.dumps({s["id"]: {"namn": s.get("namn", ""), "totalt": len(tr), "nya": [t.som_dict() for t in tr]}},
+                             ensure_ascii=False, indent=1))
+    logg(f"  => {len(tr)} träffar, sparat i {ut}")
+    return ut
 
 
 if __name__ == "__main__":
@@ -118,9 +159,16 @@ if __name__ == "__main__":
     p.add_argument("--max", type=int, default=100)
     p.add_argument("-o", "--ut", help="spara som JSON")
     p.add_argument("--bevakningar", action="store_true", help="kör alla bevakningar")
+    p.add_argument("--bevakningar-fil", help="bevakningar exporterade ur sidans databas (JSON eller katalog)")
+    p.add_argument("--sokningar-fil", help="väntande sökningar ur sidans databas (JSON eller katalog)")
     a = p.parse_args()
-    if a.bevakningar:
-        r = kor_bevakningar()
+    if a.sokningar_fil:
+        for s in las_db_fil(a.sokningar_fil):
+            if s.get("status", "väntar") == "väntar":
+                print(kor_sokning(s))
+        sys.exit()
+    if a.bevakningar or a.bevakningar_fil:
+        r = kor_bevakningar(lista=las_db_fil(a.bevakningar_fil) if a.bevakningar_fil else None)
         print(json.dumps({k: (v["totalt"], len(v["nya"])) for k, v in r.items()}, ensure_ascii=False))
         sys.exit()
     tr = kor(monster_for(a.begrepp, a.monster), a.kallor, a.fran, a.till, a.max)

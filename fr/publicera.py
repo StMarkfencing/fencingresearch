@@ -27,14 +27,14 @@ def _ar(datum: str):
     return int(m.group()) if m else None
 
 
-def traff_till_dok(t: dict, bevakning: str = "") -> dict:
+def traff_till_dok(t: dict, bevakning: str = "", sokning: str = "") -> dict:
     inst = (t.get("arkivplats") or "").split(" | ")[0]
     return {
         "kalla": t["kalla"], "titel": t.get("titel", "")[:300], "datum": t.get("datum", ""),
         "ar": _ar(t.get("datum", "")), "referens": t.get("referens", ""),
         "arkivplats_kort": inst or KORT.get(t["kalla"], t["kalla"]),
         "text": t.get("text", "")[:1200], "url": t.get("url", ""), "bild_url": t.get("bild_url", ""),
-        "begrepp": t.get("begrepp", ""), "sokord": t.get("sokord", ""), "bevakning": bevakning,
+        "begrepp": t.get("begrepp", ""), "sokord": t.get("sokord", ""), "bevakning": bevakning, "sokning": sokning,
         "post": t.get("extra", {}).get("post", ""),
         "kallhanvisning": t.get("extra", {}).get("kallhanvisning", ""), "status": "ny",
     }
@@ -66,10 +66,15 @@ if __name__ == "__main__":
     ut = Path(sys.argv[sys.argv.index("--ut") + 1]) if "--ut" in sys.argv else Path("/tmp/db")
     data = json.loads(src.read_text())
     if lage == "traffar":
-        if isinstance(data, dict):  # resultat från bevakningar
-            docs = [("traffar", t["id"], traff_till_dok(t, v["namn"])) for v in data.values() for t in v["nya"]]
+        if isinstance(data, dict):  # resultat från bevakningar (data/korningar) eller sökningar (data/sokningar)
+            sok = "sokningar" in str(src)
+            docs = [("traffar", t["id"], traff_till_dok(t, "" if sok else bid, bid if sok else ""))
+                    for bid, v in data.items() for t in v["nya"]]
         else:
             docs = [("traffar", t["id"], traff_till_dok(t)) for t in data]
+        if "--finns" in sys.argv:  # katalog med traffar exporterade ur databasen
+            finns = {f.stem for f in Path(sys.argv[sys.argv.index("--finns") + 1]).glob("*.json")}
+            docs = [d for d in docs if d[1] not in finns]
         for f in skriv_batchar(docs, ut):
             print(f)
     elif lage == "bilder":
