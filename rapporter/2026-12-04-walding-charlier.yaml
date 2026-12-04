@@ -1,0 +1,192 @@
+# Uppföljningssökningar från sökkön 2026-12-04: fäktmästaren i Uppsala 1638 och Charlier.
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-04-smx972sp70
+    titel: "Fäktmästaren i Uppsala 1638 heter Johan Weidigh, inte Walding"
+    typ: sokning
+    kalla: smx972sp70
+    datum: "2026-12-04"
+    syfte: >-
+      Bekräfta läsningen Walding/Wolding, identifiera mottagaren Engelbrecht och se om mästaren
+      förekommer i senare handlingar.
+    sammanfattning: |-
+      Läsningen Walding var fel. Mästaren heter Johan Weidigh (också Weidigk, Waiding och Wedige), och han har en egen fullmakt i riksregistraturet den 21 april 1638 som "Fechte- och Dantzemestare i Upsala". Fullmakten är nu läst på bilden. Där står varför tjänsten inrättades: ungdomen, särskilt adelns söner vid akademien, skulle övas i "lofflige exercitier" som ger ett hövligt uppträdande, "såsom Dantzande, Fechtan och Wolltiserande". Han fick 300 daler om året av kronan, betalt kvartalsvis, och fick dessutom ta betalt per månad av eleverna "effter som annorstädes kan wara ett loffligt bruuk". Det är samma modell som exercitiestaten 1663 och den äldsta svenska tjänsteinstruktionen för en fäktmästare som verktyget hittat.
+
+      Mottagaren av brevet den 19 maj 1638 är Engelbrecht Svensson, slottsfogde på Uppsala slott. Ett brev 1650 nämner "Slottzfougdens Engelbrecht Swenssons" intyg om en tomt på Slottsbacken i Uppsala, och namnet har samma bokstavsform som i 1638 års brev. Det förklarar varför han fick ordna ett rum åt Weidigh: slottet var kronans egendom i staden.
+
+      Weidigh stannade länge. Annerstedt (Upsala universitets historia I, s. 285 och 321) har honom som dans- och fäktmästare 1638 och berättar att han 1649 fördes in i akademiens stat med 300 daler. Den 27 maj 1663 får "Johan Wedige" fullmakt som voltigiermästare vid akademien (B/351), alltså samma person eller en son, 25 år senare. Uppsala hade med andra ord en fäktmästare i 25 år före Charlier, och han finns i universitetshistorien men inte i HEMA-litteraturen.
+    grupper:
+      - rubrik: "Johan Weidighs fullmakt som fäkt- och dansmästare i Uppsala, 21 april 1638"
+        vikt: 4
+        forklaring: >-
+          Riksregistraturet april 1638 (SE/RA/1112.1/B/194, bild A0038689_00082–83). Rubrik:
+          "Fullmacht för Johan Weidigh att wara Dantze och fächtemestare uthi Upsala". Drottningen
+          (förmyndarregeringen) har redan tillsatt professorer i Uppsala och vill nu att ungdomen,
+          "synnerligen den af Riddarståndet", ska öva sig i dans, fäktning och voltige. Weidigh ska
+          "wäl och flitigt öffua och exercera dem aff Ungdomen som lust där till haffwa", ta skäligt
+          betalt av eleverna per månad, och få 300 daler om året av kronan, betalt kvartalsvis.
+          Läst på bilden; AI-texten har namnet som Weidigh och Weidigt.
+        hema: >-
+          Ny namngiven fäktmästare för HEMA-forskningen och den äldsta kända tjänsteinstruktionen för
+          en fäktmästare vid ett svenskt universitet. Den visar att fäktning redan 1638 räknades som
+          en adlig "exercitie" ihop med dans och voltige, att mästaren levde på elevavgifter plus
+          kronans lön, och att förebilden var bruket "annorstädes", alltså de tyska och franska
+          akademierna. Annerstedt nämner utnämningen kort men citerar inte fullmakten; Tersmeden 2012
+          och HEMA-litteraturen har inte namnet.
+        uppfoljning: >-
+          Läs Uppsala akademiska konsistoriets protokoll 1638–1663 (tryckta, utg. Sallander) efter
+          Weidigh/Weidigk: elever, lokal, tvister. Sök brevet 30 juni 1649 till Kammarkollegiet i
+          riksregistraturet. Ta reda på var han kom ifrån (namnet låter tyskt).
+        utdrag: |-
+          Fullmacht för Johan Weidigh att wara Dantze- och Fächtemestare uthi Upsala.
+          Wij Christina etc. Göre witterligit, att effter som Wij icke allenast till att befrämia Landsens Ungdoms förkofring i lofflige konster, så wida Excolitionen af deras förstånd och seder angår, åtskillige personer haffue förordnat widh wår Academie uthi Upsala, och dem medh nödtorfftigt underhåld försedt, som i allehanda lofflige disciplinis och dygder dem informera; Utan bära Wij och därföre åhoga, huruledes Ungdomen, synnerligen den af Riddarståndet, i lijka som opå Academien wistas, må uthi lofflige exercitier, som förnämbligen zijrligheeten aff deras comportement, såsom Dantzande, Fechtan och Wolltiserande, må blifwa öfwad. Och till den ände haffue förordnat, effter som Wij och här medh och i detta wårt öpne breffz krafft förordne och beställe Breffwijsaren Johan Weidigh att wara Fechte- och Dantzemestare i Upsala. Och såsom han skall wara förplichtad, att wäl och flitigt öffua och exercera dem aff Ungdomen som lust där till haffwa, uthi Dantzande, Fechtan och Wolltizerande, och för sitt omak bekomma aff hwar [?] så myket som honom och them lärande [?] åsamblar, och the sin emellan till skäligt pris för månaden eller elliest på en wiss tijdh förafordra [?] kunna, effter som annorstädes kan wara ett loffligit bruuk och plägsedh: Så bestå wij honom och, på dett att icke för swårt den studerande Ungdomen falla må, aff wår och Cronones medell till hielp och åhrligit underhåld, Trehundrade [daler] ... hwart fierdendeels åhr effter quota att bekomma.
+        utdrag_kalla: "Riksregistraturet 1638, SE/RA/1112.1/B/194, bild A0038689_00082 (högra sidan, daterad Stockholm 21 april 1638) och A0038689_00083. Egen läsning på bilden; osäkra ord markerade [?]."
+        oversattning: |-
+          Fullmakt för Johan Weidigh att vara dans- och fäktmästare i Uppsala.
+          Vi Kristina gör veterligt: För att främja landets ungdoms framsteg i hedervärda konster har vi redan, när det gäller att odla deras förstånd och seder, tillsatt flera personer vid vår akademi i Uppsala och gett dem nödvändig lön, för att undervisa dem i alla slags hedervärda ämnen och dygder. Men vi bryr oss också om hur ungdomen, särskilt adelns söner som vistas vid akademien, kan övas i hedervärda exercitier som framför allt ger ett prydligt uppträdande, såsom dans, fäktning och voltige. Därför har vi förordnat, och förordnar härmed genom detta öppna brev, brevets innehavare Johan Weidigh att vara fäkt- och dansmästare i Uppsala. Han ska vara skyldig att väl och flitigt öva och träna dem av ungdomen som har lust till det i dans, fäktning och voltige. För sitt besvär ska han få av var och en [?] så mycket som han och eleverna kommer överens om, till ett skäligt pris per månad eller för en viss tid, så som det är hedervärd sed på andra håll. För att det inte ska bli för dyrt för de studerande ger vi honom också av våra och kronans medel, till hjälp och årlig lön, trehundra daler, att betalas varje kvartal.
+        kontext: |-
+          Fullmakten är införd i riksregistraturet, kansliets kopiebok över utgående kungliga brev, under april 1638. Förmyndarregeringen för den unga drottning Kristina genomförde då Axel Oxenstiernas visitation av Uppsala universitet 1637. En dekanus klagade samma år över att adeln inte stannade i Uppsala eftersom den inte kunde lära sig "främmande språk, dans, fäktkonst och övriga kroppsövningar" (Sundquist 1945, s. 70). Svaret blev en fransk språkmästare 1637 och Weidigh 1638 (Annerstedt I, s. 285).
+
+          "Exercitier" är de kroppsliga konster som hörde till en adlig uppfostran: fäktning, dans, ridning och voltige (hopp och övningar på trähäst). Att de tre nämns tillsammans och motiveras med "zierligheten af deras comportement" visar att fäktning här ses som en del av adlig hållning, inte bara som krigsträning. Formeln "som annorstädes är ett lovligt bruk" pekar på de tyska ridderakademierna och universiteten, där fäktmästare med elevavgifter var vanliga.
+
+          Brevet den 19 maj 1638 till slottsfogden Engelbrecht Svensson (B/194, bild A0038689_00163) är uppföljningen: Weidigh är ny i staden och behöver ett rum där han kan hålla exercitierna och gärna bo. Annerstedt (I, s. 321 not 2) säger att tjänsten var "uteglömd" i 1648 års stat och att ett brev 30 juni 1649 lät föra in honom med 300 daler. 1663 får Johan Wedige fullmakt som voltigiermästare i den nya exercitiestaten; om det är samma man var han verksam i Uppsala i minst 25 år.
+        traffar: [0f4f9db05195ea52, 4db34a2fd5ff56c8, 1ca511d33df00be0]
+
+      - rubrik: "Brevet 19 maj 1638 går till slottsfogden Engelbrecht Svensson i Uppsala"
+        vikt: 3
+        forklaring: >-
+          Marginalen i brevet 19 maj 1638 (B/194, bild A0038689_00163) ska läsas "Till Engelbrecht
+          Swenßon, att uthsij Johan Waiding någet rum i Upsala Stadh". Ett brev 1650 (B/269, bild
+          A0038764_00701) nämner en tomt på Slottsbacken i Uppsala som landshövdingen Jöran
+          Gyllenstierna upplät 1632, styrkt med "Slottzfougdens Engelbrecht Swenssons och
+          borgmästarens sammastädes Nils Swenssons bewyss". 1639 skriver regeringen till samme
+          Engelbrecht Svensson om att skicka dykare till Stockholm (B/197). Namnet i 1638 års brev
+          skrivs där Waiding; i fullmakten Weidigh.
+        hema: >-
+          Förklarar hur fäktmästaren fick lokal: kronans slottsfogde i Uppsala, inte universitetet,
+          skulle anvisa rummet. Ger en praktisk detalj om hur exercitierna kom till före 1663.
+        uppfoljning: "Leta i Uppsala slotts räkenskaper 1638–1640 efter rummet åt Weidigh."
+        traffar: [c4aaa519e0b84c92, e4bf36b156e680e4, 9e151ff751f4cc56]
+
+      - rubrik: "Johan Wedige blir voltigiermästare i Uppsala 1663"
+        vikt: 3
+        forklaring: >-
+          Riksregistraturet 27 maj 1663 (B/351, bild A0038846_00240–41): "Fullmacht för Johan Wedige
+          at wara Woltigiermästare wedh Upsala Academie". Han ska öva "then adl. Ungdom som lust
+          dertill hafwa", få den lön som står på akademiens stat och dessutom 2 riksdaler i månaden
+          av varje elev. Samma dag får Johan Duwalt fullmakt som dansmästare och lutenist.
+          Annerstedts register likställer Wedige med Weidigk.
+        hema: >-
+          Om Wedige är Weidigh har Uppsala en sammanhängande exercitielinje från 1638 till 1663 i en
+          och samma person, och 1663 års exercitiestat byggde på en befintlig lärare. Han släpper då
+          fäktningen till Charlier och behåller voltigen.
+        uppfoljning: "Avgör om Wedige 1663 är samme man som 1638 eller en son (konsistorieprotokollen, bouppteckning)."
+        traffar: [03c9387e446a660c]
+
+      - rubrik: "Dansmästare i Uppsala 1642"
+        vikt: 2
+        forklaring: "Svea hovrätt 1642: en skuld till \"dantzmestaren i Upsale\" (redan rapporterad i piloten). Troligen Weidigh, som var både dans- och fäktmästare."
+        hema: "Visar att Weidigh var verksam i staden 1642."
+        traffar: [0804ce748e9295b3]
+
+      - rubrik: "Brus: Woldingen 1644 och Engelbrecht von Mengden"
+        vikt: 1
+        forklaring: "Woldingen i en tysk hovrättsinlaga 1644 och kommissarien Engelbrecht von Mengden i Livland har inget med saken att göra."
+        traffar: [ea9527d931b6e06b, 91f89393abfc062d]
+
+  - id: r-2026-12-04-smx972swl1
+    titel: "Charlier var två personer: hovfäktmästaren Aegidius och kaptenen Jacob i Uppsala"
+    typ: sokning
+    kalla: smx972swl1
+    datum: "2026-12-04"
+    syfte: >-
+      Få referens till uppgiften om "Fechtmästaren Carlo" 1684, avgöra hur länge Charlier var
+      verksam och om förnamnet var Jacob eller Aegidius.
+    sammanfattning: |-
+      Frågan om förnamnet har ett annat svar än väntat: det verkar vara två män. Aegidius (Agidius, Heigidius) Charlier var fäktmästare i hovstaten. I oktober 1663 får han ett gratial på 150 daler utöver 300 daler på staten för sina "långlige tienster" vid hovet, mot att han avstår en fordran på 840 daler som drottning Kristina anvisat honom den 3 juni 1654. 1664 får han sin resterande lön med motiveringen att han tjänat drottning Kristina, Karl X Gustav och Karl XI och är "en gammal och trogen tjänare". Det är han som äger gården vid Drottninggatan 1661–1664. Fullmakten i december 1663 för fäktmästaren i Uppsala gäller däremot "Capiten Jacob de Charlier"; det har nu lästs på bilden (det som AI-texten läste "S. Fran" är kansliets marginalanteckning "S. Franc." och inte en del av namnet).
+
+      Aegidius Charlier var alltså verksam vid hovet åtminstone från 1654 till 1664, troligen längre. Jacob tog över Uppsala 1663, och Annerstedts register har bara "Charlier, Jakob de, fäktmästare". En major Carl Gustaf de Charlier finns i Jämtland 1678–1688 och kan vara en son, men det är inte belagt.
+
+      Uppgiften om "Fechtmästaren Carlo" står i Svea hovrätt E VI a 2 aa/380 (1684), bild A0068299_00541. Det är en räkenskap som lagts fram i ett mål 1684, men posten gäller den 30 maj 1667: "bekom Fechtmästaren Carlo på Swägerskans wägnar effter befallning", 12 daler, i ett konto för "Swägerskan Maria Orio [?]". Vem Carlo var framgår inte. Det kan vara Charlier, men andra "Carlo" i samma år är boktryckaren Henrik Curio i Uppsala, så rätta artikeln: det är en uppgift från 1667, inte 1684, och den bevisar inte att Charlier levde 1684.
+    grupper:
+      - rubrik: "Aegidius Charlier, hovfäktmästare under Kristina, Karl X Gustav och Karl XI (1654–1664)"
+        vikt: 4
+        forklaring: >-
+          Riksregistraturet oktober 1663 (B/356, bild A0038851_00059–60): "Till Cammar Colleg. för
+          Fechtmästaren Charlier". Agidius Charlier har begärt att hans lön, som "på Staten är
+          förminskat", ska förbättras. I anseende till hans "hwidh wår hoffstat bewijste långlige
+          tienster" får han ett gratial på 150 daler silvermynt om året till de 300 daler som står på
+          staten, mot att han avstår en fordran på 840 daler som drottning Kristina anvisat honom hos
+          hovintendenten den 3 juni 1654. Riksregistraturet 1664 (B/359, bild A0038854_00466–67): han
+          ska få resterande lön för sina tjänster åt drottning Kristina, Karl X Gustav och Karl XI,
+          som "en gammal och trogen tjänare".
+        hema: >-
+          Ny uppgift: Sverige hade en fast hovfäktmästare, Aegidius Charlier, åtminstone från
+          Kristinas sista regeringsdagar 1654 till 1664, med lön på hovstaten. Det fyller luckan
+          mellan Bellenden (1618–1629) och Porath (1680-talet) i raden av hovfäktmästare och skiljer
+          honom från Jacob de Charlier i Uppsala. Inte känt i HEMA-litteraturen.
+        uppfoljning: >-
+          Sök Charlier i hovstatens räkenskaper (Kammararkivet, hovstatsräkenskaper 1650–1665) och i
+          drottning Kristinas hovstat; sök 1654 års anvisning. Ta reda på var han kom ifrån (namnet
+          är vallonskt eller franskt).
+        utdrag: |-
+          Till Cammar Colleg. för Fechtmästaren Charlier.
+          Carl p. Wår synnerl. [ynnest] p. Oß hafwer Troo Män H:r Skattmästare p. Fechtmästaren Agidius Charlier uthi underdånigheet supplicerat, det Wij hans långlige och trogne tienst i nåder ansee, och således hans löhn, som på Staten är förminskat, förbättra och förmera wille; detta hans underdånige anhållande hafwer Wij nådigst uptagit ... i betrachtande af hans hwidh wår hoffstat bewijste långlige tienster hafwe Wij bewilliat bem:te Charlier åhrligen ett gratial af ett hundrade femtijo daler S. M:t, hwilka han så länge han lefwer och tiener skall hafwa att niuta och bekomma. Ty ähr wår nådige willie och befallningh, det I bem:te Agidius Charlier till the tree hundrade D:r S. M:t som på Staten skola wara upförde, låten honom åhrligen bekomma såsom ett gratial ett hundrade femtijo D:r S. M:t till, Män der emot skall han affstå den prætension af otta hundrade fyrtijo D:r, som H. M:t Drottning Christina förmedelst dess Assignation till Hoffintendenten [?] af d. 3 Junij 1654 honom wordt tilordna och deputera, och han i lijka måtto af Oß prætenderar. Och Wij befalle p.
+        utdrag_kalla: "Riksregistraturet oktober 1663, SE/RA/1112.1/B/356, bild A0038851_00059 (högra sidan) och A0038851_00060 (vänstra sidan). Egen läsning på bilden; ett par ord i mitten osäkra."
+        oversattning: |-
+          Till Kammarkollegiet om fäktmästaren Charlier.
+          Karl osv. Våra trogna män, herr skattmästaren osv. Fäktmästaren Agidius Charlier har i underdånighet bett oss att vi i nåd ska se till hans långa och trogna tjänst och därför förbättra och höja hans lön, som minskats på staten. Denna begäran har vi i nåd tagit upp, och med tanke på de långa tjänster han gjort i vår hovstat har vi beviljat Charlier ett årligt gratial på 150 daler silvermynt, som han ska få så länge han lever och tjänar. Det är därför vår vilja att ni utöver de 300 daler som ska stå på staten låter honom få ytterligare 150 daler om året som gratial. I gengäld ska han avstå den fordran på 840 daler som drottning Kristina genom en anvisning till hovintendenten den 3 juni 1654 tilldelade honom och som han också kräver av oss.
+        kontext: |-
+          Brevet är infört i riksregistraturet i oktober 1663, under förmyndarregeringen för Karl XI. Ett gratial är ett personligt lönetillägg för lång tjänst. Att Kristina anvisade honom 840 daler den 3 juni 1654, tre dagar före abdikationen, tyder på att han då hade innestående lön vid hennes hov och var en av de tjänare som skulle betalas av innan hon lämnade landet.
+
+          Brevet 1664 (B/359) säger uttryckligen att han tjänat Kristina, Karl X Gustav och Karl XI. Han är alltså hovets fäktmästare genom tre regeringar, och det är han som 1661 nämns som "Fächtmästaren Charles" i en växel och som 1661–1664 äger gården vid Drottninggatan på Norrmalm. Fullmakten i Uppsala i december 1663 gäller en annan person, kaptenen Jacob de Charlier, troligen en son eller släkting.
+
+          För fäktningens historia betyder det att hovet hade en fast, avlönad fäktmästare under hela 1650-talet, i den period då Kristinas hov var som mest franskt och kontinentalt. Det gör Charlier till en möjlig länk mellan den franska fäktskolan och Sverige före Porath.
+        traffar: [092e91cd55f34623, 6390a6546b5649b7, e486abe39edd9064, 3633357e9cc6c42d, 6adb79d3e8d810b1, 84bbc62a3c72b12b]
+
+      - rubrik: "Kapten Jacob de Charlier, fäktmästare i Uppsala från december 1663"
+        vikt: 3
+        forklaring: >-
+          Riksregistraturet december 1663 (B/358, bild A0038853_00083), läst på bilden: "Fullmacht
+          för Capiten Jacob de Charlier, at wara Fechtmästare i Ubsala", och i texten "Wår troo
+          tienare och Capiten Jacob de Charlier at wara Fächtmästare widh bem:te Wår Academia i
+          Ubsala". "S. Franc." i marginalen är en kanslianteckning som också står vid Wedige och
+          Duwalt samma år. Annerstedt (II:2, s. 350) har "Charlier, Jakob de, fäktmästare".
+        hema: >-
+          Löser artikelns [verifiera]: förnamnet i Uppsala är Jacob, och Aegidius är en annan person
+          vid hovet. Artikeln bör skilja dem åt.
+        uppfoljning: "Sök Jacob de Charlier i konsistorieprotokollen 1664–1680 för att se hur länge han stannade."
+        traffar: [20e81bcbb4383af3, 328c2608d752e024]
+
+      - rubrik: "\"Fechtmästaren Carlo\" 1667, i en räkenskap i ett hovrättsmål 1684"
+        vikt: 2
+        forklaring: >-
+          Svea hovrätt E VI a 2 aa/380, bild A0068299_00541: ett konto "N:o 5. Swägerskan Maria Orio [?]
+          Debet". Första posten: den 30 maj 1667 "bekom Fechtmästaren Carlo på Swägerskans wägnar
+          effter befallning" 12 daler. Räkenskapen är inlagd i ett mål 1684 men gäller 1667–1672.
+        hema: >-
+          Visar en fäktmästare som tar emot pengar för en kvinnas räkning, alltså i ett nätverk av
+          familj och tjänster. Vem Carlo är går inte att säga; namnet kan vara Charlier, men det kan
+          också vara en annan mästare. Bevisar inget om Charlier 1684.
+        uppfoljning: "Läs målets första sidor i E VI a 2 aa/380 för att se vem som förde räkenskapen och vem svägerskan var."
+        traffar: [bc3544a4e34344d2]
+
+      - rubrik: "Major Carl Gustaf de Charlier i Jämtland 1678–1688"
+        vikt: 2
+        forklaring: >-
+          Domböcker för Lits och Frösö tingslag (ÖLA, A I/8–12) 1678–1688 nämner flera gånger "Majoren
+          wälb. Carl Gustaf de Charlier" som kompanichef och brukare av hemman. 1688 är "C. M. de
+          Charliere" ordförande i en krigsrätt.
+        hema: >-
+          Kan vara en son till Aegidius (förnamnen efter Karl X Gustav). Visar i så fall att
+          fäktmästarsläkten gick in i officerskåren. Inte belagt.
+        traffar: [7c1fa54a677d7942, 1e8c9ff454cba37e, 1ab552fd71a63234, 2d520f9e3de12cfc]
+
+      - rubrik: "Brus: andra Charlier och Carlo"
+        vikt: 1
+        forklaring: >-
+          Peter Charlier i en skuldsak 1665 och en tjänare Charlier 1670 är inte fäktmästare.
+          "Carlo" i Uppsala 1675 är boktryckaren Henrik Curio i en tvist med konsistoriet.
+          "Fächtmästaren Gratten" 1669 är Grubbe, redan rapporterad.
+        traffar: [3ca5fcc8505e3965, cb01bb6ee19aac74, f39d29d94f3938fd, a937b7088f491cc1, af96d86c8f2ac9b8]

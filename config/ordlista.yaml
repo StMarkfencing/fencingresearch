@@ -14,6 +14,11 @@ begrepp:
       - "fäcktm*"
       - "fächtm*"
       - "fäktemest*"
+      - "fächtemest*"      # Fächtemestare 1638
+      - "woltiz*"          # Wolltizerande = voltige 1638
+      - "wåltiz*"
+      - "voltigier*"
+      - "woltigier*"
       - "fectm*"
       - "fechtmeister*"
       - "fäktmeister*"
