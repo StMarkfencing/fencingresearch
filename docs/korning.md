@@ -14,27 +14,67 @@ Skriv allt på svenska, utan tankstreck som skiljetecken i löptext.
 Exportera de samlingar som behövs med ArtifactData (action `list`, `query.limit` 1000,
 `out_dir`), till exempel `/tmp/dbx`. Varje dokument blir `/tmp/dbx/<samling>/<id>.json`.
 
-## A. Sökkön (flera gånger om dagen)
+## Grundprincip: uppdrag, inte ordlistor
+
+Varje sökning och bevakning har ett `uppdrag` i fritext. Sökorden (`sokord`) är bara
+startpunkter. Claude ska arbeta som en forskare med uppdraget:
+
+1. **Tolka uppdraget.** Vad är frågan, vilken period, vilka miljöer och vilka typer av
+   källor kan svara på den? Läs bevakningens `arbete` (lägesbild, öppna spår, tidigare
+   termer och källor) så att du bygger vidare och inte gör om.
+2. **Bredda sökorden.** Ta fram tidstypiska stavningar och synonymer (svenska, tyska,
+   latin, franska, danska), fäkttermer från perioden (vapen, garder, hugg, stötar,
+   lektioner, uppvisningar, titlar), namn och orter från tidigare fynd. Kör dem med
+   `python -m fr.motor "<mönster>" ... -k riksarkivet libris ksamsok --fran --till -o fil.json`.
+3. **Läs sammanhanget.** För lovande träffar: läs hela sidan (ALTO-texten eller bilden),
+   gärna sidorna före och efter, och följ upp vilka personer det gäller. Sök vidare på
+   namnen. Det är ofta där det nya finns.
+4. **Gå igenom litteraturen.** Sök på webben (Wiktenauer, Acta Periodica Duellatorum,
+   HROARR, DiVA, Google Books, Runeberg, Alvin, SSNE, Svenskt biografiskt lexikon) efter
+   det du hittat, så att rapporten kan säga vad som redan är känt och vad som är nytt.
+5. **Hitta nya källor.** Notera arkiv, samlingar, databaser och tryckta utgåvor som
+   borde genomsökas. Lägg till dem i `kallor` (grupp, namn, url, automatisk ja/delvis/nej,
+   beskrivning med "hittad av <bevakning>") och i `config/kallkarta.yaml`. Om en källa går
+   att söka via ett API: skriv en ny modul i `fr/kallor/` och registrera den.
+6. **Utöka ordlistan.** Nya stavningar och termer som gav träffar läggs i
+   `config/ordlista.yaml`.
+7. **Uppdatera `arbete`** på bevakningen (update med if_version):
+   - `lagesbild`: 2 till 4 meningar om vad som är känt nu och vad som fattas
+   - `sokord`: alla sökord som använts hittills (lägg till nya)
+   - `termer_nya`: [{term, varfor}] för nya tidstypiska termer
+   - `kallor`: källor som genomsökts, `kallor_nya`: [{namn, url, varfor}]
+   - `litteratur`: [{titel, kommentar}] som gåtts igenom
+   - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
+   - `logg`: lägg till {datum, gjort} med en mening om körningen
+
+## A. Sökkön (kl. 12, 16 och 20)
 
 1. Exportera `sokningar`. Om ingen har `status: "väntar"`, avsluta utan att skriva något.
 2. Sätt varje väntande sökning till `status: "pågår"` (update med if_version).
-3. `python -m fr.motor --sokningar-fil /tmp/dbx/sokningar` skriver `data/sokningar/<id>.json`.
-4. `python -m fr.publicera traffar data/sokningar/<id>.json --ut /tmp/db/<id>` och skicka
-   varje `batch_*.json` som ArtifactData batch. Lägg till `--finns /tmp/dbx/traffar`
-   (exporterade träffar) så skrivs träffar som redan finns inte över.
-5. Skriv en rapport (se nedan) och publicera den.
+3. Arbeta med uppdraget enligt grundprincipen ovan. Startorden kan köras med
+   `python -m fr.motor --sokningar-fil /tmp/dbx/sokningar` (skriver `data/sokningar/<id>.json`).
+   Lägg ihop alla träffar du vill rapportera i en JSON-lista.
+4. `python -m fr.publicera traffar <fil> --ut /tmp/db/<id> --finns /tmp/dbx/traffar` och
+   skicka varje `batch_*.json` som ArtifactData batch.
+5. Skriv en rapport (se nedan) med `kalla` = sökningens id och publicera den.
 6. Uppdatera sökningen: `status: "klar"`, `klar` (dagens datum), `antal`, `rapport` (rapportens id).
-   Vid fel: `status: "fel"` och `fel` med en kort förklaring.
+   Vid fel: `status: "fel"` och `fel` med en kort förklaring. Har sökningen fältet
+   `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen.
 
 ## B. Veckobevakningen (måndagar)
 
-1. Exportera `bevakningar`.
-2. `python -m fr.motor --bevakningar-fil /tmp/dbx/bevakningar` kör alla aktiva bevakningar
-   (inte de med `aktiv: false` eller `schema: "pausad"`) och skriver bara nya träffar till
-   `data/korningar/<datum>.json`.
+1. Exportera `bevakningar`, `fynd`, `rapporter` och `traffar`.
+2. För varje aktiv bevakning (inte `aktiv: false` eller `schema: "pausad"`): arbeta med
+   uppdraget enligt grundprincipen. Börja med de öppna spåren. Kör också startorden med
+   `python -m fr.motor --bevakningar-fil /tmp/dbx/bevakningar`, som bara ger träffar som
+   inte setts förut (`data/sedda.json`).
 3. Publicera träffarna som i A4. Fältet `bevakning` blir bevakningens id.
-4. Skriv en rapport per bevakning som fått nya träffar.
-5. Uppdatera varje körd bevakning: `senast` och `totalt`.
+4. Skriv en rapport per bevakning med `typ: bevakning`, `kalla` = bevakningens id och
+   `bevakningar` = alla bevakningar rapporten rör. Skriv rapport även när det inte finns
+   nya arkivträffar men litteraturen eller spåren gav något.
+5. Uppdatera varje körd bevakning: `senast`, `totalt` och `arbete`.
+6. Fynd som Anders sparar kopplas till bevakningar via `bevakningar` på fyndet. Sätt det
+   fältet på fynd som saknar det när du ser vilken bevakning de hör till.
 
 ## Rapporter
 

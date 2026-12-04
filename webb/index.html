@@ -166,7 +166,7 @@ document.querySelectorAll('aside button[data-v]').forEach(b => b.addEventListene
 window.addEventListener('hashchange', () => { readHash(); render(); });
 
 const bevTraffar = b => S.traffar.filter(t => t.bevakning === b.id || t.bevakning === b.namn);
-const fyndFor = ids => S.fynd.filter(f => ids.has(f.traff));
+const fyndFor = (ids, bid) => S.fynd.filter(f => ids.has(f.traff) || (bid && ((f.bevakningar || []).includes(bid) || rapporterFor(bid).some(r => String(f.grupp_id || '').startsWith(r.id + ':')))));
 const status = t => { $('#status').textContent = t || ''; };
 const empty = (h, p) => `<div class="empty"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`;
 const sig = o => `<div class="sig">${esc(o.arkivplats_kort || o.kalla || '')}${o.referens ? ' · ' + esc(o.referens) : ''}${o.datum ? ' · ' + esc(o.datum) : ''}</div>`;
@@ -190,7 +190,7 @@ function slipFynd(f) {
 const VIKT = {5:'Mycket stort',4:'Stort',3:'Intressant',2:'Bakgrund',1:'Brus'};
 const viktTag = v => v ? `<span class="vikt v${v}" style="--v:${v}"><i></i>${esc(VIKT[v]||v)}</span>` : '';
 const iRapport = () => { const m = new Map(); S.rapporter.forEach(r => (r.grupper||[]).forEach((g,i) => (g.traffar||[]).forEach(t => m.set(t, {r, g, i})))); return m; };
-const rapporterFor = k => S.rapporter.filter(r => r.kalla === k).sort((a,b) => String(b.datum).localeCompare(String(a.datum)));
+const rapporterFor = k => S.rapporter.filter(r => r.kalla === k || (r.bevakningar || []).includes(k)).sort((a,b) => String(b.datum).localeCompare(String(a.datum)));
 const utanRapport = () => { const m = iRapport(); return S.traffar.filter(t => t.status === 'ny' && !m.has(t.id)); };
 function rapportRad(r) {
   const sm = String(r.sammanfattning||'');
@@ -251,46 +251,69 @@ function vRapport(r) {
 }
 function sokForm(b) {
   b = b || {};
-  const valdaB = new Set(b.begrepp || []), valdaK = new Set(b.kallor || ['riksarkivet']);
+  const bev = !!b.id;
+  const valdaB = new Set(b.begrepp || []), valdaK = new Set(b.kallor || []);
   const egna = (b.sokord || []).filter(m => !Object.values(ORD).some(o => o.m.includes(m)));
   return `<form id="sokForm" class="panel">
-    <div class="field"><span class="flabel">Begrepp ur HEMA-ordlistan</span><div class="chips">${Object.entries(ORD).map(([k,o]) => `<label class="chip" title="${esc(o.b + ': ' + o.m.join(', '))}"><input type="checkbox" name="begrepp" value="${esc(k)}" ${valdaB.has(k)?'checked':''}>${esc(k)}</label>`).join('')}</div>
-      <div class="hint">Varje begrepp söker på alla historiska stavningar. Håll muspekaren över ett begrepp för att se dem.</div></div>
-    <div class="field"><label for="egna">Egna sökord, ett per rad (* = vad som helst)</label><textarea id="egna" style="min-height:70px" placeholder="till exempel&#10;Porath*&#10;Charlier">${esc(egna.join('\n'))}</textarea></div>
-    <div class="field"><span class="flabel">Var ska vi leta?</span><div class="chips">${KALLOR.map(([k,l]) => `<label class="chip"><input type="checkbox" name="kalla" value="${k}" ${valdaK.has(k)?'checked':''}>${esc(l)}</label>`).join('')}</div></div>
-    <div class="field row"><label class="flabel" for="fran" style="margin:0">Från år</label><input type="number" id="fran" value="${esc(b.fran ?? '')}" placeholder="1400"><label class="flabel" for="till" style="margin:0">till</label><input type="number" id="till" value="${esc(b.till ?? '')}" placeholder="1799"></div>
-    <div class="field"><label for="namn">Namn</label><input type="text" id="namn" value="${esc(b.namn || '')}" placeholder="t.ex. Porath i Stockholm"></div>
-    ${b.id ? `<div class="field"><label for="schema">Hur ofta</label><select id="schema">${Object.entries(SCHEMA).map(([k,l]) => `<option value="${k}" ${(b.schema||'veckovis')===k?'selected':''}>${l}</option>`).join('')}</select></div>` : ''}
-    <div class="row">${b.id ? `<button class="btn red" data-do="sparaBev" data-id="${esc(b.id)}">Spara bevakningen</button><button class="btn quiet" data-do="avbryt">Avbryt</button>`
-      : `<button class="btn red" data-do="kor">Kör sökningen</button><button class="btn" data-do="nyBev">Spara som bevakning</button>`}</div>
+    <div class="field"><label for="uppdrag">${bev ? 'Uppdrag' : 'Vad ska Claude leta efter?'}</label><textarea id="uppdrag" style="min-height:150px" placeholder="${bev
+      ? 'Beskriv vad bevakningen ska hitta och varför. Till exempel: Hitta allt om fäktmästare i Sverige 1600–1720: namn, anställningar, lön, elever, var de undervisade, konflikter. Följ upp namn som dyker upp. Leta också efter tidstypiska fäkttermer och efter källor vi inte söker i ännu.'
+      : 'Beskriv frågan med egna ord. Till exempel: Fanns det en fäktmästare vid Riddarhuset på 1600-talet, och vem var det?'}">${esc(b.uppdrag || '')}</textarea>
+      <div class="hint">Claude tolkar uppdraget, väljer sökord och stavningar, letar efter tidstypiska fäkttermer, läser sammanhanget kring träffarna, går igenom litteraturen och letar nya källor.${bev ? ' Varje körning bygger vidare på det som hittats förut.' : ''}</div></div>
+    <div class="field row"><label class="flabel" for="fran" style="margin:0">Period, från år</label><input type="number" id="fran" value="${esc(b.fran ?? '')}" placeholder="1400"><label class="flabel" for="till" style="margin:0">till</label><input type="number" id="till" value="${esc(b.till ?? '')}" placeholder="1799"></div>
+    <div class="field"><label for="namn">Namn</label><input type="text" id="namn" value="${esc(b.namn || '')}" placeholder="t.ex. Fäktmästare i stormaktstidens Sverige"></div>
+    ${bev ? `<div class="field"><label for="schema">Hur ofta</label><select id="schema">${Object.entries(SCHEMA).map(([k,l]) => `<option value="${k}" ${(b.schema||'veckovis')===k?'selected':''}>${l}</option>`).join('')}</select></div>` : ''}
+    <details class="field"><summary>Startord och källor (valfritt)</summary>
+      <div class="field"><span class="flabel">Begrepp ur HEMA-ordlistan</span><div class="chips">${Object.entries(ORD).map(([k,o]) => `<label class="chip" title="${esc(o.b + ': ' + o.m.join(', '))}"><input type="checkbox" name="begrepp" value="${esc(k)}" ${valdaB.has(k)?'checked':''}>${esc(k)}</label>`).join('')}</div></div>
+      <div class="field"><label for="egna">Egna startord, ett per rad (* = vad som helst)</label><textarea id="egna" style="min-height:70px" placeholder="till exempel&#10;Porath*&#10;Charlier">${esc(egna.join('\n'))}</textarea></div>
+      <div class="field"><span class="flabel">Börja i de här källorna</span><div class="chips">${KALLOR.map(([k,l]) => `<label class="chip"><input type="checkbox" name="kalla" value="${k}" ${valdaK.has(k)?'checked':''}>${esc(l)}</label>`).join('')}</div>
+      <div class="hint">Lämnar du detta tomt väljer Claude själv. Claude söker ändå vidare utanför det du anger.</div></div>
+    </details>
+    <div class="row">${bev ? `<button class="btn red" data-do="sparaBev" data-id="${esc(b.id)}">Spara bevakningen</button><button class="btn quiet" data-do="avbryt">Avbryt</button>`
+      : `<button class="btn red" data-do="kor">Starta sökningen</button><button class="btn" data-do="nyBev">Gör till bevakning</button>`}</div>
   </form>`;
 }
 function vSok() {
   const l = [...S.sokningar].sort((a,b) => String(b.skapad).localeCompare(String(a.skapad)));
-  return `<h1>Sök</h1><p class="lead">Välj begrepp och källor. Claude kör sökningen i arkiven, normalt inom några timmar, och skriver en rapport med förklaringar och värdering under Rapporter.</p>
+  return `<h1>Sök</h1><p class="lead">Beskriv vad du letar efter. Claude söker i arkiven och litteraturen, normalt inom några timmar, och skriver en rapport med förklaringar och värdering under Rapporter.</p>
     ${sokForm()}
     <h2>Dina sökningar</h2>
     <div class="list">${l.length ? l.map(s => `<button class="item" data-open="rapporter" data-id="${esc(rapporterFor(s.id)[0]?.id || '')}"><div>
-      <h3>${esc(s.namn || (s.sokord||[]).slice(0,4).join(', '))}</h3>
+      <h3>${esc(s.namn || String(s.uppdrag||'').slice(0,80) || (s.sokord||[]).slice(0,4).join(', '))}</h3>
       <p class="meta">${esc((s.kallor||[]).map(kallNamn).join(', '))}${s.fran||s.till ? ' · ' + esc(s.fran||'') + '–' + esc(s.till||'') : ''} · skapad ${esc(s.skapad||'')}</p>
       <span class="st ${esc(s.status)}">${s.status === 'väntar' ? 'Väntar på körning' : s.status === 'klar' ? 'Klar ' + esc(s.klar||'') : s.status === 'fel' ? 'Fel: ' + esc(s.fel||'') : esc(s.status)}</span>
       </div><div class="num">${esc(s.antal ?? '–')}<small>träffar</small></div></button>`).join('') : empty('Inga sökningar ännu', 'Sökningar du kör här sparas i listan.')}</div>`;
 }
 function vBevakningar() {
   if (route.id) return vBevakning(S.bevakningar.find(b => b.id === route.id));
-  if (window._ny) return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button><h1>Ny bevakning</h1><p class="lead">En bevakning kör samma sökning regelbundet och rapporterar bara nya träffar, till exempel när Riksarkivet AI-tolkat nya volymer.</p>${sokForm({id:'ny', schema:'veckovis'})}`;
-  return `<h1>Bevakningar</h1><p class="lead">Sökningar som körs regelbundet. Klicka på en bevakning för att se var den söker och vad den hittat.</p>
+  if (window._ny) return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button><h1>Ny bevakning</h1><p class="lead">Ge bevakningen ett uppdrag. Claude arbetar vidare med det varje vecka och bygger på det som hittats tidigare.</p>${sokForm({id:'ny', schema:'veckovis'})}`;
+  return `<h1>Bevakningar</h1><p class="lead">Uppdrag som Claude arbetar vidare med varje vecka: söker brett, följer upp spår, lär sig nya termer och letar nya källor. Klicka på en bevakning för att se vad den gjort och hittat.</p>
     <div class="row" style="margin:0 0 12px"><button class="btn red" data-do="nyBevSida">Ny bevakning</button></div>
-    <div class="list">${S.bevakningar.map(b => { const t = bevTraffar(b), nya = rapporterFor(b.id).length, fy = fyndFor(new Set(t.map(x => x.id))).length;
+    <div class="list">${S.bevakningar.map(b => { const t = bevTraffar(b), nya = rapporterFor(b.id).length, fy = fyndFor(new Set(t.map(x => x.id)), b.id).length;
       return `<button class="item" data-open="bevakningar" data-id="${esc(b.id)}"><div><h3>${esc(b.namn)}</h3>
-      <p class="meta">${esc(SCHEMA[b.aktiv === false ? 'pausad' : (b.schema||'veckovis')])} · ${esc((b.kallor||[]).map(kallNamn).join(', '))}</p>
+      <p class="meta">${esc(SCHEMA[b.aktiv === false ? 'pausad' : (b.schema||'veckovis')])}${b.uppdrag ? ' · ' + esc(String(b.uppdrag).slice(0,140)) + (String(b.uppdrag).length > 140 ? '…' : '') : ''}</p>
       <p class="meta">${nya ? `<span class="tag">${nya} rapport${nya > 1 ? 'er' : ''}</span>` : ''}${fy ? `<span class="tag hog">${fy} fynd</span>` : ''}${b.senast ? 'Senast körd ' + esc(b.senast) : 'Inte körd ännu'}</p>
       </div><div class="num">${esc(b.totalt ?? '–')}<small>träffar totalt</small></div></button>`; }).join('')}</div>`;
+}
+function arbete(b) {
+  const w = b.arbete || {}, lista = (rub, l, f) => l?.length ? `<h3 style="font:600 15px Inter,sans-serif;margin:16px 0 6px">${rub}</h3>${f(l)}` : '';
+  const ord = [...new Set([...(w.sokord || []), ...(b.sokord || [])])];
+  const nyaT = new Set((w.termer_nya || []).map(t => t.term));
+  if (!w.logg?.length && !ord.length) return '';
+  return `<h2>Så har Claude arbetat</h2>
+    ${w.lagesbild ? `<p class="prose">${esc(w.lagesbild)}</p>` : ''}
+    ${lista('Öppna spår att följa', (w.spar || []).filter(x => x.status !== 'följt'), l => `<ul class="prose">${l.map(x => `<li>${esc(x.text)}</li>`).join('')}</ul>`)}
+    ${lista('Nya tidstypiska termer', w.termer_nya, l => l.map(t => `<p class="meta"><span class="tag hog">${esc(t.term)}</span> ${esc(t.varfor || '')}</p>`).join(''))}
+    ${lista('Nya källor som hittats', w.kallor_nya, l => l.map(k => `<p class="meta"><b>${safeUrl(k.url) ? `<a href="${esc(k.url)}">${esc(k.namn)}</a>` : esc(k.namn)}</b> ${esc(k.varfor || '')}</p>`).join(''))}
+    ${lista('Litteratur som gåtts igenom', w.litteratur, l => l.map(k => `<p class="meta"><b>${esc(k.titel)}</b> ${esc(k.kommentar || '')}</p>`).join(''))}
+    <details><summary>Sökord och källor (${ord.length} sökord, ${(w.kallor || b.kallor || []).length} källor)</summary>
+      <p class="meta">${ord.map(o => `<span class="tag ${nyaT.has(o) ? 'hog' : ''}">${esc(o)}</span>`).join('')}</p>
+      <p class="meta"><b>Källor:</b> ${esc((w.kallor || b.kallor || []).map(kallNamn).join(', '))}</p></details>
+    ${w.logg?.length ? `<details><summary>Logg (${w.logg.length} körningar)</summary>${w.logg.slice().reverse().map(x => `<p class="meta"><b>${esc(x.datum)}</b> ${esc(x.gjort)}</p>`).join('')}</details>` : ''}`;
 }
 function vBevakning(b) {
   if (!b) return empty('Bevakningen finns inte', '');
   if (window._edit) return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button><h1>Ändra bevakning</h1>${sokForm(b)}`;
-  const t = bevTraffar(b), ids = new Set(t.map(x => x.id)), fy = fyndFor(ids);
+  const t = bevTraffar(b), ids = new Set(t.map(x => x.id)), fy = fyndFor(ids, b.id).sort((x, y) => (y.vikt || 0) - (x.vikt || 0) || (x.ar || 0) - (y.ar || 0));
   const per = b.fran || b.till ? `${b.fran || 'tidigaste'}–${b.till || 'senaste'}` : 'Alla år';
   return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button>
     <h1>${esc(b.namn)}</h1>
@@ -300,9 +323,9 @@ function vBevakning(b) {
       <div><b>Period</b>${esc(per)}</div>
       <div><b>Träffar</b>${esc(b.totalt ?? 0)} totalt, ${rapporterFor(b.id).length} rapport${rapporterFor(b.id).length === 1 ? '' : 'er'}, ${fy.length} fynd</div>
     </div>
-    <p class="meta"><b>Söker i:</b> ${esc((b.kallor||[]).map(kallNamn).join(', '))}</p>
-    <p class="meta"><b>Sökord:</b> ${(b.sokord||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('')}</p>
+    ${b.uppdrag ? `<div class="why" style="border-color:var(--ink)"><b style="color:var(--ink)">Uppdrag</b>${esc(b.uppdrag)}</div>` : '<p class="meta">Bevakningen saknar uppdrag. Tryck på Ändra och beskriv vad den ska hitta.</p>'}
     <div class="row"><button class="btn" data-do="redigera">Ändra</button><button class="btn" data-do="paus" data-id="${esc(b.id)}">${b.aktiv === false ? 'Starta igen' : 'Pausa'}</button></div>
+    ${arbete(b)}
     <h2>Fynd från bevakningen</h2>${fy.length ? fy.map(slipFynd).join('') : '<p class="meta">Inga sparade fynd ännu.</p>'}
     <h2>Rapporter</h2><div class="list">${rapporterFor(b.id).map(rapportRad).join('') || '<p class="meta">Ingen rapport ännu. Den skrivs efter nästa körning.</p>'}</div>`;
 }
@@ -353,6 +376,8 @@ function vArtikel() {
         ${sok.length ? `<h2 style="font-size:20px">Sökningar för artikeln</h2>${sok.map(x => `<p class="meta"><b>${esc(x.namn)}</b> · <span class="st ${esc(x.status)}">${x.status === 'klar' ? 'Klar, ' + esc(x.antal ?? 0) + ' träffar' : x.status === 'väntar' ? 'Väntar på körning' : esc(x.status)}</span>${x.varfor ? '<br>' + esc(x.varfor) : ''}</p>`).join('')}` : ''}
       </div>
       <div>
+        ${safeUrl(a.dokument) ? `<p class="meta"><a href="${esc(a.dokument)}">Öppna som delbart dokument</a> (där ni kan kommentera; ändringar där förs inte över hit automatiskt)</p>` : ''}
+        ${a.anteckning ? `<div class="why"><b>Anteckning</b>${esc(a.anteckning)}</div>` : ''}
         <div class="field"><label for="artText">Text</label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
         <div class="row"><button class="btn red" data-do="sparaArt">Spara</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt</button><span class="hint" id="artStatus"></span></div>
       </div>
@@ -402,7 +427,7 @@ function lasForm() {
   const sokord = [...new Set([...begrepp.flatMap(b => ORD[b].m), ...egna])];
   const kallor = [...document.querySelectorAll('input[name=kalla]:checked')].map(x => x.value);
   const num = v => v === '' ? null : Number(v);
-  return {begrepp, sokord, kallor, fran: num($('#fran').value), till: num($('#till').value), namn: $('#namn').value.trim()};
+  return {uppdrag: $('#uppdrag').value.trim(), begrepp, sokord, kallor, fran: num($('#fran').value), till: num($('#till').value), namn: $('#namn').value.trim()};
 }
 const slug = s => (s || 'x').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40) || 'x';
 async function skriv(path, data, merge = true) {
@@ -425,17 +450,17 @@ $('#view').addEventListener('click', async e => {
   }
   if (d === 'kor' || d === 'nyBev' || d === 'sparaBev') {
     const f = lasForm();
-    if (!f.sokord.length) return status('Välj minst ett begrepp eller skriv ett eget sökord.');
-    if (!f.kallor.length) return status('Välj minst en källa.');
+    if (!f.uppdrag && !f.sokord.length) return status('Beskriv vad Claude ska leta efter.');
+    const namn = f.namn || f.uppdrag.split(/[.\n]/)[0].slice(0,70) || f.sokord.slice(0,3).join(', ');
     if (d === 'kor') {
       const id = 's' + Date.now().toString(36);
-      if (await skriv(`sokningar/${id}`, {...f, namn: f.namn || f.sokord.slice(0,3).join(', '), status: 'väntar', skapad: idag()}, false)) status('Sökningen ligger i kön. Rapporten dyker upp under Rapporter när den körts.');
+      if (await skriv(`sokningar/${id}`, {...f, namn, status: 'väntar', skapad: idag()}, false)) status('Sökningen ligger i kön. Rapporten dyker upp under Rapporter när den körts.');
     } else {
       const schema = $('#schema')?.value || 'veckovis';
       let id = el.dataset.id;
-      if (!id || id === 'ny') { id = slug(f.namn || f.sokord[0]); if (S.bevakningar.some(b => b.id === id)) id += '-' + Date.now().toString(36).slice(-4); }
+      if (!id || id === 'ny') { id = slug(namn); if (S.bevakningar.some(b => b.id === id)) id += '-' + Date.now().toString(36).slice(-4); }
       const finns = S.bevakningar.some(b => b.id === id);
-      const data = {...f, namn: f.namn || f.sokord.slice(0,3).join(', '), schema, aktiv: schema !== 'pausad'};
+      const data = {...f, namn, schema, aktiv: schema !== 'pausad'};
       if (!finns) data.skapad = idag();
       if (await skriv(`bevakningar/${id}`, data, finns)) { window._edit = false; window._ny = false; status('Bevakningen är sparad. Den körs första gången vid nästa körning.'); go('bevakningar', id); }
     }
@@ -466,6 +491,7 @@ function artFromForm() {
   const rutor = [...document.querySelectorAll('input[name=aund]')];
   return {titel: $('#aTitel').value.trim(), tidskrift: $('#aTid').value, sprak: $('#aSprak').value, brief: $('#aBrief').value,
     underlag: rutor.length ? rutor.filter(x => x.checked).map(x => x.value) : (bas.underlag || []), sokningar: bas.sokningar || [], luckor: bas.luckor || [],
+    dokument: bas.dokument || '', anteckning: bas.anteckning || '',
     text: $('#artText').value, andrad: idag()};
 }
 async function sparaArt(tyst) {

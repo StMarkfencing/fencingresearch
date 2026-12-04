@@ -54,6 +54,7 @@ def bygg(rapportfil: Path, traffar: dict[str, dict]):
                             "traffar": ids})
         grupper.sort(key=lambda g: -g["vikt"])
         doc = {k: r.get(k, "") for k in ("titel", "typ", "kalla", "datum", "syfte", "sammanfattning")}
+        doc["bevakningar"] = r.get("bevakningar") or ([r["kalla"]] if r.get("typ") == "bevakning" else [])
         doc.update(grupper=grupper, antal=sum(len(g["traffar"]) for g in grupper),
                    hogsta_vikt=max((g["vikt"] for g in grupper), default=0))
         writes.append(("rapporter", r["id"], doc))
