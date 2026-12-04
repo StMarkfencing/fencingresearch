@@ -16,6 +16,9 @@ Exportera de samlingar som behövs med ArtifactData (action `list`, `query.limit
 
 ## Grundprincip: uppdrag, inte ordlistor
 
+Primärkällor (arkiv, handskrifter, tryck före 1800) går före modern litteratur i allt
+arbete. Se *Primärkällor först* under Vikt.
+
 Varje sökning och bevakning har ett `uppdrag` i fritext. Sökorden (`sokord`) är bara
 startpunkter. Claude ska arbeta som en forskare med uppdraget:
 
@@ -135,6 +138,18 @@ Värdera både utifrån sökningens syfte och utifrån var HEMA-forskningen stå
 | 3 | Intressant | Ny detalj om en känd person eller miljö. Svenska exemplar av kända fäktböcker med möjlig proveniens. |
 | 2 | Bakgrund | Dansmästare, adlig uppfostran, kända tryck, sammanhang. |
 | 1 | Brus | Ordet betyder något annat, militär exercis, föremål utan fäktkoppling. |
+
+**Primärkällor först.** Arkivhandlingar, handskrifter och tryck från före 1800 är det som
+räknas. Moderna källor (böcker, artiklar, avhandlingar och utgåvor tryckta efter 1800,
+Libris- och DiVA-träffar på modern litteratur) är lågprio: de används för att se vad som
+redan är publicerat och för att hitta vägen till primärkällan, inte som fynd i sig.
+- En grupp som bara bygger på modern litteratur får högst vikt 2 och `kalltyp: litteratur`.
+- Pekar litteraturen på en okänd primärkälla: leta upp primärkällan och gör den till fyndet,
+  och lägg litteraturen i `hema` som "tidigare publicerat".
+- Lägg inte söktid på Libris och DiVA förrän arkivkällorna är genomsökta.
+- Sajten lägger automatiskt fynd där alla träffar är från efter 1800 (eller som saknar
+  träffar) under "Moderna källor, lågprio". `kalltyp: primar` eller `litteratur` styr det
+  uttryckligen.
 
 Kända saker i HEMA-litteraturen (sänk vikten om inget nytt tillkommer): exercitiemästarna
 i Uppsala från 1663, Thomas Bellenden (SSNE 8267), bröderna Porath i Lund (Tersmeden 2012),
