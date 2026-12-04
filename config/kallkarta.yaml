@@ -1,0 +1,58 @@
+# Källkarta: var man letar. automatisk: ja | delvis | nej
+kallor:
+  - {id: ra-htr, grupp: Arkiv i Sverige, namn: "Riksarkivet, AI-tolkade handskrifter", url: "https://sok.riksarkivet.se/", automatisk: ja,
+     beskrivning: "Fritextsök i miljontals AI-tolkade sidor: domböcker, hovrätter, riksregistraturet, magistrater. Ger exakt bildid och bildutsnitt. Nya volymer tolkas löpande, därför bevakas sökorden."}
+  - {id: ra-nad, grupp: Arkiv i Sverige, namn: "Riksarkivet, arkivförteckningar (NAD)", url: "https://sok.riksarkivet.se/", automatisk: ja,
+     beskrivning: "Förteckningar över alla arkiv, även landsarkiv och enskilda arkiv. Hittar volymer som handlar om fäktning även när texten inte är tolkad."}
+  - {id: ra-sdhk, grupp: Arkiv i Sverige, namn: "Svenskt Diplomatariums huvudkartotek (SDHK)", url: "https://sok.riksarkivet.se/sdhk", automatisk: delvis,
+     beskrivning: "Medeltidsbrev fram till 1540 med regester och ofta fulltext. Viktigt för gillen och skråväsen under medeltiden."}
+  - {id: ra-rakenskaper, grupp: Arkiv i Sverige, namn: "Kammararkivet och hovets räkenskaper", url: "https://sok.riksarkivet.se/", automatisk: delvis,
+     beskrivning: "Slottsräkenskaper, hovförtäring och avlöningslistor där fäktmästare och exercitiemästare fick lön. Delvis tolkade, i övrigt bildläsning."}
+  - {id: stockholm, grupp: Arkiv i Sverige, namn: "Stockholms stadsarkiv", url: "https://sok.stadsarkivet.stockholm/", automatisk: delvis,
+     beskrivning: "Tänkeböcker och kriminalmålsprotokoll (delvis via Riksarkivets AI-tolkning). Bråk, dueller och fäktmästare i staden."}
+  - {id: universitet, grupp: Arkiv i Sverige, namn: "Universitetsarkiven i Uppsala, Lund och Åbo", url: "https://www.uu.se/bibliotek", automatisk: nej,
+     beskrivning: "Konsistorieprotokoll och räkenskaper om exercitiemästare. Uppsala hade fäktmästare från 1600-talet."}
+  - {id: krigsarkivet, grupp: Arkiv i Sverige, namn: "Krigsarkivet", url: "https://sok.riksarkivet.se/", automatisk: ja,
+     beskrivning: "Krigsrätter, regementsräkenskaper och mönsterrullor. Fäktövningar i armén och slagsmål med värja."}
+  - {id: arkivdigital, grupp: Arkiv i Sverige, namn: "ArkivDigital", url: "https://www.arkivdigital.se/", automatisk: nej,
+     beskrivning: "Betaltjänst med färgbilder av kyrkoböcker, domböcker och bouppteckningar. Bra för att följa enskilda fäktmästare."}
+  - {id: kb-tidningar, grupp: Bibliotek och text, namn: "KB, Svenska dagstidningar", url: "https://tidningar.kb.se/", automatisk: delvis,
+     beskrivning: "OCR-lästa tidningar från 1645. Annonser om fäktskolor och uppvisningar. Äldre årgångar söks även via Korp."}
+  - {id: korp, grupp: Bibliotek och text, namn: "Språkbanken Korp", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
+     beskrivning: "Fulltext i fornsvenska texter, 1700-talsbrev och dagböcker samt äldre tidningar (Kubhist)."}
+  - {id: libris, grupp: Bibliotek och text, namn: "Libris", url: "https://libris.kb.se/", automatisk: ja,
+     beskrivning: "Alla svenska biblioteks samlingar. Används för att hitta tryck och för att kolla om något redan är publicerat."}
+  - {id: alvin, grupp: Bibliotek och text, namn: "Alvin", url: "https://www.alvin-portal.org/", automatisk: delvis,
+     beskrivning: "Digitaliserade handskrifter och tryck från Uppsala, Lund, Linköping m.fl. Okatalogiserade fäktböcker kan gömma sig i samlingsband."}
+  - {id: saob, grupp: Bibliotek och text, namn: "SAOB, Svenska Akademiens ordbok", url: "https://www.saob.se/", automatisk: delvis,
+     beskrivning: "Beläggen för ord som fäktmästare, fäktskola och klopffäktare pekar direkt på äldre källor."}
+  - {id: litteraturbanken, grupp: Bibliotek och text, namn: "Litteraturbanken", url: "https://litteraturbanken.se/", automatisk: delvis,
+     beskrivning: "Äldre svensk litteratur i fulltext."}
+  - {id: diva, grupp: Tidigare forskning, namn: "DiVA och Swepub", url: "https://www.diva-portal.org/", automatisk: delvis,
+     beskrivning: "Uppsatser och avhandlingar. Kontroll av om ett fynd redan är beskrivet."}
+  - {id: wiktenauer, grupp: Tidigare forskning, namn: "Wiktenauer", url: "https://wiktenauer.com/", automatisk: delvis,
+     beskrivning: "Kända mästare och fäktböcker. Namnen jämförs mot svenska källor."}
+  - {id: hroarr, grupp: Tidigare forskning, namn: "HROARR och Acta Periodica Duellatorum", url: "https://hroarr.com/", automatisk: nej,
+     beskrivning: "Artiklar om svensk och nordisk fäkthistoria. Kontroll av vad HEMA-världen redan känner till."}
+  - {id: ksamsok, grupp: Museer, namn: "K-samsök och Kringla", url: "https://www.kringla.nu/", automatisk: ja,
+     beskrivning: "Samlad sökning i länsmuseer, hembygdsföreningar och statliga museer. Föremål, bilder och arkivhandlingar."}
+  - {id: lsh, grupp: Museer, namn: "Livrustkammaren och Hallwylska", url: "https://samlingar.shm.se/", automatisk: delvis,
+     beskrivning: "Kungliga vapen, fäktvärjor och dokumentation om hovets fäktövningar."}
+  - {id: armemuseum, grupp: Museer, namn: "Armémuseum", url: "https://digitaltmuseum.se/owners/S-AM", automatisk: delvis,
+     beskrivning: "Vapen och militär övning. Sök via DigitaltMuseum."}
+  - {id: nationalmuseum, grupp: Museer, namn: "Nationalmuseum", url: "https://collection.nationalmuseum.se/", automatisk: nej,
+     beskrivning: "Bilder av fäktning och dueller i grafik och måleri."}
+  - {id: lokala, grupp: Museer, namn: "Lokala museer och hembygdsföreningar", url: "https://www.kringla.nu/", automatisk: nej,
+     beskrivning: "Många saknar egen digital katalog. Kontakt per brev eller besök. Verktyget kan föreslå vilka orter som är värda att fråga."}
+  - {id: danmark, grupp: Utlandet, namn: "Danmark: Rigsarkivet och Det Kgl. Bibliotek", url: "https://www.rigsarkivet.dk/", automatisk: nej,
+     beskrivning: "Skåne, Halland och Blekinge före 1658 finns i danska arkiv."}
+  - {id: finland, grupp: Utlandet, namn: "Finland: Nationalbiblioteket och Riksarkivet", url: "https://digi.kansalliskirjasto.fi/", automatisk: delvis,
+     beskrivning: "Åbo akademi hade fäktmästare. Digitaliserade svenskspråkiga tidningar från 1771."}
+  - {id: baltikum, grupp: Utlandet, namn: "Estland och Lettland", url: "https://www.ra.ee/", automatisk: nej,
+     beskrivning: "Reval och Riga under svensk tid. Riksregistraturet nämner fäktmästare i Reval 1664."}
+  - {id: tyskland, grupp: Utlandet, namn: "Tyskland: MDZ, Deutsche Digitale Bibliothek, Handschriftencensus", url: "https://www.digitale-sammlungen.de/", automatisk: nej,
+     beskrivning: "Fechtschulbriefe, Marxbrüder och Federfechter. Svenska provinser i Pommern och Bremen-Verden."}
+  - {id: europeana, grupp: Utlandet, namn: "Europeana", url: "https://www.europeana.eu/", automatisk: nej,
+     beskrivning: "Samlad sökning i europeiska museer och bibliotek."}
+  - {id: google-books, grupp: Internet i stort, namn: "Google Books, Internet Archive och HathiTrust", url: "https://books.google.com/", automatisk: delvis,
+     beskrivning: "Äldre lokalhistoria, matriklar och tryckta källutgåvor där fäktmästare kan nämnas i förbigående."}

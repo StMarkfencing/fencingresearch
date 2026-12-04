@@ -1,0 +1,274 @@
+<title>Fäktarkivet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research desk for one historian
+   IDEA an archive's register: every find is a catalogued slip with signum, folio and the original hand beside it
+   PICTURE the clipped original handwriting of each find, large, beside its transcription
+   COLOUR white paper, iron-gall ink, sealing-wax red for what is new or important, blade steel for sources
+   TYPE IM Fell English (17th c. print) for titles + Inter for working text
+   LAYOUT laptop: title row with tallies, tab bar, then a list of slips (image left, text right); phone: stacked slips */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#17130f,#ece6dc);--mute:light-dark(#5f5850,#a59d92);--line:light-dark(#e3ddd4,#2e2a26);--card:light-dark(#faf8f5,#1a1816);--red:light-dark(#b3122e,#ff5a6e);--steel:light-dark(#2f5170,#8fb4d6);--ok:light-dark(#1d6b44,#6fd39c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{border-bottom:2px solid var(--ink);padding-bottom:18px}
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+h1{font:400 clamp(38px,6vw,56px)/1.02 "IM Fell English",Georgia,serif;letter-spacing:-.01em;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;max-width:60ch}
+.tally{display:flex;gap:28px;flex-wrap:wrap}
+.tally div{display:flex;flex-direction:column}
+.tally b{font:400 40px/1 "IM Fell English",Georgia,serif;font-variant-numeric:tabular-nums}
+.tally span{color:var(--mute);font-size:13px}
+.tally .hot b{color:var(--red)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:22px}
+nav button{font:600 14px Inter,sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);padding:10px 12px;cursor:pointer;min-height:44px}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
+nav button:hover{color:var(--ink)}
+nav .n{font-weight:500;color:var(--red);margin-left:4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+input[type=search],select,textarea,input[type=text]{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 11px}
+input[type=search]{flex:1 1 240px}
+textarea{width:100%;min-height:90px;resize:vertical}
+.btn{font:600 14px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:9px 14px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.quiet{border-color:transparent;color:var(--mute)}
+.slip{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;border-top:1px solid var(--line);padding:22px 0}
+.slip.noimg{grid-template-columns:minmax(0,1fr)}
+.slip img{width:100%;border:1px solid var(--line);border-radius:4px;background:#e9e4dc;display:block}
+.sig{font:600 13px Inter,sans-serif;color:var(--steel);overflow-wrap:anywhere}
+.slip h3{font:400 24px/1.15 "IM Fell English",Georgia,serif;margin:4px 0 8px}
+.quote{font:italic 17px/1.5 "IM Fell English",Georgia,serif;margin:8px 0;padding-left:12px;border-left:3px solid var(--line)}
+.quote em{font-style:normal;background:color-mix(in srgb,var(--red) 18%,transparent);color:var(--ink);padding:0 2px}
+.why{background:var(--card);border-left:3px solid var(--red);padding:10px 14px;margin:10px 0;border-radius:0 6px 6px 0}
+.why b{display:block;font-size:13px;color:var(--red)}
+.meta{color:var(--mute);font-size:13px;overflow-wrap:anywhere}
+.meta a,.slip a{color:var(--steel)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:2px 9px;margin:2px 4px 2px 0;color:var(--mute)}
+.tag.hog{border-color:var(--red);color:var(--red)}
+.tag.ny{background:var(--red);border-color:var(--red);color:#fff}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;border-top:1px solid var(--line);padding:16px 0}
+.watch h3{margin:0;font:400 22px/1.2 "IM Fell English",Georgia,serif}
+.watch .num{font:400 32px/1 "IM Fell English",Georgia,serif;text-align:right;font-variant-numeric:tabular-nums}
+.watch .num small{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+.proj{border-top:1px solid var(--line);padding:20px 0}
+.proj h3{font:400 28px/1.15 "IM Fell English",Georgia,serif;margin:0 0 6px}
+.proj .body{max-width:75ch;white-space:pre-wrap}
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 28px}
+.src section{border-top:1px solid var(--line);padding:14px 0}
+.src h4{margin:0 0 2px;font-size:15px}
+.st{font-size:12px;font-weight:600}
+.st.ja{color:var(--ok)}.st.delvis{color:var(--steel)}.st.nej{color:var(--mute)}
+.empty{padding:48px 0;color:var(--mute);max-width:60ch}
+.empty h3{font:400 26px "IM Fell English",Georgia,serif;color:var(--ink);margin:0 0 6px}
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(680px,94vw);padding:22px}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog label{display:block;font-weight:600;font-size:13px;margin:12px 0 4px}
+dialog input[type=text]{width:100%}
+.status{font-size:13px;color:var(--mute);min-height:20px}
+@media(max-width:700px){.slip{grid-template-columns:minmax(0,1fr)}.tally b{font-size:32px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Fäktarkivet</h1>
+      <p class="sub">Spår av fäktning och våld i arkiven, lästa med HEMA-glasögon. Varje fynd har arkivplats, bild av originalet och en motivering.</p>
+    </div>
+    <div class="tally">
+      <div class="hot"><b id="tNya">–</b><span>nya träffar</span></div>
+      <div><b id="tFynd">–</b><span>fynd</span></div>
+      <div><b id="tBev">–</b><span>bevakningar</span></div>
+    </div>
+  </div>
+  <nav role="tablist" id="tabs">
+    <button role="tab" data-v="fynd" aria-selected="true">Fyndarkiv<span class="n" id="nFynd"></span></button>
+    <button role="tab" data-v="traffar" aria-selected="false">Att granska<span class="n" id="nNya"></span></button>
+    <button role="tab" data-v="bevakningar" aria-selected="false">Bevakningar</button>
+    <button role="tab" data-v="projekt" aria-selected="false">Projekt</button>
+    <button role="tab" data-v="kallor" aria-selected="false">Källkarta</button>
+  </nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <div class="tools" id="tools">
+    <input type="search" id="q" placeholder="Sök i namn, platser, text">
+    <select id="filt"></select>
+  </div>
+  <div class="status" id="status">Hämtar arkivet…</div>
+  <div id="view"></div>
+</div></main>
+
+<dialog id="dlg">
+  <form id="fyndForm" method="dialog">
+    <h3 style="font:400 26px 'IM Fell English',Georgia,serif;margin:0">Spara som fynd</h3>
+    <p class="meta" id="dlgSig"></p>
+    <label for="fTitel">Rubrik</label><input type="text" id="fTitel">
+    <label for="fVarfor">Varför är det viktigt?</label><textarea id="fVarfor"></textarea>
+    <label for="fTrans">Transkription (rättad)</label><textarea id="fTrans"></textarea>
+    <label for="fPers">Personer och platser (kommaseparerat)</label><input type="text" id="fPers">
+    <div class="row"><button class="btn red" id="fSpara" value="ok">Spara fynd</button><button class="btn quiet" value="cancel" formnovalidate>Avbryt</button></div>
+  </form>
+</dialog>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => (typeof u === 'string' && (u.startsWith('https://') || u.startsWith('/_blob/'))) ? u : '';
+const quote = t => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const S = {fynd: [], traffar: [], bevakningar: [], projekt: [], kallor: []};
+let view = 'fynd', db = null, current = null;
+try { const h = location.hash.slice(1); if (['fynd','traffar','bevakningar','projekt','kallor'].includes(h)) view = h; } catch(e) {}
+
+function setTab(v) {
+  view = v;
+  document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === v));
+  try { history.replaceState(null, '', '#' + v); } catch(e) {}
+  render();
+}
+document.querySelectorAll('#tabs button').forEach(b => b.addEventListener('click', () => setTab(b.dataset.v)));
+$('#q').addEventListener('input', render);
+$('#filt').addEventListener('change', render);
+
+function filtOptions() {
+  const f = $('#filt'), prev = f.value;
+  let opts = [];
+  if (view === 'traffar') opts = [['ny','Ogranskade'],['senare','Sparade till senare'],['brus','Brus'],['alla','Alla']];
+  else if (view === 'fynd') opts = [['alla','Alla projekt'], ...S.projekt.map(p => [p.id, p.namn])];
+  f.innerHTML = opts.map(([v,l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+  f.hidden = !opts.length;
+  if (opts.some(o => o[0] === prev)) f.value = prev;
+  $('#q').hidden = !['fynd','traffar'].includes(view);
+}
+
+function match(o) {
+  const q = $('#q').value.trim().toLowerCase();
+  if (!q) return true;
+  return JSON.stringify(o).toLowerCase().includes(q);
+}
+
+function sig(o) {
+  return `<div class="sig">${esc(o.arkivplats_kort || o.kalla || '')}${o.referens ? ' · ' + esc(o.referens) : ''}${o.datum ? ' · ' + esc(o.datum) : ''}</div>`;
+}
+
+function slipFynd(f) {
+  const img = safeUrl(f.bild);
+  const links = [['Originalet', f.url], ['Arkivposten', f.post]].filter(x => safeUrl(x[1]));
+  return `<article class="slip ${img ? '' : 'noimg'}">
+    ${img ? `<a href="${esc(safeUrl(f.url) || img)}"><img src="${esc(img)}" alt="Utsnitt ur originalet: ${esc(f.titel)}" loading="lazy"></a>` : ''}
+    <div>
+      ${sig(f)}
+      <h3>${esc(f.titel)}</h3>
+      ${(f.taggar||[]).map(t => `<span class="tag ${t==='okänd i HEMA-litteraturen'?'hog':''}">${esc(t)}</span>`).join('')}
+      ${f.transkription ? `<p class="quote">${quote(f.transkription)}</p>` : ''}
+      ${f.varfor ? `<div class="why"><b>Varför det är viktigt</b>${esc(f.varfor)}</div>` : ''}
+      ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
+      ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
+      ${f.kallhanvisning ? `<p class="meta"><b>Källhänvisning:</b> ${esc(f.kallhanvisning)}</p>` : ''}
+      <p class="meta">${links.map(([l,u]) => `<a href="${esc(safeUrl(u))}">${l}</a>`).join(' · ')}${f.sparad ? ' · sparad ' + esc(f.sparad) : ''}</p>
+    </div></article>`;
+}
+
+function slipTraff(t) {
+  const u = safeUrl(t.url);
+  return `<article class="slip noimg" data-id="${esc(t.id)}">
+    <div>
+      ${sig(t)}
+      <h3>${esc(t.titel || t.referens)}</h3>
+      ${t.status === 'ny' ? '<span class="tag ny">ny</span>' : ''}<span class="tag">${esc(t.begrepp)}</span><span class="tag">${esc(t.sokord)}</span>${t.bevakning ? `<span class="tag">${esc(t.bevakning)}</span>` : ''}
+      <p class="quote">${quote(t.text)}</p>
+      <p class="meta">${u ? `<a href="${esc(u)}">Öppna originalet</a> · ` : ''}AI-tolkad text, kontrollera mot bilden.</p>
+      <div class="row">
+        <button class="btn red" data-act="fynd">Spara som fynd</button>
+        <button class="btn" data-act="senare">Senare</button>
+        <button class="btn quiet" data-act="brus">Brus</button>
+      </div>
+    </div></article>`;
+}
+
+function render() {
+  filtOptions();
+  const v = $('#view'), f = $('#filt').value;
+  const nya = S.traffar.filter(t => t.status === 'ny').length;
+  $('#tNya').textContent = nya; $('#tFynd').textContent = S.fynd.length; $('#tBev').textContent = S.bevakningar.filter(b => b.aktiv).length;
+  $('#nNya').textContent = nya ? ' ' + nya : ''; $('#nFynd').textContent = S.fynd.length ? ' ' + S.fynd.length : '';
+  if (view === 'fynd') {
+    const l = S.fynd.filter(x => (f === 'alla' || !f || x.projekt === f) && match(x)).sort((a,b) => (a.ar||9999) - (b.ar||9999));
+    v.innerHTML = l.length ? l.map(slipFynd).join('') : empty('Inga fynd ännu', 'Fynd hamnar här när en träff granskats och fått en motivering. Gå till Att granska för att gå igenom nya träffar.');
+  } else if (view === 'traffar') {
+    const l = S.traffar.filter(t => (f === 'alla' || t.status === (f || 'ny')) && match(t)).sort((a,b) => (a.ar||9999) - (b.ar||9999));
+    v.innerHTML = l.length ? l.slice(0, 200).map(slipTraff).join('') + (l.length > 200 ? `<p class="meta">Visar 200 av ${l.length}. Sök för att smalna av.</p>` : '') : empty('Inget att granska', 'Bevakningarna lägger nya träffar här när de körs.');
+  } else if (view === 'bevakningar') {
+    v.innerHTML = S.bevakningar.length ? S.bevakningar.map(b => `<div class="watch"><div>
+        <h3>${esc(b.namn)}</h3>
+        <p class="meta">${esc((b.kallor||[]).join(', '))}${b.fran||b.till ? ' · ' + esc(b.fran||'') + '–' + esc(b.till||'') : ''} · ${b.aktiv ? 'aktiv' : 'pausad'}${b.senast ? ' · senast körd ' + esc(b.senast) : ''}</p>
+        <p class="meta">${(b.sokord||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('')}</p>
+      </div><div class="num">${esc(b.totalt ?? '–')}<small>träffar totalt</small></div></div>`).join('') : empty('Inga bevakningar', 'Bevakningar läggs upp från verktyget.');
+  } else if (view === 'projekt') {
+    v.innerHTML = S.projekt.length ? S.projekt.map(p => `<div class="proj"><h3>${esc(p.namn)}</h3>
+        <p class="meta">${esc(p.period||'')} · ${esc(p.status||'')} · ${S.fynd.filter(x => x.projekt === p.id).length} fynd</p>
+        <div class="body">${esc(p.sammanfattning||'')}</div></div>`).join('') : empty('Inga projekt', 'Avgränsade forskningsprojekt visas här.');
+  } else {
+    const grupper = [...new Set(S.kallor.map(k => k.grupp))];
+    v.innerHTML = S.kallor.length ? grupper.map(g => `<h2 style="font:400 28px 'IM Fell English',Georgia,serif;margin:24px 0 4px">${esc(g)}</h2><div class="src">${
+      S.kallor.filter(k => k.grupp === g).map(k => `<section><h4>${safeUrl(k.url) ? `<a href="${esc(k.url)}">${esc(k.namn)}</a>` : esc(k.namn)}</h4>
+        <span class="st ${esc(k.automatisk)}">${k.automatisk === 'ja' ? 'Söks automatiskt' : k.automatisk === 'delvis' ? 'Delvis automatiskt' : 'Manuell sökning'}</span>
+        <p class="meta">${esc(k.beskrivning)}</p></section>`).join('')}</div>`).join('') : empty('Källkartan saknas', '');
+  }
+}
+const empty = (h, p) => `<div class="empty"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`;
+
+$('#view').addEventListener('click', async e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const id = b.closest('[data-id]').dataset.id, t = S.traffar.find(x => x.id === id);
+  if (!t) return;
+  if (b.dataset.act === 'fynd') {
+    current = t;
+    $('#dlgSig').textContent = [t.referens, t.datum].filter(Boolean).join(' · ');
+    $('#fTitel').value = ''; $('#fVarfor').value = ''; $('#fTrans').value = (t.text||'').replace(/\*/g,''); $('#fPers').value = '';
+    $('#dlg').showModal();
+    return;
+  }
+  await skriv(`traffar/${id}`, {status: b.dataset.act});
+});
+
+$('#fyndForm').addEventListener('submit', async e => {
+  if (e.submitter?.value !== 'ok' || !current) return;
+  const t = current, idag = new Date().toLocaleDateString('sv-SE');
+  const fynd = {titel: $('#fTitel').value || t.titel, varfor: $('#fVarfor').value, transkription: $('#fTrans').value,
+    personer: $('#fPers').value.split(',').map(s => s.trim()).filter(Boolean), referens: t.referens, datum: t.datum, ar: t.ar || null,
+    arkivplats_kort: t.arkivplats_kort || t.kalla, url: t.url, post: t.post || '', kallhanvisning: t.kallhanvisning || '',
+    bild: '', bild_iiif: t.bild_url || '', projekt: t.projekt || '', taggar: ['att verifiera'], traff: t.id, sparad: idag};
+  if (!db) { $('#status').textContent = 'Kan inte spara här, databasen är inte tillgänglig.'; return; }
+  try { await db.doc(`fynd/${t.id}`).set(fynd); await db.doc(`traffar/${t.id}`).update({status: 'fynd'}); $('#status').textContent = 'Fyndet är sparat. Claude lägger till bildutsnittet vid nästa körning.'; }
+  catch(err) { $('#status').textContent = 'Kunde inte spara: ' + (err.code || err.message); }
+});
+
+async function skriv(path, data) {
+  if (!db) return;
+  try { await db.doc(path).update(data); } catch(err) { $('#status').textContent = 'Kunde inte spara: ' + (err.code || err.message); }
+}
+
+render();
+const timer = setTimeout(() => { $('#status').textContent = 'Arkivet svarar inte just nu. Ladda om sidan om en stund.'; }, 10000);
+(async () => {
+  db = await window.claude?.use?.('db');
+  if (!db) { clearTimeout(timer); $('#status').textContent = 'Databasen är inte tillgänglig i den här vyn.'; return; }
+  const lasta = new Set();
+  for (const c of Object.keys(S)) {
+    db.collection(c).limit(1000).onSnapshot(snap => {
+      S[c] = snap.docs.map(d => ({id: d.id, ...d.data()}));
+      lasta.add(c);
+      if (lasta.size === Object.keys(S).length) { clearTimeout(timer); $('#status').textContent = ''; }
+      render();
+    }, err => { clearTimeout(timer); $('#status').textContent = 'Kunde inte läsa ' + c + ': ' + (err.code || err.message); });
+  }
+})();
+}
+</script>

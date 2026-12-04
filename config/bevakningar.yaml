@@ -1,0 +1,43 @@
+# Löpande bevakningar. Varje bevakning körs regelbundet och rapporterar
+# bara träffar som inte setts tidigare (data/sedda.json).
+# Riksarkivet AI-tolkar hela tiden nya volymer, så samma sökning kan ge
+# nya träffar från månad till månad.
+
+bevakningar:
+  - id: gillen-fechtschulen
+    namn: Fäktargillen och Fechtschulen 1400–1700
+    begrepp: [gillen, fäktskola]
+    kallor: [riksarkivet, korp, libris, ksamsok]
+    fran: 1400
+    till: 1799
+    aktiv: true
+
+  - id: faktmastare-fore-1800
+    namn: Fäktmästare i Sverige före 1800
+    begrepp: [fäktmästare]
+    kallor: [riksarkivet, korp]
+    fran: 1400
+    till: 1799
+    aktiv: true
+
+  - id: fechtbocker
+    namn: Okända fäktböcker och fäktlitteratur
+    monster: ["fechtbuch*", "fäktbok*", "fechtkunst*", "fäktkonst*", "kunst des fechtens", "ars gladiatoria"]
+    kallor: [riksarkivet, korp, libris, ksamsok]
+    till: 1850
+    aktiv: true
+
+  - id: exercitier-universitet
+    namn: Exercitiemästare vid universitet och hov
+    begrepp: [exercitier]
+    kallor: [riksarkivet]
+    fran: 1550
+    till: 1799
+    aktiv: true
+
+  - id: holmgang-envig
+    namn: Holmgång, envig och duell
+    begrepp: [våld]
+    kallor: [riksarkivet, korp]
+    till: 1799
+    aktiv: false   # mycket brus, slås på för avgränsade projekt

@@ -1,0 +1,125 @@
+# HEMA-ordlista: begrepp med historiska stavningar.
+# Mönstren är sökmönster med * som jokertecken (Riksarkivets fritextsök)
+# och omvandlas automatiskt till reguljära uttryck för Korp.
+# Lägg till nya stavningar när du hittar dem i källorna.
+
+begrepp:
+  fäktmästare:
+    beskrivning: Lärare i fäktning (sv., ty., da., lat.)
+    vikt: hög
+    monster:
+      - "fechtm*"          # fechtmästare, fechtmestare, fechtmeister
+      - "fecktm*"
+      - "fäktm*"
+      - "fäcktm*"
+      - "fächtm*"
+      - "fäktemest*"
+      - "fectm*"
+      - "fechtmeister*"
+      - "fäktmeister*"
+      - "fechtlehrer*"
+      - "magister artis gladiatoriae"
+      - "lanista*"
+      - "maître d'armes"
+      - "maitre d'armes"
+      - "escrime*"
+
+  fäktskola:
+    beskrivning: Fechtschule, offentliga fäktuppvisningar och fäktsalar
+    vikt: hög
+    monster:
+      - "fechtsch*"
+      - "fechtschul*"
+      - "fäktsch*"
+      - "fäktskol*"
+      - "fäcktskol*"
+      - "fechtbo*"         # Fechtboden
+      - "fechthaus*"
+      - "fäkthus*"
+      - "fäktsal*"
+      - "fechtplatz*"
+      - "fäktplats*"
+
+  gillen:
+    beskrivning: Fäktargillen och brödraskap (Marxbrüder, Federfechter m.fl.)
+    vikt: hög
+    monster:
+      - "marxbr*"
+      - "marcusbr*"
+      - "markusbr*"
+      - "federfecht*"
+      - "veiterfecht*"
+      - "freifecht*"
+      - "luxbr*"
+      - "klopffecht*"
+      - "fäktargill*"
+      - "fäktaregill*"
+      - "fechtergesellschaft*"
+      - "fechterbruder*"
+      - "fäktarbröd*"
+
+  fäktare:
+    beskrivning: Utövare och yrkesfäktare. Många träffar är bildliga ("för-fäktare"), så sortera.
+    vikt: medel
+    monster:
+      - "fechter"
+      - "fechtern"
+      - "fäktare"
+      - "fäcktare"
+      - "fäktaren"
+      - "gladiator*"
+      - "klopffechter*"
+
+  fäktning:
+    beskrivning: Verbet och verksamheten. Mycket brus, används i kombination.
+    vikt: låg
+    monster:
+      - "fechten"
+      - "fechtende*"
+      - "fäktande"
+      - "fäcktande"
+      - "fäktning*"
+      - "fäcktning*"
+      - "fäktkonst*"
+      - "fechtkunst*"
+      - "fäktbok*"
+      - "fechtbuch*"
+
+  vapen:
+    beskrivning: Vapen som brukar förekomma i fäktsammanhang
+    vikt: låg
+    monster:
+      - "rapir*"
+      - "rappier*"
+      - "dussack*"
+      - "dussäck*"
+      - "tessak*"
+      - "montant*"
+      - "slagsvärd*"
+      - "tvåhandssvärd*"
+      - "bidenhänder*"
+      - "stångyx*"
+      - "hellebard*"
+      - "florett*"
+      - "rappir*"
+
+  exercitier:
+    beskrivning: Adlig och akademisk utbildning där fäktning ingick
+    vikt: medel
+    monster:
+      - "exercitiem*"
+      - "exercitie*"
+      - "exercitiimest*"
+      - "ridskol*"
+      - "dantzmest*"
+
+  våld:
+    beskrivning: Holmgång, envig och duell
+    vikt: medel
+    monster:
+      - "holmgång*"
+      - "holmgang*"
+      - "envig*"
+      - "duell*"
+      - "kämpaleker*"
+      - "stridsgång*"
