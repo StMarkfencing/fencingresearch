@@ -120,8 +120,19 @@ En tyskspråkig krigsrätt, sannolikt från de svenska garnisonerna i Pommern el
 
 ## Nästa steg
 
-1. Läs hela brevet till Reval 1664 och Tallinns stadsarkiv efter Schneider.
-2. Läs riksregistraturet 18 september 1684 om fäktmästaren i Åbo.
+1. Följ upp Balthasar Schneider i Rostocks universitetsarkiv.
+2. Följ upp Åbo akademis konsistorieprotokoll 1684–1686 för namnet på den första finansierade fäktmästaren.
+
+## Uppföljning 2026-12-04
+
+**Reval 1664 (SE/RA/1112.1/B/360, bild A0038855_00034–35, 18 juni 1664).** Brevet gäller *Balthasar Schneider, des Herzogs zu Mecklenburg Gustav Adolph gewesener Diener und jetzo Fechtmeister bey der Universität Rostock*. Han ber regeringen om hjälp att driva in ett lån från Adam Friedrich von Fischbach och Benedictus Hintzen. Brev gick till råden i både Reval och Riga. Han var alltså inte verksam i Reval.
+
+![](../fynd/bilder/1664-reval-schneider-rostock.jpg)
+
+**Åbo 1684 (SE/RA/1112.1/B/487, fol. 355v–356, bild A0038982_00362, 18 september 1684).** Kunglig resolution på begäran av kanslern Bengt Oxenstierna om exercitiemästare vid Åbo akademi, *uti synnerhet till en Fächt- och en Dantzmästares underhåld*. Ingen fäktmästare namnges. Volymen är inte AI-tolkad, så brevet hittades genom att bläddra efter datum.
+
+![](../fynd/bilder/1684-abo-resolution-exercitiemastare.jpg)
+
 3. Leta i Stralsunds och Wismars stadsarkiv efter Fechtschulen under svensk tid.
 4. Läs Stockholms tänkeböcker (utgivna) efter fäktare och uppvisningar.
 5. Kontrollera P. de Maret (1712) och Johan Boy (Uppsala 1716) mot litteraturen.
