@@ -56,3 +56,9 @@ kallor:
      beskrivning: "Samlad sökning i europeiska museer och bibliotek."}
   - {id: google-books, grupp: Internet i stort, namn: "Google Books, Internet Archive och HathiTrust", url: "https://books.google.com/", automatisk: delvis,
      beskrivning: "Äldre lokalhistoria, matriklar och tryckta källutgåvor där fäktmästare kan nämnas i förbigående."}
+  - {id: tartu-senat, grupp: Utlandet, namn: "Tartu: Academia Gustavianas senatsprotokoll 1632–1656 (Tering)", url: "https://dspace.ut.ee/", automatisk: delvis,
+     beskrivning: "Tryckt utgåva i fyra band, digitaliserad som PDF. Rätt källa för exercitiemästare i Dorpat. Hittad av sökningen om Dorpat 2026-12-04."}
+  - {id: abo-konsistorium, grupp: Utlandet, namn: "Åbo akademis konsistorieprotokoll (Consistorii academici Aboensis äldre protokoller)", url: "https://www.doria.fi/", automatisk: nej,
+     beskrivning: "Tryckta 1884–1940, digitaliserade i Doria. Bör nämna fäktmästaren efter 1684 och släkten Porath. Hittad av sökningen om Åbo 2026-12-04."}
+  - {id: uu-konsistorium, grupp: Universitet, namn: "Uppsala universitets konsistorieprotokoll från 1624 (tryckta)", url: "https://www.uu.se/", automatisk: nej,
+     beskrivning: "Bör nämna fäktmästaren Johan Walding 1638 och språkmästaren samma år. Hittad av sökningen om brevet 1638."}

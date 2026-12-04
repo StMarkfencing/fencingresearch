@@ -1,0 +1,166 @@
+# Rapporter för de fyra luckorna i artikeln "Fencing masters in seventeenth-century Sweden"
+# (artikelverktyget, sökkön 2026-12-04). En rapport per sökning.
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-04-smx91taui1
+    titel: "Lucka: Namnet på mästaren i brevet 1638 och vilken stad"
+    typ: sokning
+    kalla: smx91taui1
+    datum: "2026-12-04"
+    syfte: >-
+      Ta reda på vem mästaren i riksregistraturets brev 1638 var, i vilken stad han skulle
+      undervisa och vem brevet gick till.
+    sammanfattning: |-
+      Luckan är fylld. Brevets marginalrubrik och första rader, lästa på bilden (inte bara i AI-texten), säger att förmyndarregeringen "af skälige orsaker" har förordnat Johan Walding till Uppsala för att exercera den studerande ungdomen i fäktning och voltige. Brevet går till en Engelbrecht (efternamnet svårläst, troligen Pedersson eller Persson), som ska skaffa Walding ett rum "i Upsala Stadh af behörlig capacitet" där han kan hålla sina exercitier. Det är daterat i Stockholm i maj 1638, troligen den 19 maj.
+
+      Johan Walding är alltså Uppsalas förste kände fäktmästare, 25 år före Charlier 1663. Namnet finns inte i någon HEMA-litteratur vi har hittat och inte i Tersmeden 2012, som bara säger att de första exercitiemästartjänsterna i Uppsala kom "på 1630-talet". Brevet är troligen hans källa.
+
+      Samma år, i november 1638, får en Michael H[ovade?] fullmakt som språkmästare vid akademien i Uppsala, med lön från akademiens räntemästare och en avgift per månad från privatelever. Uppsala fick alltså 1638 både en fäkt- och voltigemästare och en språkmästare, ett första exercitieväsende ett kvartssekel före 1663.
+
+      Waldings vidare öden är okända. Sökningar på Walding och närliggande stavningar i de AI-tolkade handskrifterna 1620–1700 gav inget mer.
+    grupper:
+      - rubrik: "Johan Walding förordnas 1638 att lära studenterna i Uppsala fäktning och voltige"
+        vikt: 4
+        forklaring: >-
+          Riksregistraturet maj 1638 (B/194, bild A0038689_00163). Marginalen: "Till Engelbrecht
+          P[e]tersson [?], att uthsij Johan Walding någet rum i Upsala Stadh aff behörligh capacitet
+          där han rätteligen sina exercitier anställa och hålla kan." Brevet: "Wij förhålla eder här
+          medh icke, Engelbrecht ..., dett Wij aff skälige orsaker hafve förordnadt Johan Walding till
+          Upsala, att exercera den Studerande Ungdommen, som der till lust haffue, uthi Fechtan och
+          Wåltizerande." Han är främmande i staden och vet inte var han ska hålla till, så mottagaren
+          ska anvisa ett rum av lämplig storlek, gärna med eget logement. Signerat av förmyndarna
+          (initialerna A. G. i marginalen). Läsningen av namnet är gjord på bilden; AI-texten har
+          inte namnet med i utdraget. Efternamnet kan också läsas Wolding.
+        hema: >-
+          Ny namngiven fäktmästare och det äldsta belägget för fäktundervisning vid Uppsala
+          universitet. Flyttar universitetsfäktningens början från 1663 till 1638 och ger ett namn
+          åt Tersmedens "1630-talet". Inte känt i HEMA-litteraturen så långt vi kunnat se.
+        uppfoljning: >-
+          Identifiera mottagaren Engelbrecht (borgmästare eller ståthållare i Uppsala 1638?). Sök
+          Walding i Uppsala universitets konsistorieprotokoll 1638–1640 (tryckta i Acta Universitatis
+          Upsaliensis) och i kammarens räkenskaper för akademien. Kontrollera datum 19 maj mot
+          sidorna före.
+        traffar: [6ca488, 2372a3]
+
+      - rubrik: "Språkmästaren Michael H[ovade?] i Uppsala, november 1638"
+        vikt: 3
+        forklaring: >-
+          Riksregistraturet november 1638 (B/195, bild A0038690_00310): "Fullmacht och Beställning
+          för Michael Hovade [?] at wara Språkmästare i Upsala". Regeringen vill att det vid akademien
+          ska finnas en mästare som undervisar ungdomen i främmande språk och exercitier. Han får
+          [två?]hundrade daler silvermynt av akademiens räntemästare, och "när han heller exercitia
+          privata" ska varje privatelev betala honom varje månad.
+        hema: >-
+          Visar att Walding inte var en ensam åtgärd: 1638 byggdes ett litet exercitieväsende upp i
+          Uppsala med kunglig lön, och modellen med fast lön plus privatavgifter är densamma som 1663.
+        uppfoljning: "Läs namnet och lönesumman säkert på bilden; sök honom i konsistorieprotokollen."
+        traffar: [de0cb6]
+
+      - rubrik: "Andra exercitiemästare 1642–1663: dans, språk och voltige"
+        vikt: 2
+        forklaring: >-
+          1642 får hovets dansmästare Beaulieu 200 daler silvermynt för en balett (B/214). 1647 klagar
+          dansmästaren De Bautreu över en skuld i Göteborg (B/243). 1647 ska italienske språkmästaren
+          Julius Caesar Baldinoni få ett halvårs lön (B/240). 1663 får Johan Wedige fullmakt som
+          voltigiermästare i Uppsala, en del av den kända exercitieinstitutionen (B/351).
+        hema: "Sammanhang: exercitiemästarna fanns vid hovet hela 1640-talet, före universitetstjänsterna 1663."
+        traffar: [cefc9e, 0c5868, 42afe2, 0e964e, 8c0b5a]
+
+  - id: r-2026-12-04-smx91tamv0
+    titel: "Lucka: Fäktmästare vid Riddarhuset efter 1626"
+    typ: sokning
+    kalla: smx91tamv0
+    datum: "2026-12-04"
+    syfte: >-
+      Ta reda på om Riddarhuset anställde fäktmästare efter Collegium illustre 1626, som artikelns
+      brief antar.
+    sammanfattning: |-
+      Luckan går inte att fylla med det som nu är sökbart, och svaret är troligen nej. Ingen av de cirka 190 träffarna på Riddarhuset 1626–1700 i de AI-tolkade handskrifterna nämner fäktning, exercitier eller lärare. Träffarna gäller riksdagar, byggnaden, skulder och introduktion av nya ätter, och en träff 1662 som såg ut som "information på Riddarhuset" visade sig på bilden vara "immatriculationen på Riddarhuset".
+
+      Litteraturen säger samma sak. Collegium illustre öppnade i september 1626 och lades ner efter ungefär tre år, och riksdagen lät sedan Uppsala ta över adelns utbildning. Riddarhuset var en korporation för ätterna, inte en skola. Adelns söner fick sina exercitier hemma med hovmästare och privatlärare (Ribbing 1667, Brandt 1654–1668 nedan), på utrikesresor och från 1663 i Uppsala.
+
+      Förslag till artikeln: stryk Riddarhuset som arbetsgivare efter 1629 och skriv i stället att adeln fick sina fäktmästare genom universitetet, hovet och privat undervisning. Vill man vara säker behöver Riddarhusets eget arkiv (protokoll och räkenskaper), som inte är AI-tolkat, gås igenom på plats.
+    grupper:
+      - rubrik: "Adliga exercitier i familjen: Ribbing 1667 och Brandt 1654–1668"
+        vikt: 2
+        forklaring: >-
+          Svea hovrätt 1667: en stiftelse eller förvaltning för Christina Ribbings släkt ska bekosta
+          "thes ungdoms uptuchtelße uthi beflige konster, och andre Adelige Exercitia". Svea hovrätt
+          1670: en ung adelsman har 1654–1668 underhållits med "tüchtigen Præceptoren undt
+          Hoffmeistern" och undervisats "in allen adelichen exercitien".
+        hema: >-
+          Visar hur adelns fäktundervisning organiserades privat i stället för via Riddarhuset.
+          Bakgrund till artikelns avsnitt om adlig uppfostran.
+        traffar: [503c4f]
+
+      - rubrik: "Brus: Riddarhuset som byggnad och korporation"
+        vikt: 1
+        forklaring: >-
+          "Immatriculationen på Riddarhuset" 1662 gäller introduktion av en ätt, inte undervisning.
+        traffar: [6c8a32]
+
+  - id: r-2026-12-04-smx91tb162
+    titel: "Lucka: Fäktmästaren i Åbo 1684–1700"
+    typ: sokning
+    kalla: smx91tb162
+    datum: "2026-12-04"
+    syfte: >-
+      Hitta namnet på den fäktmästare som Åbo akademi fick efter kungens resolution 1684, och
+      vad som hände med tjänsten fram till 1700.
+    sammanfattning: |-
+      Luckan är bara delvis fylld. Hela resolutionen den 18 september 1684 (B/487, fol. 355v–356) är nu läst på bilden. Den namnger ingen mästare. Kungen har på kanslern Bengt Oxenstiernas begäran beslutat att akademien ska få exercitiemästare, särskilt en fäkt- och en dansmästare, så att ungdomen inte behöver resa utrikes för att lära sig "nödige och lofflige exercitier". Lönen skulle konsistoriet själv hitta i akademiens stat, vilket förklarar varför tjänsten sedan är svår att se i rikets register.
+
+      Litteraturen ger två ledtrådar. Jussi Nuorteva (375 humanister, Helsingfors universitet) skriver att den förste fäktmästaren i Åbo omnämns redan på 1670-talet och att släkten Porath dominerade fäktundervisningen i Åbo kring sekelskiftet 1700. Tersmeden 2012 säger att tjänsterna inrättades på 1660-talet och nämner senare Carl Porath, De Bada (före 1733) och Matthias Bille (1743). Den sannolika kandidaten för 1684–1700 är alltså en Porath, men det är inte belagt.
+
+      De AI-tolkade handskrifterna i Riksarkivet ger inget mer om Åbo, eftersom akademiens egna handlingar ligger i Finland. Nästa steg är Åbo akademis konsistorieprotokoll, som finns tryckta och digitaliserade.
+    grupper:
+      - rubrik: "Rådets register 1684: om fäktmästaren vid Åbo akademi"
+        vikt: 3
+        forklaring: >-
+          Registret till rådsprotokollen: "Septemb. 17 ... 18. Om Fechtmestaren wijd Åbo Academia".
+          Själva resolutionen (B/487, bild A0038982_00362, nu läst i sin helhet) motiverar tjänsten
+          med att ungdomen inte ska behöva resa till främmande länder och ger konsistoriet i uppdrag
+          att finna medel i akademiens stat. Inget namn.
+        hema: >-
+          Den officiella motiveringen för universitetsfäktning i riket: hemmautbildning i stället
+          för utrikesresor. Kompletterar fyndet f:1684-abo-fechtmastaren.
+        uppfoljning: >-
+          Läs Consistorii academici Aboensis äldre protokoller (tryckta 1884–1940, digitaliserade i
+          Doria) för 1670–1700 efter fäktmästare och Porath.
+        traffar: [a0b3ee]
+
+      - rubrik: "Brus: Åbo akademis kansler 1698"
+        vikt: 1
+        forklaring: "Inlaga till rådet och presidenten, akademiens kansler; ingen exercitieuppgift."
+        traffar: [861092]
+
+  - id: r-2026-12-04-smx91tb7z3
+    titel: "Lucka: Dorpat (Tartu) är inte genomsökt"
+    typ: sokning
+    kalla: smx91tb7z3
+    datum: "2026-12-04"
+    syfte: >-
+      Ta reda på om universitetet i Dorpat (Academia Gustaviana 1632–1656/1665, Gustavo-Carolina
+      i Dorpat och Pernau 1690–1710) hade fäktmästare eller andra exercitiemästare.
+    sammanfattning: |-
+      Luckan är genomsökt men inte fylld: inget belägg för en fäktmästare i Dorpat hittades. De cirka 170 träffarna på Dorpat, Dörpt och Derpt 1630–1660 i Riksarkivets AI-tolkade handskrifter gäller grundandet 1630–1632, professorer, bibliotekarier och donationer. Ingen nämner fäktning, dans eller exercitier, och sökningar på tyska former (Fechtmeister, Tanzmeister, Sprachmeister, Fechtboden) gav inget för Livland.
+
+      Litteraturen ger samma bild så långt den gick att läsa. Terings utgåva av senatsprotokollen (1632–1634 och 1637–1644), universitetsbibliotekets förteckning över fond 7 och jubileumsskriften 1932 nämner inga exercitiemästare. Konstitutionen 1689 förbjuder studenterna att bära värja om dagen, vilket säger något om synen på vapen men inte om undervisning. Vi kunde bara läsa ungefär hälften av varje dokument.
+
+      Rimlig slutsats för artikeln: Dorpat hade troligen ingen fast fäktmästare, till skillnad från Uppsala 1638 och 1663. Det är ett argumentum ex silentio, så skriv det försiktigt. Det säkraste nästa steget är att söka på Fecht- och Exercitien i hela Terings senatsprotokoll (fyra band, digitaliserade på dspace.ut.ee) och i Livonica II i Riksarkivet.
+    grupper:
+      - rubrik: "Akademien i Dorpat grundas och bekräftas 1630–1631"
+        vikt: 2
+        forklaring: >-
+          Riksregistraturet 1630 (B/170): Gustav II Adolfs latinska grundbrev för en akademi
+          "in civitate nostra Dorpatensi" på Johan Skyttes förslag, med privilegier som vid andra
+          akademier. 1631 (B/173): konfirmationsbrev för akademien och hovrätten i Derpt och
+          föreståndarnas lön. Inget om exercitier.
+        hema: "Bakgrund: grundbreven räknar inte upp exercitiemästare, till skillnad från Uppsalas stat 1663."
+        traffar: [58f295, a4a561, d77b9e, f25a71]
+
+      - rubrik: "Brus: Dorpatakademiens gods 1646"
+        vikt: 1
+        forklaring: "Bekräftelse av akademiens donationsgods (byar och hemman); ingen undervisning."
+        traffar: [9f5e7a]
