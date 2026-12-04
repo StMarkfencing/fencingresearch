@@ -114,6 +114,15 @@ Så skrivs rapporten:
 - `sammanfattning`: 2 till 4 stycken. Börja med svaret på sökningens syfte, även om svaret
   är att inget hittades. Lyft de viktigaste spåren och säg vad de kan användas till.
 - Allt brus i en eller två grupper med vikt 1 och en mening om varför det är brus.
+- Varje grupp med vikt 2 eller mer blir ett fynd med en egen sida på sajten. För vikt 3 och
+  högre ska gruppen också ha:
+  - `utdrag`: ett längre sammanhängande utdrag ur källan (hela stycket, brevet eller kapitlet,
+    inte bara träffraden). För Korp: hämta större kontext via API:t
+    (`https://ws.spraakbanken.gu.se/ws/korp/v8/query`, `default_context=8 sentence`).
+    För Riksarkivet: hela sidans ALTO-text. `utdrag_kalla` säger exakt var utdraget kommer ifrån.
+  - `oversattning`: översättning av utdraget till modern svenska, [?] vid osäkra ställen.
+  - `kontext`: 2 till 4 stycken om källan (typ, datering, utgåva), personerna, orden och
+    fäkttermerna i sin tid, och vad det betyder för fäktningens historia.
 
 ### Vikt
 

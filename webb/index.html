@@ -181,7 +181,8 @@ function grupFynd(r, i) {
     referens: [...new Set(tr.map(x => x.referens))].slice(0,4).join('; '), datum: t.datum || '', ar: ar.length ? Math.min(...ar) : null,
     arkivplats_kort: t.arkivplats_kort || '', url: t.url || '', post: t.post || '', kallhanvisning: t.kallhanvisning || '', bild: '',
     projekt: r.typ === 'projekt' ? r.kalla : '', taggar: ['att verifiera'], vikt: g.vikt, traff: t.id || '', traffar: g.traffar || [], grupp_id: r.id + ':' + i,
-    uppfoljning: g.uppfoljning || '', bevakningar: r.bevakningar || (r.typ === 'bevakning' ? [r.kalla] : []), sparad: r.datum || '', rapport: r.id};
+    uppfoljning: g.uppfoljning || '', bevakningar: r.bevakningar || (r.typ === 'bevakning' ? [r.kalla] : []), sparad: r.datum || '', rapport: r.id,
+    forklaring: g.forklaring || '', hema: g.hema || '', utdrag: g.utdrag || '', utdrag_kalla: g.utdrag_kalla || '', oversattning: g.oversattning || '', kontext: g.kontext || '', rapport_titel: r.titel || ''};
 }
 /* Allt som hittats och inte är brus är ett fynd: sparade fynd plus rapportgrupper med vikt 2 eller mer. */
 function allaFynd() {
@@ -199,15 +200,15 @@ function slipFynd(f) {
   const links = [['Originalet', f.url], ['Arkivposten', f.post]].filter(x => safeUrl(x[1]));
   return `<article class="slip ${img ? '' : 'noimg'}">
     ${img ? `<a href="${esc(safeUrl(f.url) || img)}"><img src="${esc(img)}" alt="Utsnitt ur originalet: ${esc(f.titel)}" loading="lazy"></a>` : ''}
-    <div>${sig(f)}${viktTag(f.vikt)}<h3>${esc(f.titel)}</h3>
+    <div>${sig(f)}${viktTag(f.vikt)}<h3><a href="#fynd/${esc(f.id)}" data-open="fynd" data-id="${esc(f.id)}" style="color:inherit;text-decoration:none">${esc(f.titel)}</a></h3>
       ${(f.taggar||[]).map(t => `<span class="tag ${t==='okänd i HEMA-litteraturen'?'hog':''}">${esc(t)}</span>`).join('')}
-      ${f.transkription ? `<p class="quote">${quote(f.transkription)}</p>` : ''}
-      ${f.varfor ? `<div class="why"><b>Varför det är viktigt</b>${esc(f.varfor)}</div>` : ''}
+      ${f.transkription ? `<p class="quote">${quote(kort(f.transkription, 260))}</p>` : ''}
+      ${f.varfor ? `<div class="why"><b>Varför det är viktigt</b>${esc(kort(f.hema || f.varfor, 420))}</div>` : ''}
       ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
       ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
       ${f.kallhanvisning ? `<p class="meta"><b>Källhänvisning:</b> ${esc(f.kallhanvisning)}</p>` : ''}
       <p class="meta">${links.map(([l,u]) => `<a href="${esc(safeUrl(u))}">${l}</a>`).join(' · ')}${f.sparad ? (f.auto ? ' · hittad ' : ' · sparad ') + esc(f.sparad) : ''}</p>
-      <div class="row"><button class="btn" data-act="artikel" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Skriv artikel om detta</button>${f.rapport ? `<button class="btn" data-open="rapporter" data-id="${esc(f.rapport)}">Rapporten</button>` : ''}<button class="btn quiet" data-do="markBrus" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Markera som brus</button></div>
+      <div class="row"><button class="btn red" data-open="fynd" data-id="${esc(f.id)}">Läs mer</button><button class="btn" data-act="artikel" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Skriv artikel om detta</button>${f.rapport ? `<button class="btn" data-open="rapporter" data-id="${esc(f.rapport)}">Rapporten</button>` : ''}<button class="btn quiet" data-do="markBrus" data-u="${esc(f.auto ? f.id : 'f:' + f.id)}">Markera som brus</button></div>
     </div></article>`;
 }
 const VIKT = {5:'Mycket stort',4:'Stort',3:'Intressant',2:'Bakgrund',1:'Brus'};
@@ -234,7 +235,38 @@ function slipTraff(t, knappar = true) {
 }
 
 /* ---------- vyer ---------- */
+const kort = (t, n) => { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + ' …' : t; };
+const stycken = t => String(t || '').split(/\n\s*\n/).map(x => `<p>${esc(x)}</p>`).join('');
+function vFyndet(f) {
+  if (!f) return `<button class="crumb" data-go="fynd">‹ Fyndarkivet</button>` + empty('Fyndet finns inte', 'Det kan ha markerats som brus.');
+  const T = new Map(S.traffar.map(t => [t.id, t])), tr = (f.traffar || (f.traff ? [f.traff] : [])).map(id => T.get(id)).filter(Boolean);
+  const u = f.auto ? f.id : 'f:' + f.id;
+  const bilder = [...new Set([f.bild, f.bild_iiif, ...tr.map(t => t.bild_url)].map(safeUrl).filter(Boolean))].slice(0, 6);
+  const forkl = f.auto ? f.forklaring : f.varfor, hema = f.auto ? f.hema : '';
+  const sec = (rub, inner) => inner ? `<h2>${rub}</h2>${inner}` : '';
+  return `<button class="crumb" data-go="fynd">‹ Fyndarkivet</button>
+    ${sig(f)}${viktTag(f.vikt)}<h1>${esc(f.titel)}</h1>
+    <div class="facts">
+      <div><b>Tid</b>${esc(f.datum || f.ar || 'Okänd')}</div>
+      <div><b>Arkiv eller bibliotek</b>${esc(f.arkivplats_kort || kallNamn(tr[0]?.kalla || '') || '–')}</div>
+      <div><b>Referens</b>${esc(f.referens || '–')}</div>
+      <div><b>Hittad</b>${esc(f.sparad || '–')}${f.rapport ? ` i <a href="#rapporter/${esc(f.rapport)}" data-open="rapporter" data-id="${esc(f.rapport)}">${esc(f.rapport_titel || 'rapporten')}</a>` : ''}</div>
+    </div>
+    ${sec('Vad källan säger', forkl ? `<div class="prose">${stycken(forkl)}</div>` : '')}
+    ${hema ? `<div class="hema"><b>Betydelse för HEMA-forskningen</b>${esc(hema)}</div>` : ''}
+    ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
+    ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
+    ${sec('Utdrag ur källan', f.utdrag ? `<p class="quote" style="white-space:pre-wrap">${quote(f.utdrag)}</p>${f.utdrag_kalla ? `<p class="meta">${esc(f.utdrag_kalla)}</p>` : ''}` : (f.transkription && !tr.length ? `<p class="quote">${quote(f.transkription)}</p>` : ''))}
+    ${sec('Översättning till modern svenska', f.oversattning ? `<div class="prose">${stycken(f.oversattning)}</div>` : `<p class="meta">Ingen översättning ännu.</p><div class="row"><button class="btn" data-do="tolka" data-u="${esc(u)}">Be Claude översätta och förklara</button></div><div id="tolkUt" class="prose"></div>`)}
+    ${sec('Sammanhang', f.kontext ? `<div class="prose">${stycken(f.kontext)}</div>` : '')}
+    ${f.uppfoljning ? `<p class="meta"><b>Nästa steg:</b> ${esc(f.uppfoljning)}</p>` : ''}
+    ${sec('Bilder ur originalet', bilder.map(b => `<a href="${esc(b)}"><img src="${esc(b)}" alt="Utsnitt ur originalet" loading="lazy" style="max-width:100%;border:1px solid var(--line);border-radius:4px;margin:0 0 10px"></a>`).join(''))}
+    ${tr.length ? (f.utdrag ? `<details><summary>Träffarna i källan (${tr.length})</summary>${tr.map(t => slipTraff(t, false)).join('')}</details>` : sec(`Källorna (${tr.length})`, tr.map(t => slipTraff(t, false)).join(''))) : ''}
+    ${f.kallhanvisning ? `<p class="meta"><b>Källhänvisning:</b> ${esc(f.kallhanvisning)}</p>` : ''}
+    <div class="row" style="margin-top:18px"><button class="btn" data-act="artikel" data-u="${esc(u)}">Skriv artikel om detta</button><button class="btn quiet" data-do="markBrus" data-u="${esc(u)}">Markera som brus</button></div>`;
+}
 function vFynd() {
+  if (route.id) return vFyndet(allaFynd().find(f => f.id === route.id));
   const q = (window._q || '').toLowerCase(), p = window._p || '';
   const l = allaFynd().filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort((a,b) => (a.ar||9999) - (b.ar||9999));
   return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat, med arkivplats och motivering. Det som Claude bedömt som brus syns inte här. Ser du något som ändå är brus kan du markera det.</p>
@@ -516,6 +548,26 @@ $('#view').addEventListener('click', async e => {
   if (d === 'redigera') { window._edit = true; render(); }
   if (d === 'korNu') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) { const n = new Date(); skriv(`bevakningar/${b.id}`, {kor_nu: 'väntar', kor_nu_begard: idag() + ' ' + n.toTimeString().slice(0,5)}); } }
   if (d === 'paus') { const b = S.bevakningar.find(x => x.id === el.dataset.id); if (b) skriv(`bevakningar/${b.id}`, {aktiv: b.aktiv === false}); }
+  if (d === 'tolka') {
+    const u = el.dataset.u, f = allaFynd().find(x => (x.auto ? x.id : 'f:' + x.id) === u); if (!f) return;
+    const T = new Map(S.traffar.map(t => [t.id, t])), tr = (f.traffar || []).map(id => T.get(id)).filter(Boolean);
+    const kallt = f.utdrag || [f.transkription, ...tr.map(t => `${t.titel || ''} (${t.datum || t.ar || ''}): ${String(t.text || '').replace(/\*/g, '')}`)].filter(Boolean).join('\n\n');
+    el.disabled = true; el.textContent = 'Claude arbetar …'; const ut = $('#tolkUt');
+    const prompt = `Du hjälper en HEMA-forskare (historisk fäktning) att läsa en källa. Skriv på svenska utan tankstreck.\n\nFynd: ${f.titel}\nTid: ${f.datum || f.ar || ''}\nVad vi vet: ${f.forklaring || f.varfor || ''}\n\nKälltext:\n${kallt.slice(0, 12000)}\n\nSvara i exakt två delar:\nOVERSATTNING:\n(översätt källtexten till modern svenska, troget men läsbart; markera osäkra ställen med [?])\nKONTEXT:\n(2 till 4 stycken: vilken typ av källa det är, vilka personerna är, vad orden och fäkttermerna betyder i sin tid, och vad det betyder för fäktningens historia. Hitta inte på fakta; säg när något är osäkert.)`;
+    try {
+      if (!sample) throw new Error('Claude är inte tillgänglig här');
+      const res = await sample(prompt, {modelTier: 'complex', cache: false, onText: e => { if (ut) ut.textContent = e.text; }});
+      const txt = res.text || '', m = txt.split(/^\s*KONTEXT:\s*$/m);
+      const oversattning = (m[0] || '').replace(/^\s*OVERSATTNING:\s*/m, '').trim(), kontext = (m[1] || '').trim();
+      if (f.auto) {
+        const [, rid, i] = u.match(/^g:(.*):(\d+)$/) || [], r = S.rapporter.find(x => x.id === rid); if (!r) return;
+        const grupper = (r.grupper || []).map((g, j) => j === Number(i) ? {...g, oversattning, ...(g.kontext ? {} : {kontext})} : g);
+        await skriv(`rapporter/${r.id}`, {grupper});
+      } else await skriv(`fynd/${f.id}`, {oversattning, ...(f.kontext ? {} : {kontext})});
+      status('Översättningen är sparad.');
+    } catch (e) { el.disabled = false; el.textContent = 'Be Claude översätta och förklara'; status('Det gick inte: ' + (e.message || e)); }
+    return;
+  }
   if (d === 'markBrus') {
     const u = el.dataset.u;
     if (u.startsWith('f:')) { if (await skriv(`fynd/${u.slice(2)}`, {brus: true})) status('Markerat som brus.'); return; }
