@@ -50,6 +50,10 @@ kallor:
      beskrivning: "Åbo akademi hade fäktmästare. Digitaliserade svenskspråkiga tidningar från 1771."}
   - {id: baltikum, grupp: Utlandet, namn: "Estland och Lettland", url: "https://www.ra.ee/", automatisk: nej,
      beskrivning: "Reval och Riga under svensk tid. Riksregistraturet nämner fäktmästare i Reval 1664."}
+  - {id: svarthuvuden, grupp: Utlandet, namn: "Svarthuvudenas arkiv (Reval), Staatsarchiv Hamburg och Tallinns stadsarkiv", url: "https://www.ra.ee/", automatisk: nej,
+     beskrivning: "Revals Svarthuvuden höll Renn- und Stechspiele årligen från 1432. Hittad av bevakningen gillen-fechtschulen 2026-12-04."}
+  - {id: tidig-fornsvenska, grupp: Bibliotek och text, namn: "Fornsvenska texter i Språkbanken (FSV-korpusarna)", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
+     beskrivning: "Sök bara i FSV-korpusarna (snabbt). Gav skirma = fäkta i Didrikskrönikan och Ivan Lejonriddaren. Hittad av bevakningen vapenträning före 1600."}
   - {id: tyskland, grupp: Utlandet, namn: "Tyskland: MDZ, Deutsche Digitale Bibliothek, Handschriftencensus", url: "https://www.digitale-sammlungen.de/", automatisk: nej,
      beskrivning: "Fechtschulbriefe, Marxbrüder och Federfechter. Svenska provinser i Pommern och Bremen-Verden."}
   - {id: europeana, grupp: Utlandet, namn: "Europeana", url: "https://www.europeana.eu/", automatisk: nej,

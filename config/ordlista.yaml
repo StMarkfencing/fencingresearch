@@ -18,6 +18,8 @@ begrepp:
       - "fechtmeister*"
       - "fäktmeister*"
       - "fechtlehrer*"
+      - "schirmmeister*"   # äldre tyska, gav inga träffar 2026-12-04
+      - "skärmmäst*"
       - "magister artis gladiatoriae"
       - "lanista*"
       - "maître d'armes"
@@ -43,6 +45,10 @@ begrepp:
       - "fäktarspel*"
       - "fäktspel*"
       - "kämpalek*"
+      - "fechtsaal*"
+      - "fechtzettel*"     # utlysning av Fechtschule
+      - "fechtordnung*"
+      - "fechtgerecht*"
 
   gillen:
     beskrivning: Fäktargillen och brödraskap (Marxbrüder, Federfechter m.fl.)
@@ -78,6 +84,8 @@ begrepp:
     beskrivning: Verbet och verksamheten. Mycket brus, används i kombination.
     vikt: låg
     monster:
+      - "skirm*"           # fornsvenska skirma = fäkta (Didrikskrönikan, Ivan Lejonriddaren); i Libris mest engelska skirmish
+      - "skirmade*"
       - "fechten"
       - "fechtende*"
       - "fäktande"
@@ -127,3 +135,7 @@ begrepp:
       - "duell*"
       - "kämpaleker*"
       - "stridsgång*"
+      - "dust*"            # fornsvenska dust = tornerstöt (Erikskrönikan); mycket brus i nyare text
+      - "bohord*"
+      - "tornering*"
+      - "vapensyn*"

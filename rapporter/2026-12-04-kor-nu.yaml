@@ -1,0 +1,153 @@
+# Rapporter från Kör nu-körningen 2026-12-04 kl. 16.07 (två bevakningar).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-04-gillen-kornu
+    titel: "Fäktargillen och Fechtschulen: Kör nu 4 december"
+    typ: bevakning
+    kalla: gillen-fechtschulen
+    bevakningar: [gillen-fechtschulen]
+    datum: "2026-12-04"
+    syfte: >-
+      Spår av fäktargillen, Fechtschulen och offentliga fäktuppvisningar i Sverige och
+      provinserna (Baltikum, Pommern, Bremen-Verden) 1400–1799, och all organiserad vapenträning.
+    sammanfattning: |-
+      Inga gillen och inga Fechtschulen hittades i den här körningen heller. Riksarkivets AI-tolkade handskrifter gav noll träffar på tjugo nya tyska och nordiska termer (Schirmmeister, Fechtsaal, Fechtzettel, Fechtordnung, Fechtgerechtigkeit, fägtemester, skärmmästare med flera) för 1400–1799. Det som kom tillbaka var redan kända fäktmästare (Bellenden, Charlier, Grubbe, Porath, de Maret) och Fechtboden i garnisonsrätten 1748. Slutsatsen står sig: gillena syns inte i det material som hittills AI-tolkats.
+
+      Det viktigaste nya spåret är litteratur. Åke Davidsson skrev 1983 "Svenskar i Strassburg på 1660-talet: kring en svensk fäktmästares stambok". Strassburg var en av Federfechternas och Marxbrödernas starkaste städer, så en svensk fäktmästare med stambok där på 1660-talet är den närmaste kopplingen mellan Sverige och de tyska fäktmiljöerna som verktyget hittat. Vi vet ännu inte vem fäktmästaren var; artikeln måste läsas.
+
+      Från Baltikum: Svarthuvudenas brödraskap i Reval höll Renn- und Stechspiele varje år från 1432 och blev en militär kår på 1500-talet (Amelung 1885). Det är organiserad vapenövning i en stad som var svensk 1561–1710, men inget säger fäktning till fots. Revals stadsarkiv och Svarthuvudenas arkiv (i dag delvis i Hamburg) är de källor som återstår för Baltzer Schneider 1664.
+    grupper:
+      - rubrik: "En svensk fäktmästares stambok från Strassburg på 1660-talet (Davidsson 1983)"
+        vikt: 4
+        forklaring: >-
+          Libris har Åke Davidssons uppsats "Svenskar i Strassburg på 1660-talet: kring en svensk
+          fäktmästares stambok" (1983). Ett stambok (album amicorum) är en bok där vänner, lärare
+          och kamrater skrev in sig med namn, ort och datum. Davidsson (1913–2004) var bibliotekarie
+          vid Uppsala universitetsbibliotek, så stamboken finns troligen där. Vem fäktmästaren var
+          framgår inte av katalogposten.
+        hema: >-
+          Strassburg var ett centrum för Federfechter och Marxbrüder och den stad där Joachim Meyer
+          verkade. En svensk som blev fäktmästare och samlade namn där på 1660-talet kan vara länken
+          mellan de tyska Fechtschulen och fäktmästarna i Uppsala och Stockholm (Charlier 1663, Grubbe
+          1669). Uppsatsen verkar inte citeras i HEMA-litteraturen; inget hittades på Wiktenauer eller
+          i Acta Periodica Duellatorum.
+        uppfoljning: "Beställ eller läs Davidsson 1983 (Libris 2337993); ta reda på fäktmästarens namn och om stamboken finns i Alvin. Sök sedan namnet i Riksarkivet."
+        traffar: [ce149e]
+
+      - rubrik: "Tyska handböcker om Fechtschulen och fäktmästarnas privilegier i svenska bibliotek"
+        vikt: 2
+        forklaring: >-
+          Wassmannsdorff, "Sechs Fechtschulen der Marxbrüder und Federfechter 1573–1614" (1870) och
+          Huhle, "500 Jahre Fechtmeister in Deutschland" (1987) finns i svenska bibliotek. Malmö
+          Museer har ett kopparstick "Perspectarische Vorstellung einer Fechtschule" (MHM 003083).
+        hema: >-
+          Kända verk. De är referenslitteratur för vad man ska leta efter i svenska stadsarkiv
+          (Fechtzettel, tillstånd från rådet, priser), inte nya fynd.
+        uppfoljning: "Använd Wassmannsdorff för att ta fram tidstypiska ord från Fechtzettel och kör dem i nästa körning."
+        traffar: [51685a, 8eac67, 2b8106]
+
+      - rubrik: "Svarthuvudena i Reval: Renn- und Stechspiele från 1432 (litteratur)"
+        vikt: 3
+        forklaring: >-
+          F. Amelung, "Geschichte der Schwarzenhäupter zu Reval" (1885), s. 19: "Renn- und Stechspiele
+          der Schwarzenhäupter schon seit 1432 alljährlich", men brödraskapet blev ett militärt korps
+          först på 1500-talet. Russwurm (1878) nämner också ett Svarthuvudesällskap i Wismar och
+          uppvisningståg i Dorpat ända till 1799. Brödraskapets arkiv finns delvis i Staatsarchiv
+          Hamburg.
+        hema: >-
+          Det är organiserade vapenlekar i en stad som blev svensk 1561, och samma miljö (unga
+          köpmän) som i Tyskland bar Fechtschulen. Ingen fäktning till fots nämns, så det är ett
+          sammanhang och inte ett fynd. Bör ses ihop med brevet för fäktmästaren Baltzer Schneider i
+          Reval 1664.
+        uppfoljning: "Sök i Tallinns stadsarkiv (ra.ee/AIS) och Svarthuvudenas arkiv efter Fechtmeister och Fechtschule 1600–1710."
+        traffar: []
+
+      - rubrik: "Brus: gården Skermesta"
+        vikt: 1
+        forklaring: >-
+          Sökordet skermest* (för skärmmästare) träffar bara säteriet Skermestad/Skepmestad i en
+          arvstvist 1654 och en by i en dombok 1796.
+        traffar: [c27ffa, a7feeb, d15cd9, 1be053, 65467b, f3f347, 52ce0c]
+
+  - id: r-2026-12-04-vapentraning-1600
+    titel: "Vapenträning och fäktning före 1600: första körningen"
+    typ: bevakning
+    kalla: i-den-har-ska-vi-hitta-allt-som-har-med-
+    bevakningar: [i-den-har-ska-vi-hitta-allt-som-har-med-]
+    datum: "2026-12-04"
+    syfte: >-
+      Hitta allt om vapenträning och fäktning i Sverige från medeltiden fram till 1600.
+    sammanfattning: |-
+      Det finns medeltida svensk fäktning i källorna, men i litteraturen och inte i arkivens AI-tolkade handskrifter. Riksarkivets AI-texter gav noll träffar före 1600 på 24 termer (skirma, tornering, vapensyn, drabant, landsknekt, fäktare med flera), vilket betyder att den perioden knappt är tolkad ännu. Medeltidsbreven i SDHK kunde inte nås automatiskt den här gången.
+
+      Fornsvenska texter i Språkbanken gav däremot ett tydligt ord: skirma, att fäkta. I den svenska Didrikskrönikan (handskrift ca 1480–1510) ber en greve en mästare "läre sinä söner at skirmä", bröderna fäktas på marken med sin mästare, får rådet att skirma "höffuiskeliga" och inte vredgas, och vill sedan skirma "mz hwassa swerd". Ivan Lejonriddaren (1300-talet) säger om en riddare att "han skirmer wäl a badhä hender". Det är svenska ord för fäktlektion, mästare och övning med trubbigt mot skarpt, nästan 200 år före Bellenden.
+
+      Tornering finns rikligt: Erikskrönikans "dust ok bohord" (1300-talet), en väggmålning av tornering i Stenkyrka på Gotland (ca 1380–1400) och två översikter över tornerspel och skyttefester under Vasatiden (Meyerson 1946; "Adligt nöje" 1939). Skyttegillen, vapensyner och drabanternas övning är nästa spår.
+    grupper:
+      - rubrik: "Skirma: fäktlektioner hos en mästare i den svenska Didrikskrönikan (ca 1480–1510)"
+        vikt: 3
+        forklaring: >-
+          Didrik av Bern (fornsvensk översättning av Þiðrekssaga, handskrift A ca 1480–1510): "han kunde
+          well at skirma . greffuen bad hanum at läre sinä söner at skirmä"; "sintram lärda illä";
+          "Sintram wilde skirma strax i stad . tha gingo the vpa markena oc thera mestara mz them";
+          "the togo the swerd som the wore wan at skirma meth"; "Mestaren bad hanum skirma
+          höffuiskeliga oc bad them ekke wredas"; "wij wilia skirma mz hwassa swerd". Bröderna
+          fäktas sedan på allvar och den skickligare kunde ha huggit sin bror var han ville.
+        hema: >-
+          Texten är en riddarsaga och inte ett protokoll, men språket är svenskt 1400-tal: en mästare
+          som lär ut skirma, särskilda övningssvärd ("swerd som the wore wan at skirma meth") i
+          motsats till skarpa, och en norm om att fäkta höviskt utan vrede. Det visar att fäktlektion
+          var ett begrepp svenska läsare kände igen. Vi har inte hittat att HEMA-litteraturen använt
+          den svenska versionen; Þiðrekssaga är känd, men inte denna ordanvändning.
+        uppfoljning: "Läs hela avsnittet i utgåvan (SFSS) och jämför med den norska sagan; slå upp skirma, skirmare och skirmslo i Söderwall och SAOB."
+        traffar: [f85d84, 3dccf4, 0d5790, 84e68b, 2c1534, f654ea, d2aae1, 538cca, 6e4909, 276b81, 5a97fd]
+
+      - rubrik: "Att skirma och fäktas i fornsvenska texter 1300–1500"
+        vikt: 2
+        forklaring: >-
+          Ivan Lejonriddaren (1303, utgåva SFSS 50): "han skirmer wäl a badhä hender". Sju vise mästare
+          (1430-talet): "han skirmadhe swa fast ... thz eld gik aff them". Bonaventuras betraktelser
+          (1410–1430): "ville fäktas som en kämpe". Fornsvenska ordspråk: "Jlt ær siwkum at fæktas".
+        hema: >-
+          Visar att skirma betydde att fäkta med svärd och fäktas att strida, och att tvåhandsfäktning
+          (eller fäktning med båda händerna) var en egenskap man berömde. Bra för ordlistan och för att
+          söka vidare i medeltidsbrev och domböcker.
+        uppfoljning: "Sök skirm* och skirmare i SDHK när den går att nå."
+        traffar: [0f45bd, 3f373d, 77f04b, afede5]
+
+      - rubrik: "Tornering i Sverige: Erikskrönikan, Stenkyrka och Vasatidens tornerspel"
+        vikt: 2
+        forklaring: >-
+          Erikskrönikan (handskrift 1470-talet): "Ther war duster ok bohord", "mz dust at stangana gingo
+          sönder". Riksantikvarieämbetet har en väggmålning av tornering i Stenkyrka kyrka på Gotland,
+          daterad ca 1380–1400. Litteratur: Åke Meyerson, "Tornérspel och skyttefester under
+          Vasatiden" (1946), "Adligt nöje: tornering och ringränning under äldre Vasatid" (1939) och
+          Linnea Ripenberg om skandinaviska torneringar 1586–1672 (2019). En webbsida om Vasatidens
+          rennen och stechen påstår att Gustav Vasa inrättade en fäktskola för unga adelsmän, men utan
+          källa.
+        hema: >-
+          Kända fakta om ridderliga vapenövningar. Meyerson behandlar också skyttefester, alltså
+          borgerskapets vapenövning, och kan ge namn på skyttegillen och kanske fäktare vid hovet.
+          Påståendet om Gustav Vasas fäktskola är overifierat och värt att kontrollera.
+        uppfoljning: "Läs Meyerson 1946 för hovets fäktare och skyttegillen; leta källan till uppgiften om Gustav Vasas fäktskola."
+        traffar: [90f614, 1350c0, ca3c30, f0d943, b0dbdd, 319c04, c14c9f, f29314, cfdf29]
+
+      - rubrik: "Vapensyner: bondeallmogens obligatoriska vapen under medeltiden"
+        vikt: 2
+        forklaring: >-
+          Clas Tollin, "Medeltida vapensyner i Rydaholm" (1985). Vapensynen var den lagstadgade
+          kontrollen av att bönderna hade föreskrivna vapen; Rydaholm var tingsplats för Tiohärads
+          lagsaga.
+        hema: >-
+          Visar vilka vapen vanliga män skulle äga och kunna bruka, vilket är grunden för frågan om
+          hur vapenträning spreds utanför adeln. Inget om undervisning.
+        uppfoljning: "Läs Tollin och sök vapensyn i landskapslagarna och i Gustav Vasas registratur."
+        traffar: [f2d7f6]
+
+      - rubrik: "Brus: skärmytsling och skärm"
+        vikt: 1
+        forklaring: >-
+          skerm* gav skermytzell (skärmytsling, strid i fält) i krönikorna och skerm (skydd, bröstvärn)
+          i Karlskrönikan.
+        traffar: [a77770, 2fc111, 92bea6]
