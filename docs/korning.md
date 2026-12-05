@@ -28,7 +28,8 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
 2. **Bredda sökorden.** Ta fram tidstypiska stavningar och synonymer (svenska, tyska,
    latin, franska, danska), fäkttermer från perioden (vapen, garder, hugg, stötar,
    lektioner, uppvisningar, titlar), namn och orter från tidigare fynd. Kör dem med
-   `python -m fr.motor "<mönster>" ... -k riksarkivet libris ksamsok --fran --till -o fil.json`.
+   `python -m fr.motor "<mönster>" ... -k riksarkivet riksdag kb-tidningar mdz --fran --till -o fil.json`.
+   Se *Källor i verktyget* nedan för vilka källor som finns och vad de passar till.
 3. **Läs sammanhanget.** För lovande träffar: läs hela sidan (ALTO-texten eller bilden),
    gärna sidorna före och efter, och följ upp vilka personer det gäller. Sök vidare på
    namnen. Det är ofta där det nya finns.
@@ -49,6 +50,32 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `litteratur`: [{titel, kommentar}] som gåtts igenom
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
+
+## Källor i verktyget
+
+Automatiska källor (`-k`), alla nås från molnet:
+
+| Källa | Vad | Tips |
+|---|---|---|
+| `riksarkivet` | Riksarkivets AI-tolkade handskrifter | Jokertecken; ger bildutsnitt. Nästan inget före 1600. |
+| `riksarkivet-forteckning` | Arkivförteckningar (NAD) | Hittar volymer, inte text. |
+| `riksdag` | Ståndsriksdagens protokoll 1627–1865 | Snabb. Stavningar: fechtm\*, fächtm\*, fäktm\*, fechtschol\*, fäktskol\*. Registren ger namn och sidor. |
+| `korp` | Fornsvenska, 1700-talsbrev, dagböcker, Kubhist-tidningar till 1770 | Långsam med alla korpusar. |
+| `kb-tidningar` | KB:s tidningar och småtryck från 1645 (data.kb.se) | Jokertecken; årtal skickas till API:t. Bild på hela sidan i `bild_url`. |
+| `mdz` | Bayerische Staatsbibliothek, OCR-fulltext | Flera ord = något av dem; `+ord +ord` för och, "fras". Ger bildutsnitt. |
+| `europeana` | Europeiska museer och bibliotek | Mest bilder; årtalsfiltret utesluter poster utan år. |
+| `libris`, `ksamsok` | Bibliotek, museer | Libris är lågprio (modern litteratur). |
+
+Källor med bot-spärr som bara nås via webbläsaren på Anders dator (Claude-appens
+inbyggda webbläsare, när datorn är ansluten till tråden): **Alvin** (öppna en ny flik
+för varje sökning, annars staplas sökorden; `resultList.jsf?query=<ord>&searchType=EXTENDED`),
+**DiVA** (Uppsalas konsistorieprotokoll 1624–, Sallanders utgåva, fri PDF), **Tartu ADA**
+(dspace.ut.ee) och **Deutsche Digitale Bibliothek / Archivportal-D**. **Doria** (Åbos
+konsistorieprotokoll) kräver en Cloudflare-kontroll som Anders själv klickar i; Claude
+gör det aldrig. Doria OAI-PMH (`www.doria.fi/oai/request`) ger metadata och
+bitstream-adresser från molnet. Finska **Digi** släpper inte in molnet; Åbotidningarna
+finns i `kb-tidningar`. Schemalagda körningar utan ansluten dator hoppar över dessa och
+nämner dem som öppna spår.
 
 ## A. Sökkön (varje timme 08–22)
 

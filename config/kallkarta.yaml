@@ -16,14 +16,14 @@ kallor:
      beskrivning: "Krigsrätter, regementsräkenskaper och mönsterrullor. Fäktövningar i armén och slagsmål med värja."}
   - {id: arkivdigital, grupp: Arkiv i Sverige, namn: "ArkivDigital", url: "https://www.arkivdigital.se/", automatisk: nej,
      beskrivning: "Betaltjänst med färgbilder av kyrkoböcker, domböcker och bouppteckningar. Bra för att följa enskilda fäktmästare."}
-  - {id: kb-tidningar, grupp: Bibliotek och text, namn: "KB, Svenska dagstidningar", url: "https://tidningar.kb.se/", automatisk: delvis,
-     beskrivning: "OCR-lästa tidningar från 1645. Annonser om fäktskolor och uppvisningar. Äldre årgångar söks även via Korp."}
+  - {id: kb-tidningar, grupp: Bibliotek och text, namn: "KB, Svenska dagstidningar", url: "https://tidningar.kb.se/", automatisk: ja,
+     beskrivning: "OCR-lästa tidningar och småtryck från 1645 via data.kb.se (källan kb-tidningar). Jokertecken, årtal, bild på hela sidan. Gav fäktmästarannonser 1763–1780, domen över fäktmästaren Borath 1756 och Palaestra svecana i fulltext."}
   - {id: korp, grupp: Bibliotek och text, namn: "Språkbanken Korp", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
      beskrivning: "Fulltext i fornsvenska texter, 1700-talsbrev och dagböcker samt äldre tidningar (Kubhist)."}
   - {id: libris, grupp: Bibliotek och text, namn: "Libris", url: "https://libris.kb.se/", automatisk: ja,
      beskrivning: "Alla svenska biblioteks samlingar. Används för att hitta tryck och för att kolla om något redan är publicerat."}
   - {id: alvin, grupp: Bibliotek och text, namn: "Alvin", url: "https://www.alvin-portal.org/", automatisk: delvis,
-     beskrivning: "Digitaliserade handskrifter och tryck från Uppsala, Lund, Linköping m.fl. Okatalogiserade fäktböcker kan gömma sig i samlingsband."}
+     beskrivning: "Digitaliserade handskrifter och tryck från Uppsala, Lund, Linköping m.fl. Bot-spärr (Anubis): sök via webbläsaren på Anders dator, en ny flik per sökning (annars staplas sökorden). Bara katalogtext. Har Palaestra svecana med Reitz illustrationer."}
   - {id: saob, grupp: Bibliotek och text, namn: "SAOB, Svenska Akademiens ordbok", url: "https://www.saob.se/", automatisk: delvis,
      beskrivning: "Beläggen för ord som fäktmästare, fäktskola och klopffäktare pekar direkt på äldre källor."}
   - {id: litteraturbanken, grupp: Bibliotek och text, namn: "Litteraturbanken", url: "https://litteraturbanken.se/", automatisk: delvis,
@@ -50,27 +50,31 @@ kallor:
      beskrivning: "Många saknar egen digital katalog. Kontakt per brev eller besök. Verktyget kan föreslå vilka orter som är värda att fråga."}
   - {id: danmark, grupp: Utlandet, namn: "Danmark: Rigsarkivet och Det Kgl. Bibliotek", url: "https://www.rigsarkivet.dk/", automatisk: nej,
      beskrivning: "Skåne, Halland och Blekinge före 1658 finns i danska arkiv."}
-  - {id: finland, grupp: Utlandet, namn: "Finland: Nationalbiblioteket och Riksarkivet", url: "https://digi.kansalliskirjasto.fi/", automatisk: delvis,
-     beskrivning: "Åbo akademi hade fäktmästare. Digitaliserade svenskspråkiga tidningar från 1771."}
+  - {id: finland, grupp: Utlandet, namn: "Finland: Nationalbiblioteket och Riksarkivet", url: "https://digi.kansalliskirjasto.fi/", automatisk: nej,
+     beskrivning: "Åbo akademi hade fäktmästare. Digi (tidningar från 1771) släpper inte in anrop från molnet; Åbotidningarna 1771–1792 finns också i KB:s tidningar."}
   - {id: baltikum, grupp: Utlandet, namn: "Estland och Lettland", url: "https://www.ra.ee/", automatisk: nej,
      beskrivning: "Reval och Riga under svensk tid. Riksregistraturet nämner fäktmästare i Reval 1664."}
   - {id: svarthuvuden, grupp: Utlandet, namn: "Svarthuvudenas arkiv (Reval), Staatsarchiv Hamburg och Tallinns stadsarkiv", url: "https://www.ra.ee/", automatisk: nej,
      beskrivning: "Revals Svarthuvuden höll Renn- und Stechspiele årligen från 1432. Hittad av bevakningen gillen-fechtschulen 2026-12-04."}
   - {id: tidig-fornsvenska, grupp: Bibliotek och text, namn: "Fornsvenska texter i Språkbanken (FSV-korpusarna)", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
      beskrivning: "Sök bara i FSV-korpusarna (snabbt). Gav skirma = fäkta i Didrikskrönikan och Ivan Lejonriddaren. Hittad av bevakningen vapenträning före 1600."}
-  - {id: tyskland, grupp: Utlandet, namn: "Tyskland: MDZ, Deutsche Digitale Bibliothek, Handschriftencensus", url: "https://www.digitale-sammlungen.de/", automatisk: nej,
-     beskrivning: "Fechtschulbriefe, Marxbrüder och Federfechter. Svenska provinser i Pommern och Bremen-Verden."}
-  - {id: europeana, grupp: Utlandet, namn: "Europeana", url: "https://www.europeana.eu/", automatisk: nej,
-     beskrivning: "Samlad sökning i europeiska museer och bibliotek."}
+  - {id: tyskland, grupp: Utlandet, namn: "Tyskland: MDZ, Deutsche Digitale Bibliothek, Handschriftencensus", url: "https://www.digitale-sammlungen.de/", automatisk: delvis,
+     beskrivning: "Fechtschulbriefe, Marxbrüder och Federfechter. Svenska provinser i Pommern och Bremen-Verden. MDZ söks automatiskt (källan mdz). DDB och Archivportal-D har bot-spärr och API-nyckel: sök via webbläsaren."}
+  - {id: europeana, grupp: Utlandet, namn: "Europeana", url: "https://www.europeana.eu/", automatisk: ja,
+     beskrivning: "Samlad sökning i europeiska museer och bibliotek (källan europeana, öppen demonyckel eller EUROPEANA_KEY). Mest bilder och tryck; årtalsfiltret utesluter poster utan år."}
   - {id: google-books, grupp: Internet i stort, namn: "Google Books, Internet Archive och HathiTrust", url: "https://books.google.com/", automatisk: delvis,
      beskrivning: "Äldre lokalhistoria, matriklar och tryckta källutgåvor där fäktmästare kan nämnas i förbigående."}
-  - {id: tartu-senat, grupp: Utlandet, namn: "Tartu: Academia Gustavianas senatsprotokoll 1632–1656 (Tering)", url: "https://dspace.ut.ee/", automatisk: delvis,
-     beskrivning: "Tryckt utgåva i fyra band, digitaliserad som PDF. Rätt källa för exercitiemästare i Dorpat. Hittad av sökningen om Dorpat 2026-12-04."}
-  - {id: abo-konsistorium, grupp: Utlandet, namn: "Åbo akademis konsistorieprotokoll (Consistorii academici Aboensis äldre protokoller)", url: "https://www.doria.fi/", automatisk: nej,
-     beskrivning: "Tryckta 1884–1940, digitaliserade i Doria. Bör nämna fäktmästaren efter 1684 och släkten Porath. Hittad av sökningen om Åbo 2026-12-04."}
-  - {id: uu-konsistorium, grupp: Universitet, namn: "Uppsala universitets konsistorieprotokoll från 1624 (tryckta)", url: "https://www.uu.se/", automatisk: nej,
-     beskrivning: "Bör nämna fäktmästaren Johan Weidigh (Weidigk, Wedige; tidigare felläst Walding) 1638–1663 och språkmästaren 1638. Utg. Sallander, klar 1977. Hittad av sökningen om brevet 1638."}
+  - {id: tartu-senat, grupp: Utlandet, namn: "Tartu: Academia Gustavianas senatsprotokoll 1632–1656 (Tering)", url: "https://dspace.ut.ee/", automatisk: nej,
+     beskrivning: "Tryckt utgåva i fyra band, PDF i ADA (dspace.ut.ee). Nås inte från molnet men via webbläsaren på Anders dator. Där finns också arkivförteckningen Academia Gustaviana. Academia Gustavo-Carolina. Arhiivifond (2015)."}
+  - {id: abo-konsistorium, grupp: Utlandet, namn: "Åbo akademis konsistorieprotokoll (Consistorii academici Aboensis äldre protokoller)", url: "https://www.doria.fi/handle/10024/167652", automatisk: nej,
+     beskrivning: "Tryckta 1884–1940, i Doria med PDF och OCR-text (bitstream .pdf.txt). Doria har en Cloudflare-kontroll som Anders klickar i en gång i webbläsaren; OAI-PMH (metadata) fungerar från molnet. Bör nämna fäktmästaren efter 1684 och släkten Porath."}
+  - {id: uu-konsistorium, grupp: Universitet, namn: "Uppsala universitets konsistorieprotokoll från 1624 (tryckta, Sallander)", url: "https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1077219", automatisk: nej,
+     beskrivning: "Akademiska konsistoriets protokoll 1624– (Skrifter rörande Uppsala universitet C:18), fritt som PDF i DiVA och som textkorpus i HistCorp. DiVA nås via webbläsaren på Anders dator. Bör nämna fäktmästaren Johan Weidigh 1638–1663."}
   - {id: annerstedt, grupp: Universitet, namn: "Annerstedt, Upsala universitets historia (1877–1914), Runeberg", url: "https://runeberg.org/acuuhi/", automatisk: delvis,
      beskrivning: "OCR-text på Runeberg med personregister. Har Weidigk 1638 (I, s. 285, 321) och Jakob de Charlier (II, s. 350). Hittad av sökningen om Walding 2026-12-04."}
   - {id: hovstat, grupp: Arkiv i Sverige, namn: "Hovstatens räkenskaper 1650–1665 (Kammararkivet)", url: "https://sok.riksarkivet.se/", automatisk: nej,
      beskrivning: "Bör visa hovfäktmästaren Aegidius Charliers lön under Kristina och Karl X Gustav. Hittad av sökningen om Charlier 2026-12-04."}
+  - {id: riksdag, grupp: Arkiv i Sverige, namn: "Ståndsriksdagens protokoll 1627–1865 (Språkbanken)", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
+     beskrivning: "Alla fyra stånden plus bihang, riksdagsakter och beslut, ca 65 miljoner ord (källan riksdag). Gav Riddarhusets planerade fäktskola 1633–1640, Poraths ansökningar 1726–1738 och fäktmästaren Borath i 1756 års kupp. Tillagd 2026-12-05."}
+  - {id: mdz, grupp: Utlandet, namn: "MDZ, Bayerische Staatsbibliothek (digitale-sammlungen.de)", url: "https://www.digitale-sammlungen.de/", automatisk: ja,
+     beskrivning: "Tyska tryck och handskrifter med OCR-fulltext och bildutsnitt (källan mdz). Fechtschulen, Fechtbücher, akademikalendrar och tidningar. Flera ord = något av dem; använd +ord för och, citattecken för fras. Tillagd 2026-12-05."}
