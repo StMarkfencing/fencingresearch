@@ -1,0 +1,307 @@
+# Sökkön 2026-12-05: tre sökningar från artikelverktyget (Fencing masters in seventeenth-century Sweden).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-smxa8teix2
+    titel: "Brevet 1649 om Weidigh är hittat, och Aegidius Charlier blev pagernas fäktmästare redan 1647"
+    typ: sokning
+    kalla: smxa8teix2
+    datum: "2026-12-05"
+    syfte: >-
+      Uppgiften om 300 daler på akademiens stat 1649 bygger bara på Annerstedt; brevet 30 juni 1649
+      till Kammarkollegiet bör hittas.
+    sammanfattning: |-
+      Luckan är fylld. Brevet den 30 juni 1649 till Kammarkollegiet står i riksregistraturet (B/259, bild A0038754_00531–532). Drottningen har på "Woltzerarens i Upsala Johan Wedeges" begäran beviljat att han får ut den lön som förmyndarregeringen lovat honom och som han nu i flera år inte fått, eftersom han "af Staten skall wara uthelåten". Kammaren ska betala resten för alla åren och sedan föra upp honom på staten för samma tjänst, "så länge han sig der i Upsala wid bemelte Woltizerande bruka låter". Det bekräftar Annerstedt, men med en skillnad som artikeln bör ta med: 1649 kallas han bara voltigeur, inte fäkt- eller dansmästare. Namnformen Wedege knyter också ihop Weidigh 1638 med Johan Wedige, voltigiermästare 1663: det är nästan säkert samma man, som undervisade i Uppsala i minst 25 år.
+
+      Sökningen gav dessutom ett större fynd. I januari 1647 utfärdade drottning Kristina en fullmakt för "Egidius de Charlier att wara Wår Fächtare för wåre Pagier" (B/238, bild A0038733_00048–49). Han ska öva fäktkonsten med pagerna "tuenne reeser om dagen" och får 600 riksdaler om året ur hovstatens medel. Det flyttar Aegidius Charlier sju år bakåt, från 1654 till 1647, och ger en ovanligt konkret uppgift om undervisningen vid hovet: två lektioner om dagen. 1651 nämner en hovrättsakt att en tomt där Drottninggatan och Munklägersgatan korsar varandra delvis sålts till "Fransöske Fächtemästaren", sannolikt samma man, som 1661–64 ägde en gård vid Drottninggatan.
+
+      Ett tredje fynd visar fäktning som nöje bland unga män i Stockholm 1649: två bekanta från Rörstrand tar ner två fäktsvärd från väggen, "bägge uthan bollar på uddarne", fäktas på skämt, och den ene får en stöt under ögat och dör. Rätten dömer det som vådadråp men säger att det var oaktsamt att fäktas med svärd utan knapp.
+    grupper:
+      - rubrik: "Aegidius de Charlier blir fäktmästare för drottningens pager, januari 1647"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet januari 1647 (SE/RA/1112.1/B/238, bild A0038733_00048–49). Marginalrubrik:
+          "Fullmacht för Egidio de Charlier att wara Fächtare för Kongl. M:tz pagier". Kristina förordnar
+          "Manhafftig Egidius de Charlier att wara Wår Fächtare för wåre Pagier". Han ska fäktkonsten
+          "troligen, och flijteligen tuenne reeser om dagen öfuer och exercera" och uppföra sig som en
+          uppriktig och god fäktare bör. Lönen är 600 riksdaler eller 900 daler silvermynt om året, betald
+          av de medel som är anslagna till hovstaten. Läst i ALTO-texten; marginalrubriken har AI-läsningen
+          "charter"/"hächtare", brödtexten tydligt Charlier och Fächtare.
+        hema: >-
+          Ny uppgift. Aegidius Charlier var känd från 1654 (Kristinas anvisning) till 1664 (brev om
+          resterande lön, rapporterat 4 december). Fullmakten visar att han anställdes redan 1647, att
+          hans elever var hovets pager och att undervisningen skulle ske två gånger om dagen. Det är den
+          mest konkreta uppgiften om fäktundervisning vid det svenska hovet under 1600-talet som verktyget
+          hittat, och den gör Charlier till hovfäktmästare i minst 17 år.
+        uppfoljning: >-
+          Sök Charlier i hovstatens räkenskaper 1647–1654 (Slottsarkivet, hovförtäringsstaten). Sök pagernas
+          övriga lärare 1647 (pagehovmästare, dansmästare). Kontrollera på bilden om marginalrubriken säger
+          "Fächtare" eller "Fächtmästare".
+        utdrag: |-
+          Fullmacht för Egidio de Charlier att wara Fächtare för Kongl. M:tz pagier.
+          Wij Christina p. Göre Witterligit, att Wij hafua tillbetrodt och för godh förordnat, efftersom Wij och i krafft af detta Wårt öpne bref, tillbetroo och förordne, brefwisare, Manhafftig Egidius de Charlier att wara Wår Fächtare för wåre Pagier. Och såsom han näst den trooheet, plicht och Hörsamheet ther medh Oß och Sueriges Chrono han förbunden ähr, skahl Fächtekonsten troligen, och flijteligen tuenne reeser om dagen öfuer och exercera och in summa sigh så förholla, som Een oprichtig och godh fächtare ägnar och höör, och han thet för oß [kan] ansuara: Altså och på det han sitt kall deste flijtigare och bättre må kunna förrätta och effterkomma, Ty bestå Wij honom till Åhrlig löhn Sexhundradhe Rijkzdaler eller Nyohundradhe Silfuer M:t, Huilcket honom af dhe kunter [?], som till wår Hofstat äre eller warda förordnadhe, skola blifua åhrligen tillstälte och lefuereradhe. Här alle som Wederböhre, hafue sig att effterrätta. [I marginalen:] wara förplichtat att lähra Wåre pagier wähl fächta.
+        utdrag_kalla: "Riksregistraturet januari 1647, SE/RA/1112.1/B/238, bild A0038733_00048 (rubrik) och A0038733_00049. Riksarkivets AI-tolkade text (ALTO), normaliserad på några ställen; osäkra ord markerade [?]. Inte kontrollerad mot bilden."
+        oversattning: |-
+          Fullmakt för Egidius de Charlier att vara fäktare för Hennes Majestäts pager.
+          Vi Kristina gör veterligt att vi har anförtrott och förordnat, och genom detta öppna brev anförtror och förordnar, brevets innehavare, den manhaftige Egidius de Charlier att vara vår fäktare för våra pager. Utöver den trohet, plikt och lydnad han är skyldig oss och Sveriges krona ska han troget och flitigt öva och träna fäktkonsten två gånger om dagen, och över huvud taget uppföra sig som det anstår en uppriktig och god fäktare och som han kan stå till svars för inför oss. För att han desto flitigare och bättre ska kunna sköta sitt kall ger vi honom i årlig lön sexhundra riksdaler eller niohundra daler silvermynt, som ska betalas till honom varje år av de medel som är eller blir anslagna till vår hovstat. [I marginalen:] Han är skyldig att lära våra pager att fäkta väl.
+        kontext: |-
+          Brevet står i riksregistraturet, kansliets kopiebok över utgående kungliga brev, i januari 1647, mitt bland donationer och konfirmationer. Kristina var då 20 år och hade regerat själv sedan 1644. Pagerna var unga adelsmän som tjänade vid hovet och samtidigt fick sin uppfostran där; adelns riksdagsprotokoll 1633 säger uttryckligen att kungen ändå måste hålla fäkt-, dans- och ridmästare för hovets skull och att ungdomen vid hovet kan öva hos dem.
+
+          "Fächtare" är här en titel, inte bara en beskrivning: han är hovets fäktare, den som undervisar. Två lektioner om dagen är mycket för en enskild lärare och tyder på att pagerna övade i grupp, sannolikt med rapir. Lönen, 600 riksdaler, är dubbelt så hög som Weidighs 300 daler i Uppsala och visar hur mycket högre en hovtjänst värderades.
+
+          Charlier finns sedan i källorna fram till 1664: Kristinas anvisning 1654, en "fransk fäktmästare" som köpt mark vid Drottninggatan 1651 (se nedan), "Fächtmästaren Charles" 1661, gården på Norrmalm 1661–64 och brevet 1664 om lön för tjänst under tre regenter. Fullmakten 1647 gör honom till den länk mellan Bellenden (1618–1629) och Porath (1677–1703) som artikeln saknade.
+        traffar: [06ddcfd67ec2ead9]
+
+      - rubrik: "Brevet 30 juni 1649: voltigeuren Johan Wedege i Uppsala får sin innestående lön och förs upp på staten"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet juni 1649 (B/259, bild A0038754_00531–532), till Kammarrådet. Kristina har på
+          "Brefwysares Woltzerarens i Upsala Johan Wedeges" begäran beviljat att han får ut sin lön, som
+          förmyndarregeringen lovat honom men som nu i flera år inte betalats eftersom han är utelämnad
+          ur staten. Kammaren ska betala honom för alla år som resterar och sedan föra upp honom på staten
+          "för samma beställning", så länge han är verksam i Uppsala med voltige.
+        hema: >-
+          Fyller artikelns lucka: Annerstedts uppgift har nu en primärkälla. Brevet visar också att
+          tjänsten 1649 uppfattades som en voltigetjänst, inte i första hand fäktning, och att namnet skrevs
+          Wedege. Det stärker att Weidigh 1638 och voltigiermästaren Wedige 1663 är samma person.
+        uppfoljning: >-
+          Sök Wedege/Weidigh i Uppsala universitets räkenskaper och konsistorieprotokoll 1649–1663
+          (Sallanders utgåva i DiVA, via webbläsaren på Anders dator). Se om någon annan var fäktmästare i
+          Uppsala mellan 1649 och 1663.
+        utdrag: |-
+          [Till Kammarrådet, 30 juni 1649] ... Efter som Wij Nådigst hafwe resolverat, och på Brefwysares Woltzerarens i Upsala Johan Wedeges underdånige och trägne anhållande, bewekte af serdeles skähl och Motiver, bewiljat, att han skall må uthbekomma sin Löhn, som honom af wåre för detta warande förmyndare och RiksRegeringh i Wår Minorennitet är tillsagd worden, och honom nu för någre åthskillige åhr tillbaka, emädhan han af Staten skall wara uthelåten, skall restera; Dhet är fördenskull Wår Nådige willje och befallningh, att I ställe Eder sådant till efterrättelse, och så läge, att han Wedege, samma sin Löhn, som honom den först tillsagd, och i staten på hans person opförd war, för alle åhren tillbaka som honom den resterar, må, medh första som skee kan, mechtig blifwa, låtandes honom sedhan opföras på Staten för samma beställning, och den oqwalt niuta och behålla, så länge han sig der i Upsala wid bemelte Woltizerande bruka låter. Ther medh skeer etc. Befalle etc. Christina.
+        utdrag_kalla: "Riksregistraturet juni 1649, SE/RA/1112.1/B/259, bild A0038754_00531 och A0038754_00532 (daterat Stockholm 30 juni 1649). Riksarkivets AI-tolkade text, normaliserad; inte kontrollerad mot bilden."
+        oversattning: |-
+          Eftersom vi i nåd har beslutat, efter brevets innehavare voltigeuren i Uppsala Johan Wedeges underdåniga och enträgna begäran och av särskilda skäl, att han ska få ut den lön som våra förmyndare och riksregeringen under vår minderårighet lovade honom, och som nu i flera år resterar eftersom han ska ha blivit utelämnad ur staten, är det vår vilja att ni rättar er efter detta och ordnar så att Wedege snarast möjligt får den lön som först lovades honom och som stod uppförd på staten på hans namn, för alla år som resterar. Låt honom sedan föras upp på staten för samma tjänst och få behålla den ostört så länge han är verksam i Uppsala med voltige.
+        kontext: |-
+          Brevet är det som Annerstedt (Upsala universitets historia I, s. 321 not 2) hänvisar till: tjänsten var "uteglömd" i 1648 års stat och fördes in igen 1649. Förmyndarregeringen hade 1638 lovat 300 daler om året. Det nya är att brevet bara talar om voltige ("Woltzerare", "Woltizerande"), inte om fäktning och dans som fullmakten 1638.
+
+          Det kan betyda att Wedege med tiden renodlade sin tjänst, eller att kansliet bara skrev den del som stod på staten. 1663 får "Johan Wedige" fullmakt som voltigiermästare vid den nya exercitiestaten, medan fäktningen går till kapten Jacob de Charlier. Brevet 1649 visar att den uppdelningen fanns i praktiken redan 14 år tidigare.
+        traffar: [43429b0e8aba42b6]
+
+      - rubrik: "Två unga män fäktas på skämt med fäktsvärd utan knapp, och den ene dör, Stockholm 1649"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Stockholms tänkebok 1649 (A 1 a/9, bild 71000564_00139–141) och Svea hovrätt (E VI a 3 aa/20,
+          bild A0068418_00193). Erich Hansson, skrivare på Rörstrand, och Swen Pedersson har varit på krogen
+          med Lennart Ribbing och kommer till en änkas hus på Norrmalm. Där ser de "tu Fächte Swärd på
+          därggian hängiande, bägge Uthan bollar på Uddarne", tar ner dem "och hadhe lust budhen att fächta".
+          Erich säger att om den ene råkar stöta den andre ska det inte tas illa upp, och varnar: "sätter
+          intet så huffwudet fram, achtar ansichtet". I tredje gången får Swen en stöt under ena ögat och dör.
+          Rätten dömer vådadråp men anmärker att Erich tagit ett "fächteswärd som ingen Boll eller knapp
+          hadhe" och därmed varit oaktsam.
+        hema: >-
+          Ovanligt levande bild av fäktning som sällskapsnöje och övning bland unga män utanför hov och
+          universitet. Visar att fäktsvärd hängde på väggen i ett vanligt hus, att de normalt hade en boll
+          eller knapp på udden, och att man fäktades med stötar mot ansiktet. Inte känt i HEMA-litteraturen.
+        uppfoljning: >-
+          Läs hela målet i hovrätten (E VI a 3 aa/20) för fler detaljer om svärden och vem som ägde dem.
+          Ta bildutsnitt till artikeln.
+        utdrag: |-
+          När dhe inkommo i hennes huuß, gingo the up i Stugun, fordrade ett stoop öhl, och i thet samma bleff Erich och Swen warse tu Fächte Swärd på därggian [väggen] hängiande, bägge Uthan bollar på Uddarne, dem greepo dhe bådhen till, män ingen aff them, som bewißade, kunde seya, hwilcken thera togh först till fächte swärden, uthan de hadhe lust budhen att fächta; När the ginge till samma, sadhe Erich till Swän, om then eena råkare stöta then andra skall han dhet icke illa eller till onda uptaga, det Swän bejakade, drabbadhe så tillsammans; första gången lopp Swän under medh Erich, tå sadhe Erich, om i [I] haftt een wederpart emoot Eder, hadhe i fått skada; andre gången dhe trädde tillsammans, sadhe Erich till Swän, sätter intet så huffwudet fram, achtar ansichtet, wille och medh fächtandet der medh affstått; Ribbingen rådde dem och derifrån: Män Swen sadhe Noch een måhl, ther på stego the än een gång samman, och lyckades icke bättre än att Swen bekom skadha under det eena ögat, så att han föll strax baklängs om kull, och talade icke ett ord mehra.
+          [Domen:] ... Doch lickwell emedan han sielf bekänner sigh wettandes och seendes haffwa tagit ett fächteswärd som ingen Boll eller knapp hadhe, således een stoor försummelse och Oachtsamheet begångit ...
+        utdrag_kalla: "Stockholms magistrat och rådhusrätt, tänkebok 1649, SE/SSA/0138/A 1 a/9, bild 71000564_00140 och 71000564_00141. Riksarkivets AI-tolkade text, normaliserad; inte kontrollerad mot bilden."
+        oversattning: |-
+          När de kom in i hennes hus gick de upp i stugan och beställde ett stop öl, och då fick Erich och Swen syn på två fäktsvärd som hängde på väggen, båda utan bollar på uddarna. De tog dem båda, men ingen av vittnena kunde säga vem som tog fäktsvärden först; de hade båda lust att fäktas. När de började sade Erich till Swen att om den ene råkade stöta den andre skulle han inte ta illa upp, och Swen höll med. Så drabbade de samman. Första gången sprang Swen in under Erich, och Erich sade: hade ni haft en verklig motståndare hade ni blivit skadad. Andra gången de gick ihop sade Erich: sätt inte fram huvudet så, akta ansiktet, och ville sluta fäktas. Ribbing rådde dem också att sluta. Men Swen sade: en gång till. De gick ihop en gång till, och det gick inte bättre än att Swen fick en skada under ena ögat, föll genast baklänges och sade inte ett ord mer.
+          [Domen:] Men eftersom han själv erkänner att han medvetet tog ett fäktsvärd som inte hade någon boll eller knapp har han gjort sig skyldig till stor försummelse och oaktsamhet.
+        kontext: |-
+          Tänkeböckerna är Stockholms rådhusrätts protokoll. Målet togs upp i januari 1649 och överklagades till Svea hovrätt, där en av de inblandade berättar att Swen "präsenterade" ett av svärden för honom och nödgade honom att fäktas, "doch sådant uthan någon ondska". Erich Hansson var skrivare på Rörstrand, kronans gård norr om staden, där drottningen samma år började inrätta en riddarskola (se rapporten om Riddarhuset).
+
+          "Fäktsvärd" (Fechtschwert) var ett övningsvapen, ofta en rapir eller ett trubbigt svärd, som normalt hade en boll eller knapp på udden. Att rätten ser det som en försummelse att fäktas utan knapp visar att bruket var välkänt. Erichs råd "sätt inte fram huvudet, akta ansiktet" är en av de få repliker från en svensk fäktövning på 1600-talet som bevarats.
+        traffar: [61f4a6965742b4bc, 4a66cd340119e2c3, 1534d54ffcb4fb66, bcf4f936cb84ceab]
+
+      - rubrik: "En fransk fäktmästare köper mark vid Drottninggatan i Stockholm, före 1651"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Svea hovrätt 1651 (E VI a 3 aa/22, bild A0068420_00200). Borgmästare och råd i Stockholm svarar i
+          ett mål om en tomt på Norrmalm där stora Drottninggatan och Munklägersgatan korsar varandra.
+          Ägarens företrädare kunde inte bebygga hela tomten "uthan haffwer een deel der aff medh wår tellße
+          sållt till Fransöske Fächtemästaren".
+        hema: >-
+          Visar en fransk fäktmästare som fastighetsägare i Stockholm omkring 1650. Med största sannolikhet
+          Aegidius Charlier, som 1661–64 ägde en gård vid Drottninggatan på Norrmalm och som 1647 blivit
+          hovets fäktare. Att han kallas "den franske fäktmästaren" utan namn visar att han var den ende.
+        uppfoljning: "Leta upp tomten i Stockholms tomtböcker och Norrmalms magistrats protokoll 1645–1651."
+        traffar: [2167b38a32b7f62c]
+
+      - rubrik: "Andra exercitiemästare vid hovet och i Uppsala 1646–1651"
+        vikt: 2
+        forklaring: >-
+          Hovdansmästaren Jacques des Ausnes antas 1651 med 800 daler (B/273). Italienske språkmästaren
+          Julius Caesar Baldironi i Uppsala ska få sin lön 1649 (B/258).
+        hema: "Bakgrund: samma år som Charlier och Wedege fanns en hel uppsättning exercitiemästare vid hovet och i Uppsala."
+        traffar: [e19e8c0128f1d24e, 0ab038c954a903a9]
+
+      - rubrik: "Brus: borgaren Jacob Wedige i Växjö 1648"
+        vikt: 1
+        forklaring: "En borgare i Växjö som får böter efterskänkta för ett dråp; har inget med Weidigh att göra."
+        traffar: [424df6d65b738908]
+
+  - id: r-2026-12-05-smxa8tecw1
+    titel: "Ingen fäktmästare vid Riddarhuset 1640–1680, men en kunglig riddarskola på Rörstrand 1649–1651"
+    typ: sokning
+    kalla: smxa8tecw1
+    datum: "2026-12-05"
+    syfte: >-
+      Planerna 1633–1640 är belagda men inte att någon fäktmästare faktiskt anställdes vid Riddarhuset.
+    sammanfattning: |-
+      Luckan går inte att fylla: det finns inget belägg för att Riddarhuset anställde en fäktmästare 1640–1680. Adelsståndets riksdagsprotokoll nämner fäktmästare vid Riddarhuset bara i planerna 1633–1640, och därefter talar adeln om exercitier som något föräldrar och förmyndare ska ordna, inte huset. Riksarkivets AI-tolkade handskrifter har ingen fäktmästare kopplad till Riddarhuset under perioden, och när kapten Porat 1738 ber om ett rum på Riddarhuset för en fäktskola finns uppenbarligen ingen. Artikeln bör alltså säga att planerna aldrig förverkligades, åtminstone inte före 1680.
+
+      Däremot hittades det som kan ha varit förverkligandet av tanken på annat håll. Drottning Kristina inrättade 1649–1651 en kunglig "Riddare Schole" eller "Academia Equestris" på Rörstrand utanför Stockholm. I mars 1651 antas Johannes Danneux som fransk språkmästare där med 600 daler, räknat från 1 januari. Två månader senare ändrar drottningen sin "förre Intention medh Röörstrandh" och skänker gården till Karl Gustav, och 1652 nämner en hovrättsakt drottningens beslut om "Röstrandh Academiens instauration". Skolan är känd i språkhistorisk litteratur (Kleberg 1953) som en kortlivad adelsakademi där bland annat fäktning lärdes ut, men någon namngiven fäktmästare där har vi inte hittat. En rimlig kandidat är Aegidius Charlier, som 1647 blivit fäktare för drottningens pager (se rapporten om Weidigh), men det är en gissning.
+
+      Adelns egna normer visar varför frågan var viktig. Ett förslag till förmyndarordning i adelns riksdagshandlingar 1645 kräver att adliga ynglingar som inte vill studera ska hållas till "rijda, fächta och annat slicht", och att ingen yngling får gå sysslolös utan ska övas i "Rijdande, fechtande, Tornerande, drillande". 1672 vill adelns utskott att ungdomen lägger grunden i studier och exercitier hemma innan den reser utomlands. Fäktning var alltså en del av adelns uppfostran, men ansvaret låg hos familjerna, hovet och universitetet, inte hos Riddarhuset.
+    grupper:
+      - rubrik: "Kristinas riddarskola på Rörstrand: fransk språkmästare antas 1651, skolan läggs ner samma år"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet mars 1651 (B/271, bild A0038766_00228–229): order till kammaren att betala
+          "Fransöske Språkmestaren på Riddare Academien Johan Danneux", som antagits som fransk språkmästare
+          "uthi wår Riddare Schole på Röörstrandh" med 600 daler silvermynt om året från 1 januari 1651, och
+          hans latinska fullmakt som "Professor Linguae Gallicae in Academia Equestri", utfärdad eftersom
+          drottningen vill att "ad informationem juventutis nobilis in Academia Nostra Equestri" lärare i
+          olika exercitier och studier ska tillsättas. Maj 1651 (B/272, bild A0038767_00209): donation av
+          Rörstrand till Karl Gustav, sedan drottningen "funnit för gott att göra en förändring opå wår förre
+          Intention medh Röörstrandh". Svea hovrätt 1652 (E VI a 2 aa/138, bild A0068057_00497): en part
+          ville köpa en gård när han förnam "dett Kongl. May:tt giorde Disposition om Röstrandh Academiens
+          instauration".
+        hema: >-
+          Den kungliga riddarakademin på Rörstrand är det enda belagda försöket under 1600-talets mitt att
+          ge adelns söner exercitier i en egen skola i Stockholm, alltså det Riddarhuset planerade 1633–1640.
+          Den är känd i språkhistorien men inte i HEMA-litteraturen, och fäktläraren är okänd. För artikeln:
+          nämn Rörstrand som kronans motsvarighet till Riddarhusets planer, med reservation för att
+          fäktundervisningen bara är belagd i litteraturen.
+        uppfoljning: >-
+          Läs riksregistraturet 1649–1651 sida för sida kring Rörstrand (B/258–B/272) efter andra lärare,
+          särskilt "Fechtmeister", "Exercitiemeister" och "Academia Equestris". Läs Kleberg, "Spanska språket
+          i 1600-talets Sverige", Lychnos 1953, för källhänvisningar. Sök Rörstrands räkenskaper i
+          Kammararkivet.
+        utdrag: |-
+          Ordre till Cammaren för Fransöske Språkmestaren på Riddare Academien Johan Danneux.
+          Christina p. Tro Män Respective Rijkz och Cammar Rådh, Aldenstund wy hafwe antaget och bestelt brefwijsare Johannes Danneux för Fransöske Språkmestare och Professor Gallicae Linguae uthi wår Riddare Schole på Röörstrandh, och honom förordnadt till Åhrlig Löhn, ther wydh Sexhundradhe dhr Sölfrmynt, Hwarföre och endoch samma hans bestelning är i denna Månaden och under detta dato uthferdigat, Meden wy lijkwel hafwe resolverat, att samma hans Löhn skall leggias till angå ifrån den 1 Januarij nästförleden: Ty är hele med wår Nådige willie och befalning, att I stelle Eder thenne wår resolution till effterrettelße ...
+          Constitutio muneris Professoris Linguae Gallicae in Academia Equestri pro Johanne Danneux. Nos Christina etc. Constare volumus ... Quod cum curae Nobis sit, ut ad informationem juventutis nobilis in Academia Nostra Equestri nonnulli variorum exercitiorum studiorumve periti viri et Professores constituantur ...
+        utdrag_kalla: "Riksregistraturet mars 1651, SE/RA/1112.1/B/271, bild A0038766_00228 och A0038766_00229. Riksarkivets AI-tolkade text, normaliserad (AI-texten har bl.a. 'Pransöske', 'Robilis', 'exercittaren'); inte kontrollerad mot bilden."
+        oversattning: |-
+          Order till kammaren om den franske språkmästaren vid riddarakademin, Johan Danneux.
+          Kristina osv. Trogna män, riks- och kammarråd. Eftersom vi har antagit och anställt brevets innehavare Johannes Danneux som fransk språkmästare och professor i franska språket vid vår riddarskola på Rörstrand och gett honom en årlig lön där på sexhundra daler silvermynt, och fastän hans fullmakt är utfärdad denna månad och detta datum ändå har beslutat att lönen ska räknas från den 1 januari, är det vår vilja att ni rättar er efter detta beslut.
+          Fullmakt som professor i franska språket vid riddarakademin för Johannes Danneux. Vi Kristina vill göra veterligt ... Eftersom det ligger oss om hjärtat att några män och professorer som är kunniga i olika övningar och studier tillsätts för att undervisa den adliga ungdomen vid vår riddarakademi ...
+        kontext: |-
+          Rörstrand var en kunglig gård vid Karlbergssjön, norr om Stockholms dåvarande stad. "Riddare Schole", "Riddare Academien" och "Academia Equestris" betyder samma sak: en adelsakademi efter tysk och fransk förebild, där unga adelsmän lärde sig språk, ridning, fäktning, dans och fortifikation. Kleberg (Lychnos 1953) dateras den till 1649–1650; den spanske språkmästaren Jacopo del Pozzo flyttades dit från Uppsala våren 1649. Riksregistraturet visar nu att den fortfarande fick nya lärare i mars 1651.
+
+          Två månader senare skänktes Rörstrand till tronföljaren Karl Gustav, och donationsbrevet säger öppet att drottningen ändrat sin "förra avsikt" med gården. Därmed var riddarskolan i praktiken slut. Det passar med att Kristina 1651 började tala om att abdikera och att kronans finanser var ansträngda.
+
+          För fäktningens historia betyder det att Stockholm omkring 1650 hade tre platser där adelns ungdom kunde lära sig fäkta: hovet (Charlier och pagerna), riddarskolan på Rörstrand och privata lärare, medan Riddarhusets planer stannade på papperet. Uppsala hade sin exercitiemästare sedan 1638.
+        traffar: [fb3233830e319a00, a47da8861081fa8e, 4e0c9834de902a0c, c4804702ee2326dd, e92717b4e81f0d93]
+
+      - rubrik: "Adelns förmyndarordning 1645: ynglingar ska hållas till ridning, fäktning och tornering"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Bilaga i adelsståndets riksdagsprotokoll (förslag om förmyndare och adliga barns uppfostran, s.
+          249–250, Språkbankens korpus): den som inte har lust till studier ska "holles ock till andre
+          Ridderlige öfninger, medh rijda, fächta och annat slicht, som een Adelsman i framtiden är nyttigt
+          och wäl anstår", och "ingen yngling skal tillstädias Lättia, uthan holias anten till studierne,
+          fremmande Tungomåhl, Räknekonsten, Rijdande, fechtande, Tornerande, drillande, så ock andre
+          Ridderlige Exercitia", så att han kan pryda adeln vid hovet och inte behöver skämmas när främlingar
+          kommer. 1672 vill adelns utskott att ungdomen inte får resa utomlands förrän den lagt grunden i
+          religion, studier och exercitier hemma.
+        hema: >-
+          Visar att fäktning ingick i adelns egen norm för uppfostran, men att ansvaret låg hos förmyndare
+          och familj. Förklarar varför Riddarhuset inte behövde någon fäktmästare: undervisningen köptes
+          privat, vid hovet eller i Uppsala.
+        traffar: [eb246a11b646ea12, 2fd74c826955a039]
+
+      - rubrik: "Brus: vapenformeln i adelsbrev"
+        vikt: 1
+        forklaring: "Adelsbrev säger att ätten får bruka vapnet i alla ridderliga saker, 'i fält, slaktningar, stormande, skärmytslingar, tornerande, ringrännande'. Standardformel, inte fäktning."
+        traffar: [4ed510129210bb03]
+
+  - id: r-2026-12-05-smxa8te690
+    titel: "Porath: inga nya primärkällor för hovtjänst och adlande, men en fäktskola i Stockholm 1678"
+    typ: sokning
+    kalla: smxa8te690
+    datum: "2026-12-05"
+    syfte: >-
+      Belägg för hovtjänst, ursprung, undervisning av kungligheter, adlande och dödsår saknas i underlaget
+      och har strukits ur texten.
+    sammanfattning: |-
+      Luckan går inte att fylla med de källor verktyget når. Riksarkivets AI-tolkade handskrifter 1675–1705 har ingen fullmakt för Porath som hovfäktmästare, inget adelsbrev och ingen uppgift om var han kom ifrån; träffarna på Porath, Borat och Pourat är de redan kända Stockholmsmålen (1686, 1690, 1695) och mycket brus (borat är ett sidentyg). Uppgifterna som strukits ur artikeln finns däremot i sekundärlitteraturen: Hans Jörnlinds uppsats "Didrik von Porat" (Kungshamns historiska fäktskola, 2012) bygger på adelsbrevet och kyrkböckerna och uppger att han reste med en svensk ambassad till Ryssland 1662, studerade fäktning i Tyskland och Frankrike, blev hovfäktmästare 1677, adlades 24 april 1699 (introducerad 1701 som nr 1381), bodde vid Själagårdsgatan och dog 15 februari 1703. Tersmeden 2012 ger 1677 för hovtjänsten. Att han undervisade Karl XI och Karl XII bygger i litteraturen på dedikationen i Palaestra Svecana, som själv är en primärkälla.
+
+      Förslag till artikeln: återinför de uppgifter som behövs med hänvisning till Tersmeden 2012 och Jörnlind 2012, och citera dedikationen i Palaestra Svecana direkt för undervisningen av kronprinsen. Primärkällorna att kontrollera är adelsbrevet 1699 (Riddarhusets arkiv och riksregistraturet), hovstatens räkenskaper 1677–1703 och Spånga kyrkas begravningsbok 1703.
+
+      Sökningen gav ett nytt fynd från samma år som Porath kom till hovet. I ett dråpmål i Stockholms rådhusrätt (ransakning 10 december 1678, upptaget 24 mars 1679) anklagas Carl Andersson för att ha dödat Mårten Canterhielm på gatan den 27 augusti 1678. Kärandens bevis för uppsåt är att Carl, sedan han blivit ovän med Canterhielm, "gådt på fächtare skolan" för att lättare kunna skada honom. Carl svarar att han redan i tre år hade gått i samma övning. Stockholm hade alltså en fäktskola som unga män gick i under flera år på 1670-talet.
+    grupper:
+      - rubrik: "En fäktskola i Stockholm 1675–1678: dråpet på Mårten Canterhielm"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmålsprotokoll 1679 (A 2 a/14, bild A0054812_00056–57), 24 mars 1679.
+          En assessor (AI-texten läser namnet både Drakenhielm och Canterhielm) anklagar husgerådsmästaren Anders Anderssons son Carl Andersson för att
+          den 27 augusti 1678 ha dräpt hans son Mårten Canterhielm på allmän gata. Bevisen för uppsåt: dådet
+          skedde med "een slijpat werria", och Carl har "sedan han kom i owänskap medh dess sahl. Sohn gådt på
+          fächtare skolan, endehls för den ordsaker skull, på ett lämpligare sätt att kunna skada dess sal.
+          Sohn". Carl nekar till att han slipat värjan eller "för den ordsaken skull lärt fechta", "emedan han
+          wid samma öfningh 3 åhr tillförende continuerat". Vittnen berättar att de möttes vid hovrådet
+          Lindenskiölds hus, att Carl klappade på sin värja och sade "Mons:r, wy hafwa oß emellan ähr något
+          obytt", att Canterhielm svarade "allons" och drog, och att de gick på varandra.
+        hema: >-
+          Nytt belägg för en fäktskola ("fächtare skolan") i Stockholm, med elever som gick där i flera år
+          (Carl sedan omkring 1675). Visar att fäktundervisning för unga män i staden var något man kunde
+          åberopa i rätten, och att det sågs som misstänkt att lära sig fäkta inför en konflikt. Vem som höll
+          skolan nämns inte; Porath blev hovfäktmästare 1677 och Grubbe var verksam i Stockholm 1669–1675.
+          Inte känt i HEMA-litteraturen.
+        uppfoljning: >-
+          Läs hela målet (A 2 a/14, bild A0054812_00056–60) och ransakningen från Norra förstadens
+          kämnärsrätt 10 december 1678, som kan namnge fäktmästaren. Sök målet i Svea hovrätt 1679–1680.
+        utdrag: |-
+          Då uplästes een Ransakning ifrån Norre Förstadz Cemnersrätt af den 10 Decemb. förledit åhr 1678, hwaruti Assessoren welb. h:r Nils Drakenhielm [?] anklagar Huusgerådzmestarens welb. Anders Anderßons Sohn Carl Anderßon, det skall han den 27 Augusti nästtillförende des Sahl. Son Mårten Canterhielm upsåteligen och af berådde mode på een allmän gatu ihiälstuckit och dräpit, som Assessoren med fölliande skiähl will bewysa, såßom 1:o Effter gierningen är skiedd medh een slijpat werria, 2:o [?] wäßat på udden. 3:o hafr Carl Anderßon sedan han kom i owänskap medh dess sahl. Sohn gådt på fächtare skolan, endehls för den ordsaker skull, på ett lämpligare sätt att kunna skada dess Sal. Sohn, hwilka omständigheter och argumenter skola mehra wijsa hans onda upsåth ...
+          ... nekandes Carl Anderßon för det 3:ie så wäll in för Cemnerne som under Rätten att han sin werria slijpat, eller och för den ordsaken skull lärt fechta, Sahl. Canterhielm där medh att skada, emedan han wid samma öfningh 3 åhr tillförende continuerat ...
+          [Vittnet Petter Norman:] ... wid det sahl. h:r Canterhielm kom mit för Carl Anderßon, sade han Mons:r Canterhielm och klappade på sin werria, sahl. h:r Canterhielm swarade allons, och wärde sigh om, dragandes straxt uth sin werria ...
+        utdrag_kalla: "Stockholms magistrat och rådhusrätt, kriminalmålsprotokoll 1679, SE/SSA/0138/A 2 a/14, bild A0054812_00056 och A0054812_00057 (24 mars 1679). Riksarkivets AI-tolkade text, normaliserad; inte kontrollerad mot bilden."
+        oversattning: |-
+          Då lästes en ransakning från Norra förstadens kämnärsrätt den 10 december förra året 1678 upp. Där anklagar assessorn Nils Drakenhielm [?] husgerådsmästaren Anders Anderssons son Carl Andersson för att den 27 augusti samma år uppsåtligen och i berått mod ha stuckit ihjäl hans salige son Mårten Canterhielm på allmän gata. Det vill assessorn bevisa med följande skäl: 1) dådet skedde med en slipad värja, 2) som var vässt på udden, 3) Carl Andersson har, sedan han blev ovän med sonen, gått i fäktskolan, bland annat för att på ett lämpligare sätt kunna skada honom. Dessa omständigheter visar ytterligare hans onda uppsåt.
+          Carl Andersson nekar på den tredje punkten, både inför kämnärerna och i rätten, att han slipat sin värja eller lärt sig fäkta för att skada Canterhielm, eftersom han hade fortsatt med samma övning i tre år dessförinnan.
+          [Vittnet Petter Norman:] När Canterhielm kom mitt för Carl Andersson sade denne "Monsieur Canterhielm" och klappade på sin värja. Canterhielm svarade "allons", vände sig om och drog genast sin värja.
+        kontext: |-
+          Kriminalmålsprotokollen är Stockholms rådhusrätts protokoll i brottmål. Målet hade först ransakats av kämnärsrätten för Norra förstaden (Norrmalm) i december 1678 och togs upp i rådhusrätten i mars 1679. Mårten Canterhielm var son till en assessor; AI-texten läser faderns namn både Drakenhielm och Canterhielm, så det bör kontrolleras på bilden. Carl Andersson var son till hovets husgerådsmästare. Båda tillhörde alltså hovets och adelns miljö.
+
+          "Fächtare skolan" är en fäktskola, en sal där man mot betalning lärde sig fäkta, troligen med rapir eller värja. Att Carl gått där i tre år visar att det var en fast verksamhet, inte en tillfällig lektion. Kärandens argument att det var misstänkt att lära sig fäkta efter en ovänskap säger något om hur fäktkonst uppfattades: som en kunskap som kunde användas för att döda. Försvaret, att han övat länge, visar att det samtidigt var en normal sysselsättning för en ung man av hans stånd.
+
+          1678 är året efter att Diedrich Porath enligt litteraturen blev hovfäktmästare. Fäktskolan kan ha varit hans, eller Johan Grubbes, som var verksam i Stockholm 1669–1675. Det är ännu inte belagt.
+        traffar: [898cc800470640f9]
+
+      - rubrik: "Vad litteraturen säger om Diedrich Porath, och var den hämtar det"
+        vikt: 2
+        kalltyp: litteratur
+        forklaring: >-
+          Jörnlind, "Didrik von Porat" (Kungshamns historiska fäktskola, 2012, PDF): ambassad till Ryssland
+          1662 och fäktstudier i Tyskland och Frankrike enligt adelsbrevet; hovfäktmästare 1677; lärare för
+          Karl XI och kronprins Karl; adlad 24 april 1699 och introducerad 1701 som nr 1381; hustru Anna
+          Kelvitius; bostad vid Själagårdsgatan; död 15 februari 1703, begravd i Spånga 3 mars. Endast
+          adelsbrevet och kyrkböckerna anges som källor. Tersmeden 2012 ger 1677 för hovtjänsten.
+        hema: >-
+          Tidigare publicerat. Uppgifterna är rimliga men vilar till stor del på adelsbrevet, som ingen
+          av texterna citerar. För artikeln räcker hänvisning till Tersmeden och Jörnlind, men primärkällan
+          bör ses.
+        uppfoljning: >-
+          Leta upp adelsbrevet 24 april 1699 (Riddarhusets arkiv, ätten von Porat nr 1381; riksregistraturet
+          april 1699). Läs dedikationen i Palaestra Svecana (Alvin, via webbläsaren på Anders dator).
+        traffar: []
+
+      - rubrik: "Andra Porat i källorna: skepparen Michel Purath 1674–1688 och rådmannen Johan Porat i Värmland 1703–1710"
+        vikt: 2
+        forklaring: >-
+          Svea hovrätt 1688: en tvist om skepparen Michel Puraths räkningar sedan 1674. Värmlands
+          bergmästardömes rättsprotokoll 1703–1710: rådmannen och stadskirurgen Johan Porat vittnar.
+        hema: "Möjliga släktingar eller namnlikhet. Ingen koppling till fäktning är belagd."
+        uppfoljning: "Kontrollera mot Elgenstiernas ättartavla för von Porat om de hör till släkten."
+        traffar: [e96d854cc18ff8e2, 7ba26c3b7d4e257c]
+
+      - rubrik: "Brus: borat (sidentyg)"
+        vikt: 1
+        forklaring: "'Borat' är ett lätt sidentyg i bouppteckningar och räkningar; AI-texten läser också verbformer som 'borat'."
+        traffar: [139724b3f46a0435]
