@@ -748,5 +748,35 @@
   "rattigheter": "",
   "referens": "RAÄ, ATA, ARK4_28-1, iconographic register, part D, card 38_00442 Slagsmål Kaga",
   "region": ""
+ },
+ {
+  "avsnitt": "Before the fencing masters",
+  "bildid": "A0038592_00277",
+  "bildtext": "A royal ordinance on cavalry service ends the rider's equipment with \"Rappir, godh Zadhel och Tygh\" (rapier, good saddle and harness), 1603. Riksregistraturet.",
+  "datum": "1603",
+  "referens": "SE/RA/1112.1/B/97",
+  "region": "700,150,2560,1100",
+  "iiif": "https://lbiiif.riksarkivet.se/v3/arkis!A0038592_00277",
+  "lank": "https://sok.riksarkivet.se/bildvisning/A0038592_00277",
+  "rattigheter": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "helsida": "/_blob/532eb286d03ad9e190fa18979c582cf0",
+  "utsnitt": "/_blob/6f8f911cce52a95e2ae165f09aaeb125",
+  "kalla": "Riksarkivet",
+  "hamtad": "2026-12-05"
+ },
+ {
+  "avsnitt": "Before the fencing masters",
+  "bildid": "A0038610_00228",
+  "bildtext": "An official is ordered to \"Munstra all Adelen som dijt till Wapnsyn hafwe kallade warit\" (muster all the nobility summoned to weapon inspection) in Örebro, 1612. Riksregistraturet.",
+  "datum": "1612",
+  "referens": "SE/RA/1112.1/B/115",
+  "region": "2650,1200,2550,1250",
+  "iiif": "https://lbiiif.riksarkivet.se/v3/arkis!A0038610_00228",
+  "lank": "https://sok.riksarkivet.se/bildvisning/A0038610_00228",
+  "rattigheter": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "helsida": "/_blob/39b64647b41d241cff7e93a84f65c45f",
+  "utsnitt": "/_blob/4faa3004a840d326321e52102be432d6",
+  "kalla": "Riksarkivet",
+  "hamtad": "2026-12-05"
  }
 ]
