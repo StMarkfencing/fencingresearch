@@ -86,7 +86,7 @@ a{color:var(--steel)}
 #artText{min-height:520px;font:16px/1.6 Inter,sans-serif}
 .chat{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:14px;margin-top:18px}
 .chat h3{font:400 22px "IM Fell English",Georgia,serif;margin:0 0 8px}
-.msgs{height:min(62vh,760px);min-height:220px;resize:vertical;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.msgs{height:min(75vh,900px);min-height:320px;resize:vertical;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
 .chat.stor{position:fixed;inset:3vh 3vw;z-index:30;margin:0;display:flex;flex-direction:column;box-shadow:0 10px 40px rgb(0 0 0/.35);background:var(--bg)}
 .chat.stor .msgs{flex:1;height:auto;resize:none;max-height:none}
 .chat.stor .msg{max-width:80ch}
@@ -100,7 +100,7 @@ a{color:var(--steel)}
 .msg.du{align-self:flex-end;background:var(--bg);border:1px solid var(--line)}
 .msg.claude{align-self:flex-start;background:color-mix(in srgb,var(--steel) 10%,var(--bg))}
 .msg small{display:block;color:var(--mute);font-size:11px}
-#chatIn{min-height:110px;resize:vertical}
+#chatIn{min-height:240px;resize:vertical}
 dialog{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(680px,94vw);padding:22px}
 dialog::backdrop{background:rgb(0 0 0/.45)}
 dialog input[type=text]{width:100%}
@@ -467,12 +467,12 @@ function vArtikel() {
         ${(() => { const u = lokaltUtkast(a); return u ? `<div class="why"><b>Osparade ändringar från ${esc(u.tid)}</b>Texten i den här webbläsaren skiljer sig från den sparade versionen, troligen för att sidan laddades om innan den hann sparas.<div class="row"><button class="btn red" data-do="aterstall">Återställ mina ändringar</button><button class="btn quiet" data-do="slangUtkast">Släng dem</button></div></div>` : ''; })()}
         <div class="field"><label for="artText">Text <span class="hint" style="font-weight:400">sparas automatiskt</span></label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
         <div class="row"><button class="btn red" data-do="sparaArt">Spara</button>${a.foregaende ? '<button class="btn" data-do="angra">Ångra Claudes senaste ändring</button>' : ''}<button class="btn" data-do="kopiera">Kopiera texten</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt</button><span class="hint" id="artStatus"></span></div>
-        ${artBilder(a)}
         <section class="chat${window._chatStor ? ' stor' : ''}" id="chatBox"><div class="chathead"><h3>Arbeta med Claude</h3><button class="btn quiet" data-do="chatStor">${window._chatStor ? 'Förminska' : 'Förstora chatten'}</button></div>
           <div class="msgs" id="msgs">${(a.samtal || []).map(m => `<div class="msg ${m.vem === 'du' ? 'du' : 'claude'}"><small>${m.vem === 'du' ? 'Du' : 'Claude'} · ${esc(m.tid || '')}</small>${esc(m.text)}</div>`).join('') || '<p class="hint">Be Claude skriva vidare, ändra, korta, översätta, ta med fler fynd eller kontrollera något. Claude ändrar texten direkt och köar arkivsökningar när det behövs.</p>'}</div>
           <textarea id="chatIn" placeholder="T.ex. Gör inledningen kortare. Ta med Fick 1771 som epilog. Kolla om det finns mer om Riddarhuset."></textarea>
           <div class="row"><button class="btn red" data-do="chatta" ${sample ? '' : 'disabled'}>Skicka</button></div>
         </section>
+        ${artBilder(a)}
       </div>
     </div>`;
 }
@@ -670,7 +670,7 @@ function artFromForm() {
   const rutor = [...document.querySelectorAll('input[name=aund]')];
   return {titel: $('#aTitel').value.trim(), tidskrift: $('#aTid').value, sprak: $('#aSprak').value, brief: $('#aBrief').value,
     underlag: rutor.length ? rutor.filter(x => x.checked).map(x => x.value) : (bas.underlag || []), sokningar: bas.sokningar || [], luckor: bas.luckor || [],
-    dokument: bas.dokument || '', bilder: bas.bilder || [], anteckning: bas.anteckning || '', samtal: bas.samtal || [], foregaende: bas.foregaende || '',
+    dokument: bas.dokument || '', bilder: (S.artiklar.find(x => x.id === route.id) || bas).bilder || [], anteckning: bas.anteckning || '', samtal: bas.samtal || [], foregaende: bas.foregaende || '',
     text: $('#artText').value, andrad: idag()};
 }
 async function sparaArt(tyst) {
