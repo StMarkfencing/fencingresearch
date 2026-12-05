@@ -11,15 +11,19 @@ from pathlib import Path
 
 import yaml
 
-from .kallor import Traff, korp, ksamsok, libris, riksarkivet
+from .kallor import Traff, europeana, kbtidningar, korp, ksamsok, libris, mdz, riksarkivet
 
 ROT = Path(__file__).resolve().parent.parent
 KALLOR = {
     "riksarkivet": riksarkivet.sok,
     "riksarkivet-forteckning": lambda m, **kw: riksarkivet.sok(m, handskrift=False, **kw),
     "korp": korp.sok,
+    "riksdag": korp.sok_riksdag,
     "libris": libris.sok,
     "ksamsok": ksamsok.sok,
+    "kb-tidningar": kbtidningar.sok,
+    "europeana": europeana.sok,
+    "mdz": mdz.sok,
 }
 SEDDA = ROT / "data" / "sedda.json"
 
@@ -57,7 +61,7 @@ def kor(monster: list[tuple[str, str]], kallor: list[str], fran: int | None = No
             if kalla == "korp" and " " in m and "'" in m:
                 continue
             try:
-                traffar = KALLOR[kalla](m, max_poster=max_poster)
+                traffar = KALLOR[kalla](m, max_poster=max_poster, fran=fran, till=till)
             except Exception as e:  # en trasig källa ska inte stoppa resten
                 logg(f"  ! {kalla} '{m}': {e}")
                 continue
