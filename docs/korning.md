@@ -50,6 +50,28 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
 
+### Citerad litteratur: hämta den, fråga inte Anders
+
+När en rapport, en artikel eller en källa hänvisar till ett tryckt verk (bok, kapitel,
+tidskriftsartikel, utgåva) ska du själv försöka få tag på texten innan den hamnar på
+Anders lista. Anders ska aldrig behöva leta upp något som ligger fritt på nätet.
+
+1. Sök efter fri fulltext, i den här ordningen: LUP (lup.lub.lu.se), DiVA, Libris
+   (e-resurs/länk i posten), Runeberg, Litteraturbanken, KB:s tidningar och
+   tidskrifter, Alvin, Doria, MDZ/digitale-sammlungen, HathiTrust, Google Books,
+   archive.org, tidskriftens egen webbplats (t.ex. Acta Periodica Duellatorum),
+   författarens eller föreningens webbplats. Prova WebFetch om curl spärras, och den
+   inbyggda webbläsaren på Anders dator för Anubis/Cloudflare-spärrade sidor.
+2. Hittar du texten: läs de sidor som berörs, citera dem i rapporten med sida och
+   länk, och lägg länken i artikelns `tryckta` med `digital: true`.
+3. Följ hänvisningarna bakåt. Bygger verket på arkivhandlingar eller äldre tryck
+   (konsistorieprotokoll, riksregistraturet, lagutgåvor, Olaus Magnus), hämta och läs
+   dem i stället, och bygg på primärkällan. Det moderna verket blir då bara en
+   hänvisning till vad som redan är känt.
+4. Först när allt detta har misslyckats får verket stå med `digital: false`, och då
+   med `sokt`: var du har letat (t.ex. "LUP, DiVA, Libris, Google Books: ingen fri
+   text") och vad Anders behöver kontrollera.
+
 ## A. Sökkön (varje timme 08–22)
 
 1. Exportera `sokningar` och `bevakningar`. Om ingen sökning har `status: "väntar"` och
