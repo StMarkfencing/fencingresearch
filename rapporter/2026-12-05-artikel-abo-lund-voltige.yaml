@@ -1,0 +1,219 @@
+# Sökkön 2026-12-05 (kväll): tre sökningar från artikelverktyget (Fencing masters in seventeenth-century Sweden).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-smxv1abo0
+    titel: "Åbo: ingen fäktmästare på 1660-talet, men Karl XI:s brev 18 september 1684 ger fäkt- och dansmästaren lön ur indelningsverket"
+    typ: sokning
+    kalla: smxv1abo0
+    datum: "2026-12-05"
+    syfte: >-
+      Tersmeden 2012 s. 55 säger utan källa att Åbo fick språk-, dans- och fäktmästartjänster på 1660-talet.
+      Hitta primärkällan och den förste fäktmästaren.
+    sammanfattning: |-
+      Luckan går att fylla, men inte så som Tersmeden skriver. Åbo akademis tryckta konsistorieprotokoll (Consistorii academici Aboensis äldre protokoller I–III, som täcker 1640-talet till 1671) nämner ingen fäktmästare och ingen dansmästare. Verktyget har sökt igenom band II (ca 1655–1663) och band III (1664–1671) i fulltext på archive.org, med alla stavningar och i registret. Det enda exercitiemästare-liknande som finns är språklärare: en tysk student som 1660-talet får hålla privat undervisning i tyska och fransmannen Alexandre du Cloux, som i band III antas "på prov" som språkmästare. Riksregistraturet till och med 1664, som har AI-text, har heller ingen exercitiestat för Åbo, medan Uppsala får sin 1663. Tersmedens "1660-talet" stämmer alltså för språkmästaren men inte för fäktningen.
+
+      Den första säkra primärkällan om en fäktmästare i Åbo är ett kungligt brev den 18 september 1684 till landshövdingen Lorentz Creutz, "angående Fechtmästaren wid Åbo Academie" (riksregistraturet SE/RA/1112.1/B/487, fol. 354v–355, bild A0038982_00361). Verktyget hittade det via adressatregistret till riksregistraturet och läste det på bilden. Creutz hade den 8 augusti föreslagit att "den wid Academien i Åbo warande Fechtmästaren" skulle få lön ur hemmansräntor i den pågående indelningen. Karl XI svarar att han har beslutat att akademien ska hålla "nödige Exercitie Mästare" för ungdomens förkovran i "alle nyttige och berömmelige öfningar", och att Creutz vid indelningsverket ska anvisa hemmansräntor "icke allenast för en Fechtmästare, uthan och för en Dantzmästare", som ska föras upp på akademiens stat.
+
+      Brevet säger alltså två saker artikeln kan använda: en fäktmästare fanns redan i Åbo sommaren 1684, utan fast lön, och tjänsterna som fäkt- och dansmästare inrättades formellt hösten 1684, ungefär samtidigt som Lund fick Porath (1684 enligt Tersmeden, 1685 enligt Weibull). Namnet på fäktmästaren står inte i brevet. Nästa steg är Creutz brev 8 augusti 1684 (landshövdingarnas skrivelser till Kungl. Maj:t, Åbo och Björneborgs län) och Åbo akademis stat och räkenskaper 1684–1686. Weibull och Tegnér nämner för övrigt att Lunds fäktmästare 1733–42, kapten Emanuel Fredrik de Bada, tidigare varit fäktmästare vid Åbo universitet.
+    grupper:
+      - rubrik: "Karl XI till Lorentz Creutz 18 september 1684: fäktmästaren vid Åbo akademi och en dansmästare ska få lön ur indelningsverket"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet september 1684 (SE/RA/1112.1/B/487, fol. 354v–355, bild A0038982_00361), daterat Stockholm
+          18 september, kontrasignerat J. Bergenhielm. Marginalrubrik: "Till Lorentz Creutz angående Fechtmästaren wid Åbo
+          Academie". Landshövdingen i Åbo och Björneborgs län hade i en skrivelse den 8 augusti föreslagit att den
+          fäktmästare som redan fanns vid akademien skulle få underhåll av hemmansräntor i indelningskommissionen. Kungen
+          beslutar att akademien ska hålla nödiga exercitiemästare och att Creutz ska anvisa hemmansräntor för både en
+          fäktmästare och en dansmästare och föra upp dem på den akademiska staten. Brevet hittades genom adressatregistret
+          (SE/RA/1112.3/1/65, bild 71000590_00179: "1684 Septemb. 18. Om Fechtmestaren wijd Åbo Academia") och lästes på
+          bilden, eftersom riksregistraturet efter 1664 saknar AI-text.
+        hema: >-
+          Ny primärkälla. Ger den första säkra uppgiften om en fäktmästare vid Åbo akademi och dateringen av tjänstens
+          inrättande till hösten 1684, inte 1660-talet som Tersmeden 2012 skriver. Visar också hur tjänsten finansierades:
+          inte ur akademiens egna inkomster som i Uppsala 1663, utan med hemmansräntor i Karl XI:s indelningsverk. Ungefär
+          samtidigt fick Lund Porath (1684 eller 1685), så mitten av 1680-talet framstår som tiden då kronan ordnade
+          exercitiemästarna vid de två yngre universiteten.
+        uppfoljning: >-
+          Leta upp Creutz skrivelse 8 augusti 1684 (Landshövdingarnas skrivelser till Kungl. Maj:t, Åbo och Björneborgs
+          län, Riksarkivet) för fäktmästarens namn. Sök den "föregående resolution" brevet hänvisar till i riksregistraturet
+          1684 (B/486–487). Sök Åbo akademis stat 1685 och räkenskaper (Nationalarkivet i Helsingfors). Kontrollera
+          läsningen "70 D. Smt" på bilden.
+        utdrag: |-
+          [Marginal:] Till Lorentz Creutz angående Fechtmästaren wid Åbo Academie.
+          C[arl] p. Wår ynnest p. Wij hafwe både i anledning af det underdånige förslag som I giort uti Eder skrifwelse af d. 8 Augusti nästl[idne], om icke den wid Academien i Åbo warande Fechtmästaren wid Eder nu [påstående?] Indelnings Commissionen [af] 70 D. Smt [?] hemmans räntor till underhåld anslås kunde, såwäl i anseende till [sielfwe] nödwändigheten resolverat och bewilliat, att wid bem:te Academie måtte underhållas nödige Exercitie Mästare, till then upwäxande och der wistande ungdomens uplomstrande [?] och förkofring uti alle nyttige och berömmelige öfningar, och att wid Indelningswerket nödige hemmans räntor icke allenast för en Fechtmästare, uthan och för en Dantzmästare måtte tillsees och anordnas, som I thet wijdare af föregående Wår Resolutions Copia hafwer att intaga. Och är fördenskull här med till Eder Wår nådige willie och befallning att I till sådana Fecht- och Dantzmästares underhåld wid Indelningswerket så månge hemmans räntor, som nödigt kan wara, uthse och på Academiske Staten anwyser, effter som thet [sig bör?]. Och Wij befalle etc. Carolus.
+        utdrag_kalla: "Riksregistraturet september 1684, SE/RA/1112.1/B/487, fol. 354v–355, bild A0038982_00361, daterat Stockholm 18 september 1684. Läst av Claude direkt på bilden (ingen AI-text finns); osäkra ord markerade [?]."
+        oversattning: |-
+          Till Lorentz Creutz angående fäktmästaren vid Åbo akademi.
+          Vi har, både med anledning av det underdåniga förslag ni lämnade i er skrivelse av den 8 augusti, om inte den fäktmästare som nu finns vid akademien i Åbo kunde få hemmansräntor till sitt underhåll anslagna av den indelningskommission som ni nu leder, och med hänsyn till själva behovet, beslutat och beviljat att akademien ska hålla de exercitiemästare som behövs, för att den uppväxande ungdomen som vistas där ska blomstra och gå framåt i alla nyttiga och berömliga övningar. Vid indelningsverket ska därför hemmansräntor ses ut och anordnas inte bara för en fäktmästare utan också för en dansmästare, vilket ni närmare kan se av kopian av vår föregående resolution. Det är därför vår vilja och befallning att ni vid indelningsverket ser ut så många hemmansräntor som behövs till dessa fäkt- och dansmästares underhåll och anvisar dem på akademiens stat.
+        kontext: |-
+          Riksregistraturet är kansliets kopiebok över utgående kungliga brev. Volymerna efter 1664 har ingen AI-tolkad text, så brevet gick bara att hitta via det samtida adressatregistret, där det står under Lorentz Creutz: "1684 Septemb. 18. Om Fechtmestaren wijd Åbo Academia". Lorentz Creutz d.y. var landshövding i Åbo och Björneborgs län från 1683 och ledde där indelningsverket, Karl XI:s omläggning av kronans inkomster till fasta anslag ur bestämda hemman.
+
+          Akademien i Åbo grundades 1640. Dess tryckta konsistorieprotokoll fram till 1671 visar språklärare men inga fäkt- eller dansmästare. Uppsala fick en hel exercitiestat i februari 1663 (franska, italiensk-spanska, fäkt-, dans- och voltigemästare, 300 daler var ur akademiens inkomster). Åbo fick alltså sina fäkt- och dansmästare drygt tjugo år senare och med en annan finansiering.
+
+          Ordet "Fechtmästare" är den vanliga tyskpåverkade formen i kansliet. Att fäktmästaren redan finns ("warande") men saknar lön liknar Weidighs situation i Uppsala 1638–1649: läraren kom först, staten följde efter.
+        traffar: [0b218f9f679e6b29, a0b3eef8c3c4d082]
+
+      - rubrik: "Åbo akademis tryckta konsistorieprotokoll 1655–1671: inga fäkt- eller dansmästare, bara språklärare"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Consistorii academici Aboensis äldre protokoller II (1887) och III (ca 1664–1671), Todistuskappaleita Suomen
+          historiaan 2, genomsökta i fulltext på archive.org (Doria spärrar nedladdning från molnet). Inga träffar på
+          fächt*, fecht*, fäktmästare, dansmästare, dantz* eller exercit* i någon stavning, och registret i band III har
+          inga sådana uppslagsord. Registret har däremot "Du Cloux, Alexandre, språkmästare", som antas på prov (band III
+          s. 472–473 och 508 enligt archive.org:s bladnummer), och band III s. 270 ger studenten Christian Gewolf lov att
+          hålla privata övningar i tyska.
+        hema: >-
+          Visar att uppgiften om fäktmästare i Åbo på 1660-talet inte har stöd i protokollen. Språkmästaren du Cloux är
+          den enda exercitiemästaren i källan. Det är en negativ uppgift men viktig för artikelns datering.
+        uppfoljning: >-
+          Band I (1640-talet–ca 1654) är bara sökt på fächt*, utan träff. Protokollen efter 1671 är otryckta (Nationalarkivet i Helsingfors).
+        traffar: [f6a37bfe40456abc, d6d9631d57317a0a]
+
+  - id: r-2026-12-05-smxv1lund1
+    titel: "Lund: fäktmästaren antogs redan omkring 1671 och fick inte vara \"mästare af det långa svärdet\"; Porath först 1685"
+    typ: sokning
+    kalla: smxv1lund1
+    datum: "2026-12-05"
+    syfte: >-
+      Tersmeden 2012 s. 56 hänvisar bara till Lunds universitetsarkiv och Weibull och Tegnér 1868 för att en fäktmästare
+      skulle anställas 1672 och att Christoffer Porath blev förste fäktmästare 1684. Hitta fri text och primärkällor.
+    sammanfattning: |-
+      Weibull och Tegnér, Lunds universitets historia 1668–1868, finns fritt på archive.org (band I = lundsuniversite02univgoog, band II = lundsuniversite00univgoog) och är nu läst. Det ger tre saker som artikeln bör ändra eller lägga till. För det första antogs en fäktmästare i Lund redan under universitetets första år, inte 1684: efter kanslerns brev 1668 om "nödige exercitiimästare" fick universitetet en språkmästare (savojaren de Courcelles) och dansmästaren Decreaux, "äfven erhölls något sednare en fäktmästare". Weibull hänvisar i not 4 till konsistoriets protokoll 1671 (C. P. 1671).
+
+      För det andra, och det är det mest intressanta för HEMA: vid antagandet "fästades vigt dervid att ej [få?] någon 'mästare af det långa svärdet'". Konsistoriet ville alltså uttryckligen inte ha en Meister des langen Schwerts, en mästare av den tyska svärdsskolan, utan en lärare i den nyare värjfäktningen. Verktyget har inte sett titeln i någon annan svensk källa, och uppgiften är ett tydligt tecken på att den gamla tyska fäktkonsten 1671 sågs som otidsenlig för adliga studenter. Kuratorn Durell berömde sedan fäktmästaren i ett brev till kanslern som "en god athleta" som skulle locka adelsstudenter, och en rid- och fäktskola byggdes med stöd av kungen och kuratorn Fossius.
+
+      För det tredje ger Weibulls förteckning över fäktmästarna (band II) "I. Porath 1685–1715", inte 1684, och kallar honom Karl XI:s och Karl XII:s lärare och hovfäktmästare, vilket sannolikt blandar ihop honom med brodern Diedrich. Weibull ger ingen källa för 1685 i det sökbara utdraget. Riksregistraturet efter 1664 har ingen AI-text och adressatregistret ger ingen träff på Porath, så fullmakten för Lund är inte hittad. Konsistorieprotokollen i Lund 1671 och 1684–1685 är otryckta och inte digitaliserade så långt verktyget kan se.
+    grupper:
+      - rubrik: "Lund omkring 1671: fäktmästaren fick inte vara \"mästare af det långa svärdet\" (Weibull och Tegnér 1868, efter konsistoriets protokoll 1671)"
+        vikt: 4
+        kalltyp: litteratur
+        forklaring: >-
+          Weibull och Tegnér, Lunds universitets historia 1668–1868, band I (1868), s. 84 i archive.org:s bladnumrering.
+          Kanslersbrevet 1668 befaller "antagandet af nödige exercitiimästare till den studerande ungdomens, särdeles de
+          af adel studerandes nytta". Under de första åren antas språkmästaren de Courcelles och dansmästaren Decreaux, "en
+          dansemästares son från Paris". "Äfven erhölls något sednare en fäktmästare, vid hvars antagande vigt fästades
+          dervid att ej [få?] någon 'mästare af det långa svärdet'", med not 4: "C. P. 1671" (Consistorii
+          protocoll 1671). Kuratorn Durell prisar dansmästaren som "öfvermåttan driftig och alert" och fäktmästaren "såsom
+          en god athleta"; för deras skull skulle många adelsmän söka sig till Lund om bara en ridskola inrättades, vilket
+          också skedde med kanikemarken och tre gårdar i Laxmans Åkarp.
+        hema: >-
+          Nytt för artikeln och för HEMA-forskningen. Tersmeden 2012 daterar beslutet till 1672 och den förste
+          fäktmästaren till 1684, men Weibull visar en fäktmästare redan 1671. Viktigast är formuleringen "mästare af det
+          långa svärdet": den ekar den tyska titeln Meister des langen Schwerts (Marxbrüdernas mästargrad) och visar att
+          universitetet medvetet valde bort den tyska svärdsfäktningen. Det är ett sällsynt belägg för hur den gamla
+          tyska skolan uppfattades i Sverige vid övergången till värjfäktning. Uppgiften bygger på ett tryck från 1868;
+          primärkällan är konsistoriets protokoll 1671, som inte är läst.
+        uppfoljning: >-
+          Läs Lunds universitets konsistorieprotokoll 1671 (Lunds universitetsarkiv, Konsistoriet A 1) för fäktmästarens
+          namn och exakt ordalydelse. Kontrollera om Alvin eller Lunds universitetsbibliotek har protokollen digitalt. Sök
+          Durells brev till kanslern (Lunds universitetsarkiv eller kanslerns arkiv) och SAOB/Korp för "mästare af det
+          långa svärdet".
+        utdrag: |-
+          Ett cancellersbref af 1668, gifvet straxt efter universitetets invigning, befaller antagandet af nödige exercitiimästare till den studerande ungdomens, särdeles de af adel studerandes nytta *), och under de första åren antogs "ad professionem linguarum exoticarum" en savoyard, de Courcelles, som talade väl italienska, fransyska och latin 2). Till dansmästare antogs Decreaux, "en dansemästares son från Paris, som sjelf en god method att visa har" 3); äfven erhölls något sednare en fäktmästare, vid hvars antagande vigt fästades dervid att ej [få?] någon "mästare af det långa svärdet" 4). Dessa båda prisas af curator Durell i ett bref till cancelleren, "den ene såsom en öfvermåttan driftig och alert dansemästare, den andre såsom en god athleta; särdeles för deras skull skulle många nobiles, äfven primæ och secundæ classis confluera hit, om man blott kunde få äfven en ridskola upprättad vid universitetet." Ridskolan blef äfven upprättad, hufvudsakligen genom curator Fossii bedrifvande och Carl XI:s särskilta välvilja för dylik öfning. Konungen anslog för detta ändamål kanikemarken och tre gårdar i Laxmans Åkarp, och Fossius ville skänka en summa penningar till uppförande af ett hus för denna rid- och fäktskola, hvilket äfven kom till stånd under denna period. Men ett "bollhus till adelns recreation, förrän den går till främmande orter," förblef ett önskningsmål.
+          [Not 4:] C. P. 1671.
+        utdrag_kalla: "M. Weibull och E. Tegnér, Lunds universitets historia 1668–1868, I (Lund 1868), sidan med archive.org-bladnummer 84 (archive.org lundsuniversite02univgoog), OCR-text normaliserad; datum i noten oläsligt i OCR. Ord som fallit bort i OCR markerade [?]."
+        oversattning: |-
+          Ett kanslersbrev från 1668, utfärdat strax efter universitetets invigning, befaller att de exercitiemästare som behövs ska anställas till nytta för de studerande, särskilt de adliga. Under de första åren anställdes som lärare i främmande språk en savojard, de Courcelles, som talade bra italienska, franska och latin. Till dansmästare anställdes Decreaux, son till en dansmästare i Paris och själv en god pedagog. Något senare fick man också en fäktmästare, och vid hans anställning lade man vikt vid att det inte skulle vara någon "mästare av det långa svärdet". Kuratorn Durell berömde dem båda i ett brev till kanslern: den ene som en ovanligt driftig och pigg dansmästare, den andre som en god idrottsman. Särskilt för deras skull skulle många adelsmän söka sig hit, om man bara kunde få en ridskola vid universitetet. Ridskolan inrättades också, främst genom kuratorn Fossius och Karl XI:s särskilda intresse för sådana övningar. Kungen anslog kanikemarken och tre gårdar i Laxmans Åkarp, och Fossius ville skänka pengar till ett hus för rid- och fäktskolan, som också byggdes. Men ett bollhus för adelns rekreation förblev en önskan.
+        kontext: |-
+          Lunds universitet invigdes i januari 1668 i det nyerövrade Skåne, med uttalat syfte att försvenska landskapet och locka adeln att studera hemma. Exercitiemästarna (språk, dans, fäktning, ridning) var en del av den adliga utbildningen och betalades enligt Tersmeden av generalguvernören i Skåne, inte över universitetets vanliga stat. Weibull och Tegnér skrev universitetets jubileumshistoria 1868 och byggde på konsistoriets protokoll (C. P.), kanslersbrev och kuratorernas brev.
+
+          "Mästare af det långa svärdet" är en direkt översättning av "Meister des langen Schwerts", titeln som Marxbrüderschaft i Frankfurt gav sina examinerade mästare, och som ännu på 1600-talet användes av tyska fäktmästare som drog runt och höll Fechtschulen. Att konsistoriet ville undvika en sådan tyder på att den sökande eller den man befarade var en tysk frifäktare av gammal typ, och att man föredrog en lärare i värjfäktning på fransk-italienskt sätt, lämplig för adelsstudenter. "En god athleta" är kuratorns latiniserade beröm av fäktmästarens kroppsliga skicklighet.
+
+          Weibulls förteckning över fäktmästarna i band II börjar med Porath 1685, så den tidiga fäktmästaren från 1671 räknades inte in, kanske för att han inte hade fast lön. Det liknar Åbo, där en fäktmästare fanns före 1684 men fick lön först då.
+        traffar: [46fd8f8672077853]
+
+      - rubrik: "Weibulls förteckning över Lunds fäktmästare: Porath 1685–1715, och de Bada som tidigare fäktmästare i Åbo"
+        vikt: 2
+        kalltyp: litteratur
+        forklaring: >-
+          Weibull och Tegnér II (1868), förteckningen "II. Fäktmästare" (archive.org-blad 415): "I. Porath 1685–1715;
+          bördig från Tyskland och troligen af samma slägt som" Diedrich Porath, beskriven som Karl XI:s och Karl XII:s
+          lärare i fäktkonst och hoffäktmästare. "II. Chr. Porath 1715–33. Född i Lund, den föregående son; sedan
+          fäktmästare vid Upsala universitet". "III. Emanuel Fredrik de Bada 1733–42, capten; förut fäktmästare vid Åbo
+          universitet." Senare Chr. Porath 1763–1804, hoffäktmästare för pagerna från 1765, och P. H. Ling 1805.
+        hema: >-
+          Visar var Tersmeden hämtar Porath, men Weibull ger 1685 och inte 1684. Uppgiften om lärare åt Karl XI och Karl XII
+          gäller sannolikt Diedrich, inte Christoffer. De Bada är ett nytt namn för Åbo före 1733.
+        uppfoljning: >-
+          Sök "de Bada" i Riksarkivet och Åbo-källor 1720–1733. Kontrollera Poraths tillträdesår i Lunds konsistorieprotokoll
+          1684–1685 eller i Skånska generalguvernementets räkenskaper.
+        traffar: [6429a475d17d2bdd]
+
+  - id: r-2026-12-05-smxv1lit2
+    titel: "Fri litteratur läst: Sorøs fäktmästare, riddarhusrecensionen 1928 och vad voltige betydde"
+    typ: sokning
+    kalla: smxv1lit2
+    datum: "2026-12-05"
+    syfte: "Anders vill att allt fritt tillgängligt läses av verktyget, inte av honom."
+    sammanfattning: |-
+      Alla tre delarna är lästa. (1) Sørensen 2016 (Acta Periodica Duellatorum 4:2, s. 31–45) finns fritt via Redalyc. Fäktmästarna i Sorø var: Vincentius Vanocelli från Paris, som Iver Krabbe förhandlade med 1623 (oklart om han kom; högst 800 riksdaler), Hans Wilhelm Schöffer från Marburg, Fabris elev i Padua, 1624–1636 (500 riksdaler 1627, pension 400 från 1636, död före 1646), fransmannen Beaufort från 25 juli 1636 (400 riksdaler, borta 1642) och Hans Wilhelm Eller 1642 till akademiens stängning 1664/65, med sonen Hans Casimir Eller utsedd till efterträdare 1661. Kapten Antoni Flores lärde ut pik och musköt från 1624. Sørensens arkivhänvisningar är främst Kancelliets brevbøger (tryckta) och handskrifterna GKS 1864 4°, NKS 79 oktav (Mogens Krabbes fægtebog 1656) och Wolfenbüttel Cod. Guelf. 264.23 Extrav. Han nämner ingen voltige och inga svenskar i Sorø, men ett svenskt spår: Gabriel Knudsen Akeleyes egenhändiga fäktmanuskript från 1649, som kan vara förlagan till Pallas Armata, gick till Jørgen Seefeldts bibliotek, som svenska trupper plundrade 1658–1660 och vars böcker hamnade i Peter Julius Coyets samling. Manuskriptet kan alltså ha kommit till Sverige.
+
+      (2) Recensionen i Pedagogisk tidskrift 1928 står på Runeberg (runeberg.org/pedagtid/1928/0160–0162). Det är Ruben Lundgrens anmälan av Sveriges riddarhus (red. Carl Hallendorff, 1926), signerad av Lundgren, alltså inte en bok av Lundgren. Det relevanta stycket står på den sida som har sidhuvudet "161 Anmälningar och recensioner" (scan 0161), så sidan 161 i artikelns not är rätt, men titeln och författaren ska rättas. Stycket säger att adelns överenskommelse 1625 ville inrätta "excercitier" och en skola för adliga barn i riddarhuset, och att "collegium Suecanae nobilitatis" öppnades i september 1626 och "upphörde ungefär tre år senare", med hänvisning till Hollanders Svenska undervisningsväsendets historia. Recensionen säger inget om fäktning, ridning eller voltige vid kollegiet; för det måste man gå till Hollander eller primärkällorna.
+
+      (3) Voltige betydde på 1600-talet främst ridkonstens språng och svingar på häst, och övades också på trähäst. SAOB:s äldsta belägg för voltigera är Axel Oxenstierna 1617; voltigerhäst, en trähäst för övningen, belägges 1745, och Ehrensvärd 1743 räknar "fäkta, voltigera och rida" som kroppsövningar för unga. Uppsalas exercitiestat i februari 1663 (riksregistraturet B/350, läst i AI-texten) nämner "een Toltigier [Voltigier] Mästare" jämte fäkt- och dansmästare och anvisar samtidigt "Steenstallet", stenstallet som drottning Kristina skänkt, att byggas i ordning för exercitierna. Det tyder på att voltigemästaren var en lärare i ridkonstens språng- och sittövningar, och att stallet var lokalen.
+    grupper:
+      - rubrik: "Akeleyes fäktmanuskript 1649 kan ha förts till Sverige med Seefeldts plundrade bibliotek (Coyets samling)"
+        vikt: 3
+        kalltyp: litteratur
+        forklaring: >-
+          Sørensen 2016 s. 42: den danske adelsmannen Gabriel Knudsen Akeleye (1612–1654), troligen "G. A." bakom den danska
+          Pallas Armata, skickade 1649 ett egenhändigt fäktmanuskript till Jørgen Seefeldt, vars bibliotek sades tävla med
+          kungens (not 35: Dansk biografisk Lexikon, 1:a uppl., Akeleye, s. 161). "The library was plundered by Swedish
+          troops during the war with Carl X Gustav (1657–1660). Most of the stolen books later went into the Peter Julius
+          Coyet collection." Sørensen hoppas att manuskriptet kan hittas igen.
+        hema: >-
+          Ett möjligt okänt fäktmanuskript i Sverige. Peter Julius Coyet var svensk diplomat; hans samling fanns på
+          Lyngbygård i Skåne och plundrades i sin tur av danskarna 1710, men delar kan ha hamnat i svenska bibliotek. Om
+          Akeleyes manuskript finns i Sverige vore det vikt 5. Än så länge är det bara ett spår i modern litteratur.
+        uppfoljning: >-
+          Sök efter Seefeldts och Coyets böcker i Uppsala universitetsbibliotek (krigsbyten), KB och Skokloster, i Alvin
+          och Libris (proveniens Seefeldt/Coyet). Sök "Akeleye" och "Pallas Armata" i svenska handskriftskataloger.
+        traffar: [da5ab0777a9631d3]
+
+      - rubrik: "Uppsalas exercitiestat februari 1663: voltigemästare och Kristinas stenstall som övningslokal"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet jan–april 1663 (SE/RA/1112.1/B/350, bild A0038845_00321), resolution för Uppsala akademi:
+          exercitiemästarna ska vara en fransk språkmästare, en italiensk och spansk språkmästare, "Een Fechtmestare",
+          "Een Dantzmestare" och "sidst een Toltigier [Voltigier] Mästare", var och en med 300 daler silvermynt om året ur
+          akademiens inkomster och högst 2 riksdaler i månaden av varje elev. "Steenstallet", som drottning Kristina
+          donerat, ska byggas i ordning för exercitierna. Adressatregistret 1680-talet (SE/RA/1112.3/1/65, bild
+          71000590_00072) visar senare att Olof Rudbeck fick uppbära dans- och fäktmästarlönerna till sitt botaniska verk.
+        hema: >-
+          Känt via Annerstedt (UUH Bih. 2:62), men primärkällan är nu läst och ger lokalen. Tyder på att voltigemästaren
+          var en egen tjänst knuten till stallet, det vill säga ridkonstens voltige.
+        uppfoljning: "Läs Rudbeck-brevet i riksregistraturet 1680-talet för när och varför fäkt- och danslönerna drogs in."
+        traffar: [92725a7a7dbd9de9, 29a19cdd4d2973f7]
+
+      - rubrik: "Pedagogisk tidskrift 1928: Ruben Lundgrens anmälan av Sveriges riddarhus (1926), om collegium Suecanae nobilitatis 1626–ca 1629"
+        vikt: 2
+        kalltyp: litteratur
+        forklaring: >-
+          Runeberg, pedagtid/1928/0160–0162. Lundgren recenserar Hallendorffs Sveriges riddarhus. På sidan med sidhuvudet
+          161: adelns förening 1625 ville att det nya huset skulle få "excercitier" och en skola för adliga barn; om
+          "collegium Suecanae nobilitatis, som öppnades i september 1626 och upphörde ungefär tre år senare, behöver
+          ingenting vidare sägas", se Hollander. Rikets ekonomi tillät ingen särskild ridderlig akademi, så Uppsala fick
+          ta över, och på 1630-talet fanns drygt 50 adliga studenter med 30 preceptorer.
+        hema: >-
+          Rättar artikelns not: författaren av boken är inte Lundgren och recensionen säger inget om fäktning. Sidan 161
+          är däremot rätt enligt sidhuvudet.
+        uppfoljning: "Läs Hollander, Svenska undervisningsväsendets historia, om kollegiet 1626 (Runeberg eller Google Books)."
+        traffar: [b80f441c79e3d05e]
+
+      - rubrik: "Vad voltige var: SAOB voltigera, voltigerhäst och voltigermästare"
+        vikt: 2
+        kalltyp: litteratur
+        forklaring: >-
+          SAOB: voltigera = slå volt; inom ridkonsten utföra voltige; svinga sig upp på eller över något. Belägg från
+          Axel Oxenstierna 1617, Ehrensvärd 1743 ("Kropsens öfningar, såsom fäkta, voltigera och rida"), voltiger-häst =
+          trähäst för voltigeövning (Möller 1745), voltiger-mästare (Annerstedt efter 1663 års stat) och Lings fäktsal 1805
+          ("Den gamla voltigerhästen reparerad").
+        hema: >-
+          Tyder på att voltige på 1600-talet främst var ridkonstens språng och svingar, på levande häst eller trähäst,
+          snarare än allmän gymnastik. Det förklarar varför Weidigh/Wedege kallas "Woltzerare" och varför tjänsten hörde ihop med stallet.
+        uppfoljning: ""
+        traffar: [8b351e202958131b]
