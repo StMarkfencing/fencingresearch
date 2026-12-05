@@ -1,0 +1,433 @@
+# Sökkön 2026-12-05 (kväll): sex sökningar från artikelverktyget (Fencing masters in seventeenth-century Sweden).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-smxak992r2
+    titel: "Canterhielm 1678: en duell utan sekundanter, och fäktmästaren Didrick Pourat vittnar i målet"
+    typ: sokning
+    kalla: smxak992r2
+    datum: "2026-12-05"
+    syfte: >-
+      Kan namnge fäktmästaren som höll fäktskolan i Stockholm och avgöra namnformen Canterhielm eller Drakenhielm.
+    sammanfattning: |-
+      Namnformen är avgjord: den döde hette Mårten Canterhielm och var son till Nils Canterhielm, assessor i Bergskollegium, som själv skriver sig "Nils Kanterhielm" i kollegiets brev 1674–1679. "Drakenhielm" i 1679 års protokoll är en felläsning av AI-tolkningen; på bilden står "Nils Kanterhielm". Wilhelm Drakenhielm var en annan man, generaltullförvaltare och kammarråd, död före 1676. Själva ransakningen i Norra förstadens kämnärsrätt (7 september och 10 december 1678) går inte att läsa: kämnärsrättens arkiv (SE/SSA/0144/02) är inte digitaliserat. Rådhusrättens referat och hovrättens akt räcker dock långt.
+
+      Fäktmästaren som höll skolan namnges inte uttryckligen, men i rådhusrättens protokoll 24 mars 1679 lämnar "Fechtmestaren Didrick Pourat" ett skriftligt vittnesmål i målet (kontrollerat på bilden). Det är det första samtida belägget för Diedrich Porath som fäktmästare i Stockholm, två år efter den hovtjänst som litteraturen ger honom 1677, och det knyter honom till samma mål där det sägs att Carl Andersson i tre år "gått på fäktareskolan". Att han är den som vittnar talar starkt för att skolan var hans, men det står inte i texten.
+
+      Nytt är också faderns supplik till kungen i oktober 1678, som ligger i Svea hovrätts akt. Fadern var Anders Andersson, hovets husgerådsmästare. Han berättar hela förloppet: ett ordbyte på kyrkvägen från S:ta Clara i juli, en örfil, att Canterhielm dagen efter överföll sonen med käpp bakom en port, och att de möttes den 26 augusti vid Lindenskiölds hus, där Canterhielm "förstfaller en sin stucad" och de fäktades "för hand uthan någon Secund" tills Canterhielm fick en stöt i överarmen och dog tre dagar senare av kallbrand. Det är en ovanligt detaljerad svensk duellskildring från 1670-talet.
+    grupper:
+      - rubrik: "Faderns supplik 1678: duellen mellan Carl Andersson och Mårten Canterhielm, 'utan någon sekund'"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Svea hovrätt, E VI a 3 aa/80 (1678), bild A0068479_00171–173. Supplik till Karl XI, inlämnad 8 oktober 1678
+          av hovets husgerådsmästare Anders Andersson (påskriften i marginalen är svårläst), och ett följebrev till
+          hovrätten. Sonen Carl Andersson och Mårten Canterhielm följdes i juli med Paul de Pilki (?) och Ehrensten till
+          bönen i S:ta Clara. På vägen säger Carl något om en karl som ledde en jungfru; Canterhielm kallar honom lögnare
+          och ger honom en örfil, varpå de "grepe till wäriorne". Dagen efter lurar Canterhielm på Carl bakom en port med en
+          stor dräng som bär en käpp och slår honom tre slag över huvudet. Carl drar värjan men Canterhielm vill inte möta
+          honom, "helst Canterhielm sade sigh al hålla för godh at slåß medh en Poike". Den 26 augusti möts de vid
+          Lindenskiölds hus. Canterhielm "förstfaller en sin stucad" (gör ett utfall med sin stockad, en stöt), Carl blottar
+          sin värja, och de fäktas "för hand uthan någon Secund" tills Canterhielm sticks i överarmen och efter tre dagar
+          dör av kallbrand. Fadern ber om lejdebrev så att den rymde sonen kan komma tillbaka och föra sin talan.
+        hema: >-
+          Nytt. Målet var känt från rådhusrättens protokoll 1679 (rapporterat tidigare i dag) men inte faderns egen
+          berättelse. Supplikens ord är fäktspråk: "stucad" (stoccata, stöt), "sekund" (sekundant), att "för hand" fäkta
+          ensamma. Den visar hur en elev från fäktskolan och en ung adelsman möttes på gatan och hur en duell beskrevs av
+          de inblandade själva. Duellplakatet 1662 (se rapporten om plakaten) är bakgrunden till att fadern betonar att
+          det var nödvärn och inte ett "uppsåtligt" duellerande.
+        uppfoljning: >-
+          Läs resten av hovrättens akt (E VI a 3 aa/80 kring bild 171–175) och sök domen i Svea hovrätts
+          brottmålsprotokoll 1679. Identifiera Paul de Pilki/Bohilli och Ehrensten.
+        utdrag: |-
+          Nu förledne July Månadt fölgdes Mons: Paul de Pilki, Ehrensten, Canterhielm och min Sohn till S:te Claræ Kyrkia i Bönen, då när hudstiensten förrättadt war, giorde dhe tillsammans föllie uthur kyrkian, och under wägen ibland annat skiämpt, hade min Sohn [sagt] till Canterhielm, det war en Vog karl som ledde en Jungfru; huilket Canterhielm straxt togh sigh ahn, reprimerandes min Sohn medh hårda Expressioner ... repeterandes det åthskillige gånger, salva venerantia det lögh du ... der på han straxt gaf honom en Öhrfijhl, då De straxt grepe till Wäriorne ...
+          ... Detta passerade till d 26: Aug: då min Sohn kom ifrån Staden gångandes medh Hl Baron Carl Bielke, och mötte dem således Canterhielm widh Hl:r Lindenskiöldz huus, derest min Sohn sade till honom, det är ännu oss emellan intet klart, huaruppå straxt Canterhielm förstfaller en sin stucad medh den mähning [?], då min sohn till sin defension nödgades sin weria äfwen blotta, fechtandes dhe sålunda begge för hand uthan någon Secund, och så olyckan [ville] det, [att] Canterhielm blef stucken i högre Armen, som nu effter 3 dagars förlijg deriempte af kallbrand dödh blefwen.
+        utdrag_kalla: "Svea hovrätt, Huvudarkivet, E VI a 3 aa/80 (1678), SE/RA/420422/01/E VI a 3 aa/80, bild A0068479_00171 och A0068479_00172. Riksarkivets AI-tolkade text, normaliserad; marginalnoteringen och inledningen kontrollerade mot bilden, resten inte."
+        oversattning: |-
+          I juli gick monsieur Paul de Pilki [?], Ehrensten, Canterhielm och min son tillsammans till bönen i S:ta Clara kyrka. När gudstjänsten var över följdes de åt ut ur kyrkan, och på vägen sade min son bland annat skämt till Canterhielm att det var en "vog" [?] karl som ledde en jungfru. Det tog Canterhielm genast åt sig och läxade upp min son med hårda ord ... och upprepade flera gånger, med förlov sagt: det ljuger du ... därpå gav han honom genast en örfil, och de grep genast till värjorna ...
+          ... Så höll det på till den 26 augusti, då min son kom gående från staden med baron Carl Bielke och mötte Canterhielm vid herr Lindenskiölds hus. Min son sade till honom: det är ännu inte klart oss emellan. Då gjorde Canterhielm genast ett utfall med en stöt mot honom, och min son måste till sitt försvar också dra sin värja. Så fäktades de båda på egen hand utan någon sekundant, och olyckan ville att Canterhielm blev stucken i överarmen, och han har nu efter tre dagars sängliggande dött av kallbrand.
+        kontext: |-
+          Supplikerna i Svea hovrätts akter är skrivna av parterna eller deras skrivare och ger deras version. Faderns vill visa att sonen handlade i nödvärn; rådhusrättens protokoll 1679 ger Canterhielm-sidans version, att Carl gått i fäktskola för att kunna skada honom och att han slipat sin värja. Båda är alltså partsinlagor, men de stämmer i de yttre fakta: platsen vid Lindenskiölds hus på Norrmalm, datum, Carl Bielke som vittne och stöten i armen.
+
+          "Stucad" är stoccata, den italienska termen för en stöt under motståndarens klinga, som kom in i svenskan via tyskans Stoccade. "Sekund" betyder sekundant. Att fadern skriver att de fäktades "för hand uthan någon Secund" är viktigt, eftersom duellplakatet 1662 straffade både duellanter och sekundanter och skilde mellan duell och "slagsmål i rätta livsnöd". Fadern var husgerådsmästare vid hovet, alltså ansvarig för slottets möbler och textilier, och familjen bodde i en gård på Norrmalm.
+        traffar: [759ed1f69c0e6f53, 452a480427dfe965, 7fc6f080766abf64, 50e0b833e611897f, 7b053917ff120f6e]
+
+      - rubrik: "Stadsvakten släpper dråparen, rådhusrätten september 1678"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmål A 2 a/13 (1678), bild A0054811_00208–209 och 00219. Rådhusrätten läser
+          kämnärsrättens ransakning 7 september om stadsvakten, som tagit "huusgerådzmestarens H:r Anders Andersons Sohn
+          wid nampn Carl Anderson" och sedan låtit honom gå. Vakten berättar att en av två män "hade een lång Stukat wyd
+          syßen" (en lång stöckvärja vid sidan). Målet skjuts upp tills Carl kommer tillbaka "på leyde".
+        hema: "Bakgrund till målet; bekräftar faderns titel och att Carl flydde."
+        traffar: [49b5c10c8dd066b8, 4a2ebb93e4e0d570, f3645287904b2eea]
+
+      - rubrik: "Namnformen: assessorn Nils Canterhielm i Bergskollegium, inte Drakenhielm"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Nils Canterhielm skriver under Bergskollegiets brev 1674–1679 som "Nils Kanterhielm" och är förmyndare i flera
+          hovrättsmål 1677–1679. I rådhusrättens protokoll 24 mars 1679 (A 2 a/14, bild A0054812_00056) läser AI-tolkningen
+          "Nils Drakenhielm", men bilden har "Nils Kanterhielm"; samma sida kallar honom sedan "Assessoren Canterhielm".
+          Wilhelm Drakenhielm (generaltullförvaltare, kammarråd) var död före 1676 och har inget med målet att göra.
+        hema: "Avgör artikelns namnfråga: Canterhielm."
+        traffar: [746c74fe079be258, cc730d3acb9f7645, 2321e6bcc1be1af1, fae366ac4b1a88e3]
+
+      - rubrik: "Brus: Wilhelm Drakenhielm och ordet 'skola'"
+        vikt: 1
+        forklaring: "Drakenhielm-träffarna gäller tullförvaltaren Wilhelm Drakenhielm och hans sterbhus; 'skola' är för det mesta verbet 'skola' (ska)."
+        traffar: [da37e11a144d2da3, 49b6f7cb67e32beb, 4560cfe2f802c647, 5abb105c5f8acca1]
+
+  - id: r-2026-12-05-smxak98wu1
+    titel: "Porath: ingen fullmakt eller adelsbrev, men 'Fechtmestaren Didrick Pourat' 1679 i rådhusrättens protokoll"
+    typ: sokning
+    kalla: smxak98wu1
+    datum: "2026-12-05"
+    syfte: >-
+      Porath som hovfäktmästare 1677, lärare åt Karl XI och adlad 1699 vilar på Jörnlind; primärkällan behövs.
+    sammanfattning: |-
+      Luckan går bara delvis att fylla. Fullmakten 1677 och adelsbrevet 1699 finns inte i det som Riksarkivets AI-tolkning täcker: riksregistraturet för 1677 och 1699 ger inga träffar på Porath, Porat, Pourat eller Purath i någon stavning, och inte heller på hovfäktmästare. Adelsbrevet bör sökas i Riddarhusets arkiv (adelsbrev, nr 1381) och fullmakten i hovstatens räkenskaper, som inte är digitaliserade med text.
+
+      Men sökningen gav ett nytt primärbelägg som artikeln kan använda. I Stockholms rådhusrätts protokoll den 24 mars 1679, i målet om dråpet på Mårten Canterhielm, står som fjärde vittnesmål: "Fechtmestaren Didrick Pourat betygar förmedelst des ingifne attest". Det är kontrollerat på bilden. Därmed är Diedrich Porath belagd som fäktmästare i Stockholm i mars 1679, i samma mål där den åtalade sägs ha gått tre år i "fäktareskolan". Tillsammans med "Fächtmästaren Pourat" 1686, vars tenntallrikar en piga stal, och "fächtmästaren Borat" 1695 ger det en sammanhängande rad av samtida belägg 1679–1695 i Stockholm, oberoende av Jörnlind.
+    grupper:
+      - rubrik: "Fechtmestaren Didrick Pourat vittnar i Canterhielm-målet, Stockholm 24 mars 1679"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmål A 2 a/14 (1679), bild A0054812_00058. Bland vittnesmålen för den åtalade Carl
+          Andersson: "4. Fechtmestaren Didrick Pourat betygar förmedelst des ingifne attest, att då Mons:r Swart sändes till
+          Sal. Canterhielm, skall han honom swarat, Carl Anderßon är allenast een poike och han hafwer samma kiäpp hemma,
+          hwar med han will honom möta." AI-tolkningen läser "Fuhtmestaren Didrick Kourat"; bilden har tydligt "Didrick
+          Pourat" och sannolikt "Fechtmestaren".
+        hema: >-
+          Ny primärkälla för Porath. Litteraturen (Jörnlind 2012, Tersmeden 2012) ger 1677 för hovtjänsten men utan
+          samtida belägg i Stockholm före 1686. Här är han fäktmästare 1679 och vittnar till förmån för en ung man som
+          enligt protokollet gått i fäktskola i tre år. Att han kände till Canterhielms ord om Carl tyder på att han stod
+          nära båda, och gör det sannolikt att skolan var hans. Titeln är bara "fäktmästare", inte hovfäktmästare.
+        uppfoljning: >-
+          Sök Poraths attest i kämnärsrättens akter (SSA, Norra förstadens kämnärsrätt 1678, ej digitaliserad) och
+          "Monsieur Swart". Sök Porath i hovstatens räkenskaper 1677–1680 (Slottsarkivet) och adelsbrevet i Riddarhusets
+          arkiv.
+        utdrag: |-
+          3. H:r Bengt Uttermarck attesterar, att då han på Hr Carl Ehrenstens wägnar war hoos sal. Canterhielm, swarade han, med h:r Ehrensten hafwer han intet att giöra, utan sågo giärna det den gode Herren wille pardonera honom, Men sade han, Carl Anderßon den huusfottra [?] honom skall iag fuller för alt i hoop betahla.
+          4. Fechtmestaren Didrick Pourat betygar förmedelst des ingifne attest, att då Mons:r Swart sändes till Sal. Canterhielm, skall han honom swarat, Carl Anderßon är allenast een poike och han hafwer samma kiäpp hemma, hwar med han will honom möta.
+        utdrag_kalla: "Stockholms stadsarkiv, Stockholms rådhusrätt, kriminalmålsprotokoll 1679, SE/SSA/0138/A 2 a/14, bild A0054812_00058 (session 24 mars 1679). Riksarkivets AI-tolkade text; namnet och titeln kontrollerade mot bilden."
+        oversattning: |-
+          3. Herr Bengt Uttermarck intygar att när han på herr Carl Ehrenstens vägnar var hos salig Canterhielm svarade denne: med herr Ehrensten har jag inget otalt, och jag ser gärna att den gode herrn förlåter honom; men Carl Andersson, den husfrätaren [?], ska jag nog betala för alltihop.
+          4. Fäktmästaren Didrick Pourat intygar genom sitt inlämnade skriftliga vittnesmål att när monsieur Swart skickades till salig Canterhielm svarade denne att Carl Andersson bara är en pojke och att han har samma käpp hemma som han tänker möta honom med.
+        kontext: |-
+          Protokollet är rådhusrättens referat av målet sedan det kommit upp från Norra förstadens kämnärsrätt. Vittnesmålen är "attester", skriftliga intyg som lämnats in och lästs upp. Att en fäktmästare intygar vad Canterhielm sagt visar att han ingick i de unga männens krets, sannolikt som lärare för Carl Andersson och kanske för fler i sällskapet.
+
+          Canterhielms ord om käppen syftar på överfallet i juli, då han slog Carl med käpp. Att möta en motståndare med käpp i stället för värja var en förolämpning: den andre behandlades som en som inte var värd en duell. Porath återges som den som kunde bekräfta detta, och hans namn bär en tidig stavning med Pou-, samma som 1686.
+        traffar: [65b575a05ab5394e, caaf8c6e9a973374]
+
+      - rubrik: "Fächtmästaren Pourat 1686 och Borat 1695 i Stockholms kriminalmål"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt 1686 (A 2 a/21, bild A0054819_00082 och 00095): pigan Beata erkänner att hon stulit åtta
+          tenntallrikar "ifrån Fächtmästaren Pourat". 1695 (A 2 a/29) känner "fächtmästaren Borat" igen ett stycke
+          blommerat sidentyg i ett stöldmål.
+        hema: "Redan rapporterade belägg; visar att Porath var känd som fäktmästare i Stockholm 1679–1695."
+        traffar: [1375b4f7297f8665, 6793c91389c7c8fc, 29094932ccb9d19d]
+
+      - rubrik: "Brus: skepparen Michel Purath och ordet 'poration'"
+        vikt: 1
+        forklaring: "Skepparen Michel Purath 1674–1692 och latinska ordslut som corporation och poration har inget med fäktmästaren att göra."
+        traffar: [0f69fad1e7a703ee, 8f6ebf083ee04b1f, cac19420cfe25bb2]
+
+  - id: r-2026-12-05-smxak98ov0
+    titel: "Duellplakatet 23 december 1662 står i riksregistraturet; 1682 års plakat bara indirekt belagt"
+    typ: sokning
+    kalla: smxak98ov0
+    datum: "2026-12-05"
+    syfte: >-
+      Uppgiften byggde bara på Österberg och är struken; den kan återinföras om plakaten hittas i primärkällan.
+    sammanfattning: |-
+      Halva luckan är fylld. Karl XI:s förmyndarregerings "Duells Placat" står i riksregistraturet för december 1662 (SE/RA/1112.1/B/349, bild A0038844_00406–409, daterat 23 december). Det förbjuder "alle Dueller och friwillige, sampt uthan rätt Lifznödh ... antagne slagzmåhl". Den som utmanar ska straffas lika hårt som om duellen genomförts, den som dör i duell begravs utan kristna ceremonier som en missdådare, första förseelsen straffas med böter och onåd, den andra med landsflykt, och sekundanter ("den som låter sigh bruka i sådanne beskickningar") straffas som parterna. Plakatet gäller uttryckligen adel, officerare och andra privilegierade, inte "nedrigt folck eller gemeene Man", och hovrätternas fiskaler ska åtala. Datumet bekräftas av ett hovrättsmål 1666 som hänvisar till "Mandat och Duels förbudh, af dato dhen 23. Decemb. 662".
+
+      Ett plakat 1682 har inte hittats i riksregistraturet, som för 1680-talet inte är AI-tolkat i samma utsträckning. Däremot hänvisar en tysk inlaga i Svea hovrätt (1681–82) till kungens "jüngst publicirten Placat von Duellen und Schlägereien", och riksregistraturets register 1680-talet har ärenden om Claes Horns och bröderna Ulfsparres brott "emoth Duell placatet". Det tyder på ett nytt eller förnyat plakat omkring 1681–82, men texten och datumet är inte belagda. Artikeln kan alltså återinföra 1662 med primärkälla, men bör vänta med 1682.
+    grupper:
+      - rubrik: "Duellplakatet 23 december 1662, fullständig text i riksregistraturet"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet december 1662 (SE/RA/1112.1/B/349, bild A0038844_00406–409), rubrik "Duells Placat".
+          Förmyndarregeringen konstaterar med "synnerligit mißhagh" att dueller och slagsmål "mehre och mehre begynna at
+          bruukas och exerceras", och förbjuder alla dueller och frivilliga slagsmål utanför verklig livsnöd. Straffen:
+          utmaning straffas som fullbordad duell; den som dör i duell begravs "såsom een Misdädare"; första gången böter
+          och onåd, andra gången landsflykt; sekundanter och budbärare straffas som parterna. Gäller "Ridderskapet och
+          Adelen, sedan Krigz Befehlet och deß Wederlijkar" och andra privilegierade; vanligt folk döms efter lagen som
+          förut. Ämbetsmän och magistrater ska förbjuda dueller de hör talas om och medla mellan parterna; hovrättens
+          fiskal ska åtala, och böterna delas mellan hospitalet, rätten och angivaren.
+        hema: >-
+          Fyller luckan: plakatet 1662 är nu belagt i primärkällan och kan återinföras i artikeln utan att vila på
+          Österberg. För fäkthistorien är det viktigt eftersom det skiljer mellan tillåten fäktning, nödvärn och duell, och
+          eftersom det riktar sig till samma unga adelsmän som gick hos fäktmästarna. Plakatet var känt i litteraturen men
+          sällan citerat i HEMA-sammanhang.
+        uppfoljning: >-
+          Leta upp det tryckta plakatet (Stiernmans Samling af Kongl. bref, stadgar och förordningar, del 2, och
+          Kungliga bibliotekets plakatsamling) för att få den officiella tryckta lydelsen.
+        utdrag: |-
+          Duells Placat.
+          Wy Carl p. Göre witterligit att såsom Wij icke uthan synnerligit mißhagh förspörie huruledes Dueller och Slagsmåhl i Wårt Rijke och der Under Sorterande Provincier, tidh efter tidh, iblandh dhem, som kunna af huariehanda tillfälle och orsak, råka i twist och Oenigheet medh huar andre, mehre och mehre begynna at bruukas och exerceras ... huarföre hafue Wij funnit gott och skiäligit ... offenteligen alle Dueller och friwillige, sampt uthan rätt Lifznödh och emot Lagh tilbudne eller antagne slagzmåhl förkasta, hemma och förbiuda ...
+          ... så skall den, som fördristar sigh någon at uthmana eller fordra till Duell, fast kommo det till ingen Actualitet, och ingen skada på någonthera sydan skredde, lykwäll plichta äfuen så hårdt som hade han sielfua Duellet begångit och uthfördt. Sedan om någon händer genom Duell falla eller dödh warda, så skall den icke niuta någre Christelige, och uthi Wårt Kiära Fäderneslandh öflige och loflige Begrafningz Ceremonier, uthan leggias i Jorden såsom een Misdädare och Illgerningsmän ... eftersom och den som låter sigh bruka i sådanne beskickningar till Dueller skall hafua samma Straff till förwänta som sielfue Parterne.
+        utdrag_kalla: "Riksregistraturet december 1662, SE/RA/1112.1/B/349, bild A0038844_00406 och A0038844_00407 (datum i marginalen: Stockholm 23 december 1662). Riksarkivets AI-tolkade text, normaliserad; inte kontrollerad mot bilden."
+        oversattning: |-
+          Duellplakat.
+          Vi Karl gör veterligt: eftersom vi med stort misshag får höra hur dueller och slagsmål i vårt rike och de provinser som hör till det allt mer börjar brukas och utövas bland dem som av olika anledningar råkar i tvist och oenighet med varandra ... har vi funnit gott och skäligt att offentligen förkasta, hejda och förbjuda alla dueller och alla frivilliga slagsmål som erbjuds eller antas utan verklig livsnöd och mot lagen ...
+          ... den som vågar utmana eller kalla någon till duell ska, även om det aldrig kommer till verklighet och ingen skadas, straffas lika hårt som om han själv hade begått och genomfört duellen. Om någon faller eller dör i en duell ska han inte få några kristna begravningsceremonier av det slag som är brukliga och lovliga i vårt kära fädernesland, utan läggas i jorden som en missdådare och ogärningsman ... och den som låter sig användas för sådana ärenden i dueller [sekundanter och budbärare] ska vänta sig samma straff som parterna själva.
+        kontext: |-
+          Riksregistraturet är kansliets kopiebok över utgående kungliga skrivelser. Plakatet utfärdades av förmyndarregeringen för den sjuårige Karl XI och kopierades in i december 1662 på svenska, strax efter en tysk fullmakt för postmästaren i Hamburg. Det trycktes också separat och lästes upp i kyrkor och på ting; tingsprotokoll från Jämtland 1681 nämner "Duels Placatet" bland förordningarna som lästes upp.
+
+          Plakatet var en del av en europeisk våg av duellförbud efter franska edikt 1626 och 1651. Det gör en klar social gräns: det gäller adel och officerare, som bar värja och hade lärt sig fäkta, medan vanligt folks slagsmål fortsatt döms efter landslagen. Hovrättsmålen 1663–1668 (grevarna Stenbock och Apel, Ulfsparre mot Lillie) visar att det tillämpades nästan genast.
+        traffar: [1299d16e1e9e50d0, 584db21475ce46fe, 1d8f51addcfa68ca, 3ef850e7987de1e6]
+
+      - rubrik: "Plakatet i bruk 1663–1683, och ett nytt plakat omkring 1681"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Hänvisningar till plakatet i Svea hovrätt och riksregistraturet: grevarna Stenbock och Apel 1663, Ulfsparre mot
+          Lennart Lillie 1664, ett mål 1666 som anger datum 23 december 1662, Claes Horns brott mot det "stränge Duellj
+          Placat" (1670-talet) och en tysk inlaga 1681 om kungens "jüngst publicirten Placat von Duellen und Schlägereien"
+          tillsammans med en förordning om ärekränkningar.
+        hema: "Bakgrund. Den tyska inlagan är det närmaste belägget för ett plakat omkring 1681–82; texten saknas."
+        uppfoljning: "Sök 1681–1682 års duellplakat i Stiernmans samling och KB:s tryckta plakat."
+        traffar: [e401b6389f11bf15, 21ed593519ced144, adfba1de16a2098e, ffb1685186c43ee0, 971495c51887fa39, 02cd6f2eafaa4328, bba2a1d00839abf3]
+
+      - rubrik: "Brus: borgmästaren Melchior Duell i Riga, tyget duelk och andra plakat"
+        vikt: 1
+        forklaring: "Namnet Duell (Riga), tyget 'duelk' i bouppteckningar och plakat om annat än dueller."
+        traffar: [c8b455e62e43e43d, b32c6e3283aa14a1, 076af7a1d0842014, 934f7707ec0e32d9]
+
+  - id: r-2026-12-05-smxakiyz20
+    titel: "Voltige i Uppsala: ingen beskrivning av övningen, men 1638 behövde Weiding en sal för den"
+    typ: sokning
+    kalla: smxakiyz20
+    datum: "2026-12-05"
+    syfte: >-
+      Underlaget nämner voltige 1638, 1649 och 1663 men beskriver aldrig övningen; för att avgöra om den skedde till
+      häst, på trähäst eller som fristående hopp behövs samtida beskrivningar, inköp eller inventarier.
+    sammanfattning: |-
+      Luckan går inte att fylla helt. Ingen källa som verktyget når beskriver hur voltigen gick till, och inga inköp av voltigehäst eller trähäst för akademien har hittats. Ordet "trähäst" ger nästan 100 träffar 1630–1720, men alla gäller straffet att "rida trähästen" i militären och på ting, inte övningsredskapet; det spåret är brus.
+
+      Ett nytt brev från maj 1638 ger ändå en ledtråd. Samtidigt med fullmakten för Johan Weidigh skriver regeringen till Engelbrecht Svensson i Uppsala att Weiding ska öva ungdomen "uthi Fächtan, och Wåltizerande" och att han "behöffuer itt wist och tienligit rum" av "behörligh Capacitet och stoorheet", en "Saal", där han kan hålla sina exercitier, helst med bostad i samma hus. Att voltige krävde en stor sal, inte stall eller ridbana, talar för övning på en trähäst eller voltigebock inomhus, så som voltigen beskrivs i samtida tyska handböcker (till exempel Johann Georg Pascha 1657), snarare än på levande häst. Det är en slutsats, inte ett belägg.
+    grupper:
+      - rubrik: "Weiding behöver en sal för fäktning och voltige, Uppsala maj 1638"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet maj 1638 (SE/RA/1112.1/B/194, bild A0038689_00163). Till Engelbrecht Svensson: regeringen har
+          förordnat Johan Weiding till Uppsala "att opexeriera den Studerande Ungdommen, som der till lust haffue uthi
+          Fächtan, och Wåltizerande", och han behöver "itt wist och tienligit rum, där han kunde exercitierne förrätta".
+          Eftersom han är okunnig i staden och inte vet var han ska hitta en lämplig "Saal", ska Engelbrecht ordna ett rum
+          av "behörligh Capacitet och stoorheet"; gärna där han också kan bo, så att han alltid är till hands.
+        hema: >-
+          Ny uppgift om den första exercitiemästaren i Uppsala: den visar att fäktning och voltige hölls inomhus i en
+          särskild sal, och att staten tog ansvar för lokalen. Det är den tidigaste uppgiften om en fäktsal i Uppsala
+          som verktyget hittat. Den säger dock inte hur voltigen gick till.
+        uppfoljning: >-
+          Sök vem Engelbrecht Svensson var (troligen kronans befallningsman eller borgmästare i Uppsala) och om salen
+          nämns i Uppsala stads tänkeböcker eller konsistorieprotokoll 1638–1640.
+        utdrag: |-
+          Till Engelbrecht Swenßon. Att uthsij Johan Weiding något rum i Upsala Stadh aff behörligh capacitet där han rätteligen sine exercitier anställa och hålla kan.
+          Wår gunst p. Wij förhålle eder här medh icke, Engellbrecht Swenßon, dett Wij aff skälige orsaker haffue förordnadh Johan Weiding till Upsala, att opexeriera den Studerande Ungdommen, som der till lust haffue uthi Fächtan, och Wåltizerande. Och han behöffuer itt wist och tienligit rum, där han kunde exercitierne förrätta. Hwarföre och alldenstund han är där sammastädes okunnig, och icke weet hwar han skulle någon där till skiälig Saal finna: Dy är wår nådige willie och befallning, att I uthsy honom någott wist rum aff behörligh Capacitet och stoorheet i Staden, där han kunde exercitierne rätteligen anställa. Wore någon sådan lägenheet där hoos han kunde tillijka haffua sitt ege Logemente, wore dett så mycket bättre, och han widh handen altijdh stadder, kunde sådant altijdh förrätta. Detta I beställe. Gudh edher p.
+        utdrag_kalla: "Riksregistraturet maj 1638, SE/RA/1112.1/B/194, bild A0038689_00163. Riksarkivets AI-tolkade text, normaliserad ('Enchtan' läst som 'Fächtan'); inte kontrollerad mot bilden."
+        oversattning: |-
+          Till Engelbrecht Svensson. Att ordna ett rum åt Johan Weiding i Uppsala stad av lämplig storlek där han kan hålla sina exercitier.
+          Vi låter er veta, Engelbrecht Svensson, att vi av goda skäl har förordnat Johan Weiding till Uppsala för att öva de studenter som har lust till det i fäktning och voltige. Han behöver ett bestämt och lämpligt rum där han kan hålla övningarna. Eftersom han inte är bekant där och inte vet var han ska hitta en lämplig sal, är det vår vilja att ni ordnar ett bestämt rum åt honom i staden, av lämplig rymd och storlek, där han kan hålla övningarna på rätt sätt. Finns det ett sådant ställe där han också kan ha sin egen bostad är det så mycket bättre, så att han alltid är till hands och kan hålla övningarna. Ordna detta.
+        kontext: |-
+          Brevet är skrivet samma vår som fullmakten för Weidigh (april 1638, B/194 bild A0038689_00082) och undertecknat av förmyndarregeringen för Kristina. Det visar att tjänsten inte bara var en lön på staten utan att regeringen också såg till att han fick en lokal.
+
+          Voltige var på 1600-talet en del av adelns exercitier: hopp och övningar på häst eller på en trähäst, ofta med rustning, som förberedelse för ridning och strid. I tyska riddarakademier och universitet skedde den ofta inomhus på en voltigebock eller "hölzernes Pferd", och samma mästare undervisade ofta både i fäktning och voltige, som Weiding. Att en sal räckte, och att ridning inte nämns, talar för en trähäst inomhus.
+        traffar: [c4aaa519e0b84c92]
+
+      - rubrik: "Fullmakten 1663 för voltigiermästaren Johan Wedige"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet maj–juli 1663 (B/351, bild A0038846_00240–241): Johan Wedige förordnas till voltigiermästare
+          vid Uppsala akademi så att ungdomen, särskilt ridderskapets, "uthi låflige exercitier och iblandh annat i
+          voltiserande blifua öfwat", mot lönen på akademistaten och två riksdaler i månaden av varje student. Samma sida
+          har fullmakten för dansmästaren och lutenisten Johan Duwalt.
+        hema: "Känt (exercitiestaten 1663). Fullmakten beskriver inte heller övningen."
+        traffar: [8c0b5a73e2068e59, b85db2b0a9ca669d, 0e964e11c406f9dd]
+
+      - rubrik: "Brus: att 'rida trähästen' är ett straff, och namn på Woltz-"
+        vikt: 1
+        forklaring: "Trähäst-träffarna gäller militärt och rättsligt straff (att sitta på en trähäst), inte voltige. Woltz- är namn och felläsningar."
+        traffar: [2ee47141f601211c, 6af122c46b37f57c, 9381a769ba9d6f60, 8088ba8127e83210]
+
+  - id: r-2026-12-05-smxakiz6w1
+    titel: "Weidigh och Wedege är samma man; Jacob de Charlier var kapten och fäktmästare i Uppsala till senast 1683"
+    typ: sokning
+    kalla: smxakiz6w1
+    datum: "2026-12-05"
+    syfte: >-
+      Avgöra om Weidigh 1638, Waiding, Wedege 1649 och Wedige 1663 är samma person, om Jacob och Aegidius de Charlier
+      var släkt och hur länge Jacob stannade i Uppsala.
+    sammanfattning: |-
+      Den första frågan kan besvaras ja. Namnformerna Weidigh (fullmakten april 1638), Weiding (brevet om salen maj 1638), Wedege (brevet 1649) och Wedige/Bedige (fullmakten 1663) gäller samma Johan i samma tjänst i Uppsala. Förnamnet är detsamma, tjänsten heter fäkt-, dans- och voltigemästare 1638, voltigeur 1649 och voltigiermästare 1663, och brevet 1649 säger uttryckligen att han fått tjänsten av förmyndarregeringen, alltså 1638. Det finns inga andra Weidigh i Uppsala i källorna; övriga Wedege-träffar 1665–1683 gäller andra personer (bland annat en Jacob Wedege i en kolmätarskuld) eller är felläsningar.
+
+      Släktskapen mellan Jacob och Aegidius de Charlier går inte att avgöra. Jacobs fullmakt (december 1662, registrerad 1663) kallar honom "Wår Tro Tienare och Capiten, Jacob de Charlier", medan Aegidius alltid är "fäktmästaren" vid hovet. Inget dokument nämner dem tillsammans. Källorna visar däremot flera Charlier i Sverige: Christian Charlier på Norrmalm 1655, Peter Charlier i affärer 1665–1671 och majoren Carl Gustaf de Charlier i Jämtland 1678–1688. En svensk släkt de Charlier fanns alltså, men kopplingen mellan dem är inte belagd.
+
+      Hur länge Jacob stannade har nu en övre gräns. I riksregistraturets register för januari 1683 står en resolution "Till Upsala Academie at låtha Profess: O: Rudbeck upbära Dantzmästare och fächtmästare löhningarne till sitt Botaniske wärckz förfärdigande". Fäktmästartjänsten var alltså vakant och lönen användes till Rudbecks botaniska verk 1683. Jacob de Charlier hade lämnat tjänsten före dess.
+    grupper:
+      - rubrik: "Rudbeck får fäkt- och dansmästarlönerna till sitt botaniska verk, januari 1683"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturets register (SE/RA/1112.3/1/65, bild 71000590_00072), under Akademierna januari 1683: "21. Till
+          Upsala Academie at låtha Profess: O: Rudbeck upbära Dantzmästare och fächtmästare löhningarne till sitt Botaniske
+          wärckz förfärdigande." Samma månad en resolution för akademien "angående en Staat för Exercitie meßare". I
+          september 1684 finns ett ärende "Om Fechtmestaren wijd Åbo Academia".
+        hema: >-
+          Träffen fanns bland pilotens råa träffar 4 december men har inte tolkats förut. Den visar att Uppsala saknade fäktmästare 1683 och att lönen fördes över till Olof Rudbecks
+          Campus Elysii. Det ger en slutpunkt för Jacob de Charliers tjänst och en lucka i exercitiemästarnas rad som
+          litteraturen inte nämner.
+        uppfoljning: >-
+          Läs själva resolutionen i riksregistraturet januari 1683 och sök i Uppsala universitets räkenskaper 1675–1683
+          när Charlier senast fick lön. Sök fäktmästaren i Åbo 1684 i Åbo akademis konsistorieprotokoll.
+        utdrag: |-
+          1683. Januarius. Academierne.
+          15. Resolution för bem:te Academie [Uppsala] angående en Staat för Exercitie meßare; item Dagzwärcken wyd Ekolsund och Stäkes Ladugårdar.
+          21. Till Upsala Academie at låtha Profess: O: Rudbeck upbära Dantzmästare och fächtmästare löhningarne till sitt Botaniske wärckz förfärdigande.
+        utdrag_kalla: "Riksregistraturets register 1680–1690, SE/RA/1112.3/1/65, bild 71000590_00072. Riksarkivets AI-tolkade text; inte kontrollerad mot bilden."
+        oversattning: |-
+          1683. Januari. Akademierna.
+          15. Resolution för Uppsala akademi om en stat [lönelista] för exercitiemästare, och om dagsverken vid Ekolsunds och Stäkets ladugårdar.
+          21. Till Uppsala akademi: låt professor Olof Rudbeck uppbära dansmästarens och fäktmästarens löner för att färdigställa sitt botaniska verk.
+        kontext: |-
+          Registret är ett samtida innehållsregister till riksregistraturet, ordnat efter månad och ämne, och ger bara ärendets rubrik. Det räcker dock för att se att lönerna för dans- och fäktmästare var lediga 1683. Rudbecks botaniska verk är Campus Elysii, det stora planschverket över alla kända växter, som han arbetade med från 1680-talet.
+
+          1663 års exercitiestat hade en fäktmästare (Jacob de Charlier), en dansmästare, en voltigiermästare och två språkmästare. Att två av dem var vakanta 1683, samtidigt som en ny stat för exercitiemästare diskuterades, tyder på en omorganisation under Karl XI:s sparpolitik. Ett ärende om fäktmästaren i Åbo 1684 visar att frågan gällde båda universiteten.
+        traffar: [29a19cdd4d2973f7, a0b3eef8c3c4d082]
+
+      - rubrik: "Fullmakten för kapten Jacob de Charlier som fäktmästare i Uppsala, december 1662"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet (B/358, bild A0038853_00083): "Fullmacht för Capiten Jacob de Charlier, at wara Fechtmästare i
+          Ubsala." Ungdomen, särskilt adeln, ska övas "i Fechtande"; lönen är den som står på akademistaten och "af hwar
+          Scolier om Månaden Twå RD:r". Marginalen har "Datum Stockholm A:o 1662" och december.
+        hema: "Känd. Visar att han var kapten, vilket skiljer honom från hovfäktmästaren Aegidius."
+        traffar: [add4457dea4d5ee2, 93306d63088b57c3]
+
+      - rubrik: "Andra Charlier i Sverige 1655–1688: Christian, Peter och majoren Carl Gustaf de Charlier"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Christian Charlier på Norrmalm förlikas 1655 i ett gårdsköp; Peter Charlier förekommer i affärer 1665–1671;
+          majoren Carl Gustaf de Charlier har hemman och kompani i Lits tingslag i Jämtland 1678–1688.
+        hema: "Visar en svensk släkt de Charlier. Majoren kan vara son till Jacob eller Aegidius, men det är inte belagt."
+        uppfoljning: "Sök Carl Gustaf de Charlier i Krigsarkivets rullor och i Elgenstiernas eller Anrep (ej adlig?)."
+        traffar: [9ba38ee4ccca7931, 3ca5fcc8505e3965, 7c1fa54a677d7942, c4e4df0129d4ff2b]
+
+      - rubrik: "Brus: andra Wedege och felläsningar"
+        vikt: 1
+        forklaring: "Jacob Wedege i en kolmätarskuld 1665 och felläsningar som 'wedegen' i hovrättsmål."
+        traffar: [4b6449cf883711b6, baeb7e4d4100b1e5, 08c15c8a6ff4de30]
+
+  - id: r-2026-12-05-smxakizee2
+    titel: "Hindrich Grubbe var fäktmästaren Johan Grubbes bror, och Grubbes hus var en mötesplats för dueller 1669"
+    typ: sokning
+    kalla: smxakizee2
+    datum: "2026-12-05"
+    syfte: >-
+      Kontrollera namnformerna Grubben, Gratten och Gruth och om dråparen Hindrich var Grubbes bror.
+    sammanfattning: |-
+      Båda frågorna är besvarade. Rådhusrättens protokoll 10 december 1670 säger uttryckligen: "steltes på detta dato dråparen Hindrich, såßom och Brodern Fechtmestaren hr Johan Grubbe" inför rätten, och Johan Grubbe hade lämnat in en supplik till hovrätten "uppå sin broders wägnar". Hindrich Grubbe dödade i juni 1670 Jöns, taffeltäckare hos riksrådet Bengt Horn; vittnen säger att Jöns sprang efter Grubbe med blottat svärd och att Grubbe vände sig om och stack honom i bröstet.
+
+      Namnformerna Grabbe, Grubben, Gratten och Gruth är AI-tolkningens läsningar av samma namn. 1669 står "fächtemäst:n Johan Grabbe" och "Fächtemästaren Grubben" på samma sida, "Gratten" på nästa, och 1675 läser AI "fächtmestaren Johan Gruth" där bilden har "Johan Grubb". Rätt form är Johan Grubbe.
+
+      Två nya detaljer om Grubbes verksamhet: 1669 utmanades en fänrik till duell när han var hemma hos fäktmästaren Grubbe, och duellen vid S:t Jacobs kyrka slutade med att utmanaren Erich Olufsson dog. 1672 säger en ung man i ett slagsmålsmål att han lovats värjor och fäktning och att man föreslagit att han skulle "lära hoos honom fechta", hos en fäktmästare som sannolikt var Grubbe.
+    grupper:
+      - rubrik: "Dråparen Hindrich Grubbe och hans bror fäktmästaren Johan Grubbe inför rådhusrätten, december 1670"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmål A 2 a/5 (1670), bild A0054803_00152–153. Hovrätten har remitterat målet om
+          dråpet som Hindrich Grubbe i juni begått på "Jöns, hans Excell:z Rijkz Rådetz ... h.r Bengt Horns
+          taffelltäckare". Den 10 december ställs "dråparen Hindrich, såßom och Brodern Fechtmestaren hr Johan Grubbe" inför
+          rätten, och Johan Grubbes supplik till hovrätten "uppå sin broders wägnar" läses upp. Vittnen: Jöns hade tagit
+          värjan från Bengt Horns page Seppenbach och sprungit dit där det var bråk; två kvinnor såg honom med draget svärd
+          springa efter Grubbe uppför Budstugugränden tills Grubbe vände sig om och stack honom i bröstet.
+        hema: >-
+          Besvarar artikelns fråga: Hindrich var Johan Grubbes bror. Raden fanns bland pilotens träffar men sidan var inte läst i sin helhet. Det visar också att fäktmästaren ingrep för sin bror
+          i rätten, och att Grubbe hade titeln "herr", vilket tyder på ett visst anseende.
+        uppfoljning: "Sök domen i Svea hovrätt 1671 och om Hindrich Grubbe också var fäktare eller i Johans tjänst."
+        utdrag: |-
+          Effter föregången Communication medh Kongl. Hoffretten, steltes på detta dato dråparen Hindrich, såßom och Brodern Fechtmestaren hr Johan Grubbe, tillijka medh effterfölliande Attestanter, för Rätta, och utj samptl. præsence och Närwarellse, uplästes först Johan Grubbes uti Kongl. Hoffretten uppå sin broders wägnar öfwergifne Supplication, medh deß allegatis ...
+          ... innehållandes det Kåhnan Gertrud Erichz dotter, som är Amma hoos Werner Smeer, tillijka medh barnflickan ... skola hafwa sedt och warit tillstädes, när framledne Jöns taffeltäckiare up i gränden bleff stucken, såßom at sedt honom medh dragit swärdh löpa effter Grubben, som skadan giorde, up för grändan, och då honom så när och in på ryggen war, sigh hafwa omwändt och stuckit Jöns utj bröstet ...
+        utdrag_kalla: "Stockholms stadsarkiv, Stockholms rådhusrätt, kriminalmålsprotokoll 1670, SE/SSA/0138/A 2 a/5, bild A0054803_00152 och A0054803_00153 (session 10 december 1670). Riksarkivets AI-tolkade text, normaliserad; namnet kontrollerat i AI-texten på två ställen, inte mot bilden."
+        oversattning: |-
+          Sedan saken kommunicerats med hovrätten ställdes i dag dråparen Hindrich och hans bror fäktmästaren herr Johan Grubbe inför rätten, tillsammans med följande vittnen, och i allas närvaro lästes först den supplik med bilagor som Johan Grubbe lämnat in till hovrätten för sin brors räkning ...
+          ... [ett notarieintyg] om att kvinnan Gertrud Eriksdotter, amma hos Werner Smeer, och barnflickan ska ha sett när framlidne Jöns taffeltäckare blev stucken uppe i gränden: hon såg honom springa med draget svärd efter Grubbe, som gav honom skadan, uppför gränden, och när han var alldeles inpå ryggen på honom vände sig Grubbe om och stack Jöns i bröstet ...
+        kontext: |-
+          Taffeltäckaren dukade bordet i en förnäm hushållning; Jöns tjänade riksrådet Bengt Horn, vars hus låg nära Budstugugränden i Gamla stan. Vittnesmålen beskriver ett gatubråk där tjänstefolk och pager drog värjor, och där Hindrich Grubbe, som brodern försvarar, säger sig ha stuckit i nödvärn.
+
+          Johan Grubbe är känd som fäktmästare i Stockholm 1669–1675 genom de mål som artikeln redan använder. Att han uppträder som broderns ombud och kallas "hr" visar att han var en etablerad borgare. Om Hindrich själv hade lärt sig fäkta av brodern framgår inte, men stöten i bröstet när förföljaren var inpå ryggen är just den sortens räddning som en fäktare tränade.
+        traffar: [f16019c2f0d27cf6, ac38d96109e9812f, 003fca26d2c85e8f, 08b5dc92f0bf6819]
+
+      - rubrik: "Duellutmaning hemma hos fäktmästaren Grubbe, Stockholm juni 1669"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmål A 2 a/4 (1669), bild A0054802_00111–117. Fänriken Herman Gustaf och Erich
+          Olufsson slogs vid S:t Jacobs kyrka, och Erich dog. Rätten läser skriftliga attester från "fächtemäst:n Johan
+          Grabbe" och andra. Herman Gustaf tillfrågas vad han avtalade med Erich "när han hoos Fächtemestaren Grabben fordrade
+          honom Uth" (alltså när Erich utmanade honom hemma hos fäktmästaren). En lakej har sett Erich först blotta värjan.
+          Ett annat vittne säger att Erich, sedan "Fächtemästaren Grubben och Fendriken" gått, ändå ville slåss, och att
+          han försökte tvinga en annan att slåss "öfwer fallandeß Fächtmästaren Gratten, som wille förhindra hans Upsåt".
+        hema: >-
+          Ny detalj: hos fäktmästaren möttes unga officerare och borgare, och där uttalades utmaningar. Grubbe försökte
+          enligt ett vittne hindra slagsmålet. Det visar fäktmästaren som både lärare och medlare, sju år efter
+          duellplakatet. Namnformerna Grabbe, Grubben och Gratten på samma uppslag är AI-varianter av Grubbe.
+        uppfoljning: "Läs hela målet (A 2 a/4 bild 107–117) och hovrättens dom; ta bildutsnitt till artikeln."
+        utdrag: |-
+          [Lakejen Gustaf Hindrichsson] berättade sigh uthskickat af excell:s eftter Fäcktmestaren Grubben warit på Malmtorget när Erich Olufßon och Fendrichen wedh S:te Jacobs Kyrkia begynte slås, sedt Erich först blotta wärian och fulfölia Fendrichen, som sigh retirerade in till deß han fick draga sin wäria, men när han kom fram till hörnet war Erich allareda stucken, och föll neder ...
+          Fendrichen Herman Gustaff tillfrågß hwadh aftahl han giorde medh Erich, när han hoos Fächtemestaren Grubben fordrade honom Uth, och om han sedan war inne hoos Grubben, swarade, att Erich war bortgången när han andra gången kom uth ...
+        utdrag_kalla: "Stockholms stadsarkiv, Stockholms rådhusrätt, kriminalmålsprotokoll 1669, SE/SSA/0138/A 2 a/4, bild A0054802_00112 (session 21 juni 1669). Riksarkivets AI-tolkade text, normaliserad; inte kontrollerad mot bilden."
+        oversattning: |-
+          [Lakejen] berättade att han skickats av sin herre efter fäktmästaren Grubbe och var på Malmtorget när Erich Olufsson och fänriken började slåss vid S:t Jacobs kyrka. Han såg Erich först dra värjan och förfölja fänriken, som drog sig undan tills han fick dra sin värja, men när han kom fram till hörnet var Erich redan stucken och föll ...
+          Fänriken Herman Gustaf tillfrågades vad han kommit överens om med Erich när denne utmanade honom hemma hos fäktmästaren Grubbe, och om han sedan var inne hos Grubbe. Han svarade att Erich hade gått när han kom ut andra gången ...
+        kontext: |-
+          Målet är från sommaren 1669, ett år före brodern Hindrichs dråp. Malmtorget och S:t Jacobs kyrka ligger på Norrmalm, och Grubbe bodde uppenbarligen i närheten. Riksrådet Johan Gyllenstiernas lakej skickades efter Grubbe, vilket visar att högadeln anlitade honom.
+
+          Att "fordra ut" var att utmana till duell, just det som plakatet 1662 straffade lika hårt som själva duellen. Att utmaningen skedde hos fäktmästaren och att han sedan sökte hindra slagsmålet ger en bild av fäktsalen som en plats där konflikter mellan unga män både uppstod och kunde lösas.
+        traffar: [5c270bf6caff4df2, a77e19488be2ae25, 9c785355f3c6d143, 581b584226be4156, d4e9d0a2269c0046, 34ce6804772c326c, 88acefe4be148390]
+
+      - rubrik: "En ung man föreslås 'lära hoos honom fechta' hos en fäktmästare, Stockholm 1672"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Stockholms rådhusrätt, kriminalmål A 2 a/7 (1672), bild A0054805_00140. I ett slagsmålsmål svarar Bergström att
+          de lovat honom "wärjor och fechtande" och talat med Vahman om "een fechtmestare", och att Vahman föreslagit att
+          han "skulle lära hoos honom fechta". AI-texten är skadad och sammanhanget behöver läsas på bilden.
+        hema: >-
+          Ett av få belägg för hur en elev kom till en fäktmästare i Stockholm: genom rekommendation. Året passar Grubbe
+          (1669–1675), men namnet står inte på sidan.
+        uppfoljning: "Läs sidorna före och efter (A 2 a/7 bild 138–142) på bilden för att se vilka parterna och fäktmästaren var."
+        utdrag: |-
+          Samuel Hoffrath Bergström, Bergström swarade dhe sig lofwat begående wärjor och fechtande, allenast talt medh Vahman om een fechtmestare, Vahman honom föreslagit, at han skulle lära hoos honom fechta.
+        utdrag_kalla: "Stockholms stadsarkiv, Stockholms rådhusrätt, kriminalmålsprotokoll 1672, SE/SSA/0138/A 2 a/7, bild A0054805_00140. Riksarkivets AI-tolkade text; inte kontrollerad mot bilden, osäker."
+        oversattning: |-
+          Bergström svarade att de lovat honom värjor och fäktning [?], och att han bara talat med Vahman om en fäktmästare; Vahman hade föreslagit att han skulle lära sig fäkta hos honom.
+        kontext: |-
+          Raden kommer från ett slagsmålsmål, och AI-tolkningen av sidan är delvis obegriplig, så detaljerna är osäkra. Det som står klart är uttrycket "lära hoos honom fechta", att lära sig fäkta hos en fäktmästare, och att det kunde ordnas genom en bekant. Det kompletterar bilden från 1678–79 av unga män som gick i fäktskola i flera år.
+        traffar: [900f262a6be524a0]
+
+      - rubrik: "'Fächtmestaren Johan Gruth' 1675 är Johan Grubbe"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Svea hovrätt 1675 (E VI a 2 aa/302, bild A0068221_00620): ett intyg om vad borgaren Hindrich Zoll sagt "när iag
+          och fächtmestaren Johan Gruth" gick med rådmannen Johan Bolm upp på slottet. Bilden har "Johan Grubb".
+        hema: "Bekräftar att Grubbe var verksam i Stockholm 1675; Gruth är en felläsning."
+        traffar: [26f5b845df512c45, 515f04b7b144ad0d]
+
+      - rubrik: "Brus: Grube, Grubben och liknande i andra sammanhang"
+        vikt: 1
+        forklaring: "Personnamn som Grube och ord som grubbet i mål utan koppling till fäktmästaren."
+        traffar: [ddf18203215f4d37, 00b96a243763e394, 94eb5195131f5670]
