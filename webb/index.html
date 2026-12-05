@@ -464,7 +464,8 @@ function vArtikel() {
       <div>
         ${safeUrl(a.dokument) ? `<p class="meta">Den här sidan är huvudversionen. <a href="${esc(a.dokument)}">Äldre dokumentversion</a> (uppdateras inte längre).</p>` : ''}
         ${a.anteckning ? `<div class="why"><b>Anteckning</b>${esc(a.anteckning)}</div>` : ''}
-        <div class="field"><label for="artText">Text</label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
+        ${(() => { const u = lokaltUtkast(a); return u ? `<div class="why"><b>Osparade ändringar från ${esc(u.tid)}</b>Texten i den här webbläsaren skiljer sig från den sparade versionen, troligen för att sidan laddades om innan den hann sparas.<div class="row"><button class="btn red" data-do="aterstall">Återställ mina ändringar</button><button class="btn quiet" data-do="slangUtkast">Släng dem</button></div></div>` : ''; })()}
+        <div class="field"><label for="artText">Text <span class="hint" style="font-weight:400">sparas automatiskt</span></label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
         <div class="row"><button class="btn red" data-do="sparaArt">Spara</button>${a.foregaende ? '<button class="btn" data-do="angra">Ångra Claudes senaste ändring</button>' : ''}<button class="btn" data-do="kopiera">Kopiera texten</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt</button><span class="hint" id="artStatus"></span></div>
         ${artBilder(a)}
         <section class="chat${window._chatStor ? ' stor' : ''}" id="chatBox"><div class="chathead"><h3>Arbeta med Claude</h3><button class="btn quiet" data-do="chatStor">${window._chatStor ? 'Förminska' : 'Förstora chatten'}</button></div>
@@ -483,7 +484,7 @@ function artBilder(a) {
     return `<figure><a href="${esc(hel || img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(x.bildtext || 'Bild ur källan')}" loading="lazy"></a>
       <figcaption>${esc(x.bildtext || '')}<p class="meta">${esc(x.referens || '')}${x.bildid ? ', bild ' + esc(x.bildid) : ''}${x.datum ? ' · ' + esc(x.datum) : ''}</p>
       <p class="meta">${hel ? `<a href="${esc(hel)}" target="_blank" rel="noopener">Hela uppslaget</a>` : ''}${img !== hel ? ` · <a href="${esc(img)}" target="_blank" rel="noopener">Utsnittet</a>` : ''}${lank ? ` · <a href="${esc(lank)}" target="_blank" rel="noopener">Originalet</a>` : ''}</p></figcaption></figure>`; };
-  return `<details class="grp" ${b.length ? 'open' : ''}><summary>Bilder ur källorna (${b.length})</summary>
+  return `<details class="grp" open><summary>Bilder ur källorna (${b.length})</summary>
     ${b.length ? `<p class="hint">Utsnitt kring det citerade stället. Klicka för hela uppslaget i högre upplösning. ${b.some(x => /publicdomain/.test(x.rattigheter || '')) ? 'Riksarkivets bilder är märkta som fria att använda (Public Domain Mark); ange arkivet och referensen i bildtexten.' : ''}</p>
       ${avsnitt.map(av => `<h3 style="font:600 14px Inter,sans-serif;margin:14px 0 4px">${esc(av)}</h3><div class="galleri">${b.filter(x => (x.avsnitt || 'Övrigt') === av).map(fig).join('')}</div>`).join('')}` : '<p class="meta">Inga bilder ännu.</p>'}
     <div class="field"><label for="bildBest">Beställ bilder</label><textarea id="bildBest" style="min-height:70px" placeholder="T.ex. Hämta bilder till alla arkivkällor i artikeln som saknar bild. Eller: titelbladet till Palaestra Svecana 1693."></textarea>
@@ -528,7 +529,26 @@ function render(force) {
 /* ---------- händelser ---------- */
 $('#view').addEventListener('input', e => {
   if (e.target.id === 'q') { window._q = e.target.value; render(); }
+  if (route.v === 'artiklar' && route.id && ['artText', 'aBrief', 'aTitel'].includes(e.target.id)) autospara();
 });
+/* Autospara: en lokal säkerhetskopia direkt vid varje ändring, och i databasen efter 2 sekunders paus. */
+const UTKAST = id => 'fa-utkast-' + id;
+let autoTimer = null;
+function autospara() {
+  try { localStorage.setItem(UTKAST(route.id), JSON.stringify({text: $('#artText').value, brief: $('#aBrief').value, titel: $('#aTitel').value, tid: new Date().toLocaleString('sv-SE').slice(0, 16)})); } catch(e) {}
+  const st = $('#artStatus'); if (st) st.textContent = 'Osparade ändringar…';
+  clearTimeout(autoTimer);
+  const id = route.id;
+  autoTimer = setTimeout(async () => {
+    if (route.id !== id || !$('#artText') || !$('#stopBtn')?.hidden) return; // Claude arbetar: sparas när svaret är klart
+    await sparaArt(true);
+    const s2 = $('#artStatus'); if (s2 && !artDraft) s2.textContent = 'Sparat automatiskt ' + new Date().toLocaleTimeString('sv-SE').slice(0, 5);
+  }, 2000);
+}
+function lokaltUtkast(a) {
+  try { const u = JSON.parse(localStorage.getItem(UTKAST(route.id)) || 'null'); if (u && (u.text !== (a.text || '') || u.brief !== (a.brief || '') || u.titel !== (a.titel || ''))) return u; } catch(e) {}
+  return null;
+}
 $('#view').addEventListener('change', e => {
   if (e.target.id === 'p') { window._p = e.target.value; render(); }
   if (e.target.id === 'f') { window._f = e.target.value; render(); }
@@ -619,6 +639,10 @@ $('#view').addEventListener('click', async e => {
   if (d === 'chatStor') { window._chatStor = !window._chatStor; const c = $('#chatBox'); if (c) { c.classList.toggle('stor', window._chatStor); el.textContent = window._chatStor ? 'Förminska' : 'Förstora chatten'; } return; }
   if (d === 'bestallBilder') { const v = $('#bildBest').value.trim(); if (!v) return; const a = artFromForm(); const id = await bestallBilder(a, v);
     if (id) { a.sokningar = [...a.sokningar, id]; artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true); $('#artStatus').textContent = 'Bildbeställningen ligger i kön.'; } return; }
+  if (d === 'aterstall') { const a = artFromForm(), u = lokaltUtkast(a); if (u) { const bas = artDraft || S.artiklar.find(x => x.id === route.id) || {}; artDraft = {...bas, id: route.id, foregaende: bas.text || ''};
+      if (u.text != null) $('#artText').value = u.text; if (u.brief != null) $('#aBrief').value = u.brief; if (u.titel != null) $('#aTitel').value = u.titel;
+      const ny = artFromForm(); await sparaArt(true); artDraft = {...ny, id: route.id}; render(true); $('#artStatus').textContent = 'Återställt och sparat.'; } return; }
+  if (d === 'slangUtkast') { try { localStorage.removeItem(UTKAST(route.id)); } catch(e) {} render(true); return; }
   if (d === 'sparaArt') sparaArt();
   if (d === 'chatta') chatta();
   if (d === 'laggLucka' || d === 'taBortLucka' || d === 'sokLucka' || d === 'sokAllaLuckor') {
@@ -650,7 +674,7 @@ function artFromForm() {
     text: $('#artText').value, andrad: idag()};
 }
 async function sparaArt(tyst) {
-  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; if (!tyst) $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
+  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; try { localStorage.removeItem(UTKAST(route.id)); } catch(e) {} if (!tyst) $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
 }
 async function chatta() {
   if (!sample) return;
