@@ -1,0 +1,161 @@
+# Rapport från Kör nu-körningen 2026-12-05 kl. 09.08 (bevakningen om inhemska avbildningar och texter före 1600).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-avbildningar-kornu
+    titel: "Inhemska avbildningar av fäktning och vapenlek före 1600: Kör nu 5 december"
+    typ: bevakning
+    kalla: i-den-har-bevakningen-letar-vi-efter-inh
+    bevakningar: [i-den-har-bevakningen-letar-vi-efter-inh]
+    datum: "2026-12-05"
+    syfte: >-
+      Inhemska avbildningar och texter om fäktning och fäktträning före 1600, eller tecken på att
+      någon var en tränad fäktare: vapenlek, träning, brottning, fäktning, rytteri.
+    sammanfattning: |-
+      Ingen okänd fäktbok och ingen avbildning som entydigt visar fäktträning hittades i den här första körningen. Men två primärkällor ger en tydligare bild än tidigare av hur vapenövning såg ut i Sverige före 1600, och en ny källa öppnar för en systematisk genomgång av bilderna.
+
+      Den viktigaste nya källan är Riksantikvarieämbetets ikonografiska register över medeltida kyrkmålningar (ATA, kortregister som i dag är skannat och sökbart via K-samsök). Det har motivkort för "Tvekamp" (Edebo kyrka, omkring 1515), "Slagsmål" (Uppsala domkyrka ca 1300–1320, Kaga 1400-talet, Odensvi ca 1450, Tensta 1466–1499, Rasbokil 1520–1530), "Lekar" (Villberga, Litslena, Sollentuna 1450–1500), "Kämpe" (bland annat Sollentuna efter 1487 och S:t Petri i Malmö 1520–1530) och "Tornering" (Väte, Gotland 1300–1350). Ord som Fäktning, Fäktare, Brottning och Svärdsdans finns inte som motivord, så fäktscener ligger troligen under Tvekamp, Slagsmål, Lekar och Kämpe. Korten och målningarna måste ses på bild, vilket den här körningen inte kunde (pub.raa.se är spärrad för verktyget).
+
+      Den andra är Olaus Magnus Historia de gentibus septentrionalibus (Rom 1555), skriven av en svensk om svenska och nordiska förhållanden och illustrerad med träsnitt. Kapitlet om svärdsdansen (bok XV kap. 23) säger att götar och svenskar övade sin ungdom med nakna svärd under en ledare, med åtta dagars sammanhängande övning före fastlagen. Det är den närmaste inhemska motsvarigheten till de tyska Fechtschulen vid fastlagen som verktyget hittat. Olaus beskriver också ringbrottning med en ring av vidjor (bok V kap. 24), tvekampen som hedersprov (V:25) och att krigslagen tvingade ryttare att öva väpnade danser i fredstid (VIII:19).
+
+      Fornsvenska texter gav nya belägg för bohord (behurt, lagkamp till häst) i Ivan Lejonriddaren och Fredrik av Normandie, men inget nytt om fäktning utöver det som redan rapporterats den 4 december (skirma i Didrikskrönikan, Ivan, Sju vise mästare). Brottning syns inte alls i de fornsvenska korpusarna.
+    grupper:
+      - rubrik: "Tvekamp och slagsmål i senmedeltida kyrkmålningar: Edebo ca 1515, Tensta, Rasbokil, Odensvi, Kaga, Uppsala domkyrka"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Riksantikvarieämbetets ikonografiska register (ATA, arkiv ARK4_28-1, del D "alfabetisk del")
+          är ett kortregister där varje motiv i de medeltida kyrkmålningarna har ett eget kort med kyrka
+          och datering. Under "Tvekamp" finns bara ett kort: Edebo kyrka i Roslagen, daterat omkring 1515
+          (1505–1525). Under "Slagsmål" finns fem: Uppsala domkyrka (ca 1300–1320), Kaga i Östergötland
+          (1400-talet), Odensvi i Västmanland (ca 1440–1460), Tensta i Uppland (1466–1499) och Rasbokil
+          i Uppland (1520–1530). Korten är skannade men går bara att se i RAÄ:s Arkivsök.
+        hema: >-
+          Detta är inhemska bilder av två män som slåss, målade av svenska verkstäder på 1400- och
+          1500-talen, alltså samtida med de tyska fäktböckerna. Om någon av dem visar vapen, garder eller
+          grepp är de svenska jämförelsebilder till Talhoffer och Codex Wallerstein. Slagsmål i
+          kyrkmålningar kan också vara moraliserande bilder (vrede, dryckenskap), vilket i så fall säger
+          något om hur våld mellan bönder såg ut. Ingen av målningarna verkar vara uppmärksammad i
+          HEMA-litteraturen; ingen träff på Wiktenauer eller i Acta Periodica Duellatorum.
+        uppfoljning: >-
+          Öppna korten i Arkivsök (länkarna i träffarna) och titta på målningarna, i första hand Edebo
+          (tvekamp) och Tensta och Rasbokil. Sök bilder på Upplandsmuseets och Historiska museets
+          "Medeltida bildvärld". Notera vapen (svärd, bucklare, kniv, käpp), ställningar och grepp.
+        utdrag: |-
+          Tvekamp – Edebo kyrka (Uppland, Norrtälje). Daterat till omkring 1515, eller cirka år 1505–1525. [kort 38_00620]
+          Slagsmål – Uppsala domkyrka. Daterat till 1300-talets början, eller cirka år 1300–1320. [38_00440]
+          Slagsmål – Kaga kyrka (Östergötland). Daterat till 1400-talet. [38_00442]
+          Slagsmål – Odensvi kyrka (Västmanland, Köping). Daterat till 1400-talets mitt, eller cirka år 1440–1460. [38_00441]
+          Slagsmål – Tensta kyrka (Uppland). Daterat till 1400-talets sista tredjedel, eller cirka år 1466–1499. [38_00439]
+          Slagsmål – Rasbokils kyrka (Uppland). Daterat till 1520–1530. [38_00438]
+        utdrag_kalla: "RAÄ, ATA, Ikonografiskt register (SE/ATA/ARK4_28-1/D), korten 38_00438–38_00442 och 38_00620, så som de beskrivs i K-samsök. Själva korten (bild) är inte lästa."
+        oversattning: |-
+          Registret är på modern svenska och behöver ingen översättning. Motivorden är registratorns, inte målarens: "tvekamp" och "slagsmål" kan betyda allt från en fäktscen till en moraliserande bild av bråk.
+        kontext: |-
+          Det ikonografiska registret byggdes upp vid Antikvarisk-topografiska arkivet under 1900-talet för att göra kyrkkonsten sökbar efter motiv. Del D är den alfabetiska motivdelen. Korten skannades 2021 och ligger under licensen Public Domain Mark, så bilderna kan användas fritt när de väl är framtagna.
+
+          Målningarna i Tensta (Johannes Rosenrod 1437 och en senare omgång kring 1480) och Rasbokil hör till den uppländska senmedeltida måleritraditionen, som gärna tog in vardagsscener i marginalerna: jakt, lekar, gycklare och bråk. Edebo målades i början av 1500-talet. Det är samma period som Peter Falcks och Talhoffers fäktböcker och de tyska Fechtschulen.
+
+          För fäktningens historia är det intressanta om bilderna visar beväpnade män i en kontrollerad kamp (två svärd eller svärd och bucklare, gard-liknande ställningar) eller okontrollerat våld. Båda finns i europeisk medeltida konst, och svenska exempel saknas helt i HEMA-litteraturen.
+        traffar: [b693235f, 0d54b51f, 724a3a96, 2b9ed260, e429aec9, 25ef2a61]
+
+      - rubrik: "Svärdsdansen hos Olaus Magnus 1555: ungdom som övas med nakna svärd under en ledare före fastlagen"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Olaus Magnus, Historia de gentibus septentrionalibus (Rom 1555), bok XV kap. 23 "De chorea
+          gladiatoria, vel armifera saltatione": de nordiska götarna och svenskarna övar sin ungdom i en
+          dans med nakna svärd ("chorea nudorum ensium"). Dansarna drar svärden, går i ring ("ad triplicem
+          gyrum"), korsar spetsar och fästen och bildar en sexkantig "ros" ("rosam dicunt"), slår svärden
+          mot varandra och slutar med en snabb baklängesdans. En ledare (praesultor) styr med sång eller
+          flöjt. Dansen hölls främst vid fastlagen, efter "octo diebus continua saltatione", åtta dagars
+          sammanhängande övning. Kap. 24 (De arcuali chorea) och 25 (De chorea hormica) beskriver fler
+          vapendanser med sköld och svärd, ungdomar som hoppar mellan svärd och en beväpnad ung ledare.
+        hema: >-
+          Svärdsdansen är välkänd inom folkdansforskningen men nästan aldrig läst som vapenträning. Olaus
+          beskriver den själv som en övning av ungdomen, med lärda ledare, fast ordning och en tid av
+          gemensam träning före fastlagen. Det är samma tid på året som de tyska Fechtschulen hölls, och i
+          Tyskland var svärdsdanser ofta knutna till skråna (till exempel knivsmederna i Nürnberg). Det är det tydligaste svenska
+          belägget före 1600 för organiserad, gemensam övning med svärd utanför krigsmakten.
+        uppfoljning: >-
+          Läs hela kapitlet på bild (Runeberg s. 0603–0605 eller faksimil i Alvin) och Granlunds svenska
+          översättning (1909–1925, kommentar 1951) med kommentar. Titta på träsnittet. Sök sedan svärdsdans och
+          "swerdedantz" i stadsböckerna (Stockholms och Kalmar tänkeböcker) och i skråordningar.
+        utdrag: |-
+          [Bok XV, kap. XXIII. De chorea gladiatoria, vel armifera saltatione]
+          ... Chorea nudorum ensium ... [ungdomen] ad triplicem gyrum ... rosam dicunt ... octo diebus continua saltatione ...
+          [Bok XV, kap. XXIIII. De arcuali chorea]
+          ALIA etiam juvenum exercitatio est, vt certa lege arcualem choream ducant, atque reducant ... sed eadem vt gladiatorum saltantium disciplina reducta ... qui nudos juvenes inter gladios se jactare veterum more testatur.
+          [Bok XV, kap. XXV. De chorea hormica]
+          ... adolescens ductor erat armatus ...
+        utdrag_kalla: "Olaus Magnus, Historia de gentibus septentrionalibus, Rom 1555, bok XV kap. 23–25 (tryckta s. 517–519), OCR-text på Project Runeberg (olmagnus/0603–0605). Verktyget kunde bara läsa korta citat och en sammanfattning av sidorna; hela den latinska texten är inte avskriven här."
+        oversattning: |-
+          Om svärdsdansen eller den beväpnade dansen: ... en dans med nakna svärd ... [de går] i tre varv ... det de kallar en ros ... efter åtta dagars sammanhängande dansövning ...
+          Om bågdansen: Det finns också en annan övning för ungdomen: att efter en fast regel föra en bågdans fram och tillbaka ... ordnad efter samma disciplin som de dansande gladiatorernas ... [Tacitus] som vittnar om att nakna ynglingar enligt gammal sed kastar sig mellan svärden.
+          Om den hormiska dansen: ... ledaren var en beväpnad yngling ...
+        kontext: |-
+          Olaus Magnus (1490–1557), den siste katolske ärkebiskopen av Uppsala, skrev Historia i exil i Rom. Verket är en beskrivning av de nordiska folken med 22 böcker och nära 500 träsnitt, och det är den utförligaste inhemska skildringen av vardag, lekar och krigsseder i Sverige före 1600. Bok XV handlar om "människors olika övningar" (De diversis hominum exercitiis): bågskytte, dans, lekar och vapendanser.
+
+          Olaus blandar egna iakttagelser från Sverige på 1510- och 1520-talen med antika förebilder (Strabon, Tacitus, Lukianos), så varje uppgift måste vägas. Men detaljerna om fastlagen, åtta dagars övning och rosfiguren är konkreta och stämmer med senare svärdsdanser i Sverige och Tyskland.
+
+          Carnisprivium (fastlagen) var också tiden för Fechtschulen i Nürnberg, Augsburg och Strassburg. Att den svenska ungdomen övade gemensamt med svärd just då är en parallell som HEMA-forskningen inte har tagit upp.
+        traffar: [ef73c494, dae4b4e3, 3664c671]
+
+      - rubrik: "Ringbrottning, tvekamp och väpnade danser i fredstid hos Olaus Magnus (bok V och VIII)"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Bok V kap. 24 "De lucta attractiua per circulum": två kämpar drar i en ring av vidjor eller rep
+          med händer och fötter, och den som rycker ringen ur den andres grepp vinner. Exemplet är sagans
+          Erik den vältalige mot Vestmarus (från Saxo). Kap. 25 "De duello pugilum": tvekampen som det
+          främsta sättet att vinna ära; den som vägrar räknas som besegrad. Bok VIII kap. 19 "De
+          militaribus exercitiis": krigslagen (lex militaris) tvingade ryttarna att i fredstid springa,
+          sitta av i fart, svänga spjut runt axlarna ("contos circum humeros gyrare") och utföra väpnade
+          danser.
+        hema: >-
+          Visar vilka former av kamp och träning en svensk författare på 1550-talet räknade som nordiska:
+          ringbrottning med dragring, tvekamp och ryttarövningar. Exemplen är delvis hämtade ur Saxo och
+          ska läsas som tolkningar, inte som rapporter. Träsnitten är kända men har inte gåtts igenom med
+          HEMA-ögon.
+        uppfoljning: "Gå igenom träsnitten i bok V, VIII och XV (Alvin eller Runeberg) och notera grepp och vapen."
+        traffar: [c17126f1, a4e8b8ef, 2282d1c3]
+
+      - rubrik: "Lekar och kämpar i kyrkmålningar: Sollentuna efter 1487, Villberga, Litslena, S:t Petri i Malmö"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Samma register har motivet "Lekar" i Villberga (1450–1500), Litslena (ca 1460–1480) och
+          Sollentuna (efter 1487), och "Kämpe" i Sollentuna (efter 1487), S:t Petri i Malmö (1520–1530)
+          samt tre romanska kyrkor: Asa och Dädesjö i Småland och Hejde på Gotland (1100-talet och ca 1200).
+          Vad lekarna och kämparna visar framgår inte av korten som de beskrivs i K-samsök.
+        hema: >-
+          Lekar kan vara allt från bollspel till brottning, och "kämpe" kan vara en bibelfigur (Goliat)
+          eller en kämpe med vapen. Sollentuna har båda motiven från samma målningsomgång, vilket gör den
+          värd att titta på först.
+        uppfoljning: "Se korten och målningarna i Sollentuna, Villberga och Litslena; sortera bort bibliska kämpar."
+        traffar: [73f2f406, 135ffa49, 75b12e0a, 53cfcc93, 6e0eb5f3, 1a0fe276, 747524f0, a9f49544]
+
+      - rubrik: "Tornering och bohord: Väte på Gotland ca 1300–1350 och nya textbelägg 1400–1457"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Registret har motivet "Tornering" även i Väte kyrka på Gotland (1300-talets första hälft), utöver
+          Stenkyrka som redan rapporterats. I fornsvenska texter finns bohord (behurt, lagkamp med
+          trubbiga vapen till häst) i Ivan Lejonriddaren ("man fan ther badhe bohordh ok danz",
+          1400–1425), Fredrik av Normandie (1457: "tha saa man aldra wegnä bohord") och fler ställen i
+          Erikskrönikan ("sidhan wart ther skemptan ok bohord", "Taghar thz behord thz war änt").
+        hema: >-
+          Bekräftar att ryttarlekarna var en del av svensk hovkultur från 1300-talet, men det är känt
+          sedan tidigare och säger inget om fäktning till fots.
+        uppfoljning: "Titta på Väte-målningen (vapen, sköldar, lansar)."
+        traffar: [76c5c8c2, 0c7685f2, 9e0f2361, 87bf57bb, ffa543d7, 967c5dc2]
+
+      - rubrik: "Brus: Johan Skermer 1522 och fang i landskapslagarna"
+        vikt: 1
+        forklaring: >-
+          "Johan Skermer" i Peder Swarts krönika är en tysk ryttare som kom med Lübecks flotta till Gustav
+          Vasa; efternamnet (Schirmer) kan komma av ett fäktyrke men säger inget om honom själv. Ordet fang
+          i landskapslagarna betyder förvärv av jord eller en famn hö, inte brottningsgrepp.
+        hema: ""
+        uppfoljning: ""
+        traffar: [e501517c]

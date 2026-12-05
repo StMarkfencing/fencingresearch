@@ -101,6 +101,8 @@ begrepp:
       - "fechtkunst*"
       - "fäktbok*"
       - "fechtbuch*"
+      - "bohord*"          # fornsvenska bohord/behord = behurt, ryttarlek (Ivan, Erikskrönikan, Fredrik av Normandie)
+      - "behord*"
 
   vapen:
     beskrivning: Vapen som brukar förekomma i fäktsammanhang

@@ -36,6 +36,10 @@ kallor:
      beskrivning: "Artiklar om svensk och nordisk fäkthistoria. Kontroll av vad HEMA-världen redan känner till."}
   - {id: ksamsok, grupp: Museer, namn: "K-samsök och Kringla", url: "https://www.kringla.nu/", automatisk: ja,
      beskrivning: "Samlad sökning i länsmuseer, hembygdsföreningar och statliga museer. Föremål, bilder och arkivhandlingar."}
+  - {id: raa-ikonografi, grupp: Museer, namn: "RAÄ, ikonografiskt register över kyrkmålningar", url: "https://arkivsok.raa.se/", automatisk: delvis,
+     beskrivning: "Skannade motivkort (ATA ARK4_28-1, del D) för medeltida kyrkmålningar med kyrka och datering. Sök i K-samsök med itemName=<motiv> och serviceOrganization=RAÄ: Tvekamp, Slagsmål, Lekar, Kämpe, Tornering. Korten visas i Arkivsök (pub.raa.se spärrad för verktyget). Hittad av bevakningen om inhemska avbildningar 2026-12-05."}
+  - {id: olaus-magnus, grupp: Bibliotek och text, namn: "Olaus Magnus, Historia de gentibus septentrionalibus (1555)", url: "https://runeberg.org/olmagnus/", automatisk: nej,
+     beskrivning: "Latinsk text och träsnitt. Bok V (kämpar, ringbrottning, tvekamp), VIII (militär uppfostran) och XV (ungdomens övningar, svärdsdans). Runeberg nås bara via webbhämtning, inte curl. Hittad av bevakningen om inhemska avbildningar 2026-12-05."}
   - {id: lsh, grupp: Museer, namn: "Livrustkammaren och Hallwylska", url: "https://samlingar.shm.se/", automatisk: delvis,
      beskrivning: "Kungliga vapen, fäktvärjor och dokumentation om hovets fäktövningar."}
   - {id: armemuseum, grupp: Museer, namn: "Armémuseum", url: "https://digitaltmuseum.se/owners/S-AM", automatisk: delvis,
