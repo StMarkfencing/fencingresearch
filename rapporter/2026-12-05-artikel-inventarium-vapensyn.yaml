@@ -1,0 +1,159 @@
+# Sökkön 2026-12-05 (eftermiddag): två sökningar från artikelverktyget (Fencing masters in seventeenth-century Sweden).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-smxaatn2x0
+    titel: "1548 års inventarium är inte hittat, men Olaus Magnus kapitel om fäktövningar (bok XV:16) är källan bakom Österberg"
+    typ: sokning
+    kalla: smxaatn2x0
+    datum: "2026-12-05"
+    syfte: >-
+      Österbergs uppgift om tolv rapirer i 1548 års inventarium av kungens garderob är okontrollerad och har
+      strukits ur texten tills den är belagd.
+    sammanfattning: |-
+      Uppgiften om tolv rapirer i 1548 års inventarium går inte att belägga i det som är sökbart. Riksarkivets AI-tolkade handskrifter har i praktiken ingenting före 1600, och det tidigaste "rappir" som verktyget hittar i riksregistraturet är från 1603. I arkivförteckningarna finns inget inventarium över Gustav Vasas garderob 1548. De serier där det rimligen skulle ligga är inte digitaliserade: Krigsarkivets Arkliräkningar 1535–1629 (SE/KrA/0026, med inventarier över Stora arkliet 1553 och 1556 och Riksens rustkammare 1560), Strödda militiehandlingar före 1631, Arkli- och rustkammarräkenskaper 1535–1560 (SE/RA/5104/5104.1/D./1) och Kungl. arkiv, Vasakonungarnas silverkammare 1542–1574 (SE/RA/5103/53). Livrustkammaren har en rapir som tillskrivs Gustav Vasa, men ingen av de sidor som hittats hänvisar till ett inventarium 1548. Artikeln bör alltså inte ta med uppgiften förrän Österbergs egen källa är känd.
+
+      Sökningen löste däremot den andra halvan av Österbergs påstående, de "fäktskolor vid Gustav Vasas hov" som han tillskriver Olaus Magnus. Det finns inget sådant i bok XV:23–25, men i bok XV kapitel 16, "De exercitiis gladiatoriis" (Om fäktövningar), skriver Olaus att de forna nordborna lärde sig av "gladiatores", alltså fäktare eller fäktmästare, att undvika och tillfoga hugg genom flitig övning. Några av dem var så skickliga att de kunde träffa motståndarens ögonbryn med ett säkert hugg, och den som då blinkade av rädsla kastades genast ut ur hovet ("aula") och miste sin lön. Det gäller alltså "antiqui Septentrionales", de gamla nordborna, inte Gustav Vasas hov, och berättelsen påminner om Saxos hjältesagor. Österberg tycks ha läst kapitlet som en beskrivning av samtiden.
+
+      Kapitlet har ett eget träsnitt med fäktare i en borggård och åskådare i fönstren. Henrik Andersson citerar stället i engelsk översättning i sin ARMA-essä om Fabris, så det är inte okänt, men den latinska texten och bilden har inte använts i svensk fäktlitteratur såvitt verktyget kan se.
+    grupper:
+      - rubrik: "Olaus Magnus 1555, bok XV kap. 16 \"De exercitiis gladiatoriis\": nordborna lärde sig fäkta av fäktmästare, den som blinkade kastades ut ur hovet"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Olaus Magnus, Historia de gentibus septentrionalibus (Rom 1555), bok XV kap. 16, här läst i Baselutgåvan
+          1567 (BSB, s. 574, digitale-sammlungen.de bsb11691175, bild 668), som återger Romtexten. Kapitlet heter
+          "De exercitiis gladiatoriis". Olaus skriver att de forna nordborna ("antiqui Septentrionales") övade allt som
+          gällde att bevara och skärpa krafterna, och att de "a gladiatoribus vitandi inferendique ictus consuetudinem
+          studioso exercitii genere contrahebant": av fäktarna lärde de sig genom flitig övning vanan att undvika och
+          tillfoga hugg. Några, kunniga i stridskonsten, kunde träffa motståndarens ögonbryn med ett ofelbart hugg; den
+          som då blinkade "mox aula eiectus stipendiis defungebatur", kastades genast ut ur hovet och förlorade sin lön.
+          Kapitlet saknas i Antwerpenepitomen 1558, som är förkortad.
+        hema: >-
+          Detta är sannolikt stället bakom Österbergs (1997) uppgift om "fäktskolor vid Gustav Vasas hov". Texten talar
+          om forntiden, inte om 1500-talets hov, så uppgiften bör inte användas som belägg för fäktundervisning vid
+          Vasahovet. Kapitlet är ändå intressant för artikelns avsnitt om den äldre traditionen: Olaus, som skrev för en
+          europeisk publik 1555, ser övning hos fäktmästare som något självklart nordiskt, och träsnittet visar fäktare
+          med långa svärd i en borggård. Andersson (ARMA, och "Fäktning vid Vasahovet och en mordkomplott i Uppsala",
+          2004) citerar stället; tidigare publicerat men inte utnyttjat.
+        uppfoljning: >-
+          Jämför med Granlunds svenska översättning (1909–1951) och kommentar till XV:16, och med Saxo, där liknande
+          prov på mod förekommer. Läs Andersson 2004 för hans tolkning och för om han hittat 1548 års inventarium.
+          Fråga Livrustkammaren om proveniensen för den rapir som tillskrivs Gustav Vasa.
+        utdrag: |-
+          De exercitiis gladiatoriis. Cap. XVI.
+          Demum ut omnia alia, quae ad servandas acuendasque vires attinebant, assidua ingenii exercitatione tractabant antiqui Septentrionales: ita a gladiatoribus vitandi inferendique ictus consuetudinem studioso exercitii genere contrahebant: quorum quidam insigni dimicationis arte callentes, adversae frontis supercilium infallibili ictu ferire solebant: quo si quis recepto versilitate palpebrae timidius conniveret, mox aula eiectus stipendiis defungebatur. Tantum enim virium animis eorum a natura, et visu insitum erat, ut etiam receptis in vultum ictibus, ne leves quidem superciliorum nutus ederent, atque adversus omne percussoris irritamentum in eodem habitu animum continerent, in nullo mollius se gerentes, quam pugiles Olympici: de quibus gravissimi autores testantur, quod durissimas plagas excipientes, et caestibus contusi, nihil omnino ingemuerint. Enimvero Aquilonaribus viris nullo unquam tempore iure dici potuit Ennianum illud: Vos etenim iuvenes animos geritis muliebres. Aut illud: Salmacida spolia sine sanguine et sudore. Sed tales erant, ut eis nullus labor insolitus, nullus locus asper, aut arduus erat: non armatus hostis formidolosus, non mors ipsa terrorem eis incutere valuit, adeo ut quandoque in duello morientes, soluto in risum ore, per summam doloris dissimulationem spiritum reddiderint.
+        utdrag_kalla: "Olaus Magnus, Historia de gentium septentrionalium variis conditionibus, Basel 1567, s. 574 (BSB, digitale-sammlungen.de bsb11691175, bild 668), avskrivet från bilden med upplösta förkortningar. Textlydelsen ska jämföras med Romutgåvan 1555."
+        oversattning: |-
+          Om fäktövningar. Kapitel 16.
+          Slutligen övade de gamla nordborna, liksom allt annat som gällde att bevara och skärpa krafterna, genom ständig träning av sinnet: så lärde de sig av fäktarna [gladiatores], genom en flitig sorts övning, vanan att undvika och tillfoga hugg. Några av dem, som var kunniga i en framstående stridskonst, brukade träffa ögonbrynet på motståndarens panna med ett ofelbart hugg; och om någon då av rädsla blinkade med ögonlocket när han tog emot det [?], kastades han genast ut ur hovet och miste sin lön. Ty så stor själsstyrka hade de av naturen och vana att de inte ens rörde ögonbrynen när de fick hugg i ansiktet, och mot all retelse från den som slog höll de sinnet i samma hållning och visade sig i intet vekare än de olympiska boxarna, om vilka de mest betrodda författare intygar att de inte gav ett ljud ifrån sig när de tog emot de hårdaste slag och mörbultades av cestus-handskarna. Om de nordiska männen kunde man aldrig med rätta säga det ennianska: "Ni unga män har kvinnosinnen", eller "Salmacis-byte utan blod och svett". De var sådana att ingen möda var ovan för dem, ingen plats för svår eller brant; ingen beväpnad fiende var skrämmande, inte ens döden kunde injaga skräck, så att de ibland, döende i envig, gav upp andan med munnen dragen till ett skratt, i yttersta förställning av smärtan.
+        kontext: |-
+          Olaus Magnus (1490–1557), Sveriges siste katolske ärkebiskop, skrev Historia de gentibus septentrionalibus i exil i Rom, där den trycktes 1555 med omkring 480 träsnitt. Bok XV handlar om "diverse hominum exercitia", människors olika övningar: tärningsspel och schack, ungdomens övningar, fäktövningar (kap. 16), tornering och tvekamp (kap. 17–19) och svärdsdanser (kap. 23–25). Verket skildrar ofta forntid och samtid i samma andetag, och det gör det svårt att använda som belägg för 1500-talets förhållanden.
+
+          "Gladiatores" är i Olaus latin inte romerska gladiatorer utan fäktare eller fäktmästare, samma ord som i "chorea gladiatoria", svärdsdansen. Texten skiljer alltså mellan lärare och elever och beskriver en övning i att parera och hugga, med ansiktet som mål och mod som prov. "Aula" och "stipendia" pekar på en furstlig hird med avlönade krigare.
+
+          För artikeln betyder det två saker. Uppgiften om fäktskolor vid Gustav Vasas hov vilar på en läsning av detta kapitel och bör strykas eller formuleras om. Och kapitlet kan i stället användas i avsnittet om den äldre traditionen, som ett exempel på hur en svensk författare 1555 föreställde sig nordisk fäktövning: med lärare, systematisk träning och ett mod som skulle prövas inför hovet.
+        traffar: [e0852c68b360fc57]
+
+      - rubrik: "\"Rappir\" i riksregistraturet 1603 och 1606: ryttarens utrustning och rapirer beställda i Örebro"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          De tidigaste belägg för ordet rapir som verktyget hittar i Riksarkivets AI-tolkade handskrifter. 1603
+          (SE/RA/1112.1/B/97, bild A0038592_00277): en förordning om ryttare, där utrustningen slutar med "Rappir, godh
+          Zadhel och Tygh". 1606 (B/102, bild A0038597_00028): kungen påminner om "the Sahlat, Atter och Rappier" som man
+          i Örebro lovat att beställa, och vill veta hur många och vad de kostat, eftersom folket nu ska komma in.
+        hema: >-
+          Visar att rapiren omkring 1600 var en del av ryttarens föreskrivna utrustning och köptes in i större antal för
+          krigsfolket. Det säger inget om 1548, men ger en tidigaste säker punkt för ordet i kansliets språk.
+        uppfoljning: >-
+          Läs sidan före 1603 års förordning för hela utrustningslistan.
+        traffar: [a403bc2e7134593c, 0accaeb640e05529]
+
+  - id: r-2026-12-05-smxaatnai1
+    titel: "Vapensynen i landslagen gällde frälsets rusttjänst; bondens folkvapen står i landskapslagarna; ingen källa nämner övning"
+    typ: sokning
+    kalla: smxaatnai1
+    datum: "2026-12-05"
+    syfte: >-
+      Stycket om vapensyner är struket eftersom det bara byggde på en sammanfattning; vi behöver primärkällor om
+      vad vapensynen krävde och om den innebar någon övning.
+    sammanfattning: |-
+      Luckan går att fylla, men inte så som det strukna stycket sa. Vapensynen (vapnasyn) i Magnus Erikssons landslag (omkring 1350) och Kristoffers landslag (1442) gällde inte bönderna utan frälsemännen. Konungabalken XI–XIX säger att den som vill ha skattefrihet för sitt gods ska tjäna kungen med en häst värd 40 mark och "full vapen" på kropp och ben, och att vapensyn ska hållas varje år åtta dagar efter Petrus dag (alltså omkring 7 juli) i Uppsala, Västerås, Strängnäs, Örebro, Linköping, Kalmar, Rydaholm, Falkenberg, Skara, Tingvalla och (1442) Åbo. Där granskade kungens män häst, vapen och mannens duglighet. En bonde som ville bli frälse skulle ha häst och vapen klara till den dagen.
+
+      Bondens vapen regleras i landskapslagarna. Hälsingelagen (omkring 1350) kräver att varje vapenför man som är arton år ska ha fem folkvapen, "swærþ æller öxæ, iærnhat, skiold, bryniu æller musu", samt båge med tre dussin pilar. Södermannalagens tillägg anger skölden, svärdet, spjutet och järnhatten som hamnans vapen i ledungen, och Upplandslagen talar om den som är för ung eller för gammal att "full folkwapn bæræ". Vapensynen levde kvar: 1612 skulle en befallningsman mönstra "all Adelen som dijt till Wapnsyn hafwe kallade warit" i Örebro.
+
+      Ingen av texterna säger att vapensynen innebar övning eller undervisning. Den var en besiktning av utrustning, häst och man. Artikeln kan alltså skriva att lagen krävde vapen och årlig granskning, men inte att den innebar träning.
+    grupper:
+      - rubrik: "Vapensynen i Magnus Erikssons och Kristoffers landslag: frälsemännens årliga besiktning av häst och full rustning"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Magnus Erikssons landslag, Konungabalken XI–XIX (Språkbanken, FSV-ALDRELAGAR, handskrift 1350–1400), och
+          Kristoffers landslag 1442, flock 11 (FSV-YNGRELAGAR). Den som vill ha frälse för sitt gods "scal haua swa godhan
+          hæst, ath han see wæl wærder XL marker swensca penninga ... oc ther til ful wapn badhe a likama oc a beenom".
+          "Huart aar, attanda dagh epter sancte peders dagh, scal wapnasyn haffuas" i stiftsstäderna och landskapens
+          huvudorter. "Alle sculu frælsis men til wapnsyn koma, oc hwar man, swa riddare som sween, sin wapn a draghin
+          haua, oc sieluer a sino örse sitia". De som håller synen på kungens vägnar ska pröva både "mandoom oc fregdh hans,
+          hæst oc wapn".
+        hema: >-
+          Ger den primärkälla som det strukna stycket saknade och rättar det: vapensynen i landslagen var frälsets
+          rusttjänstbesiktning, inte böndernas. Den visar vilka krav som ställdes på en beväpnad ryttare och att hans
+          "mandom" prövades, men nämner ingen övning. Lagtexten är välkänd i rättshistorien (Schlyter, Holmbäck och
+          Wessén), men knappast använd i HEMA-sammanhang.
+        uppfoljning: >-
+          Citera efter utgåva: Holmbäck och Wessén, Magnus Erikssons landslag (1962), Konungabalken XI–XIX, och
+          Schlyter, SGL X (1862). Se Tollin 1985 för hur vapensyner faktiskt gick till i Rydaholm.
+        utdrag: |-
+          [11] Tessom lundom ægha frelsis men sinom konunge tiena. Huilken man frælst wil haua siit godz, hwat han ær helder riddar eller sween, engom wndan taknom, han scal haua swa godhan hæst, ath han see wæl wærder XL marker swensca penninga, bætre och ey wærre, oc ther til ful wapn badhe a likama oc a beenom, eengho wndan takno thy som een godher man maa sik meth wæria. §. 1. Huart aar, attanda dagh epter sancte peders dagh, scal wapnasyn haffuas i vpsalom aff allo vpsala biscops döme, j westeraars aff westeraars biscops döme, j strængenæs af sudermanna lande, j örabro aff nerike, j linköpunge aff östergötlandhe, kind, tiust, widboo, ydre, twetha, wiist, grænna, wisings öö, j calmarnom aff calmarna fögeti oc ölande, j rydaholm aff tiihered, j falkenberg af baadom hallandom, norra ok sudhra, j scarom aff westergötlande oc dall, j tingwallom aff wermelande, j aabo aff allo finlande. §. 2. Kan thet swa wara, ath nokor aff bondom wil frelsis man warda, tha scal han sik redha jnnan thenne daghen meth hæst oc wapnom, swa ath the som wapnsynena sculu scoda a konungs wegna, skudi bade mandoom oc fregdh hans, hæst oc wapn, oc æn han formaa thet frelse vppehalda meth godz.
+        utdrag_kalla: "Kristoffers landslag 1442, Konungabalken flock 11 §§ 1–2, Språkbanken Korp, korpus FSV-YNGRELAGAR (texten följer Magnus Erikssons landslag, KgB XI). Hämtat med Korp-API:t, 3 meningars kontext."
+        oversattning: |-
+          [11] På detta sätt ska frälsemän tjäna sin konung. Var och en som vill ha sitt gods frälst, vare sig han är riddare eller sven, ingen undantagen, ska ha en så god häst att den är väl värd fyrtio mark svenska penningar, hellre bättre än sämre, och därtill full rustning både på kroppen och på benen, utan undantag för något som en god man kan värja sig med. § 1. Varje år, åtta dagar efter Petrus dag, ska vapensyn hållas i Uppsala för hela Uppsala stift, i Västerås för Västerås stift, i Strängnäs för Södermanland, i Örebro för Närke, i Linköping för Östergötland, Kinda, Tjust, Vedbo, Ydre, Tveta, Vista, Gränna och Visingsö, i Kalmar för Kalmar fögderi och Öland, i Rydaholm för Tiohärad, i Falkenberg för båda Hallanden, norra och södra, i Skara för Västergötland och Dal, i Tingvalla för Värmland, i Åbo för hela Finland. § 2. Om någon bonde vill bli frälseman, ska han göra sig redo till den dagen med häst och vapen, så att de som ska hålla vapensynen på kungens vägnar kan pröva både hans manlighet och anseende [?], häst och vapen, och om han förmår upprätthålla frälset med sitt gods.
+        kontext: |-
+          Magnus Erikssons landslag från omkring 1350 var den första lag som gällde för hela riket på landsbygden. Kristoffers landslag 1442 är en revision som i dessa flockar följer den nästan ordagrant och var i kraft fram till 1734. Konungabalken reglerar kungens förhållande till frälset: frälse, alltså skattefrihet, var lön för rusttjänst, och vapensynen var den årliga kontrollen av att tjänsten kunde utföras.
+
+          "Ful wapn badhe a likama oc a beenom" betyder full harnesk med benskydd, alltså en tungt rustad ryttare. Petrus dag är 29 juni, så synen hölls i början av juli. Platserna är stiftsstäder och landskapsborgar, och Åbo tillkom 1442.
+
+          Att de som höll synen skulle pröva mannens "mandom" (duglighet) gör det troligt att han fick visa att han kunde rida och bära sina vapen, men lagen säger inget om hur det gick till och ingenting om undervisning. Vapensyner nämns i riksregistraturet ännu 1612.
+        traffar: [bebefd822f3bc4d1, 85d8b927fe5dbe3c, 7f75f115ab175db6]
+
+      - rubrik: "Bondens folkvapen i landskapslagarna: svärd eller yxa, järnhatt, sköld, brynja och båge från arton års ålder"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Hälsingelagen (handskrift 1350–1400), Konungabalken: "Nu skal hwar wigher man sum atartan ara gamal ær hafwa
+          V folk wakn: swærþ æller öxæ, iærnhat, skiold, bryniu æller musu, ok bughu mæþ III tyltum arfwæ". Södermannalagens
+          tillägg (1330–1400), om ledungen: "Thætta skulu hamnu uapn uæra: Skiolder ok suærþ, spyut ok iarnhatter. Huar
+          hamna scal haua muzo eller penzara eller ok plato." Upplandslagen (1300–1350): den som är så ung eller så gammal
+          att han inte förmår "full folkwapn bæræ".
+        hema: >-
+          Visar vilka vapen en vanlig vapenför bonde förväntades äga på 1300-talet: svärd (eller yxa), sköld, hjälm och
+          skyddsplagg, och från arton års ålder. Det är grunden för att svärd fanns i allmogens händer, men lagarna säger
+          inget om övning. Välkänt i rättshistorien.
+        uppfoljning: >-
+          Kontrollera Upplandslagens Konungabalk (ledungsbalken) för den fullständiga folkvapenlistan i Holmbäck och
+          Wessén, Svenska landskapslagar I. Sök 1500-talets mönsterrullor (Krigsarkivet, Mönsterrullor före 1620) efter
+          böndernas vapen vid Gustav Vasas och Erik XIV:s mönstringar.
+        utdrag: |-
+          Nu skal hwar wigher man sum atartan ara gamal ær hafwa. V. folk wakn. swærþ æller öxæ. iærnhat. skiold bryniu. æller musu. ok bughu mæþ III. tyltum arfwæ.
+          [Södermannalagens additamenta:] Thessa lund scal konungs leþung ut biuþa, at snækkiur ok scutur sculu til reþo uæra um pingizdagha tiþh meþ them reþom þær til höre. Thætta skulu hamnu uapn uæra: Skiolder ok suærþ, spyut ok iarnhatter. Huar hamna scal haua muzo eller penzara eller ok plato. Huar hamna scal ok hanbugha ok threa tylpte sköte haua.
+        utdrag_kalla: "Hälsingelagen, Konungabalken (FSV-ALDRELAGAR), och Södermannalagens additamenta efter NKS 2237 (FSV-ALDRELAGAR), Språkbanken Korp, 3 meningars kontext."
+        oversattning: |-
+          Nu ska varje vapenför man som är arton år gammal ha fem folkvapen: svärd eller yxa, järnhatt, sköld, brynja eller musa [skyddströja], och båge med tre dussin pilar.
+          [Södermannalagens tillägg:] På detta sätt ska kungens ledung bjudas ut: snäckor och skutor ska vara redo vid pingst med den utrustning som hör till. Detta ska vara hamnans vapen: sköld och svärd, spjut och järnhatt. Varje hamna ska ha musa eller pansar eller plåtar. Varje hamna ska också ha handbåge och tre dussin skott.
+        kontext: |-
+          Landskapslagarna från 1200- och 1300-talen reglerade ledungen, den gamla sjövärnplikten, där bygden var indelad i hamnor (skeppslag) som skulle utrusta ett skepp med manskap och vapen. Folkvapen ("folkwapn", "folk wakn") är de vapen varje vapenför man skulle äga. Musa är ett vadderat eller läderförstärkt skyddsplagg, plåtar är plåtrustning.
+
+          Hälsingelagens arton år som gräns för vapenförhet är en konkret uppgift: från den åldern förväntades en man äga och kunna bära svärd eller yxa och sköld. Hur han lärde sig använda dem säger lagarna inte. För artikeln kan detta stå som belägg för att vapen ingick i allmogens vardag, med samma reservation om övning som för vapensynen.
+        traffar: [1082e8f2c3e13f38, 50d3ba0678bb444e, 3dbb7ee51d2b1b55]
+
+      - rubrik: "Vapensyn för adeln i Örebro 1612"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Riksregistraturet 1612 (SE/RA/1112.1/B/115, bild A0038610_00228): en befallningsman ska i Örebro "Munstra all
+          Adelen som dijt till Wapnsyn hafwe kallade warit", liksom kungens eget livfana, och sedan fortsätta till andra län.
+        hema: >-
+          Visar att vapensynen för frälset fortfarande hölls i början av 1600-talet och nu kallades mönstring. Bakgrund.
+        uppfoljning: ""
+        traffar: [6281cf712193b749]

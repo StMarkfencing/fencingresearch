@@ -1,0 +1,58 @@
+[
+ {
+  "kalla": "mdz",
+  "kalla_id": "bsb11691175|bsb11691175_00668",
+  "titel": "Olaus Magnus, Historia de gentium septentrionalium variis conditionibus (Basel 1567), bok XV kap. 16: De exercitiis gladiatoriis",
+  "datum": "1567",
+  "referens": "BSB, Basel 1567 (text som Rom 1555), s. 574",
+  "arkivplats": "Bayerische Staatsbibliothek",
+  "text": "De exercitiis gladiatoriis. Cap. XVI. Demum ut omnia alia, quae ad servandas acuendasque vires attinebant, assidua ingenii exercitatione tractabant antiqui Septentrionales: ita a *gladiatoribus* vitandi inferendique ictus consuetudinem studioso exercitii genere contrahebant: quorum quidam insigni dimicationis arte callentes, adversae frontis supercilium infallibili ictu ferire solebant: quo si quis recepto versilitate palpebrae timidius conniveret, mox aula eiectus stipendiis defungebatur.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb11691175?page=668",
+  "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11691175_00668/0,1650,2264,1100/1400,/0/default.jpg",
+  "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11691175_00668/full/1400,/0/default.jpg",
+  "sokord": "gladiatoria",
+  "begrepp": "eget",
+  "extra": {},
+  "id": "e0852c68b360fc57"
+ },
+ {
+  "kalla": "riksarkivet",
+  "kalla_id": "A0038592_00277|November *Rappir* godh Zadhel och Tygh. Till thet Tridin, Så",
+  "titel": "Riksregistraturet > Riksregistraturet",
+  "datum": "1603",
+  "referens": "SE/RA/1112.1/B/97",
+  "arkivplats": "Riksarkivet i Stockholm/Täby | Riksregistraturet > Riksregistraturet",
+  "text": "November *Rappir* godh Zadhel och Tygh. Till thet Tridin, Så skall ingen hafwe meer ähn een hest den han sielf skall sittie opå som lagh segie, Der emoot så wele wij efterlåthe huar Ryttere, een gård",
+  "url": "https://sok.riksarkivet.se/bildvisning/A0038592_00277",
+  "bild_url": "https://lbiiif.riksarkivet.se/v3/arkis!A0038592_00277/851,265,2259,839/1400,/0/default.jpg",
+  "helsida_url": "https://lbiiif.riksarkivet.se/v3/arkis!A0038592_00277/full/1600,/0/default.jpg",
+  "sokord": "rappir*",
+  "begrepp": "eget",
+  "extra": {
+   "bildid": "A0038592_00277",
+   "post": "https://sok.riksarkivet.se/arkiv/aj2qZ8cRrH6d0G02H087k3",
+   "kallhanvisning": "Riksregistraturet > Riksregistraturet, SE/RA/1112.1/B/97 (1603), bildid: A0038592_00277"
+  },
+  "id": "a403bc2e7134593c"
+ },
+ {
+  "kalla": "riksarkivet",
+  "kalla_id": "A0038597_00028|inköpe samme wahrur före. Försee oß fördenskuldh, att i lath",
+  "titel": "Riksregistraturet > Riksregistraturet – juni-dec, supplement",
+  "datum": "1606",
+  "referens": "SE/RA/1112.1/B/102",
+  "arkivplats": "Riksarkivet i Stockholm/Täby | Riksregistraturet > Riksregistraturet",
+  "text": "inköpe samme wahrur före. Försee oß fördenskuldh, att i lathe edher såsom trogne Vndersåther det till wällwillige befinne. Wij wele och hafwe edher på¬ mintt om the Sahlat, Atter och *Rappier* som i uthi Örebro lofuadhe att i be¬ ställe wele, Och begere till till wänte om i them bestelt hafwe, och huru monge sampt hwadh the kåste. Ty efter thett är nu tidh att folket skall inkomme,",
+  "url": "https://sok.riksarkivet.se/bildvisning/A0038597_00028",
+  "bild_url": "https://lbiiif.riksarkivet.se/v3/arkis!A0038597_00028/867,2128,2289,838/1400,/0/default.jpg",
+  "helsida_url": "https://lbiiif.riksarkivet.se/v3/arkis!A0038597_00028/full/1600,/0/default.jpg",
+  "sokord": "rappier*",
+  "begrepp": "eget",
+  "extra": {
+   "bildid": "A0038597_00028",
+   "post": "https://sok.riksarkivet.se/arkiv/byXQHaJDweZJW8018W43t3",
+   "kallhanvisning": "Riksregistraturet > Riksregistraturet, SE/RA/1112.1/B/102 (1606), bildid: A0038597_00028"
+  },
+  "id": "0accaeb640e05529"
+ }
+]
