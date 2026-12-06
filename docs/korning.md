@@ -69,6 +69,30 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    `lucka` ska rapportens sammanfattning börja med om luckan gick att fylla, och de
    relevanta grupperna läggs till i artikelns `underlag` (id `g:<rapport-id>:<index>`).
 
+### Kontroller (`typ: "kontroll"`)
+
+Artikelchatten köar en kontroll i stället för att be Anders läsa något. Anders ska aldrig
+få en lista med länkar att kontrollera. Allt som kan läsas digitalt läser körningen själv.
+
+1. Kör inte `fr.motor` för kontroller (de har ofta inga sökord). Läs uppdraget: det säger
+   vilka bildid, sidor eller URL:er som ska läsas och vad som ska avgöras.
+2. Läs källan själv:
+   - Riksarkivet och Stockholms stadsarkiv: hämta bilden via IIIF
+     (`https://lbiiif.riksarkivet.se/v3/arkis!<bildid>/<x,y,w,h>/<bredd>,/0/default.jpg`,
+     bredden får inte vara större än regionen) och läs handstilen i utsnitt. Ta hela
+     uppslaget först i liten storlek för att hitta stället.
+   - Tryck: LUP och fria PDF:er via WebFetch; archive.org, Google Books, Alvin och DiVA
+     via den inbyggda webbläsaren på Anders dator (Google Books: `books?id=<id>&pg=PA<sida>`,
+     zooma in med knappen och läs bilden).
+3. Ändra artikelns `text` direkt med `db_str_replace` (läs version först): ta bort
+   `[verifiera]` där källan stämmer, rätta citat, översättning och noter där den inte gör
+   det. Skriv en kort punkt i arbetsnoterna (vad som lästes, på vilken bild, resultat).
+4. Rapport som vanligt, med `kalla` = sökningens id. Sätt sökningen till `klar`.
+5. Bara om källan bevisligen inte går att nå (original i arkiv, inget digitalt efter sökning
+   i Alvin, LUP, DiVA, Riksarkivet, Google Books och archive.org): skriv i rapportens
+   sammanfattning en enda punkt till Anders med vad han ska göra, vad han ska titta efter
+   och var det har sökts.
+
 ### Kör nu
 
 För varje bevakning med `kor_nu: "väntar"`:
