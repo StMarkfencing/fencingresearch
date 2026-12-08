@@ -1,0 +1,287 @@
+# Veckobevakningen 7 december 2026 (körd 8 december efter avbrott): Fäktmästare i Sverige före 1800.
+rapporter:
+  - id: r-2026-12-07-faktmastare-fore-1800
+    titel: "Veckobevakning: hovfäktmästaren Hans Jacob 1669–1679, Lunds förste fäktmästare 1668 och sex andra nya namn"
+    typ: bevakning
+    kalla: faktmastare-fore-1800
+    bevakningar: [faktmastare-fore-1800]
+    datum: "2026-12-07"
+    syfte: >-
+      Kartlägga alla fäktmästare i Sverige och provinserna före 1800: namn, anställning, lön, elever och konflikter,
+      med tonvikt på det som inte finns i HEMA-litteraturen.
+    sammanfattning: |-
+      Veckans stora nyhet är att Riksarkivet nu har AI-tolkat riksregistraturet för åren 1665–1717. Tidigare slutade den sökbara texten 1664, och därför har fullmakter och kungliga brev om fäktmästare från Karl XI:s och Karl XII:s tid varit osynliga för verktyget. Startorden gav 45 nya träffar, nästan alla i riksregistraturet, och flera av dem fyller luckor i artikeln om 1600-talets fäktmästare.
+
+      Viktigast är hovfäktmästaren Hans Jacob. Förmyndarregeringen skrev till honom den 24 mars 1669 att han, som redan hade en tjänst vid universitetet i Uppsala, skulle få expektans på hovets fäktmästartjänst när "unser itziger Fechtmeister Charlier" dog, och bad honom komma till Stockholm. Den 10 april 1671, kort efter Aegidius de Charliers död, fick han sin bestallning som kungens fäktmästare med samma lön som Charlier. Han levde 1675 i Stockholm och dog före november 1679 utan arvingar i riket. Han är med stor sannolikhet den sjuke hovfäktmästare som Diedrich Porat vikarierade för innan Porat själv blev hovfäktmästare 1677.
+
+      Dessutom kom sex namn som inte finns i HEMA-litteraturen: Anders Lundh, kallad till fäktmästare vid Lunds nyinrättade akademi i maj 1668, alltså tre år före beslutet om "mästare af det långa svärdet"; Johan Grubb, som slutade som akademins fäktmästare i Uppsala och dog omkring 1685 (hans änka Ingeborg Olofsdotter); Abraham Chemnitz, fäktmästare i Dorpat före 1698; Johan Friedrich Noé Grange, som 1704 efterträdde den döde Diedrich Porat vid hovet; Johan Brasch, Uppsalas fäktmästare till sin död i november 1716; och fransmannen Joseph Pion, fäktmästare bland de sachsiska krigsfångarna i Stockholm 1703. Till det kommer nya detaljer om Åbo (lönen höjd till Uppsalas nivå 1694), Pierre de Maret i Dorpat och Pernau och Christopher Poraths 30 år i Lund.
+
+      Tillsammans ger det en nästan obruten rad av hovfäktmästare från 1647 till 1739 (Charlier, Hans Jacob, Porat, Grange, de Maret) och namn på fäktmästare vid alla fyra universiteten. Nästa steg är att leta efter Hans Jacobs efternamn och dödsår i hovstatens räkenskaper och efter Granges tid vid hovet.
+    grupper:
+      - rubrik: "Hans Jacob, hovfäktmästare efter Charlier: expektans 24 mars 1669, bestallning 10 april 1671, död före november 1679"
+        vikt: 4
+        kalltyp: primar
+        traffar: [6e0063d9af, 26e952cacb, 79c418da40, 5ef1f6bc08, f58def1ae8, a469306fa3, e576bea274]
+        forklaring: >-
+          Fyra brev i riksregistraturet följer samma man. 24 mars 1669 (B/388, bild A0038883_00240): förmyndarregeringen
+          skriver på tyska "An den Fechtmeister Hans Jacob daß Er anhero kommen solle". Han har redan en "bey unserer
+          Universität zu Ubsal committirten bediening" med lön, och får nu expektans på fäktmästartjänsten vid hovet om
+          "unser itziger Fechtmeister Charlier" dör eller lämnar tjänsten; därför ska han genast komma till Stockholm.
+          10 april 1671 (B/398, bild A0038893_00332–333, läst på bild): "Bestallung Vor den Fechtmeister Hans Jacob": eftersom
+          "unser Fechtmeister Egidius de Charlier" nyligen dött, tillsätts Hans Jacob som kungens fäktmästare. Han ska
+          "Unß undt die jenige so wihr ihm Zum unterweisen befehlen werden" undervisa troget och får samma lön och tractament som
+          Charlier haft på staten. Titularregistret 1666–1672 har "hans Jacob auf die Fechtmeister Charge bestall 10 Aprilis".
+          Oktober 1675 (B/418, bild A0038913_00619) klagar "Fächtmästaren Hans Jacob" över att Johan von Klingenberg inte betalt
+          tillbaka 55 dukater han lånat tre år tidigare, och kungen befaller generalguvernören att driva in skulden. 29 november
+          1679 (B/447, bild A0038942_00259) efterskänker kungen åt kapten von Klingenberg 110 riksdaler som han var skyldig
+          "framledne Fäktmästaren Hans Jacob", eftersom summan genom hans död "utan inrikes arfwingar" tillfallit kronan som danaarv.
+        hema: >-
+          Nytt. HEMA-litteraturen har Charlier till 1664 eller 1671 och sedan Porat från 1677, men ingen emellan. Sköldebrevet
+          1699 säger att Porat först vikarierade för en sjuk hovfäktmästare. Hans Jacob passar exakt: tillsatt 1671, i livet 1675,
+          död före november 1679. Breven visar också att hovets fäktmästare rekryterades från universitetet i Uppsala och att
+          tjänsten gick i arv genom expektans, precis som andra hovsysslor. Efternamnet står inte i något av breven; "Ju" i
+          AI-texten är ordet "zu".
+        uppfoljning: >-
+          1. Hovstatens räkenskaper 1671–1679 (Kammararkivet) och Slottsarkivet: efternamn, lön och dödsår. 2. Uppsala
+          universitets räkenskaper och konsistorieprotokoll 1665–1669 (Sallander band 7, DiVA) efter en Hans Jacob som exercitiemästare.
+          3. Lägg in i artikeln: hovfäktmästaren Hans Jacob 1671–ca 1677.
+        utdrag: |-
+          [Marginal:] Bestallung Vor den Fechtmeister Hans Jacob.
+          Whyr Carl etc. Thun kundt hiemit, daß nachdem wir bereits unterm 24. Martij des 1669: Jahrs den Fechtmeister Hans Jacob zu Unßerer auffwartung undt information in selbem exercitio vociret, derselbe sich auch nachgehendts alhie eingefunden, Undt nun unser Fechtmeister Egidius de Charlier unlängsten todes Verblichen; So haben wihr Dannenhero ermelten Hans Jacob zu Unßerm Fechtmeister hinwieder constituiren, undt bestellen wollen, Thun auch ein solches hiemit undt in kraft dieses dergestalt undt alßo, daß Er zu forderst Unß undt dem Reich getrew, hold, undt gewertig seyn, Unsern undt deßelben nutzen undt bestes suchen undt befordern, schaden undt unheil aber in Zeiten undt nach seinem eußersten Vermögen warnen undt abwehren helffen solle, Insonderheit soll Er sich allemahl gereit finden laßen Unß undt die jenige so wihr ihm Zum unterweisen befehlen werden, in obigen exercitio mit aller trew undt fleiß Zu informiren, wohingegen Er daß lohn undt Tractament so Vorgedachter Fechtmeister de Charlier auff Unserm stat gut gethan worden, nebst allen andern gehabten befreyungen Vnd nutzbarkeiten, gleichfals wircklich Zu genießen haben sölle. [Stockholm 10 april 1671. H. Eleonora.]
+        utdrag_kalla: "Riksregistraturet 1671, SE/RA/1112.1/B/398, bild A0038893_00332–00333, ALTO-text kontrollerad mot bilden av rubriken och första stycket; stavningen lätt normaliserad."
+        oversattning: >-
+          Vi Karl med flera gör veterligt att sedan vi redan den 24 mars 1669 kallat fäktmästaren Hans Jacob till vår
+          uppvaktning och undervisning i denna övning, och han sedan har infunnit sig här, och nu vår fäktmästare Egidius de
+          Charlier nyligen har avlidit, så har vi därför velat utnämna och anställa Hans Jacob till vår fäktmästare. Det gör vi
+          härmed så att han först och främst ska vara oss och riket trogen, huld och tjänstvillig, främja vårt bästa och i tid
+          varna för och avvärja skada. Särskilt ska han alltid vara beredd att med all trohet och flit undervisa oss och dem vi
+          befaller honom att undervisa i denna övning. Därför ska han få den lön och det tractament som den nämnde fäktmästaren
+          de Charlier hade på vår stat, med alla andra friheter och förmåner han haft.
+        kontext: |-
+          Breven är skrivna under förmyndarregeringen för Karl XI (1660–1672) och undertecknade av änkedrottningen Hedvig Eleonora och riksregeringen. Att bestallningen är på tyska tyder på att Hans Jacob var tysk, vilket stämmer med att han 1679 dog "utan inrikes arfwingar". "Exercitium" är fäktningen; uttrycket "Unß undt die jenige so wihr ihm Zum unterweisen befehlen werden" visar att hovfäktmästaren i första hand skulle undervisa den unge kungen (född 1655) och pagerna.
+
+          Med Hans Jacob blir hovfäktmästarnas rad sammanhängande: Aegidius de Charlier (pagernas fäktmästare 1647, död mars 1671), Hans Jacob (1671–ca 1677), Diedrich Porat (vikarie, hovfäktmästare 1677, död 1703), Johan Friedrich Noé Grange (1704) och Pierre de Maret. Expektansen 1669 visar att Charlier redan då ansågs gammal eller sjuk och att man ville säkra en efterträdare i förväg.
+      - rubrik: "Anders Lundh kallas till fäktmästare vid akademin i Lund, maj 1668"
+        vikt: 4
+        kalltyp: primar
+        traffar: [db618c5170, 0bd5fb707e]
+        forklaring: >-
+          Riksregistraturet maj 1668 (B/381, bild A0038876_00396): "Vocation för Anders Lundh att wara fächtmestare wid
+          Academien i Lund i Skåne". Förmyndarregeringen skriver att den funnit gott att förordna en fäktmästare vid akademin
+          i Lund, "hwilken den studerande ungdomen dersammastedes uti fächtande kan informera och wijd den öfningen tillhanda
+          wara", och att Anders Lundh rekommenderats som den som "samme kånst skall grundeligen hafwa lärdt och een god
+          fullkombligheet derutinnan allaredo wunnit". Han befalls att genast resa till Lund.
+        hema: >-
+          Nytt. Weibulls förteckning över Lunds fäktmästare börjar med Porath 1685, och Weibull och Tegnér nämner bara att en
+          fäktmästare antogs "något sednare" än språk- och dansmästaren, med konsistoriets protokoll 1671. Anders Lundh kallades
+          redan i maj 1668, bara månader efter att universitetet invigts i januari, och han är svensk till namnet. Han är därmed den förste kände fäktmästaren i Lund, och kanske den som 1671 inte fick vara "mästare af det
+          långa svärdet", eller den som då ersattes.
+        uppfoljning: >-
+          Sök Anders Lundh i Lunds universitets konsistorieprotokoll 1668–1672 och räkenskaper (Lunds universitetsarkiv) och i
+          Weibull och Tegnér I (archive.org) efter "Lund" som fäktmästare. Kontrollera om han är samma som den fäktmästare som
+          kuratorn Durell kallade "en god athleta".
+        utdrag: |-
+          Vocation för Anders Lundh att wara fächtmestare wid Academien i Lund i Skåne.
+          Wår ynnest. Emedan wy hafwe, Anders Lundh, för gått funnit att förordna een fechtmestare wed wår Academia uti Lund i Skåne, hwilken den studerande ungdomen dersammastedes uti fächtande kan informera och wijd den öfningen tillhanda wara, och oß eder person är recommanderat såsom den samme kånst skall grundeligen hafwa lärdt och een god fullkombligheet derutinnan allaredo wunnit, fördenskull är wår nådige willia och befallningh, att i bekommandes detta wårt vocations brefz medh det forderligaste eder uppå reesan till ofwanbe:de Academia uti Lund i Skåne begifwa, och sedan hwadh eder [...]
+        utdrag_kalla: "Riksregistraturet maj 1668, SE/RA/1112.1/B/381, bild A0038876_00396 (ALTO-text, nästa sida ej läst)."
+        oversattning: >-
+          Kallelse för Anders Lundh att vara fäktmästare vid akademin i Lund i Skåne. Vår ynnest. Eftersom vi, Anders Lundh, har
+          funnit gott att förordna en fäktmästare vid vår akademi i Lund i Skåne, som kan undervisa den studerande ungdomen där
+          i fäktning och vara den till hands i den övningen, och du har rekommenderats för oss som en som grundligt har lärt sig
+          denna konst och redan nått god fullkomlighet i den, är det vår nådiga vilja och befallning att du, när du fått detta
+          kallelsebrev, så snart som möjligt reser till akademin i Lund i Skåne, och sedan [...]
+        kontext: |-
+          Lunds universitet grundades 1666 och invigdes i januari 1668. Kanslersbrevet 1668 som Weibull citerar befaller att exercitiemästare ska antas "till den studerande ungdomens, särdeles de af adel studerandes nytta". Akademins första stat från december 1668 (rapporterad under bevakningen om exercitiemästare) har en fäktmästare med 300 daler, mer än språk- och dansmästaren.
+
+          Kallelsen visar att kronan själv, inte konsistoriet, valde den förste fäktmästaren, på rekommendation. Ordet "kånst" och kravet på "fullkombligheet" pekar på en utbildad mästare, inte en officer som undervisade vid sidan av.
+      - rubrik: "Johan Grubb var fäktmästare vid universitetet i Uppsala och dog omkring 1685; änkan Ingeborg Olofsdotter 1686–1687"
+        vikt: 4
+        kalltyp: primar
+        traffar: [7dead01a7f, 928b1c2f83, 7cb6a788b7, 5e54b263d5]
+        forklaring: >-
+          September 1686 (B/501, bild A0038996_00525): kungen låter "framledne Academiæ Fächtmästaren Johan Grubbs" änka hustru
+          Ingebor Oluffsdotter behålla två halva reducerade hemman i Läby socken strax vid Uppsala, som Grubb fått som tillökning
+          på sin lön, året ut, eftersom hon redan sått höstsäden. Juni 1687 (B/509, bild A0039004_00729): exercitiemästarnas
+          änkor vid akademin ska få nådår som professorsänkorna, "kunnandes ... een begynnelse göras med afledne Fäcktmästarens
+          Grubbes Änkia". November 1687 (B/512, bild A0039007_00320): till kanslern Bengt Oxenstierna om "Fechtmästarens widh
+          wårt Universitet i Ubsala Johan Grubbs effterlåtne änckia, Hust: Ingebor Olofzdotter", som begär hans innestående
+          lön, enligt kamrerarens extrakt 1530 daler silvermynt, som borde ha betalts ur exercitiemedlen.
+        hema: >-
+          Delvis nytt. Johan Grubbe är känd från Stockholms rådhusrätt 1669–1675 (tidigare rapporter). Att han sedan blev
+          universitetets fäktmästare i Uppsala, hade hemman i Läby som löneförmån och dog omkring 1685 med stora lönerester är
+          nytt, liksom änkans namn. Det fyller luckan i Uppsala mellan Jacob de Charlier (1663) och Boy (1716).
+        uppfoljning: >-
+          Uppsala universitets konsistorieprotokoll (Sallander, DiVA) och räkenskaper 1675–1686: när Grubb antogs. Läby
+          sockens kyrkböcker och bouppteckning efter Grubb (Uppsala domkapitel, Uppsala rådhusrätt).
+        utdrag: |-
+          Till CammarCollegium för Fächtmästarens Johan Grubbs Enckia i Upsala. Carl. Wår synnerlige ynnest. p. Alldenstund Wy förnimme att dhe Twänne halfwe reducerade hemmanen i Läby Sochn strax wid Upsala som framledne Academiæ Fächtmästaren Johan Grubb han warit förunte såsom en tillökning på des Löhn och hans eftterlåtne Enckia hustru Ingebor Oluffsdotter nu söker att få behålla åhre innom fryhets mylen belägne, så att dhe därföre intet böra eller kunna bort förlähnas; Men emedan bem:te Enckia Underdånigst berättar, at hon samma hemman till des ähre wäl har cultiverat jämwäl åkrarne låtit giöda och höst Säden nederbruka så att henne alt för swårt skuhle falla om hon samma hemmän nu strax afträda måste; Fördenskull hafwom Wy nådigst förunt och bewilliat att hon mehrbem:te Twänne halfwe hemman i åhr, och åth åhret qwitt och fritt för dhe därafgående Uthlagor skall roligen och orubbadh få innehafwa och besittia [...]. Datum Stockholm 27 september 1686.
+        utdrag_kalla: "Riksregistraturet 1686, SE/RA/1112.1/B/501, bild A0038996_00525 (ALTO-text)."
+        oversattning: >-
+          Till kammarkollegium för fäktmästaren Johan Grubbs änka i Uppsala. Eftersom vi förstår att de två halva reducerade
+          hemmanen i Läby socken strax vid Uppsala, som den avlidne akademifäktmästaren Johan Grubb fick som tillökning på sin
+          lön, och som hans änka Ingeborg Olofsdotter nu ber att få behålla, ligger inom frihetsmilen så att de inte bör förlänas
+          bort; men eftersom änkan berättar att hon odlat hemmanen väl, gödslat åkrarna och sått höstsäden, så att det vore alltför
+          svårt för henne att lämna dem nu, har vi beviljat att hon får behålla dem i år och nästa år fritt från skatter [...]
+        kontext: |-
+          Uppsala fick fasta exercitiemästare 1663. Lönerna betalades ur särskilda exercitiemedel som ofta inte räckte, och 1683 och 1686 lät kungen Olof Rudbeck ta fäkt- och dansmästarlönerna till sitt botaniska verk (se nedan). Grubbs lönerest på 1530 daler visar hur dåligt tjänsten betalades. Läby ligger strax väster om Uppsala; att en fäktmästare fick hemman som löneförmån visar att han räknades till universitetets fasta stat.
+      - rubrik: "Diedrich Porat dör 1703; Johan Friedrich Noé Grange från det holsteinska hovet blir hovfäktmästare i hans ställe, januari 1704"
+        vikt: 4
+        kalltyp: primar
+        traffar: [2cad3c3cb6]
+        forklaring: >-
+          Riksregistraturet januari 1704, Heilsberg (B/634, bild A0039129_00148–149): Karl XII svarar riksrådet greve Johan
+          Gabriel Stenbock "angående en fäcktmästares antagande uti framledne Porats ställe". Stenbock hade den 19 december 1703
+          skrivit att ingen ännu antagits i "framledne fäcktmästarens Dideric Porats ställe" och föreslagit "Johan Friderich Noé
+          Grange", som "ifrån Fürstl. Hollstenske huset, där han för detta tient, har medbracht godt afskiedh" och anses
+          "skickelig och capabel till denne Profession". Kungen bifaller att han "uti Porats ställe till fäcktmästare må warda antagen".
+        hema: >-
+          Nytt. Litteraturen ger Diedrich Porats dödsår olika eller inte alls; här är han död före 19 december 1703. Grange är ett
+          okänt namn i svensk fäkthistoria och kommer från hertigen av Holstein-Gottorps hov, Karl XII:s svåger. Han fyller
+          luckan mellan Porat och de Maret (1712).
+        uppfoljning: >-
+          Sök Grange och Noé i hovstatens räkenskaper 1704–1712, i Stockholms kyrkböcker och i holsteinska hovets arkiv
+          (Landesarchiv Schleswig-Holstein). Kontrollera Diedrich Porats död i Storkyrkoförsamlingens begravningsbok 1703.
+        utdrag: |-
+          Till Kongl. Rådet, Grefwe Johan Gabriel Stenbock, swar angående en fäcktmästares antagande uti framledne Porats ställe. Carl. Wår ynnest p. Wi hafwe bekommit Eder underdånige skrifwelse, daterat d. 19. December förledit Åhr, hwarutinnan I andragen hurusom uti framledne fäcktmästarens Dideric Porats ställe [ännu] ingen är worden antagen. Och som I där hos till sådan befallning föreslåen en benämd Johan Friderich Noé Grange, hwilcken icke allenast ifrån Fürstl. Hollstenske huset, där han för detta tient, har medbracht godt afskiedh, utan och skattas wara skickelig och capabel till denne Profession; Så wele wi här med i nåder hafwa bewilliat, att han uti Porats ställe till fäcktmästare må warda antagen, hwilket Eder till nådigt swar lander. Och Wi befalle Eder Gud. Heilsberg 9 januari 1704. Carolus.
+        utdrag_kalla: "Riksregistraturet januari 1704, SE/RA/1112.1/B/634, bild A0039129_00148 (marginalrubrik och början) och A0039129_00149 (ALTO-text)."
+        oversattning: >-
+          Till riksrådet greve Johan Gabriel Stenbock, svar om att anta en fäktmästare i den avlidne Porats ställe. Vi har fått
+          ert brev av den 19 december förra året, där ni skriver att ingen ännu har antagits i den avlidne fäktmästaren Diedrich
+          Porats ställe. Ni föreslår för den sysslan en Johan Friedrich Noé Grange, som inte bara har med sig gott avsked från
+          det furstliga holsteinska huset där han tidigare tjänat, utan också anses skicklig och kapabel i detta yrke. Därför
+          bifaller vi att han antas till fäktmästare i Porats ställe.
+        kontext: |-
+          Karl XII var i Polen 1702–1706 och regeringen i Stockholm skötte hovets tjänster genom brev till fältkansliet; därav dateringen Heilsberg. Johan Gabriel Stenbock var riksråd och hade ansvar för hovstaten. Att en ny hovfäktmästare antogs mitt under kriget, med kungen borta, visar att tjänsten räknades som fast och nödvändig.
+      - rubrik: "Abraham Chemnitz, fäktmästare i Dorpat, död före april 1698; Peter de Maret efterträder honom och är 1714 akademins fäktmästare från Pernau"
+        vikt: 4
+        kalltyp: primar
+        traffar: [852ed53bda, dfe629ac78]
+        forklaring: >-
+          April–maj 1698 (B/601, bild A0039096_00024): "Fullmackt för Peter de Maret at wara fäcktmästare widh Academien uti
+          Dorpt", eftersom "Abraham Chemnitz dödelige afgång" gjort hans fäktmästarbeställning vakant, och kanslern och
+          konsistoriet föreslagit "Ehrlig och Manhafttig Peter de Maret för des Capacitet och skickelighet uti samma Konst".
+          Juni–juli 1714 (B/676, bild A0039171_00482): rådet beviljar "fächtmästaren C: de Maret" ett halvt års lön, sedan
+          "Academie Fächtmästaren ifrån Pernau P: de Maret" anmält sitt mycket usla tillstånd.
+        hema: >-
+          Nytt. Abraham Chemnitz är ett okänt namn och den första kända fäktmästaren vid akademin i Dorpat (återupprättad 1690).
+          Pierre de Maret är känd som hovfäktmästare i Stockholm 1712–1739, men att han kom från Dorpat och Pernau och var
+          akademins fäktmästare där är nytt.
+        uppfoljning: >-
+          Sök Chemnitz i Tartu universitets arkiv (EAA 402) och i Dorpats konsistorieprotokoll 1690–1698. Kontrollera om de Maret
+          i Stockholm 1712 och i Pernau 1714 är samma person.
+        utdrag: "Fullmackt för Peter de Maret at wara fäcktmästare widh Academien uti Dorpt. Wij Carl etc. Giöra witterligit at såsom medelst Abraham Chemnitz dödelige afgång des härtils förträdde fäcktmästare beställning wid wår Academie uti Dorpt är kommen at blifwa vacant, Och oß till des ersättiande af Cancellario och Consistorio Academico dersammastädes underdånigst föreslås Ehrlig och Manhafttig Peter de Maret för des Capacitet och skickelighet uti samma Konst och Exercitie, Altså hafwa wi för godt funnit at constituera och förordna [...]"
+        utdrag_kalla: "Riksregistraturet 1698, SE/RA/1112.1/B/601, bild A0039096_00024 (ALTO-text, lätt normaliserad)."
+        oversattning: >-
+          Fullmakt för Peter de Maret att vara fäktmästare vid akademin i Dorpat. Eftersom fäktmästarbeställningen vid vår
+          akademi i Dorpat, som Abraham Chemnitz hittills har skött, har blivit ledig genom hans död, och kanslern och
+          akademiska konsistoriet där har föreslagit den ärlige och manhaftige Peter de Maret för hans förmåga och skicklighet i
+          samma konst och övning, har vi funnit gott att förordna [honom].
+        kontext: |-
+          Akademin i Dorpat (Tartu) grundades 1632, upphörde 1656 och återupprättades 1690. 1699 flyttade den till Pernau (Pärnu) för att undkomma kriget, och där fanns den till 1710. Breven visar att den återupprättade akademin hade en avlönad fäktmästare redan på 1690-talet, som de svenska universiteten.
+      - rubrik: "Johan Brasch, fäktmästare i Uppsala, dör i november 1716; förfäktaren Johan Boy efterträder honom"
+        vikt: 3
+        kalltyp: primar
+        traffar: [bdfe20fe64, 21a1b8fc5e]
+        forklaring: >-
+          Riksregistraturet december 1716, Lund (B/686, bild A0039181_00326–327): Karl XII svarar konsistoriet i Uppsala att
+          "fächtmästaren Johan Brasch nylige är genom döden afgången" och att konsistoriet till samma beställning föreslagit
+          "förfächtaren Johan Boy, med godt loford om des förhållande ok skicklighet"; kungen samtycker att Boy antas "till
+          fächtmästare wid Academien uti Johan Braschs ställe".
+        hema: >-
+          Boy (Bojie) i Uppsala 1716–1724 är känd sedan piloten. Johan Brasch är ett nytt namn, och att Boy var "förfäktare",
+          alltså mästarens assistent, innan han tog över är en ny detalj om hur fäktsalen var organiserad.
+        uppfoljning: "Sök Brasch i Uppsala universitets räkenskaper och konsistorieprotokoll 1700–1716: när han antogs efter Grubb."
+        utdrag: "Till Consistorium Academicum i Upsala swar att förfächtaren Boy må till fächtmästare därwid Academien antagas i Johan Braschs ställe. Carl. Wy see af Eder underdånige skrifwelse dat. d. 30 sidstl. Nov: huruledes fächtmästaren Johan Brasch nylige är genom döden afgången ok I till samma bestälning i underdånighet anmälen förfächtaren Johan Boy, med godt loford om des förhållande ok skicklighet, hwaruppå Eder till nådigt swar länder, det samtycke wy i nåder dertill att denne Boy till fächtmästare wid Academien uti Johan Braschs ställe må antagas. Och wi befalle p. Carolus. Lund 10 december 1716."
+        utdrag_kalla: "Riksregistraturet december 1716, SE/RA/1112.1/B/686, bild A0039181_00326–00327 (ALTO-text)."
+        oversattning: >-
+          Till akademiska konsistoriet i Uppsala, svar att förfäktaren Boy får antas till fäktmästare vid akademin i Johan
+          Braschs ställe. Vi ser av ert brev den 30 november att fäktmästaren Johan Brasch nyligen har dött och att ni till samma
+          tjänst föreslår förfäktaren Johan Boy, med gott beröm för hans uppförande och skicklighet. Vi samtycker till att Boy
+          antas till fäktmästare vid akademin i Braschs ställe.
+        kontext: |-
+          "Förfäktare" (tyska Vorfechter) var den som fäktade före eller assisterade mästaren vid lektionerna. Titeln visar att Uppsalas fäktsal hade både mästare och biträde. Brevet är skrivet i Lund, där Karl XII hade sitt högkvarter 1716–1718.
+      - rubrik: "Christopher Porath lämnar efter 30 år fäktmästartjänsten i Lund till sin son, november 1713"
+        vikt: 3
+        kalltyp: primar
+        traffar: [85ae65aa54]
+        forklaring: >-
+          Rådets registratur november 1713 (B/668, bild A0039163_00130): löjtnanten Christopher Porath har ansökt om att få efterträda
+          sin far, "Fächtmästaren wid Academien i Lund Christopher Porath", som "förmedelst des ålderdom och aftagande krafter"
+          tänker lämna "denne sin uti 30 år förwaltade Fächtmästaretjenst" till sonen, och rådet bifaller det.
+        hema: >-
+          Bekräftar och daterar Weibulls lista (Porath 1685–1715, Chr. Porath 1715–33). "30 år" ger tillträde omkring 1683, närmare
+          Tersmedens 1684 än Weibulls 1685. Faderns förnamn är Christopher, vilket skiljer honom från hovfäktmästaren Diedrich.
+        uppfoljning: "Läs sidan före och efter för regementet och datum."
+      - rubrik: "Joseph Pion, fransk fäktmästare bland de sachsiska krigsfångarna i Stockholm, april 1703"
+        vikt: 3
+        kalltyp: primar
+        traffar: [e8e8700b68]
+        forklaring: >-
+          Rådets registratur april 1703 (B/621, bild A0039116_00829): "ibland de härwarande Saxiske fångarne en bohren Fransos,
+          benämd Joseph Pion, af profession en Fächtmästare" har lämnat en supplik med intyg från kyrkoherden i franska
+          församlingen att han övergett "de Påfwiske willfarelser" och antagit den lutherska läran, vill gifta sig med en
+          luthersk kvinna och "sättia sig här neder til sit Handtwärks drifwande", och ber därför att bli frisläppt. Rådet tror
+          inte att kungen har något emot det.
+        hema: >-
+          Nytt namn. Visar att fäktmästare kom till Sverige som krigsfångar under stora nordiska kriget och att fäktning kallas
+          "handtwärk", ett yrke han ville driva i staden.
+        uppfoljning: "Sök Pion i Franska reformerta församlingens och Storkyrkoförsamlingens vigselböcker 1703–1710 och i Stockholms rådhusrätt."
+      - rubrik: "Fäktmästaren vid Åbo akademi 1688–1694: lönen höjs till Uppsalas nivå"
+        vikt: 3
+        kalltyp: primar
+        traffar: [82e745922a, f3fcf132e6, ddd1656533, 633530a62a, 038622fbe5]
+        forklaring: >-
+          Augusti 1688 (B/517, bild A0039012_00535): kungen avvisar landshövding Lorentz Creutz förslag om bättre underhåll för
+          "Språk- och fechtmästaren wid Academien i Åboo", eftersom det är kanslerns sak. Maj 1690 (B/532): kungen är beredd att
+          inrätta "en Exercitie Stat för Språk och fechtmästare" i Åbo om medel kan hittas. September–oktober 1694 (B/570, bild
+          A0039065_00589): kungen bifaller akademins ansökan att "fächtmästaren hädan eftter niuta så myckit till åhrl: Löhn som
+          fächtmästaren i Ubsala".
+        hema: >-
+          Fortsätter fyndet från 1684 (brevet till Creutz). Visar att Åbos språk- och fäktmästare 1688 var samma person och att
+          lönen jämställdes med Uppsalas först 1694. Namnet saknas fortfarande; enligt Weibull var Emanuel Fredrik de Bada
+          senare fäktmästare där.
+        uppfoljning: "Åbo akademis konsistorieprotokoll 1684–1694 (Doria): namnet på språk- och fäktmästaren."
+      - rubrik: "Exercitielönerna i Uppsala 1683–1689 och Rudbecks botaniska verk"
+        vikt: 2
+        kalltyp: primar
+        traffar: [ee710e7a35, e2884b0a9a, cf337e7e9f, 6d382d366c]
+        forklaring: >-
+          Juli 1683 (B/478): besparing av 400 daler ur dans- och fäktmästarlönerna. Oktober 1685 (B/494): av 700 daler räntor till
+          exercitiemästarnas löner ska fäktmästaren få 300 och dansmästaren 300. Maj 1686 (B/499): resolution att Rudbeck ska "upbära
+          Dantzmästare och Fächtmästare Löningarne till sitt botaniske Wärks förfärdigande". November–december 1689 (B/528): kungen
+          beviljar "Fechtmästaren och Dantzmästaren wid Academien" en tillökning på lönen.
+        hema: "Besvarar det öppna spåret om datum för beslutet om Rudbeck: januari 1683 och på nytt maj 1686. Bakgrund till Grubbs lönerest."
+        uppfoljning: ""
+      - rubrik: "Charlier 1662–1670 i registren (redan känt)"
+        vikt: 2
+        kalltyp: primar
+        traffar: [4ae038b1d5, 3615c9a2ef, d074ac33b2, c4e93fee8d, 695fdb11a6, bfeaff2786]
+        forklaring: >-
+          Adressat- och titularregister 1662–1666 för kapten Jacques de Charliers fullmakt i Uppsala och fäktmästaren Charliers
+          lönerest; juli–september 1670 klagar "Fächtmestaren Egidius de Charlier" över sitt usla tillstånd och får lönerest.
+        hema: "Kända sedan tidigare rapporter. Brevet 1670 visar att Aegidius levde i fattigdom året före sin död."
+        uppfoljning: ""
+      - rubrik: "Baltzar Schneider i Riga och Reval 1664 i adressatregistret"
+        vikt: 2
+        kalltyp: primar
+        traffar: [cf08a7f0f6]
+        forklaring: >-
+          Adressatregistret 1664–1666: brev till borgmästare och råd i Riga om fäktmästaren "Baltzar Schne[ider]" och till staden Reval
+          "wegen den Fechter Schneider".
+        hema: "Hör till det öppna spåret om Baltzer Schneider i Reval 1664 (bevakningen om gillen). Visar att också Riga berördes."
+        uppfoljning: "Läs breven i riksregistraturet 1664 via registrets sidhänvisningar."
+      - rubrik: "Fäktmästare i allmänna förordningar 1677 och 1712"
+        vikt: 2
+        kalltyp: primar
+        traffar: [f43914dfa6, 5ac6ca08df]
+        forklaring: >-
+          1677: någon klagar över att de 200 daler som "en fecktmestare" haft i en tidigare stat nu tagits ifrån. 1712: språk-,
+          fäkt- och dansmästare räknas bland dem i städerna som ska bidra till krigsskatten.
+        hema: "Bakgrund."
+        uppfoljning: ""
+      - rubrik: "Brus: fältmarskalk"
+        vikt: 1
+        traffar: [aa0cb18bc4]
+        forklaring: "\"Fectmarkalken\" 1701 är fältmarskalken."
+        hema: ""
+        uppfoljning: ""

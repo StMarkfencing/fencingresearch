@@ -1,0 +1,340 @@
+# Veckobevakningen 7 december 2026 (körd 8 december): övriga bevakningar.
+rapporter:
+  - id: r-2026-12-07-exercitier-universitet
+    titel: "Veckobevakning: Lunds första exercitiestat 1668, akademiplanen för Pernau 1668 och Lunds återstart 1683"
+    typ: bevakning
+    kalla: exercitier-universitet
+    bevakningar: [exercitier-universitet]
+    datum: "2026-12-07"
+    syfte: >-
+      Ta reda på när, varför och hur exercitiemästare anställdes vid universitet, gymnasier, Riddarhuset och hovet 1550–1799,
+      med fokus på fäktningen.
+    sammanfattning: |-
+      Riksregistraturet 1665–1717 är nu AI-tolkat, och startorden gav 146 nya träffar. De allra flesta gäller militär exercis (handgrepen med pik och musköt, regementenas exercitier) eller vapenformeln i adelsbrev ("Ritterlichen Exercitien") och är brus. Bland resten finns tre saker som visar varför fäktmästarna anställdes.
+
+      Lunds universitets första stat (december 1668) har en fäktmästare med 300 daler, mer än språk- och dansmästaren (200 vardera) och lika mycket som beridaren. När universitetet startade igen efter skånska kriget skrev Karl XI från Kristianstad i september 1683 att man särskilt skulle skriva efter "wackra och capable Exercitie Mestare såsom särdeles Fächt och dantzmestare". I oktober 1668 planerade förmyndarregeringen att flytta akademin i Dorpat till Pernau och ville då ha "nödige Exercitiemästare, såsom beridare, fächt, dantz och Språckmästare", för att föräldrar inte skulle behöva skicka barnen utomlands.
+
+      Det öppna spåret om Rudbeck är besvarat i rapporten om fäktmästare (januari 1683 och maj 1686). Fäktmästarnas namn och löner i Uppsala, Lund, Åbo och Dorpat står också där.
+    grupper:
+      - rubrik: "Lunds universitets första stat, december 1668: fäktmästaren får 300 daler"
+        vikt: 3
+        kalltyp: primar
+        traffar: [78ebb80d32]
+        forklaring: >-
+          Riksregistraturet december 1668 (B/386, bild A0038881_00274): "Academia Carolina Lund Requirerar", en lönestat där
+          professorerna har 600 daler vardera och därefter: "1. Beridare 300. 1 Fächtmestare 300. 1 Språkmestare 200.
+          1. Dantzmestare 200. 1 Musicant 40." följt av pedeller, janitor och vaktmästare.
+        hema: >-
+          Nytt som primärkälla. Visar att fäktmästaren i Lund fanns på den första staten, samma år som Anders Lundh kallades
+          (se rapporten om fäktmästare), och att fäktningen värderades högre än dans och språk.
+        uppfoljning: "Jämför med Uppsalas exercitiestat 1663 (tidigare rapport) och Åbos 1684."
+        utdrag: "Academia Carolina Lund Requirerar. 1. Procancellarius 900. [...] Quæstor 500. Secret: och Protonotarius 300. Bibliothecarius. 1. Beridare 300. 1 Fächtmestare 300. 1 Språkmestare 200. 1. Dantzmestare 200. 1 Musicant 40. 1 [Pedell?] 100. 2 st. Pedeller 160. 1 Janitor 120. 1 Wachtmestare 80. 6 Wachtknechter 216."
+        utdrag_kalla: "Riksregistraturet december 1668, SE/RA/1112.1/B/386, bild A0038881_00274 (ALTO-text; 'Bergdare' läst som Beridare)."
+        oversattning: "Karolinska akademin i Lund behöver: prokansler 900 daler, professorer 600 vardera [...], beridare 300, fäktmästare 300, språkmästare 200, dansmästare 200, musikant 40, pedeller, vaktmästare och vaktknektar."
+        kontext: |-
+          Lunds universitet invigdes i januari 1668 för att försvenska de nyerövrade skånska provinserna och locka adelns söner. Exercitiemästarna skulle göra det möjligt för adelsynglingar att få en fullständig uppfostran utan att resa utomlands. Staten ger fäktmästaren och beridaren samma lön, vilket visar att de räknades som de viktigaste av de adliga övningarna.
+      - rubrik: "Karl XI vill ha 'capable Exercitie Mestare såsom särdeles Fächt och dantzmestare' när Lund öppnar igen, 1683"
+        vikt: 3
+        kalltyp: primar
+        traffar: [13f06ecaac, 6fee76c1b1]
+        forklaring: >-
+          Kristianstad september 1683 (B/479, bild A0038974_00080): kungen skriver till generalguvernören om att det nyinrättade
+          universitetet ska sättas "i sit förrige flor", och att det särskilt är hans vilja att "I der förskrifwen wackra och
+          capable Exercitie Mestare såsom särdeles Fächt och dantzmestare", samt att studenterna ska kunna få logi i Lund.
+          Juli 1683 (B/478, bild A0038973_00427): i en resolution för akademin sägs att kungen skickar ett reskript till
+          fältmarskalken och generalguvernören att han ska skriva efter "wackre och Capable exercitiemästare, såsom fächt- och
+          Dantzemästare till Academien".
+        hema: >-
+          Förklarar varför Porath kom till Lund 1683–1685: han rekryterades efter kungens order sommaren och hösten 1683. Passar
+          med att sonen 1713 säger att fadern haft tjänsten i 30 år.
+        uppfoljning: "Sök generalguvernör Aschebergs brev 1683–1684 om rekryteringen (Skånska generalguvernementets arkiv, Landsarkivet i Lund)."
+        utdrag: "[...] så at denne för Fäderneslandetz ungdom så nyttige och wähl å nyo inrättade Universitet må genom eder assistence och medwärkan kunna sättias i sit förrige flor och wählståndh. Det är och i synnerhet Wår nådiga willia, at I der förskrifwen wackra och capable Exercitie Mestare såsom särdeles Fächt och dantzmestare; Emedan Wy och förnimme at ingen synnerlig beqwämlighet finnes i Lunden för de Studerande at logera; dy måsten I låta publicera och påbiuda, at hwar och en sina tompten bebygger [...]. Datum Christianstad A:o 1683."
+        utdrag_kalla: "Riksregistraturet september 1683, SE/RA/1112.1/B/479, bild A0038974_00080 (ALTO-text)."
+        oversattning: "[...] så att detta för fäderneslandets ungdom så nyttiga och nyinrättade universitet med er hjälp kan återfå sin forna blomstring. Det är också särskilt vår vilja att ni skriver efter goda och skickliga exercitiemästare, särskilt fäkt- och dansmästare. Eftersom vi också förstår att det inte finns någon bra logi i Lund för studenterna, ska ni låta kungöra att var och en ska bebygga sin tomt [...]"
+        kontext: |-
+          Lunds universitet var stängt under skånska kriget 1676–1682. Karl XI vistades i Skåne 1683 och ville att universitetet skulle bli ett försvenskande centrum. Att kungen själv nämner fäkt- och dansmästare visar att exercitierna sågs som ett sätt att locka adeln till Lund i stället för till Köpenhamn eller tyska universitet.
+      - rubrik: "Plan att flytta akademin till Pernau 1668, med beridare, fäkt-, dans- och språkmästare"
+        vikt: 3
+        kalltyp: primar
+        traffar: [a1b0d06105]
+        forklaring: >-
+          Riksregistraturet oktober 1668 (B/384, bild A0038879_00164): förmyndarregeringen resonerar om att inrätta akademin i
+          Pernau i stället för Dorpat, där slottet kan lagas till logement, och vill att "icke allenast alle faculteter medh lärdhe
+          och skickelighe personer skole besatte, uthan och nödige Exercitiemästare, såsom beridare, fächt, dantz och
+          Språckmästare dherjempte" anställas, så att barnen kan undervisas hemma i landet "bådhe i studiis och exercitiis".
+        hema: "Nytt. Visar att exercitiemästare var en självklar del av en akademi redan 1668 och att skälet var att hålla adelns söner hemma."
+        uppfoljning: "Planen genomfördes inte förrän 1690 (Dorpat) och 1699 (Pernau). Se fyndet om Abraham Chemnitz och de Maret."
+        utdrag: "[...] haarföre aldenstundh Wij bem:te Academie således wele inrätta låta at icke allenast alle faculteter medh lärdhe och skickelighe personer skole besatte, uthan och nödige Exercitiemästare, såsom beridare, fächt, dantz och Språckmästare dherjempte [...] hemma i landhet, bådhe i studiis och exercitiis undhållne bliffua [...]"
+        utdrag_kalla: "Riksregistraturet oktober 1668, SE/RA/1112.1/B/384, bild A0038879_00164 (ALTO-text)."
+        oversattning: "[...] eftersom vi vill inrätta akademin så att inte bara alla fakulteter besätts med lärda och skickliga personer, utan också med nödvändiga exercitiemästare som beridare, fäkt-, dans- och språkmästare, [så att era barn] hemma i landet kan undervisas både i studier och övningar."
+        kontext: "Akademin i Dorpat hade legat nere sedan den ryska ockupationen 1656. Brevet är ett tidigt exempel på det argument som återkommer i Lund 1668 och 1683: exercitierna skulle hålla adelsungdomen hemma."
+      - rubrik: "Övriga exercitiemästare och akademiska exercitier 1665–1712"
+        vikt: 2
+        kalltyp: primar
+        traffar: [c7adf9c551, 265917403b, 9f957956db, feaf8f8977, 4e5ac4a8cd, ff10428d37, 6206209212, 1c63b3a8ee, c9e28c072a, b70a5a32cb, 25c5c6b987, bf3d50eab8, 296183fe3c, bdfb27e5d6, 54d8ccbf31, 3c44d24915, fd3cca30ae, 853f08d75c]
+        forklaring: >-
+          1665: virke från allmänningen vid Bälinge till exercitiehuset i Uppsala. 1683: räntor ska användas "till exercitiernes
+          bättre understöd". 1688–1694: lokaler för de akademiska exercitierna (gamla akademihuset, ett gammalt stenhus,
+          S:t Mariakyrkan i Dorpat 1689). 1692: italiensk språkmästare Antonio Papi i Uppsala med samma lön som de andra
+          exercitiemästarna. 1678: ridderskapets medel till exercitiemästares underhåll i ett generalguvernement. 1712: de
+          akademiska exercitierna uppehålls (pesten). 1679: en fransk dansmästare har begått dråp. 1663: Johan Duvalt dansmästare
+          och lutenist i Uppsala.
+        hema: "Bakgrund till exercitiemästarnas villkor. AI-text, inte kontrollerad på bild."
+        uppfoljning: ""
+      - rubrik: "Brus: militär exercis och adelsbrevens 'Ritterliche Exercitien'"
+        vikt: 1
+        traffar: [aadf5e0728, fcb75c454d, 7bbfaaf635, 6c4cd67144, 9c700c2492, 2e46ff56f1, d85dcdd20d]
+        forklaring: "Omkring 125 träffar på exercitie* gäller handgrepen och regementenas exercis eller vapenformeln i adels- och friherrebrev; ett urval står här, resten publiceras inte."
+        hema: ""
+        uppfoljning: ""
+
+  - id: r-2026-12-07-gillen-fechtschulen
+    titel: "Veckobevakning: 'fächtare platzen' i Stockholm 1634, en arrangerad strid med stickdegen och huggdegen"
+    typ: bevakning
+    kalla: gillen-fechtschulen
+    bevakningar: [gillen-fechtschulen, holmgang-envig]
+    datum: "2026-12-07"
+    syfte: >-
+      Hitta spår av fäktargillen, Fechtschulen och offentliga fäktuppvisningar i Sverige och provinserna 1400–1799, och
+      alla referenser till hur vapenträning organiserades.
+    sammanfattning: |-
+      Inga fäktargillen eller Fechtschulen hittades heller den här veckan. Startorden gav 58 nya träffar, alla brus (gården Skermesta, Libris-poster på efternamnet Schirmer, gatunamnet Fäktmästaregatan). Men en extra sökning på fächtare* i Riksarkivet gav något som ligger nära: vittnesmål i Svea hovrätt från oktober 1634 om en strid i maj samma år mellan krigsrättens notarie Johan Nilsson och Johan Carlsson. Den hölls inför vittnen och soldater ur gardet "uppå fächtare platzen", på en bana i Stockholm (troligen Rännarbanan). Nilsson ställde upp med en "stickdegen", Carlsson vägrade och krävde "huggdegen", och vittnena beskriver sedan hur striden gick till, sår för sår.
+
+      Det är det första belägget verktyget har hittat för en plats i Stockholm som kallades fäktarplatsen, och för att man vid en duell förhandlade om stötvärja eller huggvärja. Om platsen också användes för uppvisningar eller lektioner vet vi inte än.
+
+      Adressatregistret 1664–1666 visar också att fäktmästaren Baltzar Schneider gällde både Riga och Reval (se rapporten om fäktmästare). Den 1693 tryckta Palaestra Svecana fick kungligt privilegium; det står i rapporten om fäktböcker.
+    grupper:
+      - rubrik: "Strid med stickdegen och huggdegen 'uppå fächtare platzen' i Stockholm, maj 1634 (Svea hovrätt)"
+        vikt: 4
+        kalltyp: primar
+        traffar: [77bee57861]
+        forklaring: >-
+          Svea hovrätt, E VI a 2 aa/81, bild A0068000_00396 (läst på bild, översta delen) och 00395, 00397. Vittnesmål daterat
+          Stockholm 28 oktober 1634 i målet mellan Johan Nilsson, notarie i krigsrätten, och Johan Carlsson. Vittnena var med när
+          de "förleden Majo opå [Rännare]banan" såg det "fechteri" de två hade sinsemellan. Nilsson ställde upp "medh en
+          stickdegen", men Carlsson vägrade och krävde att mötas "medh en huggdegen". Nilsson gick med på det, men hade ingen
+          huggdegen på platsen, och under tiden tog soldaterna ur gardet, "som uppå fächtare platzen tillstädes woro", hans
+          stickdegen ifrån honom så att han var helt obeväpnad. Han bad soldaterna låna honom en huggdegen för att försvara sig,
+          medan Carlsson högg efter honom och skällde. Sedan kom Carlsson med huggdegen och hans dräng Jöran med en stickdegen, två
+          mot en; Nilsson fick sår under bröstet, i fingret på högra handen och en rispa av en svärdsegg i vänstra kinden. En
+          kanslliskrivare, Jöran Clausson, som tog Nilssons parti blev stucken genom armen när han försökte "cavera" (parera)
+          motståndarens hugg. Sidan före (00395) är ett vittnesmål 18 november 1634 om ett gräl i drotsens sal mellan de två, som troligen ledde till striden.
+        hema: >-
+          Troligen okänt. Ger en sällsynt detaljerad beskrivning av en arrangerad tvekamp i Stockholm på 1630-talet: valet mellan
+          stötvapen (stickdegen) och huggvapen (huggdegen), sekundanter och åskådare, soldater som vakade över platsen och ordet
+          "fächtare platzen". Visar att striden sågs som ett "fechteri" med regler, inte ett slagsmål.
+        uppfoljning: >-
+          1. Läs hela akten E VI a 2 aa/81 på bild (domen och fler vittnesmål), och kontrollera läsningen "Rännarebanan".
+          2. Sök "fächtareplats" och "Rännarbanan" i Stockholms tänkeböcker 1620–1650. 3. Vem var Johan Carlsson (kanske
+          sekreterare eller kanslist)?
+        utdrag: |-
+          Wij underskrefne bekenna och sanfärdelige wittne at wij tillstädes woro, Såsom förleden Majo opå [Rännare]banan och besågo det fechteri Johan Nielson och Johan Carlson sigh emellan förehafft hade, då præsenterade Johan Nilson sigh emoot sin Adversarium medh en stickdegen, det doch Johan Carlson förwägrade. Then fordrade Johan Nielsonn sigh medh en huggdegen möta, hwar mz Johan Nilson tillfredz war, allenast han ingen huggdegen på Platzen hade, i medler tijdh bleff hans stickdegen aff Soldaterne under Guardie, som uppå fächtare platzen tillstädes woro, honom ifrån tagen, at han adeles obewäpnadt war, då begiärade han mycket flitigt at någon af samma Soldater wille honom en huggdegen, sigh en stundh till defension, lena. Ty Johan Carlson föll honom mycket effter, medh hugg, hånne och otillbörligh öknampn, [...] Och ingen bijföll Johan Nielson utan en Cantzlie Skriffware Jöran Clausson benemdt, som uti Johan Nilsons obewäpningh Johan Carlsons Hugg caverade. När nu efter Johan Nilson bleff [försedd] aff en Soldaat [...] præsenterade han sigh der medh, och Johan C: medh en Huggdegen, sampt och hans dräng medh nampn Jöran medh en stickdegen, båda emoot Johan Nilson [...] bleff Johan Nielson [...] skadder under bröstet, så och i det ena fingret på högra handen, der till med rispader af en swärdz Edd i wänster Kinbenet, och Jöran Clausson stucken genom armen, som doch icke på något fächteligit [sätt] utan till at cavera adversarii hugg uthgången war [...]. Datum Stocholm den 28 Octob: Anno 1634.
+        utdrag_kalla: "Svea hovrätt, Huvudarkivet, SE/RA/420422/01/E VI a 2 aa/81, bild A0068000_00396. ALTO-text rättad mot bilden för de första femton raderna; resten efter ALTO-texten med [?] och [...] där den är oläslig. 'Rännare' osäkert."
+        oversattning: >-
+          Vi undertecknade intygar sanningsenligt att vi var närvarande när vi i maj förra året på [Rännar]banan såg den fäktning
+          som Johan Nilsson och Johan Carlsson hade sinsemellan. Johan Nilsson ställde sig då mot sin motståndare med en stötvärja,
+          men Johan Carlsson vägrade. Då krävde han att Nilsson skulle möta honom med en huggvärja, vilket Nilsson gick med på,
+          men han hade ingen huggvärja på platsen. Under tiden tog soldaterna ur gardet, som var på fäktarplatsen, hans stötvärja
+          ifrån honom, så att han var helt obeväpnad. Han bad då ivrigt att någon av soldaterna skulle låna honom en huggvärja för
+          att försvara sig en stund, ty Johan Carlsson gick hårt efter honom med hugg, hån och otillbörliga öknamn [...]. Ingen
+          tog Nilssons parti utom en kanslliskrivare vid namn Jöran Clausson, som parerade Carlssons hugg medan Nilsson var
+          obeväpnad. När Nilsson sedan fick [en värja] av en soldat ställde han upp med den, och Carlsson med en huggvärja och
+          hans dräng Jöran med en stötvärja, båda mot Nilsson [...]. Nilsson skadades under bröstet och i ett finger på högra
+          handen och fick en rispa av en svärdsegg i vänstra kinden, och Jöran Clausson stacks genom armen, inte i någon fäktning
+          utan när han gick emellan för att parera motståndarens hugg.
+        kontext: |-
+          Stickdegen (stötvärja, rapir) och huggdegen (huggvärja, ofta med bredare klinga) var de två huvudtyperna av blankvapen i 1600-talets början. Att parterna förhandlade om vapnet, att striden ägde rum på en känd plats inför soldater ur livgardet och att vittnena kallar den ett "fechteri" visar att det rörde sig om en arrangerad tvekamp, ungefär som de duellplakat som kom 1662 försökte stoppa.
+
+          Rännarbanan i Stockholm var platsen för ringränning och tornerspel på 1600-talet. Om läsningen stämmer kallades den eller en del av den "fäktarplatsen", vilket kan tyda på att fäktning övades eller visades där. Johan Nilsson var notarie i den kungliga krigsrätten; striden följde på ett gräl i drotsen Gabriel Bengtsson Oxenstiernas sal om en hemlig handling.
+      - rubrik: "Andra träffar på fächtare och fäktskola 1621–1691"
+        vikt: 2
+        kalltyp: primar
+        traffar: [cd77750806, 898cc80047, 6815224d70]
+        forklaring: >-
+          1647 Charliers fullmakt ("som een oprichtig och godh fächtare ägnar", redan rapporterad), 1679 "fächtare skolan" i
+          Canterhielm-målet (redan rapporterad), och en räkenskap i Svea hovrätt 1669 med "Fäcktare" och "Fäcktmästaren" bland utgifterna.
+        hema: "Redan kända eller bakgrund."
+        uppfoljning: ""
+      - rubrik: "Brus: Skermesta, Schirmer och Fäktmästaregatan"
+        vikt: 1
+        traffar: [d15cd916a1, 65467bf11e, 913c5dbc05, 7ba413cd2e, 7a0582ae2f, 121d4e6a05, 61851dbac0]
+        forklaring: "Gården Skermesta i en arvstvist 1654, efternamnet Schirmer (böcker, en Nürnbergsmässingssmed), en gatuskylt, 1800-talets Nyblaeus och gården Fächtare 1691. Resten av de 58 träffarna publiceras inte."
+        hema: ""
+        uppfoljning: ""
+
+  - id: r-2026-12-07-holmgang-envig
+    titel: "Veckobevakning: 'spänna bälte' som envig 1687, en värjstrid i Svea hovrätt 1723 och duellplakatet i bruk"
+    typ: bevakning
+    kalla: holmgang-envig
+    bevakningar: [holmgang-envig]
+    datum: "2026-12-07"
+    syfte: >-
+      Hitta källor om holmgång, envig och dueller i Sverige före 1800 som säger något om hur man faktiskt slogs: vapen, regler,
+      sekundanter, utmaningar, skador och domar.
+    sammanfattning: |-
+      Bevakningen kördes nu för första gången och gav 292 träffar, de flesta i riksregistraturet 1662–1717 om brott mot duellplakatet. Det mesta säger bara att någon duellerat och straffats. Den viktigaste träffen för hur man slogs står i rapporten om gillen: strid med stickdegen och huggdegen på fäktarplatsen i Stockholm 1634.
+
+      Bland de nya finns tre saker. Ett kungligt brev 1687 om ett guldföremål som hittats i Angered och som ansågs ha använts vid "eninges Kamp eller Duell, när de i forna tider hafwa spänt bälte med hwarandra", ett tidigt belägg för bältesspänning som form av envig. En dom i Svea hovrätt 1723 rekonstruerar en dödlig värjstrid i detalj ("processura duelli"). Och regementsdomböcker 1697–1701 beskriver korpraler och ryttare som gått ut ur lägret och duellerat med värja i en torr grav.
+
+      Ordet duell gav också mycket brus: borgmästaren Melchior Duell i Riga, tyget duelk, och 1700-talets tidningsnotiser om utländska dueller.
+    grupper:
+      - rubrik: "'Spänt bälte med hwarandra': guldföremål från Angered som ansågs ha använts vid envig, 1687"
+        vikt: 3
+        kalltyp: primar
+        traffar: [b84e898888]
+        forklaring: >-
+          Riksregistraturet 1687 (B/513, bild A0039008_00296): sekreteraren Johan Hadorphius har berättat för kungen att man
+          sommaren före i Angereds socken vid Göteborg hittat "et gammalt Instrument aff guld som wäger några ock Trettijo
+          Ducater, ock hwilcket han förmenar hafwa warit brukat til eninges Kamp eller Duell, när de i forna tider hafwa spänt
+          bälte med hwarandra". Kungen vill lösa in det enligt plakatet om fynd och hittemynt.
+        hema: >-
+          Bältesspänning (två män spända samman med ett bälte och slåss med kniv) är känd från 1600- och 1700-talens rättegångar
+          och folklore. Här tolkar riksantikvarieämbetets Hadorph redan 1687 en fornsak som redskap för en sådan envig "i forna
+          tider". Det visar att bältesspänning sågs som en gammal form av holmgång. Fornsaken var troligen ett guldbälte eller en
+          spänne från järnåldern.
+        uppfoljning: "Sök fyndet i Antikvitetsarkivets handlingar 1686–1687 (ATA) och i Hadorphs rapporter; finns guldföremålet i Statens historiska museum?"
+        utdrag: "Till [...] angående det uti Angeredz Sockn wid Giötheborg fundna Instrumentets Inlösen. Carl. Wår synnerlige ynnest. Det hafwer oß Secreteraren Johan Hadorphius i underdånighet gifwit tilkiänna, at i förleden Sommars skal wid Giötheborg uti AngeredzSokn wara upfunnit et gammalt Instrument aff guld som wäger några ock Trettijo Ducater, ock hwilcket han förmenar hafwa warit brukat til eninges Kamp eller Duell, när de i forna tider hafwa spänt bälte med hwarandra. Ock såsom Wij ärne låta detsamma inlösas eftter wårt Placat om Fynd ock hittemynt [...]"
+        utdrag_kalla: "Riksregistraturet 1687, SE/RA/1112.1/B/513, bild A0039008_00296 (ALTO-text)."
+        oversattning: "Sekreteraren Johan Hadorph har berättat för oss att man förra sommaren i Angereds socken vid Göteborg ska ha hittat ett gammalt föremål av guld, som väger ett trettiotal dukater, och som han menar har använts till envig eller duell, när man i forna tider spände bälte med varandra. Eftersom vi gärna vill lösa in det enligt vårt plakat om fynd och hittegods [...]"
+        kontext: "Johan Hadorph var riksantikvarie och sekreterare i Antikvitetskollegium. Plakatet om fynd (1684) gav kronan rätt att lösa in fornfynd av ädelmetall. Hadorphs tolkning är ett exempel på hur 1600-talets antikvarier läste in fornnordisk tvekamp i föremål."
+      - rubrik: "'Processura duelli': hovrättens rekonstruktion av en dödlig värjstrid mellan Adlerberg och Colling, 1723"
+        vikt: 3
+        kalltyp: primar
+        traffar: [8d08deb625]
+        forklaring: >-
+          Svea hovrätt, renskrivna protokoll 1723 (A II a/56, bild 40006352_00256): vittnen berättar att Colling stötte Adlerberg
+          mot väggen och gav honom en örfil, att Adlerberg "tagit sitt Spatium undan in på Gården och fådt ut wärjan och hållit
+          henne för sig", och att Colling då drog sin värja. Rätten jämför "denna processura duelli" med det som skett före och
+          efter och finner att Colling fått det dödliga stygnet av Adlerberg först efter att ha huggit ihop med Adlerbergs värja
+          och gett honom sår i huvudet.
+        hema: "Ger en sällsynt detaljerad bild av hur en värjstrid gick till: avstånd ('spatium'), garden med värjan framför sig, hugg och stöt."
+        uppfoljning: "Läs hela målet (sidorna före och efter) och domen."
+        utdrag: "[...] betygat at då Colling stött Adlerberg emot wäggen och gifwit honom en öhrfijhl, har Adlerberg tagit sitt Spatium undan in på Gården och fådt ut wärjan och hållit henne för sig och då har Colling tagit ut sin wärja, wetandes intet huru wärjan kom ifrån andra: så at af alt detta när man denna processura duelli med hwad som föregådt och efter gådt noga med hwarannan jämnförer, Klart är, at Collingen fådt det dödelige stygnet af Adlerberg förr än han dragit ut sin wäria [?] huggit ihop med Adlerbergs wäria, och gifwit Adlerberg såren i hufwudet [...]"
+        utdrag_kalla: "Svea hovrätt, SE/RA/420422/01/A II a/56, bild 40006352_00256 (ALTO-text, ej kontrollerad på bild)."
+        oversattning: "[Vittnena] har intygat att när Colling stötte Adlerberg mot väggen och gav honom en örfil, tog Adlerberg avstånd ut på gården, drog värjan och höll den framför sig, och då drog Colling sin värja [...]. När man jämför detta förlopp med det som hände före och efter är det klart att Colling fick det dödliga stygnet av Adlerberg [...] sedan han huggit ihop med Adlerbergs värja och gett Adlerberg såren i huvudet."
+        kontext: "Hovrätten skulle avgöra om dråpet skett i nödvärn eller i duell enligt duellplakatet. 'Spatium' är fäktterminologi för avståndet mellan fäktarna."
+      - rubrik: "Dueller i regementen och i Stockholm 1697–1712"
+        vikt: 2
+        kalltyp: primar
+        traffar: [0c64bb8cc2, a441487fc0, 190744993f, 95f55b814f, 12d70d9d8b]
+        forklaring: >-
+          Stralsund 1701: korpralerna Johan Steck och Michel Hertwig har gått ut ur lägret och "in einen trockenen Graben duelliret
+          [und] sich mit Degens geschlagen", och ena fick ett litet sår över näsan; dömda enligt 82:a krigsartikeln. 1697:
+          ryttarna Schäffer och Sommer anklagade för utmaning till duell. Stockholm 1712: en man varnas att han får sitta tre år i
+          arrest om han duellerar, och svarar att han är "så god adelsman" som motståndaren och ska hämnas.
+        hema: "Bakgrund om hur duellplakatet tillämpades; vapnet är värja."
+        uppfoljning: ""
+      - rubrik: "Duellplakaten 1662 och 1687 och straffen för brott mot dem"
+        vikt: 2
+        kalltyp: primar
+        traffar: [06dc807461, d07e4e084c, b2d501beb9, a4a98a59e2, d2bec69d02, 4b0689d355]
+        forklaring: >-
+          1687 års skärpta förbud mot "alla Dueller ock frywillige tilbudne ock antagne slagsmål" (straff efter ståndet), ransakning
+          om duellen mellan två Ulfsparre och en adelsman Utter i Norrköping 1685, kommendören Quickelberg arresterad 1688, och en
+          inlaga 1666 där en part säger att han måste ha slagits "defensive".
+        hema: "Duellplakatet 1662 är redan rapporterat; 1687 års text är ny som träff men känd i rättshistorien."
+        uppfoljning: "Läs 1687 års plakat i helhet om bevakningen ska följa lagstiftningen."
+      - rubrik: "Brus: Melchior Duell, duelk och tidningsnotiser"
+        vikt: 1
+        traffar: [af98dac289, 5d3590927f, 47b237d7af, 33442df0d1, ddcac800ac]
+        forklaring: "Borgmästaren Melchior Duell i Riga, tyget duelk, 'envigd' kyrkogård, 1700-talstidningar om utländska dueller och vapenformeln i adelsbrev. Resten publiceras inte."
+        hema: ""
+        uppfoljning: ""
+
+  - id: r-2026-12-07-fechtbocker
+    titel: "Veckobevakning: kungligt privilegium för Diedrich Porats fäktbok Palaestra Svecana, september 1693"
+    typ: bevakning
+    kalla: fechtbocker
+    bevakningar: [fechtbocker, faktmastare-fore-1800]
+    datum: "2026-12-07"
+    syfte: >-
+      Hitta okända fäktböcker, fäktmanuskript och anteckningar i svenska samlingar, och proveniens för kända fäktböcker.
+    sammanfattning: |-
+      Startorden gav inga nya träffar i Libris, K-samsök eller Riksarkivet. Men i fäktmästarträffarna fanns privilegiet för Sveriges första tryckta fäktbok: den 23 september 1693 gav Karl XI "HoffFächtmästaren" Diedrich Porat ensamrätt att trycka "en Fächtebook ... under titul och nampn af Palæstra Svecana eller den Adeliga Fächtare-konsten", som han "med mycken möda har författat" och ville ge ut på egen bekostnad. Eftertryck förbjöds vid konfiskation och 1000 daler silvermynt i böter.
+
+      Palaestra Svecana (1693) är känd och finns på Wiktenauer, men privilegiebrevet ger datum, att Porat bekostade tryckningen själv och den svenska undertiteln. Det är också en ledtråd för Poraths "projecter uti fächtande till häst och foot", som ingen källa hittills visat.
+    grupper:
+      - rubrik: "Privilegium för hovfäktmästaren Diedrich Porat att trycka Palaestra Svecana, Stockholm 23 september 1693"
+        vikt: 3
+        kalltyp: primar
+        traffar: [9eff0d8621, 4b2dfbde3f, 86ad7f89c6]
+        forklaring: >-
+          Riksregistraturet september 1693 (B/560, bild A0039055_00425–426, läst i ALTO): "Privilegium för Fächtmästaren Diedrich
+          Porat på hans uplagde Fächtebook kallad Palæstra Svecana". Porat har berättat att han "med mycken möda har författat en
+          Fächtebook, den han nu ärnade låta af trycket utgå på sin egen bekåstnad, under titul och nampn af Palæstra Svecana
+          eller den Adeliga Fächtare-konsten", och ber om privilegium av rädsla för eftertryck. Kungen ger honom, hans hustru,
+          barn och arvingar rätt att låta trycka boken "nu och framdeles så offta honom eller dem behagar", och förbjuder eftertryck
+          vid konfiskation och 1000 daler silvermynt i böter, hälften till målsäganden och hälften till närmaste hospital.
+        hema: >-
+          Boken är känd (Wiktenauer: Diederich Porath, Palaestra Svecana, 1693), men privilegiet nämns inte i HEMA-litteraturen
+          som verktyget sett. Det daterar utgivningen, visar att Porat själv stod för kostnaden och att den svenska titeln var
+          "den Adeliga Fächtare-konsten".
+        uppfoljning: "Jämför med privilegiet som är tryckt i boken (KB, Uppsala UB). Lägg in i artikeln om fäktmästare."
+        utdrag: "Privilegium för Fächtmästaren Diedrich Porat på hans uplagde Fächtebook kallad Palæstra Svecana. Wij Carl p. giöre witterligit, dett oß hafwer Wår Trotienare och HåfFächtmästare Ärlig och Manhafftig Didrich Porat i underdånigheet föredraga låtit, huru som han med mycken möda har författat en Fächtebook, den han nu ärnade låta af trycket utgå på sin egen bekåstnad, under titul och nampn af Palæstra Svecana eller den Adeliga Fächtare konsten, anhållandes därjemte underdånigst, att som han måste befahra, det en eller annan torde finnas, som påtogo sig att samma wärk eftertrycka, honom till ey ringa skada och afsaknad, Oß i nåder täcktes förunna honom och hans anhörige Wårt Nådige Privilegium; Ty emedan Wij till sådan hans undanökning [?] i nåder samtycke; Ty hafwe wy härmed samt i kraft af detta Wårt öpne bref och Privilegio Nådigst welat förklara, att honom Fächtmästaren Diedrich Porat samt hans hustru, barn och arfwingar skall eftterlåtit wara att låta uplägga och aftryckia förbem:te Fächtebook, kallad Palæstra Svecana eller den Adelige Fächtare konsten, nu och framdeles så offta honom eller dem behagar. Men däremot wilje Wij ock härigenom alfwarligen hafwa förbudit, att ingen eho den ock wara må, skall fördrista sig samma Fächtarbook utan bem:te Porats, hans hustrus, barns och Arfwingars Lof och minne, någon tijd att eftertryckia eller eftertryckia låta, wid confiscation af alle slyke olåfligen tryckte Exemplar jemte 1000 D:r Sölf:r mynt böter till giörandes, som emellan Måhlsäganden och närmeste hospital till hwar sin halfpart skola fördelas. [...] Stockholm 23 september 1693."
+        utdrag_kalla: "Riksregistraturet september 1693, SE/RA/1112.1/B/560, bild A0039055_00425–00426 (ALTO-text, normaliserad; 'Calustra Svecana' och 'Lägtebook' är AI-fel för Palæstra och Fächtebook)."
+        oversattning: >-
+          Vi Karl gör veterligt att vår tjänare och hovfäktmästare Diedrich Porat har låtit oss veta att han med mycken möda har
+          författat en fäktbok, som han nu vill ge ut i tryck på egen bekostnad under titeln Palaestra Svecana eller den adliga
+          fäktarkonsten, och han ber om vårt privilegium eftersom han befarar att någon annars kan trycka om verket, till hans stora
+          skada. Därför förklarar vi att Porat, hans hustru, barn och arvingar får låta trycka boken nu och i framtiden så ofta de
+          vill, och förbjuder alla att trycka om den utan deras tillstånd, vid förlust av alla otillåtna exemplar och 1000 daler
+          silvermynt i böter, som delas lika mellan målsäganden och närmaste hospital.
+        kontext: |-
+          Tryckprivilegier gavs av kungen för att skydda den som bekostat en utgåva. Palaestra Svecana (Stockholm 1693) är den första svenska fäktboken, en lärobok i värjfäktning med kopparstick, och dess författare var Karl XI:s hovfäktmästare sedan 1677.
+
+          Att privilegiet gavs till hustru, barn och arvingar tyder på att Porat räknade med nya upplagor. Undertiteln "den Adeliga Fächtare-konsten" visar att boken riktade sig till adeln, samma publik som exercitiemästarna vid universiteten undervisade.
+
+  - id: r-2026-12-07-avbildningar
+    titel: "Veckobevakning: inga nya inhemska avbildningar; fornsvenska skirma-belägg bekräftade"
+    typ: bevakning
+    kalla: i-den-har-bevakningen-letar-vi-efter-inh
+    bevakningar: [i-den-har-bevakningen-letar-vi-efter-inh]
+    datum: "2026-12-07"
+    syfte: "Hitta inhemska avbildningar och texter före 1600 om fäktning, vapenlek, brottning och träning."
+    sammanfattning: |-
+      Veckan gav inget nytt före 1600. Korp gav samma skirma-ställen i Didrikskrönikan och Ivan Lejonriddaren som redan rapporterats, plus ett ställe i Sju vise mästare (ca 1430–1440) där två "skirmadhe swa fast" att gnistorna flög. K-samsök gav moderna fäktmasker, brottningsfoton och tornerspel från 1600–1700-talen (Karl XI:s kröning 1672, Gustav III:s tornerspel), alla efter bevakningens tidsgräns.
+
+      De öppna spåren (se målningarna i Edebo, Tensta och Rasbokil, läsa Olaus Magnus bok XV) kräver bilder och utgåvor som inte kom med i den automatiska sökningen och står kvar.
+    grupper:
+      - rubrik: "Skirma i fornsvenska texter: Didrikskrönikan, Ivan och Sju vise mästare (redan känt)"
+        vikt: 2
+        kalltyp: primar
+        traffar: [f85d841afa, 276b817ff7, d2aae1186c, 538ccaa3a4, 0f45bddf25, 3f373d1c3d]
+        forklaring: >-
+          Didrikskrönikan (ca 1480–1510): greven bad honom "läre sinä söner at skirmä"; "the togo the swerd som the wore wan at
+          skirma meth"; "Mestaren bad hanum skirma höffuiskeliga". Ivan (1400–1425): "han skirmer wäl a badhä hender". Sju vise
+          mästare (1430–1440): "han skirmadhe swa fast vnder thz klädhith thz eld gik aff them".
+        hema: "Redan rapporterat den 4 och 5 december; Sju vise mästare är ett nytt belägg men säger inget om träning."
+        uppfoljning: ""
+      - rubrik: "Brus: moderna fäktföremål, brottningsfoton och senare tornerspel"
+        vikt: 1
+        traffar: [8ab4b991b0, a98d4f4ba3, b505fddce4, ce6ba92294, 23d319f800, 6d9b306727]
+        forklaring: "Fäktmasker och sablar från 1800-talet, brottning på 1900-talet, tornerspel 1672–1799 och utländska svärdsdanser. Edebo-kortet är redan rapporterat. Resten publiceras inte."
+        hema: ""
+        uppfoljning: ""
+
+  - id: r-2026-12-07-vapentraning-fore-1600
+    titel: "Veckobevakning: inget nytt om vapenträning före 1600"
+    typ: bevakning
+    kalla: i-den-har-ska-vi-hitta-allt-som-har-med-
+    bevakningar: [i-den-har-ska-vi-hitta-allt-som-har-med-]
+    datum: "2026-12-07"
+    syfte: "Hitta allt som rör vapenträning och fäktning i Sverige och Norden från medeltiden till 1600."
+    sammanfattning: |-
+      Inget nytt om vapenträning före 1600. Startorden gav 332 träffar, men Riksarkivet gav bara drabanter som används som budbärare och fogdar i registren 1561–1577, Korp gav drabanter i Per Brahes krönika och bucklor i Västgötalagen, och Libris och K-samsök gav modern litteratur och föremål (drabantspjut från Pommern 1597–98, papegojskytte, skyttegillen som museiföremål).
+
+      Två tryck från 1578 i Libris (Spießrecht, Reuterrecht, Kriegs Ordnung, Malefiz-Recht, alla ur Fronspergers Kriegsbuch) beskriver landsknektarnas rättsordning och visar vad svenska läsare kunde känna till, men inte undervisning. De öppna spåren (SDHK, Meyerson 1946, Vasatidens räntekammarböcker) står kvar och kräver källor utanför den automatiska sökningen.
+    grupper:
+      - rubrik: "Fronspergers krigsrätt för landsknektar, tryck 1578 i svenska bibliotek"
+        vikt: 2
+        kalltyp: primar
+        traffar: [281587fa69, 3c1f216e8c, 5bbb5ac638]
+        forklaring: "Libris: Spießrecht, Reuterrecht och Kriegs Ordnung, delar av Leonhard Fronspergers Kriegsbuch (Frankfurt 1578)."
+        hema: "Kända tryck; bakgrund för landsknektarnas ordning, inte för fäktning."
+        uppfoljning: "Proveniens: vilka svenska bibliotek har exemplaren och sedan när?"
+      - rubrik: "Drabanter och bucklor i registren och fornsvenska texter"
+        vikt: 1
+        traffar: [10405977a3, e8f2d02f0b, 95b734dcf6, faa4af1450, 411de3ae5d]
+        forklaring: "Drabanter som budbärare och uppbördsmän 1561–1577, drabanter i Per Brahes krönika, 'bokler' i Västgötalagen och drabantspjut från 1597–98. Säger inget om övning. Resten publiceras inte."
+        hema: ""
+        uppfoljning: ""
