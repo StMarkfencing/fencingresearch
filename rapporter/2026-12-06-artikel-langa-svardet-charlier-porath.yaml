@@ -1,0 +1,283 @@
+# Sökkön 2026-12-06 (morgon): tre artikelsökningar och en bildbeställning (Fencing masters in seventeenth-century Sweden).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+- id: r-2026-12-06-smxbg844v2
+  titel: '"Meister des langen Schwerts": kejsarprivilegiet 1487 och 1600-talets tryck om Marxbrüder i Frankfurt'
+  typ: sokning
+  kalla: smxbg844v2
+  datum: '2026-12-06'
+  syfte: Belägg för att "mästare af det långa svärdet" (Lund 1671) motsvarar den tyska titeln Meister des langen Schwerts,
+    med Lochner 1858 som utgångspunkt.
+  sammanfattning: 'Ja, det finns belägg, och de är bättre än Lochner. Lochner 1858 nämner titeln bara en gång, i sin egen kommentar
+    till rådsbeslutet 17 mars 1487 i Nürnberg ("als Meister des langen Schwertes"), och säger ingenting om Marxbrüder. Men
+    tryck från 1600-talet, samtida med Lundprotokollet 1671, säger uttryckligen vad titeln betydde: i Frankfurt "werden die
+    Marx-Brüder vnter den Kunst-Fechtern, gleich wie die Federfechter zu Prag, zu Meistern des langen Schwerdts gemacht"
+    (Merian, Topographia Hassiae, 1646, och flera senare utgåvor 1655–1670). Merian trycker också kejsar Fredrik III:s privilegium
+    för "den Meistern des Schwerdts", Nürnberg 10 augusti 1487: ingen i riket får kalla sig Meister des Schwerdts, hålla skola
+    eller undervisa för pengar utan att först ha prövats av mästarna.
+
+
+    Titeln var alltså en skyddad mästargrad hos Marxbrüder, som gavs i Frankfurt under mässorna. En juridisk avhandling tryckt
+    i Frankfurt 1655 säger detsamma på latin: staden ger titeln "Magistri artis gladiatoriae", men bara åt dem "quos die Marxbrüder
+    appellant". Uttrycket var så välkänt att det användes bildligt (en "Meister des langen Schwerts in der Weinkunst" hos Colerus
+    1595) och i 1670-talets romaner ("kein Meister des langen Schwerds, doch aber ein guter Federfechter").
+
+
+    För artikeln betyder det att not 37 kan stödjas på en samtida källa i stället för Lochners kommentar. En nyans behövs dock:
+    den tyska översättningen av Garzonis Piazza universale (Lustiger Schawplatz, 1651) säger att de mästare som görs till Meister
+    des langen Schwerdts i Frankfurt i sina fäktskolor använder "neben dem langen Schwerdte auch Stangen vnd hölzerne Hellparten,
+    Dolche und Rappier". Marxbrüder undervisade alltså också i värja vid 1600-talets mitt. Lunds val handlade därför troligen
+    mindre om vapnet och mer om den borgerliga skrå- och uppvisningskulturen. Inga svenska belägg för uttrycket (långa svärd,
+    Marxbröder, federfäktare) hittades i Riksarkivets AI-text, Korp eller ståndsriksdagens protokoll.'
+  grupper:
+  - rubrik: Kejsar Fredrik III:s privilegium för Meister des Schwerdts, Nürnberg 10 augusti 1487, tryckt av Merian 1646
+    vikt: 3
+    kalltyp: primar
+    forklaring: 'Matthäus Merian, Topographia Hassiae (Frankfurt 1646), s. 28–29, under Frankfurt: "Es werden auch alhier die
+      Marx-Brüder vnter den Kunst-Fechtern, gleich wie die Federfechter zu Prag, zu Meistern des langen Schwerdts gemacht.
+      Jhre von Käyser Friderichen Anno 1487. erlangte Privilegia, vnd deren von Römischen Käysern erfolgte Confirmationes,
+      Haben die Frey-Fechter ins gemein, dem Rath der Statt Franckfurt hinderlegt". Därefter följer privilegiet i sin helhet,
+      daterat Nürnberg 10 augusti 1487. Samma text står i Merians Itinerarium Germaniae (1662), i Jus publicum imperii (1660,
+      1670) och i Frankfurts krönika 1664, som tillägger att mästarna görs "in währenden Messen" (under mässorna). Hessische
+      Chronica (1608, 1617) och Isagoge historica (1607) säger att Frankfurt har rätt att genom sina fäktmästare ge fäktare
+      "den titel vnd den Namen eines Meisters des langen Schwerts".'
+    hema: 'Själva privilegiet och Marxbrüders ställning är välkända i HEMA-forskningen (Wassmannsdorff 1870, Wiktenauer), men
+      kopplingen till Lund 1671 är ny, och här finns tryckta 1600-talskällor som visar att titeln under just den tiden betydde
+      en av Marxbrüder i Frankfurt prövad mästare. Det ersätter [källa?] i artikeln med en samtida källa.'
+    uppfoljning: 'Hänvisa i not 37 till Merian 1646 (MDZ bsb10802313, s. 28–29) för titeln och privilegiet. Lochner kan stå
+      kvar som stöd för Nürnberg 1487.'
+    traffar: [ba296e12f54731be, a90e0c68243d8a29, cf8a598d6b62db7a, 3c9ce25e8a3ccad7, 40e8523fc65c238a, 441d276d83a4062f, c73d1b677cf56c3d,
+      42e211d3310324ac]
+    utdrag: 'Es werden auch alhier die Marx-Brüder vnter den Kunst-Fechtern, gleich wie die Federfechter zu Prag, zu Meistern
+      des langen Schwerdts, gemacht werden. Jhre von Käyser Friderichen Anno 1487. erlangte Privilegia, vnd deren von Römischen
+      Käysern erfolgte Confirmationes, Haben die Frey-Fechter ins gemein, dem Rath der Statt Franckfurt hinderlegt, der Abschrifft
+      wir an hero sezen wollen, also lautendt: Wir Friderich, von GOttes Gnaden, Römischer Käyser, zu allen Zeiten Mehrer des
+      Reichs, zu Hungarn, Dalmatien, Croatien, rc. König, Erzherzog zu Oesterreich, zu Steyer, zu Kärndten, vnnd Graff zu Tyrol,
+      rc. Bekennen offentlich mit diesem Brieff, vnnd thun kunde Allermänniglich, Daß wir R. den Meistern deß Schwerdts, diese
+      sondere Gnad gethan, vnd jhnen gegönnet vnnd erlaubet haben, Thun, gönnen vnnd erlauben jhnen auch, von Römischer Käyserlichen
+      Macht, wissentlich, in Krafft dieses Brieffs: Also, daß nunhinfüro, allenthalben in dem heiligen Reich, sich niemand
+      einen Meister des Schwerdts nennen, Schul halten, noch vmb Gelt lernen soll, Er sey dann zuvor von den Meistern deß
+      Schwerds, in seiner Kunst probiert vnd zugelassen: Daß sie auch je zun Zeiten, wann jhnen das gefällig seyn, einander
+      in vnsern, vnnd deß heiligen Reichs Stätten, Tag sezen, einen Obern vnter jhnen erwöhlen vnnd kiesen, vnnd daselbst
+      ihre Mängel vnd Gebrechen zu fürkommen, nach ihrer bester Verständnuß, Ordnung vnd Satzung, die bey zimblichen Poenen
+      vnd Bussen zu halten vnd zu vollnziehen, machen, setzen vnd fürnehmen, Vnd alle die, so vnter jhnen darwider handeln
+      würden, darumb nach Zimlichkeit straffen vnd bussen sollen vnd mögen, von Allermänniglich vnverhindert [...] Geben zu
+      Nürnberg, am zehenden Tag des Monats Augusti, Nach Christi Geburt, Vierzehenhundert vnnd im Sieben vnnd Achtzigsten.'
+    utdrag_kalla: Merian, Topographia Hassiae et regionum vicinarum (Frankfurt 1646), s. 28–29, BSB/MDZ bsb10802313, bild 90–91.
+      MDZ:s OCR, kontrollerad mot sidbilden i stort; stavningen lätt normaliserad (ſ, &).
+    oversattning: 'Här görs också Marxbröderna bland konstfäktarna, liksom federfäktarna i Prag, till mästare av det långa
+      svärdet. De privilegier de fick av kejsar Fredrik 1487, och de romerska kejsarnas senare bekräftelser, har de fria fäktarna
+      gemensamt lämnat i förvar hos rådet i Frankfurt. Vi återger avskriften här: Vi Fredrik, av Guds nåde romersk kejsare [...]
+      bekänner öppet med detta brev att vi har gjort mästarna av svärdet denna särskilda nåd och tillåtit dem, så att hädanefter
+      ingen någonstans i det heliga riket får kalla sig mästare av svärdet, hålla skola eller undervisa för pengar, om han
+      inte först har prövats och godkänts i sin konst av mästarna av svärdet. De får också då och då, när de vill, hålla möte
+      i våra och rikets städer, välja en överman bland sig och där, för att förebygga brister, göra stadgar och ordningar med
+      skäliga straff och böter och straffa dem som bryter mot dem [...]. Givet i Nürnberg den 10 augusti 1487.'
+    kontext: 'Merians topografier var 1600-talets mest spridda tyska handböcker om städer och fanns i svenska bibliotek.
+      Texten om Frankfurt återkommer nästan ordagrant i Merians Itinerarium Germaniae (1662) och i juridiska samlingsverk som
+      Jus publicum imperii Romano-Germanici (1660, 1670). Den visar att privilegiet 1487 under 1600-talet lästes som en rätt
+      för Marxbrüder att pröva och utnämna mästare, och att Frankfurts mässor var platsen där det skedde, medan federfäktarna
+      gjorde samma sak i Prag.
+
+
+      För Lund 1671 betyder det att konsistoriets ord "mästare af det långa svärdet" rimligen är en översättning av en känd
+      tysk mästargrad. Den som 1671 sade att man inte ville ha en sådan mästare tog avstånd från en titel som stod för de tyska
+      fäktarskråna, deras prov i Frankfurt och deras offentliga fäktskolor, inte nödvändigtvis från ett visst vapen.'
+  - rubrik: Garzoni på tyska 1651 och Officina scholastica 1678 om vad Frankfurts mästare undervisade i
+    vikt: 3
+    kalltyp: primar
+    forklaring: 'Lustiger Schawplatz (Lübeck 1651, tysk översättning av Tomaso Garzonis Piazza universale), s. 135, under
+      Fechter: "Die heutigen Fechter, welche zu Franckfurt am Mayn approbierte Meister des langen Schwerdts gemacht werden,
+      brauchen in ihren Fechtschulen neben dem langen Schwerdte auch Stangen vnd hölzerne Hellparten, Dolche und Rappier,
+      vnd sonderlich auch Tosäcken." Samma mening står i skolboken Officina scholastica (Nürnberg 1678) med latinska glosor:
+      "approbatus artifex oblongi gladii", "pugio", "framea" och "semispatha".'
+    hema: 'Viktig nyans till artikelns tolkning. Mästarna av det långa svärdet var vid 1600-talets mitt inte bara långsvärdsfäktare;
+      enligt Garzoniöversättningen använde de rapir, dolk, stång, hillebard av trä och dussäck i sina fäktskolor. Lund 1671
+      tog alltså avstånd från skråtiteln och dess miljö, inte från värjan. Vapenlistan är känd i forskningen om Fechtschulen
+      men har inte förts in i svensk fäkthistoria.'
+    uppfoljning: 'Ändra i artikeln: "If so, Lund wanted a teacher of the newer rapier fencing suited to noble students, not
+      a master of the old burgher tradition" bör nyanseras, eftersom Marxbrüder också undervisade i rapir. Förslag: Lund
+      ville inte ha en guildmästare ur de tyska fäktarskråna, även om dessa vid den tiden också lärde ut värja.'
+    traffar: [fd51f8f24556bc49, 6c8827e1aa79412e]
+    utdrag: 'Der Keyser Commodus hatte die Fechter vnd derselben Kunst so lieb, daß er lieber dreymal die Fechtschule als
+      einmahl das Rathhauß oder die Keyserliche Cantzeley besuchete. Die heutigen Fechter, welche zu Franckfurt am Mayn approbierte
+      Meister des langen Schwerdts gemacht werden, brauchen in ihren Fechtschulen neben dem langen Schwerdte auch Stangen vnd
+      hölzerne Hellparten, Dolche und Rappier, vnd sonderlich auch Tosäcken.'
+    utdrag_kalla: Lustiger Schawplatz, da allerley Personen, Aempter, Stände, Künste ... bey einander sind (Lübeck 1651), s.
+      135, BSB/MDZ bsb10862178, bild 142 (MDZ:s OCR). Samma text i Officina scholastica (Nürnberg 1678), s. 413, bsb10761251,
+      bild 525.
+    oversattning: 'Kejsar Commodus tyckte så mycket om fäktarna och deras konst att han hellre besökte fäktskolan tre gånger
+      än rådhuset eller det kejserliga kansliet en gång. Dagens fäktare, som i Frankfurt am Main görs till godkända mästare
+      av det långa svärdet, använder i sina fäktskolor vid sidan av det långa svärdet också stänger och hillebarder av trä,
+      dolkar och rapirer, och särskilt även dussäckar.'
+    kontext: 'Garzonis Piazza universale (Venedig 1585) beskrev alla yrken och översattes till tyska 1619. Den tyska utgåvan
+      lade till uppgifter om tyska förhållanden, som meningen om Frankfurt. Officina scholastica var en tysk-latinsk ordbok
+      för skolbruk, som återanvände texten och gav latinska motsvarigheter (oblongus gladius, framea för rapir, semispatha
+      för dussäck). Båda visar att titeln och vapenrepertoaren var allmänt känd i den tyskspråkiga världen vid den tid då
+      Lund anställde sin första fäktmästare.'
+  - rubrik: Juridiska och historiska verk 1649–1719 om Frankfurts rätt att göra Marxbrüder till mästare
+    vikt: 2
+    kalltyp: primar
+    forklaring: 'Discursus novus iuridicus (Frankfurt 1655), s. 420: Frankfurt ger "titulum Magistri artis gladiatoriae" genom
+      sina mästare, men "non verò omnes gladiatores, sed illos solum quos die Marxbrüder appellant", liksom federfäktarna får
+      sin titel i Prag. Tractatus de regali postarum iure (Wien 1649) säger detsamma ("Meister des langen Schwerdts"). Kleine
+      Frankfurther Chronick (1719) har i registret: "Marxbrüder, sollen allein hier zu Meistern des langen Schwerds gemacht
+      werden". Ehren Tittel vnd Lobspruch der Ritterlichen Freyen Kunst der Fechter (Dresden 1589) undertecknas av "Christoff
+      Rosener, Meister des Schwerdts". En gravförteckning från Nürnberg 1682 har "Caspar Prettner, Meister deß langen Schwerdts".'
+    hema: Stöder att titeln var en formell grad. Rösener 1589 och Nürnbergsgravarna är kända i HEMA-litteraturen; de juridiska
+      verken bekräftar samma bild från 1600-talets mitt.
+    uppfoljning: Inget mer behövs för artikeln.
+    traffar: [1c16cbe7aa566ebd, c4867f78dee19469, f5f4e96bb72d11d7, 0ddd36e6f8819463, 3623db4a2eeed72d]
+  - rubrik: Bildligt bruk av "Meister des langen Schwerts" 1590–1673
+    vikt: 2
+    kalltyp: primar
+    forklaring: 'Fischarts Geschichtklitterung (1590): "Marxbrüder, die Franckfortische Meyster des langen Schwerdts". Colerus
+      Hausbuch (1595 och många senare utgåvor): man ska läsa tills man blir "ein Meister des langen Schwerts in der Weinkunst".
+      Simplicissimus-kalendern (1670) och Vivat Unordnung (1673): "Er war zwar kein Meister des langen Schwerds, doch aber
+      ein guter Federfechter".'
+    hema: Visar att titeln var ett vardagligt uttryck för en erkänd mästare och att motsättningen Marxbrüder och federfäktare
+      var allmänt känd. Gör det troligt att en svensk eller tysk professor i Lund 1671 kände till den.
+    uppfoljning: ''
+    traffar: [e005028478463e36, c618dc7819b334e1, 88782ecb0c1880eb, 56e271744ac7c8a5]
+  - rubrik: 'Lochner 1858: titeln bara i kommentaren till 17 mars 1487'
+    vikt: 2
+    kalltyp: litteratur
+    forklaring: 'Lochners artikel (Anzeiger für Kunde der deutschen Vorzeit 5, 1858) har "Meister des langen Schwertes" en
+      enda gång, i hans egen parentes efter rådsbeslutet 17 mars 1487 om en "Visierer von Wehrd": en skomakardräng och en
+      vinvisirare fick visa sig "als Meister des langen Schwertes". Marxbrüder, Marcusbrüder och Federfechter nämns inte. Rådsbesluten
+      själva talar om "Schirmaister" och "Schirmschul"; enligt Lochner ersätts de av "Fechtmeister" och "Fechtschule" från 1503.'
+    hema: Lochner räcker inte ensam som belägg för titelns innebörd; de tryckta 1600-talskällorna ovan gör det.
+    uppfoljning: ''
+    traffar: []
+  - rubrik: Inga svenska belägg för långa svärdet, Marxbröder eller federfäktare
+    vikt: 1
+    forklaring: 'Sökningar i Riksarkivets AI-text, Korp och ståndsriksdagens protokoll 1500–1800 på "långa/långe swärd",
+      "Marxbr*" och "Federfecht*/fäderfächt*" gav bara brus (långe stockar, svärd i allmän betydelse).'
+    hema: ''
+    uppfoljning: ''
+    traffar: []
+
+- id: r-2026-12-06-smxbg83n90
+  titel: 'Hovfäktmästaren Charlier död i mars 1671; Poraths fullmakt 1677 finns inte i riksregistraturet'
+  typ: sokning
+  kalla: smxbg83n90
+  datum: '2026-12-06'
+  syfte: Hitta Poraths fullmakt som hovfäktmästare 1677 och den sjuke hovfäktmästare han vikarierade för.
+  sammanfattning: 'Fullmakten hittades inte, men ett nytt fynd flyttar tidslinjen för hovtjänsten. Den 23 mars 1671 skrev
+    förmyndarregeringen (Hedvig Eleonora, P. Brahe, G. Kurck, G. O. Stenbock, M. G. De la Gardie) till kammaren att "Wår Fechtmestare
+    Charlier" nu var död och att hans arvingar skulle få 500 daler silvermynt till begravningskostnaden, för hans långa tjänst
+    och för att han hade lön innestående. Charlier var alltså kronans fäktmästare ända till sin död 1671, inte bara 1647–1664
+    som artikeln nu säger.
+
+
+    Det betyder att den sjuke hovfäktmästaren som Porath vikarierade för före 1677 var Charliers efterträdare, utnämnd 1671
+    eller senare. Hans namn är fortfarande okänt.
+
+
+    Poraths fullmakt finns inte i adressatregistren till riksregistraturet 1676–1677 (SE/RA/1112.3/1/60), 1677 (1/61) och 1678
+    (1/62). Registren ordnar öppna brev efter förnamn, och under D finns ingen Diedrich Porath (bara bland andra Didrich Persson,
+    Dieterich Beste, Didrich Bauman). Hovets tjänstemän fick ofta sina fullmakter genom hovstaten och hovmarskalksämbetet,
+    inte i kansliets registratur, så nästa steg är hovstatsräkenskaperna.'
+  grupper:
+  - rubrik: Förmyndarregeringen beviljar 500 daler till begravningen av "Wår Fechtmestare Charlier", Stockholm 23 mars 1671
+    vikt: 4
+    kalltyp: primar
+    forklaring: 'Riksregistraturet januari–juli 1671, SE/RA/1112.1/B/398, bild A0038893_00239 (brevet) och 00238 (marginalrubriken
+      "Till Cammaren om 500 D:r Sölf:r Myntt till begrafningzhielp för Fechtmestarens Charlies Arfwingar"). Brevet är undertecknat
+      av änkedrottningen Hedvig Eleonora och förmyndarna. Det säger att "Wår Fechtmestare Charlier" har dött, att han hade lång
+      tjänst bakom sig och lön innestående, och att arvingarna därför ska få 500 daler silvermynt till begravningen. "Begrafningz
+      hielp" är överstruket och ersatt med "omkostnadh" ovanför raden. Läst på bild.'
+    hema: 'Nytt. Artikeln har Aegidius Charlier som pagernas och hovets fäktmästare 1647–1664. Här är han fortfarande "Wår
+      Fechtmestare", alltså kronans, vid sin död 1671, efter minst 24 års tjänst. Förnamnet står inte, men "långlige tienst"
+      och innestående lön stämmer med Aegidius (restlönerna 1664), inte med kaptenen Jacob de Charlier i Uppsala. Fyndet ger
+      också en övre gräns för Poraths sjuke företrädare: han måste ha utnämnts efter mars 1671.'
+    uppfoljning: '1. Sök efterträdaren 1671–1677: hovstatsräkenskaper (Kammararkivet, Hovstatens räkenskaper), Slottsarkivet,
+      och riksregistraturet 1671–1672 på bild via adressatregistret (förnamn okänt, så titta under alla bokstäver efter "Fächtmästare").
+      2. Lägg till i artikeln: Charlier dog i tjänst 1671; ändra "at least from 1647 to 1664" till "from 1647 until his death
+      in 1671". 3. Bouppteckning eller begravning: Stockholms stadsarkiv (Storkyrkoförsamlingen, begravningar 1671) och
+      Svea hovrätt 1671–1672.'
+    traffar: [74b41a73f5e85849, 22054c4ea83c25f2]
+    utdrag: '[Marginal:] Till Cammaren om 500 D:r Sölf:r Myntt till begrafningzhielp för Fechtmestarens Charlies Arfwingar.
+
+      Datum Stockholm Martij 23. Carl. Wår synnerl. [ynnest] p[raemissa]. Emedan troo Man, att [?] Wår Fechtmestare Charlier
+      ähr nu genom döden afgången och Wy så wäl för hans långlige tienst skull som i anseende theraf at han på sin lön noch
+      hafwer åtherstående till fodra, hafwe bewilliat Femhundradhe D:r Sölf: M:t till begrafningz omkostnadh [ovan raden,
+      ersätter överstruket "hielp"]; Ty ähr till Eder Wår nådige willie att I giöre den anstalt, sådt [?] be:rde 500 D:r S:M:t
+      måge blifwa richtige, och befalle Eder p. Hedewig Eleonora. P Brahe. G Kurck. G O St[enbock]. M G D L G. G Baner [?].'
+    utdrag_kalla: Riksregistraturet 1671, SE/RA/1112.1/B/398, bild A0038893_00239 (vänstra sidan, överst) och A0038893_00238
+      (högra sidan, nederst). Läst på bild av körningen; [?] vid osäkra ord.
+    oversattning: 'Till kammaren om 500 daler silvermynt i begravningshjälp till fäktmästaren Charliers arvingar. Stockholm
+      23 mars [1671]. Karl. Vår synnerliga ynnest först. Eftersom vår fäktmästare Charlier nu har avlidit, och vi både för
+      hans långa tjänsts skull och för att han har lön innestående har beviljat femhundra daler silvermynt till begravningskostnaden,
+      är det vår nådiga vilja att ni ordnar så att de nämnda 500 dalerna silvermynt blir betalda. Hedvig Eleonora, Per Brahe,
+      Gustaf Kurck, Gustaf Otto Stenbock, Magnus Gabriel De la Gardie, G. Banér [?].'
+    kontext: 'Brevet är utfärdat under Karl XI:s förmyndarregering (1660–1672) och undertecknat av änkedrottningen och riksregeringen.
+      Begravningshjälp av kronan var vanlig för hovtjänare som dött med lön innestående, och brevet säger uttryckligen att det
+      är skälet. Att kronan kallar honom "Wår Fechtmestare", utan ort eller institution, betyder att han hörde till hovstaten.
+
+
+      Aegidius Charlier anställdes i januari 1647 som drottning Kristinas fäktare för paget, fick 1663 tillägg i lönen för
+      sina "långlige tienster" vid hovstaten och 1664 restlöner som tjänare åt tre regenter. Brevet 1671 visar att han behöll
+      tjänsten under förmyndartiden. Därmed fanns en avlönad hovfäktmästare i Stockholm utan avbrott från 1647 till 1671, och
+      kort därefter en ny som blev sjuk före 1677, då Porath tog över.'
+  - rubrik: Adressatregistren 1676–1678 genomgångna utan Poraths fullmakt
+    vikt: 2
+    kalltyp: primar
+    forklaring: 'Register till riksregistraturet 1676–1677 (SE/RA/1112.3/1/60, A0039282), 1677 (1/61, A0039283) och 1678 (1/62,
+      A0039284), lästa på bild. Öppna brev ordnas efter förnamn. Under D 1677 (A0039283_00014) finns bland andra "Didrich
+      Persson på någre ståhlrättigheter conf." (4 april) och "Dieterich Beste" (6 juli), men ingen Porath. 1676–1677 (A0039282_00012)
+      och 1678 (A0039284_00017–18) har inte heller någon Diedrich Porath. Under P 1677 (A0039283_00039–40) finns bara förnamn
+      på P.'
+    hema: Visar att Poraths fullmakt inte utfärdades genom kansliet som ett öppet brev, eller registrerades under annat namn
+      eller annan bokstav. Hovets fäktmästare kan ha fått sin fullmakt från hovmarskalken.
+    uppfoljning: 'Sök i hovstatens räkenskaper 1676–1678 (Kammararkivet) och i Slottsarkivet. Det kan också finnas en lista
+      över hovstaten i riksregistraturet 1677 som inte syns i adressatregistret.'
+    traffar: []
+  - rubrik: Brus
+    vikt: 1
+    forklaring: 'AI-texten läser "Fächthuswachtmest" i Stockholms kriminalmålsprotokoll 1672 (A0054800_00159), men bilden
+      har "Tuchthuswachtmest:r", tukthusets vaktmästare. Övriga träffar på *chtmest* gäller vaktmästare.'
+    hema: ''
+    uppfoljning: ''
+    traffar: [39dbbe62c28fae53]
+
+- id: r-2026-12-06-smxbg83ya1
+  titel: 'Poraths "projecter uti fächtande till häst och foot": inget funnet i de digitala källorna'
+  typ: sokning
+  kalla: smxbg83ya1
+  datum: '2026-12-06'
+  syfte: Hitta de projekt om fäktning till häst och till fots som sköldebrevet 1699 säger att Porath lämnade till kungen.
+  sammanfattning: 'Projekten hittades inte. Riksarkivets AI-transkriberade material 1677–1710 (riksregistraturet, Svea hovrätt,
+    Stockholms stadsarkiv, Krigsarkivets domböcker) har inga träffar
+    på Porath tillsammans med projekt, fäktning till häst eller kavalleriövningar. "Fächtande" i perioden betyder nästan
+    alltid strid. Ståndsriksdagens protokoll och Libris ger bara senare medlemmar av släkten (bland andra kapten Christoffer
+    von Porat, fäktmästare, 1731 och 1738–39).
+
+
+    Projekten var troligen memorial till kungen eller Krigskollegium och ligger i så fall i material som inte är transkriberat:
+    Krigskollegii kansli (inkomna skrivelser och memorial 1680–1700), Karl XI:s och Karl XII:s egna samlingar i Kungliga arkiv,
+    eller Kungliga bibliotekets handskrifter. Det är en lucka som körningarna inte kan fylla utan att bläddra i volymerna
+    på bild.'
+  grupper:
+  - rubrik: Genomsökta källor utan träff på Poraths projekt
+    vikt: 2
+    kalltyp: primar
+    forklaring: 'Riksarkivets AI-text 1677–1710: "Porat*", "Pourat*", "Poratt*", "Borath*", "Porath*", "fächtande", "fechtande",
+      "fäktande" och "Fächtkonst*" (17 respektive 60 träffar, inga om projekten). Ståndsriksdagens protokoll och Libris 1677–1720:
+      bara senare Porath. Webbsökning: ingen litteratur nämner projekten.'
+    hema: Projekt om fäktning till häst vore ett okänt svenskt fäktmanuskript (vikt 5 om det hittas). Att sköldebrevet nämner
+      dem gör spåret verkligt.
+    uppfoljning: '1. Krigsarkivet, Krigskollegium, Kansliet, inkomna handlingar och memorial 1677–1700 (sök efter Porat/hovfäktmästaren).
+      2. Riksarkivet, Kungliga arkiv, Karl XI:s och Karl XII:s handlingar (K 80–K 100), och Ericsbergsarkivet. 3. KB:s handskriftssamling
+      (militaria, fäktning) och Uppsala universitetsbibliotek. 4. Riddarhusets arkiv: von Porats ansökan om adelskap 1698–99,
+      som sköldebrevet bygger på, kan nämna projekten närmare.'
+    traffar: []
+  - rubrik: Brus
+    vikt: 1
+    forklaring: '"Fächtande" i riksregistraturet 1677 och i Stockholms kriminalmål 1682 betyder strid eller slagsmål, inte
+      fäktkonst. Porath-träffar i Svea hovrätt och Bergskollegium gäller andra personer (rådmannen Johan Porat, skepparen
+      Porath) eller är AI-fel (poration, corporater).'
+    hema: ''
+    uppfoljning: ''
+    traffar: [a530056ec3e9581f, 734cc16f748addf9]
