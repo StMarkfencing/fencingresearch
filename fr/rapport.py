@@ -51,7 +51,10 @@ def bygg(rapportfil: Path, traffar: dict[str, dict]):
                 ids.append(m[0])
             grupper.append({"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
                             "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
-                            "traffar": ids})
+                            "traffar": ids,
+                            **{k: (g[k].strip() if isinstance(g[k], str) else g[k])
+                               for k in ("utdrag", "utdrag_kalla", "oversattning", "kontext", "kalltyp", "brus")
+                               if g.get(k) not in (None, "")}})
         grupper.sort(key=lambda g: -g["vikt"])
         doc = {k: r.get(k, "") for k in ("titel", "typ", "kalla", "datum", "syfte", "sammanfattning")}
         doc["bevakningar"] = r.get("bevakningar") or ([r["kalla"]] if r.get("typ") == "bevakning" else [])
