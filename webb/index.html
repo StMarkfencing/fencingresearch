@@ -86,12 +86,21 @@ a{color:var(--steel)}
 #artText{min-height:520px;font:16px/1.6 Inter,sans-serif}
 .chat{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:14px;margin-top:18px}
 .chat h3{font:400 22px "IM Fell English",Georgia,serif;margin:0 0 8px}
-.msgs{max-height:340px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.msgs{height:min(75vh,900px);min-height:320px;resize:vertical;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.chat.stor{position:fixed;inset:3vh 3vw;z-index:30;margin:0;display:flex;flex-direction:column;box-shadow:0 10px 40px rgb(0 0 0/.35);background:var(--bg)}
+.chat.stor .msgs{flex:1;height:auto;resize:none;max-height:none}
+.chat.stor .msg{max-width:80ch}
+.chathead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.galleri{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:8px 0 14px}
+.galleri figure{margin:0;border:1px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
+.galleri img{display:block;width:100%;height:160px;object-fit:cover;object-position:top;background:#e9e4dc}
+.galleri figcaption{padding:8px 10px;font-size:13px;line-height:1.4}
+.galleri figcaption .meta{font-size:12px;margin:4px 0 0}
 .msg{padding:8px 12px;border-radius:8px;font-size:14px;white-space:pre-wrap;max-width:90%}
 .msg.du{align-self:flex-end;background:var(--bg);border:1px solid var(--line)}
 .msg.claude{align-self:flex-start;background:color-mix(in srgb,var(--steel) 10%,var(--bg))}
 .msg small{display:block;color:var(--mute);font-size:11px}
-#chatIn{min-height:70px}
+#chatIn{min-height:240px;resize:vertical}
 dialog{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(680px,94vw);padding:22px}
 dialog::backdrop{background:rgb(0 0 0/.45)}
 dialog input[type=text]{width:100%}
@@ -427,6 +436,39 @@ function underlagDetalj(id) {
   return {typ: 'rapportgrupp', rubrik: g.rubrik, vikt: g.vikt, forklaring: g.forklaring, betydelse: g.hema, oppna_fragor: g.uppfoljning,
     kallor: (g.traffar||[]).slice(0,8).map(id => T.get(id)).filter(Boolean).map(t => ({referens: t.referens, datum: t.datum, ai_text: String(t.text||'').replace(/\*/g,'').slice(0,300), lank: t.url}))};
 }
+/* Allt som verktyget har lagrat om en källa, i full längd: för artikelchatten. */
+const bildidUr = u => (String(u || '').match(/([A-Z0-9]+_\d{5})/) || [])[1] || '';
+function kallText(id) {
+  const T = new Map(S.traffar.map(t => [t.id, t]));
+  const tr = t => ({referens: t.referens, datum: t.datum, bildid: bildidUr(t.url), ai_text: String(t.text || '').replace(/\*/g, ''), kalla: t.kalla, lank: t.url});
+  if (String(id).startsWith('f:')) { const f = S.fynd.find(x => x.id === id.slice(2)); if (!f) return null;
+    return {typ: 'fynd', rubrik: f.titel, ar: f.ar, transkription: f.transkription, utdrag: f.utdrag, utdrag_kalla: f.utdrag_kalla, oversattning: f.oversattning, kontext: f.kontext, varfor: f.varfor, tidigare_publicerat: f.tidigare, kallhanvisning: f.kallhanvisning || f.referens, bildid: bildidUr(f.url), traff: f.traff && T.get(f.traff) ? tr(T.get(f.traff)) : undefined}; }
+  if (String(id).startsWith('g:')) { const [, rid, i] = id.split(':'), r = S.rapporter.find(x => x.id === rid), g = r?.grupper?.[Number(i)]; if (!g) return null;
+    return {typ: 'rapportgrupp', rubrik: g.rubrik, forklaring: g.forklaring, betydelse: g.hema, utdrag: g.utdrag, utdrag_kalla: g.utdrag_kalla, oversattning: g.oversattning, kontext: g.kontext, oppna_fragor: g.uppfoljning,
+      kallor: (g.traffar || []).map(x => T.get(x)).filter(Boolean).map(tr)}; }
+  const b = String(id).trim(); if (!/_\d{5}$/.test(b)) return null;
+  const traffar = S.traffar.filter(t => bildidUr(t.url) === b).map(tr);
+  const grupper = S.rapporter.flatMap(r => (r.grupper || []).map((g, i) => ({g, id: 'g:' + r.id + ':' + i}))).filter(({g}) => String(g.utdrag_kalla || '').includes(b) || (g.traffar || []).some(x => bildidUr(T.get(x)?.url) === b))
+    .map(({g, id}) => ({id, rubrik: g.rubrik, utdrag: g.utdrag, utdrag_kalla: g.utdrag_kalla, oversattning: g.oversattning}));
+  const fynd = S.fynd.filter(f => bildidUr(f.url) === b).map(f => ({id: 'f:' + f.id, rubrik: f.titel, transkription: f.transkription, utdrag: f.utdrag}));
+  return (traffar.length || grupper.length || fynd.length) ? {bildid: b, traffar, grupper, fynd} : null;
+}
+async function hamtaBlob(url) {
+  try { const r = await fetch(url); if (r.ok) { const b = await r.blob(); if (b.size) return b; } } catch(e) {}
+  try { const img = new Image(); img.src = url; await img.decode(); const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight; c.getContext('2d').drawImage(img, 0, 0);
+    return await new Promise(res => c.toBlob(res, 'image/jpeg', 0.9)); } catch(e) { return null; }
+}
+/* Vilka bilder som skickas med: de forskaren nämner, sedan de som står nära ett [verifiera], sedan resten i artikelns ordning. */
+function valjBilder(a, fraga, max) {
+  const b = (a.bilder || []).filter(x => safeUrl(x.utsnitt) || safeUrl(x.helsida));
+  const st = String(a.text || '').split(/\n\s*\n|\n(?=- )/), q = fraga.toLowerCase();
+  const poang = x => { const kort = x.bildid.replace(/^.*_/, '_'); let p = 0;
+    if (q.includes(x.bildid.toLowerCase()) || (x.referens && q.includes(String(x.referens).toLowerCase()))) p += 100;
+    for (const ord of String(x.bildtext || '').toLowerCase().match(/[a-zåäöü]{5,}/g) || []) if (q.includes(ord)) { p += 5; break; }
+    if (st.some(t => (t.includes(x.bildid) || t.includes(kort)) && /\[verifiera|\[kontrollera|\[källa\?/i.test(t))) p += 20;
+    return p; };
+  return b.map((x, i) => ({x, p: poang(x), i})).sort((m, n) => n.p - m.p || m.i - n.i).slice(0, max).map(m => m.x);
+}
 function vArtikel() {
   const a = artDraft || S.artiklar.find(x => x.id === route.id);
   if (!a) return empty('Artikeln finns inte', '');
@@ -455,15 +497,51 @@ function vArtikel() {
       <div>
         ${safeUrl(a.dokument) ? `<p class="meta">Den här sidan är huvudversionen. <a href="${esc(a.dokument)}">Äldre dokumentversion</a> (uppdateras inte längre).</p>` : ''}
         ${a.anteckning ? `<div class="why"><b>Anteckning</b>${esc(a.anteckning)}</div>` : ''}
-        <div class="field"><label for="artText">Text</label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
+        ${(() => { const u = lokaltUtkast(a); return u ? `<div class="why"><b>Osparade ändringar från ${esc(u.tid)}</b>Texten i den här webbläsaren skiljer sig från den sparade versionen, troligen för att sidan laddades om innan den hann sparas.<div class="row"><button class="btn red" data-do="aterstall">Återställ mina ändringar</button><button class="btn quiet" data-do="slangUtkast">Släng dem</button></div></div>` : ''; })()}
+        <div class="field"><label for="artText">Text <span class="hint" style="font-weight:400">sparas automatiskt</span></label><textarea id="artText" placeholder="Utkastet hamnar här. Du kan också skriva själv.">${esc(a.text||'')}</textarea></div>
         <div class="row"><button class="btn red" data-do="sparaArt">Spara</button>${a.foregaende ? '<button class="btn" data-do="angra">Ångra Claudes senaste ändring</button>' : ''}<button class="btn" data-do="kopiera">Kopiera texten</button><button class="btn quiet" data-do="avbrytUtkast" id="stopBtn" hidden>Avbryt</button><span class="hint" id="artStatus"></span></div>
-        <section class="chat"><h3>Arbeta med Claude</h3>
+        <section class="chat${window._chatStor ? ' stor' : ''}" id="chatBox"><div class="chathead"><h3>Arbeta med Claude</h3><button class="btn quiet" data-do="chatStor">${window._chatStor ? 'Förminska' : 'Förstora chatten'}</button></div>
           <div class="msgs" id="msgs">${(a.samtal || []).map(m => `<div class="msg ${m.vem === 'du' ? 'du' : 'claude'}"><small>${m.vem === 'du' ? 'Du' : 'Claude'} · ${esc(m.tid || '')}</small>${esc(m.text)}</div>`).join('') || '<p class="hint">Be Claude skriva vidare, ändra, korta, översätta, ta med fler fynd eller kontrollera något. Claude ändrar texten direkt och köar arkivsökningar när det behövs.</p>'}</div>
           <textarea id="chatIn" placeholder="T.ex. Gör inledningen kortare. Ta med Fick 1771 som epilog. Kolla om det finns mer om Riddarhuset."></textarea>
           <div class="row"><button class="btn red" data-do="chatta" ${sample ? '' : 'disabled'}>Skicka</button></div>
         </section>
+        ${artTryckta(a)}
+        ${artBilder(a)}
       </div>
     </div>`;
+}
+/* Tryckt litteratur som artikeln bygger på: var den finns och vad som ska kontrolleras. Fältet tryckta i artikeln. */
+function artTryckta(a) {
+  const t = a.tryckta || []; if (!t.length) return '';
+  const rad = x => `<li style="margin:0 0 10px"><b>${esc(x.verk)}</b>${x.sidor ? ', ' + esc(x.sidor) : ''}
+    ${x.kontrollera ? `<div class="meta">Kontrollera: ${esc(x.kontrollera)}</div>` : ''}
+    <div class="meta">${(x.lankar || []).filter(l => safeUrl(l.url)).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.text)}</a>`).join(' · ')}${x.tips ? ((x.lankar || []).length ? ' · ' : '') + esc(x.tips) : ''}</div>${x.sokt ? `<div class="meta">Sökt: ${esc(x.sokt)}</div>` : ''}</li>`;
+  const grupp = (rub, hint, lista) => lista.length ? `<h3 style="font:600 14px Inter,sans-serif;margin:14px 0 4px">${rub}</h3><p class="hint">${hint}</p><ul style="padding-left:18px;margin:6px 0">${lista.map(rad).join('')}</ul>` : '';
+  return `<details class="grp" open><summary>Litteratur att slå upp (${t.length})</summary>
+    ${grupp('Finns fritt digitalt', 'Körningarna kan läsa dessa. Be chatten beställa en läsning, eller öppna länken själv.', t.filter(x => x.digital))}
+    ${grupp('Bara tryckt', 'Låna på bibliotek (fjärrlån via ditt bibliotek om Libris visar att det finns i Sverige) eller köp antikvariskt. Ingen av oss kan läsa dessa digitalt.', t.filter(x => !x.digital))}
+  </details>`;
+}
+function artBilder(a) {
+  const b = (a.bilder || []).filter(x => safeUrl(x.utsnitt) || safeUrl(x.helsida));
+  const best = S.sokningar.filter(x => x.typ === 'bilder' && x.artikel === route.id).sort((x, y) => String(y.skapad).localeCompare(String(x.skapad)));
+  const avsnitt = [...new Set(b.map(x => x.avsnitt || 'Övrigt'))];
+  const fig = x => { const img = safeUrl(x.utsnitt) || safeUrl(x.helsida), hel = safeUrl(x.helsida), lank = safeUrl(x.lank);
+    return `<figure><a href="${esc(hel || img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(x.bildtext || 'Bild ur källan')}" loading="lazy"></a>
+      <figcaption>${esc(x.bildtext || '')}<p class="meta">${esc(x.referens || '')}${x.bildid ? ', bild ' + esc(x.bildid) : ''}${x.datum ? ' · ' + esc(x.datum) : ''}</p>
+      <p class="meta">${hel ? `<a href="${esc(hel)}" target="_blank" rel="noopener">Hela uppslaget</a>` : ''}${img !== hel ? ` · <a href="${esc(img)}" target="_blank" rel="noopener">Utsnittet</a>` : ''}${lank ? ` · <a href="${esc(lank)}" target="_blank" rel="noopener">Originalet</a>` : ''}</p></figcaption></figure>`; };
+  return `<details class="grp" open><summary>Bilder ur källorna (${b.length})</summary>
+    ${b.length ? `<p class="hint">Utsnitt kring det citerade stället. Klicka för hela uppslaget i högre upplösning. ${b.some(x => /publicdomain/.test(x.rattigheter || '')) ? 'Riksarkivets bilder är märkta som fria att använda (Public Domain Mark); ange arkivet och referensen i bildtexten.' : ''}</p>
+      ${avsnitt.map(av => `<h3 style="font:600 14px Inter,sans-serif;margin:14px 0 4px">${esc(av)}</h3><div class="galleri">${b.filter(x => (x.avsnitt || 'Övrigt') === av).map(fig).join('')}</div>`).join('')}` : '<p class="meta">Inga bilder ännu.</p>'}
+    <div class="field"><label for="bildBest">Beställ bilder</label><textarea id="bildBest" style="min-height:70px" placeholder="T.ex. Hämta bilder till alla arkivkällor i artikeln som saknar bild. Eller: titelbladet till Palaestra Svecana 1693."></textarea>
+      <div class="row"><button class="btn" data-do="bestallBilder">Beställ</button><span class="hint">Claude hämtar bilderna vid nästa körning (varje timme 08–22) och lägger dem här.</span></div></div>
+    ${best.length ? best.slice(0, 5).map(x => `<p class="meta"><span class="st ${esc(x.status)}">${x.status === 'väntar' ? 'I kön' : x.status === 'pågår' ? 'Hämtas nu' : x.status === 'klar' ? 'Klar ' + esc(x.klar || '') + (x.antal != null ? ', ' + esc(x.antal) + ' bilder' : '') : esc(x.status) + (x.fel ? ': ' + esc(x.fel) : '')}</span> ${esc(x.beskrivning || x.namn || '')}</p>`).join('') : ''}
+  </details>`;
+}
+async function bestallBilder(a, beskrivning) {
+  const id = 'b' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  const uppdrag = `Bildbeställning till artikeln "${a.titel || 'utan rubrik'}" (artiklar/${route.id}): ${beskrivning}\n\nHämta bilder ur källorna enligt docs/korning.md, avsnittet Bildbeställningar: hela sidan och ett utsnitt kring det citerade stället, via IIIF (Riksarkivet: lbiiif.riksarkivet.se/v3/arkis!<bildid>/<x,y,b,h>/1600,/0/default.jpg) eller den inbyggda webbläsaren på Anders dator för källor som är spärrade från molnet. Ladda upp dem som assets på sajten och lägg till dem i artikelns fält bilder (bildid, utsnitt, helsida, bildtext på artikelns språk, referens, datum, avsnitt, lank, rattigheter). Ta inte bort bilder som redan finns.`;
+  return await skriv(`sokningar/${id}`, {typ: 'bilder', namn: ('Bilder: ' + beskrivning).slice(0, 80), beskrivning: beskrivning.slice(0, 1000), uppdrag, artikel: route.id, sokord: [], kallor: [], begrepp: [], fran: null, till: null, status: 'väntar', skapad: idag()}, false) ? id : null;
 }
 function vKallor() {
   const g = [...new Set(S.kallor.map(k => k.grupp))];
@@ -497,7 +575,26 @@ function render(force) {
 /* ---------- händelser ---------- */
 $('#view').addEventListener('input', e => {
   if (e.target.id === 'q') { window._q = e.target.value; render(); }
+  if (route.v === 'artiklar' && route.id && ['artText', 'aBrief', 'aTitel'].includes(e.target.id)) autospara();
 });
+/* Autospara: en lokal säkerhetskopia direkt vid varje ändring, och i databasen efter 2 sekunders paus. */
+const UTKAST = id => 'fa-utkast-' + id;
+let autoTimer = null;
+function autospara() {
+  try { localStorage.setItem(UTKAST(route.id), JSON.stringify({text: $('#artText').value, brief: $('#aBrief').value, titel: $('#aTitel').value, tid: new Date().toLocaleString('sv-SE').slice(0, 16)})); } catch(e) {}
+  const st = $('#artStatus'); if (st) st.textContent = 'Osparade ändringar…';
+  clearTimeout(autoTimer);
+  const id = route.id;
+  autoTimer = setTimeout(async () => {
+    if (route.id !== id || !$('#artText') || !$('#stopBtn')?.hidden) return; // Claude arbetar: sparas när svaret är klart
+    await sparaArt(true);
+    const s2 = $('#artStatus'); if (s2 && !artDraft) s2.textContent = 'Sparat automatiskt ' + new Date().toLocaleTimeString('sv-SE').slice(0, 5);
+  }, 2000);
+}
+function lokaltUtkast(a) {
+  try { const u = JSON.parse(localStorage.getItem(UTKAST(route.id)) || 'null'); if (u && (u.text !== (a.text || '') || u.brief !== (a.brief || '') || u.titel !== (a.titel || ''))) return u; } catch(e) {}
+  return null;
+}
 $('#view').addEventListener('change', e => {
   if (e.target.id === 'p') { window._p = e.target.value; render(); }
   if (e.target.id === 'f') { window._f = e.target.value; render(); }
@@ -585,6 +682,13 @@ $('#view').addEventListener('click', async e => {
   }
   if (d === 'projFynd') { window._p = el.dataset.id; go('fynd'); }
   if (d === 'nyArt') { const id = 'a' + Date.now().toString(36); artDraft = {id, titel: '', tidskrift: 'The Historical Fencer', sprak: 'engelska', underlag: [], brief: '', text: ''}; go('artiklar', id); }
+  if (d === 'chatStor') { window._chatStor = !window._chatStor; const c = $('#chatBox'); if (c) { c.classList.toggle('stor', window._chatStor); el.textContent = window._chatStor ? 'Förminska' : 'Förstora chatten'; } return; }
+  if (d === 'bestallBilder') { const v = $('#bildBest').value.trim(); if (!v) return; const a = artFromForm(); const id = await bestallBilder(a, v);
+    if (id) { a.sokningar = [...a.sokningar, id]; artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true); $('#artStatus').textContent = 'Bildbeställningen ligger i kön.'; } return; }
+  if (d === 'aterstall') { const a = artFromForm(), u = lokaltUtkast(a); if (u) { const bas = artDraft || S.artiklar.find(x => x.id === route.id) || {}; artDraft = {...bas, id: route.id, foregaende: bas.text || ''};
+      if (u.text != null) $('#artText').value = u.text; if (u.brief != null) $('#aBrief').value = u.brief; if (u.titel != null) $('#aTitel').value = u.titel;
+      const ny = artFromForm(); await sparaArt(true); artDraft = {...ny, id: route.id}; render(true); $('#artStatus').textContent = 'Återställt och sparat.'; } return; }
+  if (d === 'slangUtkast') { try { localStorage.removeItem(UTKAST(route.id)); } catch(e) {} render(true); return; }
   if (d === 'sparaArt') sparaArt();
   if (d === 'chatta') chatta();
   if (d === 'laggLucka' || d === 'taBortLucka' || d === 'sokLucka' || d === 'sokAllaLuckor') {
@@ -612,12 +716,13 @@ function artFromForm() {
   const rutor = [...document.querySelectorAll('input[name=aund]')];
   return {titel: $('#aTitel').value.trim(), tidskrift: $('#aTid').value, sprak: $('#aSprak').value, brief: $('#aBrief').value,
     underlag: rutor.length ? rutor.filter(x => x.checked).map(x => x.value) : (bas.underlag || []), sokningar: bas.sokningar || [], luckor: bas.luckor || [],
-    dokument: bas.dokument || '', anteckning: bas.anteckning || '', samtal: bas.samtal || [], foregaende: bas.foregaende || '',
+    dokument: bas.dokument || '', tryckta: (S.artiklar.find(x => x.id === route.id) || bas).tryckta || [], bilder: (S.artiklar.find(x => x.id === route.id) || bas).bilder || [], anteckning: bas.anteckning || '', samtal: bas.samtal || [], foregaende: bas.foregaende || '',
     text: $('#artText').value, andrad: idag()};
 }
 async function sparaArt(tyst) {
-  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; if (!tyst) $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
+  const a = artFromForm(); if (await skriv(`artiklar/${route.id}`, a, false)) { artDraft = null; try { localStorage.removeItem(UTKAST(route.id)); } catch(e) {} if (!tyst) $('#artStatus').textContent = 'Sparad ' + new Date().toLocaleTimeString('sv-SE').slice(0,5); }
 }
+const svarNu = () => { const e = $('#svarNu'); return e ? e.lastChild : {set textContent(v) {}}; };
 async function chatta() {
   if (!sample) return;
   const inp = $('#chatIn'), fraga = inp.value.trim(), st = $('#artStatus');
@@ -629,6 +734,22 @@ async function chatta() {
   const valda = a.underlag.map(id => ({id, ...underlagDetalj(id)})).filter(x => x.rubrik);
   const ovriga = kat.filter(x => !a.underlag.includes(x.id));
   const sok = a.sokningar.map(id => S.sokningar.find(x => x.id === id)).filter(Boolean).map(x => ({namn: x.namn, status: x.status, antal: x.antal}));
+  // Bildutsnitten och de fullständiga utdragen följer med, så att Claude kan läsa källorna själv.
+  svarNu().textContent = 'Hämtar bilder och utdrag …';
+  const lim = await sample.limits().catch(() => null);
+  let bildBlobs = [], bildRader = [];
+  if (lim?.images && (a.bilder || []).length) {
+    for (const x of valjBilder(a, fraga, Math.min(lim.images.maxCount || 0, 12))) {
+      const blob = await hamtaBlob(safeUrl(x.utsnitt) || safeUrl(x.helsida));
+      if (blob && blob.size <= (lim.images.maxInputBytes || 2e7)) { bildBlobs.push(blob); bildRader.push(`Bild ${bildBlobs.length} = ${x.bildid} (${x.referens || ''}, ${x.datum || ''}): ${x.bildtext || ''}${safeUrl(x.utsnitt) ? ' [utsnitt kring det citerade stället]' : ' [hela uppslaget]'}`); }
+    }
+  }
+  const medVerktyg = !!lim?.tools;
+  let fulla = '';
+  if (!medVerktyg) { let n = 0; fulla = valda.map(x => { const k = JSON.stringify(kallText(x.id) || {}); n += k.length; return n < 120000 ? k : ''; }).filter(Boolean).join('\n'); }
+  const tools = medVerktyg ? [{name: 'las_kalla', description: 'Returnerar allt verktyget har lagrat om en källa i full längd: hela utdraget (ofta hela sidans text), AI-transkriptionen av varje träff, översättning och sammanhang. Ange ett underlags-id (f:… eller g:…) eller ett bildid (t.ex. A0038689_00082). Använd den innan du påstår något om vad en källa säger.',
+    inputSchema: {type: 'object', properties: {id: {type: 'string', description: 'Underlags-id eller bildid'}}, required: ['id']},
+    execute: ({id}) => { const k = kallText(String(id || '')); if (!k) throw new Error('Inget lagrat om ' + id); const j = JSON.stringify(k); return j.length > 30000 ? j.slice(0, 30000) + ' …(avkortat)' : j; }}] : undefined;
   const prompt = `Du är medförfattare till en artikel om fäkthistoria (HEMA) för ${a.tidskrift}, på ${a.sprak}. Forskaren skriver till dig på svenska.
 Regler: Använd bara fakta ur underlaget, briefen och det forskaren skriver. Hitta inte på namn, datum, citat eller litteratur. Markera osäkra påståenden med [källa?] och AI-tolkade citat med [verifiera]. Ren text med enkla mellanrubriker, utan markdown-tecken.
 Brief: ${a.brief}
@@ -636,6 +757,16 @@ Tidigare samtal: ${JSON.stringify(a.samtal.slice(-8, -1))}
 Valt underlag (JSON): ${JSON.stringify(valda)}
 Övrigt underlag i arkivet som kan läggas till (id, rubrik, kort text): ${JSON.stringify(ovriga)}
 Köade och klara sökningar: ${JSON.stringify(sok)}
+Tryckt litteratur och var den finns (digital: true = fritt på nätet, körningarna kan läsa den; false = bara på papper): ${JSON.stringify((a.tryckta || []).map(x => ({verk: x.verk, sidor: x.sidor, digital: !!x.digital, var: (x.lankar || []).map(l => l.url).join(' ')})))}
+Bilder ur källorna som redan finns till artikeln: ${JSON.stringify((a.bilder || []).map(b => b.bildid + ': ' + (b.bildtext || '')).slice(0, 80))}
+${bildRader.length ? `Bilder som följer med det här meddelandet, i ordning (utsnitt ur originalen):\n${bildRader.join('\n')}\nLäs handstilen i bilderna själv. Jämför med AI-transkriptionerna och citaten i texten. Där bilden bekräftar läsningen: ta bort [verifiera]. Där den visar något annat: rätta citatet och översättningen. Där handstilen inte går att läsa säkert: behåll markeringen. Säg i SVAR vilka bildid du kontrollerade och vad du ändrade.` : 'Inga bilder följer med det här meddelandet.'}
+${medVerktyg ? 'Verktyget las_kalla ger dig hela utdraget och transkriptionen för ett underlags-id eller bildid. Använd det för de källor begäran gäller.' : (fulla ? 'Fullständiga utdrag och transkriptioner för det valda underlaget (JSON, en rad per underlag):\n' + fulla : '')}
+Vad du kan och inte kan läsa: Du har bara det som står i det här meddelandet${medVerktyg ? ', det verktyget las_kalla ger' : ''} och bilderna ovan. Säg aldrig att du har läst eller kontrollerat något annat. Skilj på två slags källor:
+1. Digitala källor som de schemalagda körningarna kan hämta: Riksarkivet och Stockholms stadsarkiv (sok.riksarkivet.se), KB:s tidningar, Libris, Runeberg, Alvin, DiVA, Doria, Bayerische Staatsbibliothek/MDZ, Europeana, Litteraturbanken. Behövs något därifrån: beställ det via SOKNINGAR eller BILDER, så finns det i underlaget nästa gång.
+Till de digitala hör också tryckta verk som finns fritt på nätet enligt listan ovan (till exempel Tersmeden 2012 i LUP, Annerstedt och Söderwall på Runeberg, Schlyters lagutgåvor): beställ en läsning via SOKNINGAR med verk och sidor i varfor.
+Innan du kallar något för tryckt och oåtkomligt: kontrollera att det inte redan finns fritt (LUP, DiVA, Runeberg, Litteraturbanken, HathiTrust, Google Books, MDZ, tidskriftens webbplats). Om du inte vet det: beställ en sökning via SOKNINGAR med uppdraget att hitta och läsa texten, i stället för att be forskaren leta. Följ också verkets hänvisningar bakåt: bygger det på arkivhandlingar eller äldre tryck, beställ dem och bygg på dem.
+2. Tryckta verk som bevisligen bara finns på papper eller bakom inloggning (till exempel Holmbäck och Wessén, Granlunds kommentar, tidskriftsartiklar utan fri digital utgåva). Dem kan varken du eller körningarna läsa. Skriv dem i SVAR under rubriken "Att slå upp själv:" med verk, sida om den är känd och exakt vad forskaren ska kontrollera. Låt inte påståenden som bara bygger på sådana verk se ut som att du har läst dem.
+Om bilder: Du kan inte själv hämta nya bilder eller ta skärmdumpar, men du kan beställa dem. Skriv då på raden BILDER vad som ska hämtas (vilka källor, sidor eller bildid). Den schemalagda körningen hämtar dem inom en timme (kl. 08–22) och lägger dem under Bilder ur källorna. Säg det i SVAR i stället för att säga att det inte går.
 Nuvarande text:
 <<<
 ${a.text}
@@ -643,15 +774,16 @@ ${a.text}
 Forskarens begäran: ${fraga}
 
 Svara exakt i detta format:
-SVAR: <kort svar till forskaren på svenska, 1-4 meningar: vad du gjorde, vad du inte kunde göra och varför>
+SVAR: <svar till forskaren på svenska: vad du gjorde, vilka bilder och källor du kontrollerade och med vilket resultat, vad du inte kunde göra och varför; avsluta vid behov med "Att slå upp själv:" och en punkt per tryckt verk>
 UNDERLAG: <kommaseparerade id ur övrigt underlag som du har använt och som ska läggas till, eller tomt>
 SOKNINGAR: <JSON-lista, högst 3, med {"namn","varfor","sokord":[...],"kallor":["riksarkivet"],"fran","till"} om begäran kräver arkivsökning som underlaget inte räcker till, annars []>
+BILDER: <beskrivning på en rad av bilder som ska beställas ur källorna, eller tomt>
 ===TEXT===
 <hela den reviderade artikeltexten, eller ingenting alls efter raden om texten inte ska ändras>`;
   artCtl = new AbortController(); $('#stopBtn').hidden = false; st.textContent = 'Claude arbetar…';
   const ta = $('#artText'), fore = ta.value, svarEl = $('#svarNu');
   try {
-    const r = await sample(prompt, {modelTier: 'complex', cache: false, signal: artCtl.signal, onText: ({text}) => {
+    const r = await sample(prompt, {modelTier: 'complex', cache: false, signal: artCtl.signal, ...(bildBlobs.length ? {images: bildBlobs} : {}), ...(tools ? {tools} : {}), onText: ({text}) => {
       const i = text.indexOf('===TEXT===');
       const m = text.match(/SVAR:\s*([\s\S]*?)(\nUNDERLAG:|$)/); if (m) svarEl.lastChild.textContent = m[1].trim() || '…';
       if (i >= 0) { const t = text.slice(i + 10).replace(/^\s*\n/, ''); if (t.length > 40) ta.value = t; }
@@ -668,9 +800,11 @@ SOKNINGAR: <JSON-lista, högst 3, med {"namn","varfor","sokord":[...],"kallor":[
       const id = 's' + Date.now().toString(36) + n;
       if (await skriv(`sokningar/${id}`, {namn: String(x.namn || sokord.join(', ')).slice(0, 80), uppdrag: String(x.varfor || fraga).slice(0, 500), varfor: String(x.varfor || '').slice(0, 300), sokord, kallor: kallor.length ? kallor : ['riksarkivet'], fran: Number(x.fran) || null, till: Number(x.till) || null, begrepp: [], status: 'väntar', skapad: idag(), artikel: route.id}, false)) nya.push(id);
     }
+    const bildBest = ((huvud.match(/BILDER:[ \t]*(.*)/) || [, ''])[1]).trim();
+    if (bildBest && !/^(tomt|ingen|inga|-)\.?$/i.test(bildBest)) { const bid = await bestallBilder(a, bildBest); if (bid) nya.push(bid); }
     if (ny.length > 200 && !r.truncated) { a.foregaende = fore; a.text = ny; } else { a.text = fore; ta.value = fore; }
     a.underlag = [...new Set([...a.underlag, ...und])]; a.sokningar = [...a.sokningar, ...nya];
-    const extra = [und.length ? `${und.length} underlag tillagda.` : '', nya.length ? `${nya.length} sökningar köade (körs inom en timme).` : '', r.truncated ? 'Svaret blev avkortat, så texten ändrades inte.' : ''].filter(Boolean).join(' ');
+    const extra = [und.length ? `${und.length} underlag tillagda.` : '', nya.length ? `${nya.length} beställningar köade (körs inom en timme).` : '', r.truncated ? 'Svaret blev avkortat, så texten ändrades inte.' : ''].filter(Boolean).join(' ');
     a.samtal = [...a.samtal, {vem: 'claude', text: svar + (extra ? '\n' + extra : ''), tid: new Date().toLocaleString('sv-SE').slice(0,16)}].slice(-40);
     artDraft = {...a, id: route.id}; await sparaArt(true); artDraft = {...a, id: route.id}; render(true);
     $('#artStatus').textContent = 'Sparat.'; const b2 = $('#msgs'); if (b2) b2.scrollTop = b2.scrollHeight;
