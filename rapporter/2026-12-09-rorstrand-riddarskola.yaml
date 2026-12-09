@@ -1,0 +1,67 @@
+# Utredning 9 december 2026: Kristinas riddarskola på Rörstrand 1649/50–1651 (tråden "Utforska riddarskolan på Rörstrand 1651").
+# Utsnitt av allt citerat: /mnt/project-files/fakt-1600/belagg/rorstrand/ (index.md).
+rapporter:
+  - id: r-2026-12-09-rorstrand-riddarskola
+    titel: "Rörstrand: Vogel 1650 säger att man fäktades vid riddarskolan; dansmästaren des Ausnes 1651 hör till hovet"
+    typ: sokning
+    kalla: rorstrand-riddarskola
+    bevakningar: [exercitier-universitet]
+    datum: "2026-12-09"
+    syfte: >-
+      Ta reda på mer om drottning Kristinas riddarskola (Academia Equestris) på Rörstrand 1649/50–1651, särskilt om
+      där fanns fäkt-, rid- eller dansmästare, i riksregistraturet 1650–1652, litteraturen och samtida tryck.
+    sammanfattning: |-
+      Det enda samtida belägget för att det fäktades på Rörstrand är Sigismund Vogels Stockholmsbeskrivning, tryckt 1650 (skriven 1648 med tillägg 1650). Om Norra förstaden skriver han att den "sträcker sigh til Rödhestrand, ther som åthskillighe exercitia corporis medh rijdande, fächtande, dantzande, voltizerande etc. för händer hafves", och att där också hölls språkövningar. Texten är läst på bild i omtrycket i Samfundet S:t Eriks årsbok 1911 s. 56 (KB:s fria PDF). Elers återgav stället 1800. Någon fäktmästare vid skolan nämns inte, varken hos Vogel eller i Riksarkivets AI-tolkade riksregistratur.
+
+      Riksregistraturet bekräftar resten, nu kontrollerat på bild: Johannes Danneux antas 27 mars 1651 som fransk språkmästare "uthi wår Riddare Schole på Röörstrandh" med 600 daler silvermynt från 1 januari, och den latinska fullmakten säger att lärare i olika "exercitia" och studier ska tillsättas vid "Academia Nostra Equestri". Den 14 maj 1651 ändrar drottningen sin "förre Intention medh Röörstrandh" och skänker gården till Karl Gustav; akademin nämns inte i det brevet.
+
+      Dansmästaren Jacques des Ausnes får fullmakt 23 augusti 1651 som drottningens dansmästare "uthi wår wärkelige Tiänst", med lönen på hovstaten. Brevet nämner inte Rörstrand. Litteraturen (Rig 2004 efter Ruark-Wahlström) räknar honom till skolans lärare, men det är inte belagt i det vi läst. Ståndsriksdagen 1650 och rådsprotokollen 1651 finns inte i de digitala korpusarna, och KB:s tidningar från 1651 saknar OCR. Inget av detta har förts in i artikeln (Anders beslut 9 dec).
+    grupper:
+      - rubrik: "Vogel 1650: ridning, fäktning, dans och voltige vid Rörstrand"
+        vikt: 3
+        kalltyp: primar
+        traffar: [4752eba75d]
+        forklaring: >-
+          Sigismund Vogel, "Stockholms stadz härkomst och beskrifvelse", tryckt i Stockholm 1650 som text till hans
+          Stockholmsvy. Omtryckt av Östman i Samfundet S:t Eriks årsbok 1911, s. 56 (KB eod-3184111, PDF-sida 14). Om Norra
+          förstaden: den "sträcker sigh til Rödhestrand, ther som åthskillighe exercitia corporis medh rijdande, fächtande,
+          dantzande, voltizerande etc. för händer hafves, så väl som månge språkz öffningar idkas och brukas." Östman (s. 59)
+          skriver att texten författades 1648 och fick tillägg 1650. Elers, Stockholm del 2 (1800) s. 289 citerar stället.
+        hema: >-
+          Det enda samtida belägget för att fäktning faktiskt ingick i undervisningen på Rörstrand; tidigare hade vi bara
+          litteraturens uppgift. Tolkning: stället hör troligen till tilläggen 1650, eftersom samma avsnitt nämner de nybyggda
+          äreportarna, och då var skolan i gång redan 1650. Ingen fäktmästare namnges.
+        uppfoljning: >-
+          Rörstrands räkenskaper 1649–1651 i Kammararkivet (lönelistor för lärarna). Sjöstrand 1941 s. 233 är huvudverket men
+          finns bara som snippets på Google Books.
+      - rubrik: "Danneux och riddarakademin 1651, nu läst på bild"
+        vikt: 2
+        kalltyp: primar
+        traffar: [fb3233830e, a47da88610, 637659e3c8, 609658510d, c4804702ee]
+        forklaring: >-
+          Samma brev som i rapporten 5 dec (r-2026-12-05-smxa8tecw1), nu kontrollerade mot bilden: order till kammaren och
+          latinsk fullmakt 27 mars 1651 (B/271, A0038766_00228–229), adressatregistret "Joh. Danneux på Ridder Academ. wara
+          Prof.: Fransk Sp. Best." (1112.3/1/45, A0039267_00122) och gåvobrevet till Karl Gustav 14 maj 1651 (B/272,
+          A0038767_00209), som inte nämner akademin.
+        hema: "Bakgrund. Bekräftar att skolan hade lärare och lön i början av 1651 och upphörde med donationen i maj."
+      - rubrik: "Jacques des Ausnes, drottningens dansmästare 23 augusti 1651"
+        vikt: 2
+        kalltyp: primar
+        traffar: [fb0a1a4590, e19e8c0128, 6f88fec398, 853f08d75c]
+        forklaring: >-
+          Riksregistraturet 23 aug 1651 (B/273, A0038768_00404–405): "Dantzmästare fullmacht för Jacques des Ausnes",
+          antagen "till wår Dantzmästare uthi wår wärkelige Tiänst", och order till kammaren att föra lönen "oppå Hoff Staten".
+          Även i adressatregistret 1112.3/1/47 (A0039269_00108) och titularregistret 1112.2/7 (A0039198_00137, "Jacques des
+          Anshes dantzmestare full. 23 Aug").
+        hema: >-
+          Bakgrund. Namnet är känt i litteraturen (Rig 2004, Ruark-Wahlström), som knyter honom till Rörstrand; fullmakten visar
+          bara en hovtjänst, och den kom efter att Rörstrand skänkts bort. Kopplingen till skolan är alltså obelagd.
+      - rubrik: "Litteraturen om riddarskolan (bara snippets)"
+        vikt: 2
+        kalltyp: litteratur
+        traffar: []
+        forklaring: >-
+          Sjöstrand 1941 s. 233, Stadin 2004 s. 136, Rig 2004 s. 68 (sju lärare), Edlund 1956 s. 242 ("knappt två års
+          verksamhet"), Tidner 1917 s. 203, Niléhn 1983 s. 101 (grundad 1649). Endast Google Books-snippets; inget av det är
+          läst i sin helhet och inget ska citeras som belagt.
+        uppfoljning: "Sjöstrand 1941 i tryck om den blir tillgänglig."
