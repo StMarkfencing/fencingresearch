@@ -1,0 +1,134 @@
+# Rapporter från andra Kör nu-körningen 2026-12-10 kväll (samma två bevakningar, nya spår).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+# Belägg i /mnt/project-files/bevakningar/2026-12-10b/.
+
+rapporter:
+  - id: r-2026-12-10b-medeltida-brev
+    titel: "Medeltida brev om brottning, fäktning och våld: andra körningen (vapen och försvar i Penitentiariets suppliker)"
+    typ: bevakning
+    kalla: gor-en-genomgang-av-alla-medeltida-brev-
+    bevakningar: [gor-en-genomgang-av-alla-medeltida-brev-]
+    datum: "2026-12-10"
+    syfte: >-
+      Bygga vidare på första körningen: gå igenom alla svenska suppliker till Penitentiariet som
+      nämner vapen, och söka i de fornsvenska textkorpusarna efter ord för fäktning.
+    sammanfattning: |-
+      Andra körningen gick systematiskt igenom de svenska supplikerna till påvens botgöringsämbete (SDHK 42000–42750) som nämner svärd, kniv, yxa, lans, käpp eller armborst. Det blev 35 brev, varav 11 inte var med i första körningen och säger något om hur man faktiskt försvarade sig. De bästa: en präst i Åbo 1472 som flydde med sitt lilla svärd hållet över huvudet för att skydda det, vände sig om, tog emot huggen och höll ut i en lång strid ("longo conflictu"); en präst på ett bröllop i Skara stift 1473 som fick en yxa i handen av en bonde just för att parera hugg ("pro reparando ictus"), varpå brudgummens svärdshugg studsade tillbaka i hans eget huvud; och en präst i Linköpings stift 1512 som försökte hålla undan en berusad man med svärdets flatsida ("illius latitudine").
+
+      Ingen av dem nämner fäktmästare, skola eller övning. Men tillsammans ger de en bild av vardagsvapnen i Sverige 1460–1526: korta svärd och knivar som bars till vardags (ett "för att skära bröd", Jönköping 1493), yxan som resvapen "more patrie" (1466), armborst och bössor som slagträn. De bekräftar också att parera hette reparare ictum i dessa texter, vilket redan syntes i Skara 1476.
+
+      De fornsvenska korpusarna (lagar, legender, krönikor, riddarromaner) gav inget nytt utöver det kända: skirma i Didrikskrönikan, Ivan Lejonriddaren och Sju vise mästare. Två små tillägg: Fornsvenska legendariet (1400-talet) använder "skirmara" om den gladiator som kejsarinnan Faustina blev förälskad i, och Bonaventuras betraktelser har "fäktas som en kämpe" i envig. Det stärker att skirmare betydde gladiator eller fäktare.
+
+      Danska och norska diplomatarier (diplomatarium.dk, Diplomatarium Norvegicum) är spärrade från molnet och kunde inte sökas.
+    grupper:
+      - rubrik: "Åbo 1472: svärdet över huvudet, en lång strid"
+        vikt: 3
+        forklaring: >-
+          Prästen Magnus Petri vid Åbo domkyrka anfölls på vägen av borgaren Petrus Benedicti, som
+          falskt anklagade honom för att ha tagit en sporre. Petrus drog svärdet och förföljde
+          honom. Prästen flydde och höll under flykten sitt lilla svärd över huvudet till skydd:
+          "gladiolum suum, quem in fuga pro capitis defensione tenuerat supra caput, ad
+          insequentem se conversus gratia ictus excipiendi eidem layco opponebat et sic longo
+          conflictu vim vi repellendo". Han fick ett sår i vänster hand och sårade angriparen i
+          handen; angriparen dog senare. Supplik 13 april 1472, SDHK 42209.
+        hema: >-
+          En av de få svenska medeltida texter som beskriver ett skydd med svärdet (bladet hållet
+          över huvudet) och en utdragen strid med svärd mot svärd. Det liknar ett högt skydd
+          (hängande eller över huvudet) i fäktböckerna, men det är vår tolkning. Supplikerna är
+          utgivna (Risberg och Salonen, Auctoritate papae, 2008) och använda i forskning om våld,
+          men vi har inte sett ställena i HEMA-litteraturen (sökt på webben och i Wiktenauer).
+        uppfoljning: "Läs Risberg och Salonens kommentar till breven; jämför med Åbo stads och domkapitlets källor om Petrus Benedicti."
+        traffar: [d290fa60997598b5]
+
+      - rubrik: "Parera med yxa och slå med flatsidan: Skara 1473 och Linköping 1512"
+        vikt: 3
+        forklaring: >-
+          Skara stift 1473: på ett bröllop i Hygeseter blev gästerna osams och grep till vapen.
+          Prästen Michael Nicolai höll en yxa som en bonde gett honom "pro reparando ictus illorum,
+          qui se percutere volebant", för att parera huggen. Brudgummen kom med draget svärd mot en
+          gäst; hugget föll på den upplyfta yxan och studsade "ex magno ictu" tillbaka i
+          brudgummens eget huvud. Han dog några dagar senare. SDHK 42225. Linköpings stift 1512:
+          prästen Andreas Ioannis drog sitt svärd och försökte trycka undan en berusad man med
+          flatsidan, "illius latitudine", men träffade honom i armen. SDHK 42472. Strängnäs stift
+          1512: prästen Olavus Erici slog sin dräng med svärdet i skidan, men skidan hade glidit
+          upp en bit. SDHK 42477.
+        hema: >-
+          Visar medvetna sätt att använda vapnet utan att döda: parera med yxa, slå med flatsidan,
+          slå med skidan på. Reparare ictum som ord för parad finns nu i två oberoende brev (1473
+          och 1476).
+        uppfoljning: "Sök reparare/reparando och latitudine/plano gladii i hela SDHK och i Risberg och Salonens register."
+        traffar: [cb3e986e7d5c9627, 13503f0725bb5037, b571e72447a85de0]
+
+      - rubrik: "Vardagsvapen 1460–1526: brödsvärd, resyxa, armborst och bössa"
+        vikt: 2
+        forklaring: >-
+          Jönköping 1493: en franciskan försvarade sig med "parvo gladio, quem secum pro usu panis
+          incidendi deferebat", ett litet svärd han bar för att skära bröd (SDHK 42365). Linköpings
+          stift 1466: en subdiakon bar en liten yxa "propter pericula viarum more patrie" och
+          anfölls av en ryttare med spänt armborst i ena handen och draget svärd i den andra (SDHK
+          42157). Viborg 1478: en franciskan höll ett spänt armborst framför huvudet mot ett
+          svärdshugg, och det gick av (SDHK 42283). Strängnäs stift 1510: en präst tog en bössa
+          (scopetum) i järndelen och slog med träet (SDHK 42458). Linköpings stift 1460: tärningsspel
+          där motparten drog ett vapen ur skidan, "trusile sive pomale" (ordet är oklart), och
+          prästen slog med knivens skaft (SDHK 42121). Skara stift 1526 och Uppsala stift 1523:
+          gästabud och bröllop som slutar med dragna svärd; en klerk försvarade sig med hammare
+          (SDHK 42512, 42504).
+        hema: >-
+          Bakgrund om vilka vapen som bars och hur de användes, inte om fäktkonst. "Trusile sive
+          pomale" är ett okänt ord för ett vapen med skida; värt att reda ut.
+        uppfoljning: "Slå upp trusile/pomale i Du Cange och i Risberg och Salonens kommentar."
+        traffar: [47ec2603875e5789, f459ef6e6302223a, d3eac8b1e7248d5e, 408178c60fd0157c, c6411b4a83a4d2f2, 5a035e9e945dd211, 8c10470c571275e6]
+
+      - rubrik: "Skirmare = gladiator i Fornsvenska legendariet; fäktas som en kämpe"
+        vikt: 1
+        forklaring: >-
+          Fornsvenska legendariet (Codex Bildstenianus, 1400-talets första hälft): kejsarinnan
+          Faustina "fic sot aff ælskogha ens skirmara", blev sjuk av kärlek till en skirmare, och
+          kejsaren lät döda "skimaran". Bonaventuras betraktelser (Codex Bergmannius, 1410–1430):
+          "ville fäktas som en kämpe" i envig. Lästa i Språkbankens fornsvenska textbank.
+        hema: >-
+          Språkligt stöd för att skirmare betydde gladiator/fäktare, som Söderwall säger. Inget
+          nytt om praktiken.
+        uppfoljning: ""
+        traffar: [e6997b7df8e36bdc, 376c27417f45952a]
+    nasta_steg: |-
+      Sök i Risberg och Salonens utgåva och kommentar (Riksarkivet 2008) om den finns digitalt. Begär att diplomatarium.dk och dokpro.uio.no (Diplomatarium Norvegicum) tillåts i miljön, så kan danska och norska brev sökas på skirm/fægt/kæmpe. Sök i Finlands medeltidsurkunder (FMU) efter samma Åbofall.
+
+  - id: r-2026-12-10b-forbisedda-fore-1650
+    titel: "Förbisedda källor före 1650: andra körningen (likpredikningar)"
+    typ: bevakning
+    kalla: sok-systematiskt-efter-forbisedda-kallor
+    bevakningar: [sok-systematiskt-efter-forbisedda-kallor]
+    datum: "2026-12-10"
+    syfte: >-
+      Pröva nya söktermer i MDZ (Fechtboden, Freyfechter, Fechtrappir, Rappir, Fechtschulbrief,
+      Fechtordnung med flera) och kontrollera kandidaterna mot Fencing Guild Sources, Wiktenauer
+      och webben innan något kallas okänt.
+    sammanfattning: |-
+      Nytt spår: likpredikningar. En likpredikan av Felix Bidembach, tryckt i Tübingen 1605, berättar att den unge adelsmannen Carl Wernher von Themar dog i Stuttgart 28 augusti 1605 av ett stick med fäktrapir över höger öga. Han hade varit page hos hertig Fredrik Akilles av Württemberg i sju år, sedan tjänat i sju fjärdedels år i den franska kungens livgarde, och kom tillbaka till Stuttgart för att hälsa på. Två dagar senare ville han på fäktboden visa sin "alten Lehrmeister", som hade lärt honom "die ritterliche Kunst des Fechtens", om han kunde det han lärt förut och vad han lärt sig i Frankrike. Läst på bild (s. 19, bild 23).
+
+      Det är en sällsynt konkret uppgift om fäktundervisning vid ett tyskt hov omkring 1600: en lärmästare som hade undervisat honom under pagetiden, en fäktbod, övning med fäktrapir och en ung adelsman som jämför tysk och fransk skola. Vi har inte hittat fallet i Fencing Guild Sources (katalogen kunde bara läsas till 1540 via WebFetch, och sökningen kräver JavaScript), i Wiktenauer eller på webben. Så den är trolig men inte säkert okänd.
+
+      Övriga nya termer gav mest ordböcker, satirer och kända fäktböcker (Meyer 1570, Schöffers rapirbok Marburg 1620, Wallhausens Kriegskunst zu Pferdt 1616). Fechtschulbrief och Fechtordnung gav inga träffar i MDZ 1500–1650.
+    grupper:
+      - rubrik: "Stuttgart 1605: dödligt rapirstick på fäktboden vid Württembergs hov (likpredikan)"
+        vikt: 3
+        forklaring: >-
+          Felix Bidembach, Kurtze Leichpredigt bey dem Begräbnus des ... Carl Wernhers von Themar
+          (Tübingen: Gruppenbach 1605), s. 19: "daß/ da er mit seinem alten Lehrmeister (welcher
+          jne die ritterliche Kunst des Fechtens hieuor gelehret) sich auff dem Fechtboden
+          versuchē wöllen/ ob er dz jenig/ was er zuuor gelehrnet/ noch vbē köndte/ vñ was er
+          seidhero in Franckreich weitters gelehrnet jme zuweisen/ ist er durch einen vnuersehenen
+          Stich mit dem Fechtrappir vber dem rechten Aug hinein/ so gefahrlich vnd tödtlich
+          verwundet". Han dog inom några timmar. Samma sida: han blev för sju år sedan "für einen
+          Jungen" hos hertig Fredrik Akilles; s. 20: han tjänade "bey der Königlichen Meyestat
+          Leibsquardi" i Frankrike i sju fjärdedels år. MDZ bsb11209964 (Augsburg 4 Bio 700-1271).
+        hema: >-
+          Belägger fäktboden, fäktrapir och en fäktlärare som undervisat en page vid hovet i Stuttgart
+          1605, och att unga adelsmän jämförde det de lärt hemma med fransk undervisning. Lärarens
+          namn står inte. Inte funnen i Fencing Guild Sources (delvis läst), Wiktenauer eller på
+          webben.
+        uppfoljning: "Identifiera Stuttgarthovets fäktmästare 1605 (hovstater i Hauptstaatsarchiv Stuttgart; litteratur om Württembergs Collegium illustre i Tübingen). Sök fler likpredikningar: Gesamtkatalog deutschsprachiger Leichenpredigten (GESA, Marburg) och MDZ med Fechtboden/Fechten/Fechtmeister i titlar som Leichpredigt."
+        traffar: [aa1bf056497bb2f6]
+    nasta_steg: |-
+      Gör likpredikningar till ett eget spår: de har personalia om unga adelsmän och studenter med uppgifter om exercitier (fäktning, ridning, dans) och om olyckor. Sök i MDZ och i Leichenpredigten-katalogen (GESA). Begär att longsword.academy tillåts för curl i miljön så att hela Fencing Guild Sources kan genomsökas.
