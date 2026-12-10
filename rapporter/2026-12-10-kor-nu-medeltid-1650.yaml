@@ -128,14 +128,14 @@ rapporter:
     sammanfattning: |-
       Den här första körningen gick igenom Münchens digitaliseringscentrum (MDZ, Bayerische Staatsbibliothek) med fulltextsökning på Fechtschul, Fechtmeister, Schirmmeister, Marxbrüder och Federfechter i tryck 1400–1650. Sju träffar lästes på sidbild. Inga nya fäktböcker hittades, men flera tryck som inte handlar om fäktning gav konkreta uppgifter om fäktskolor och fäktmästare.
 
-      Det viktigaste är ett nyhetsblad från 1615: "Drey warhafftige trawrige newe Zeitungen". Den tredje visan berättar att knivsmeden och frifäktaren Joachim Zapff dödades på en Fechtschule i Halsbrunner Hof i Nürnberg 18 maj 1615, genomstungen genom vänstra näsborren av vävaren och Marxbrodern Jobst Petermann i "Dolchen vnd Rappier". Fäktmästaren som höll skolan hette Conrad Hardter, Marxbroder, "sonst der alt Sohn genennet". Bladet beskriver också begravningen med omkring 40 fäktare, knivsmedernas skrå och två skolherrar. Vi har inte hittat händelsen i Lochners och Boeschs artiklar om Nürnbergs fäktare eller på webben.
+      Det mest detaljerade är ett nyhetsblad från 1615: "Drey warhafftige trawrige newe Zeitungen". Den tredje visan berättar att knivsmeden och frifäktaren Joachim Zapff dödades på en Fechtschule i Halsbrunner Hof i Nürnberg 18 maj 1615, genomstungen genom vänstra näsborren av vävaren och Marxbrodern Jobst Petermann i "Dolchen vnd Rappier". Fäktmästaren som höll skolan hette Conrad Hardter, Marxbroder, "sonst der alt Sohn genennet". Bladet beskriver också begravningen med omkring 40 fäktare, knivsmedernas skrå och två skolherrar. Tillägg samma dag: trycket är redan känt. Anton Kohutovič har transkriberat och översatt samma visa till engelska (Fencing Guild Sources P418, 19 november 2026), och Werner Ueberschärs register över Nürnbergs fäktare tar upp Zapf och Petermann 18 maj 1615. Fyndet är därför sänkt till vikt 2.
 
       Därtill: Wolffgang Garscher, "der Edlen Knaben Fechtmeister" i kejsar Ferdinand I:s följe i Frankfurt 1562; en fäktskola på slottet i Köpenhamn 2 september 1596 vid Kristian IV:s kröning; Wittenbergs universitetsregler 1573 om att ingen fäktmästare får hålla skola utan rektors tillstånd; en fri fäktskola på Neuer Markt i Magdeburg 1579 där det fäktades "in vielen wehren" tills blodet flöt; krigsskolan i Siegen 1616 med en "Wolgeübte Fechtmeister"; och en jesuitpjäs i München 1641 där fäktmästaren och hans lärpojkar ger en fäktskola på scenen.
 
-      Allt citerat är läst på MDZ:s sidbilder, och utsnitten finns i beläggsmappen. Nästa steg är att söka på namnen (Hardter, Zapff, Petermann, Garscher) i Nürnbergs rådsprotokoll och i hovstaternas listor, och att gå vidare till fler bibliotek (Europeana, HAB Wolfenbüttel, SLUB Dresden, Gallica).
+      Allt citerat är läst på MDZ:s sidbilder, och utsnitten finns i beläggsmappen. Nästa steg är att söka på Garscher i hovstaternas listor, och att gå vidare till fler bibliotek (Europeana, HAB Wolfenbüttel, SLUB Dresden, Gallica).
     grupper:
-      - rubrik: "Nürnberg 18 maj 1615: Joachim Zapff dödad på Conrad Hardters fäktskola i Halsbrunner Hof"
-        vikt: 4
+      - rubrik: "Nürnberg 18 maj 1615: Joachim Zapff dödad på Conrad Hardters fäktskola i Halsbrunner Hof (redan känd)"
+        vikt: 2
         forklaring: >-
           Titelbladet: "Warhaffter Bericht was massen Joachim Zapff von Nürnberg / ein Messerschmid
           vnnd Freyfechter / den 18. Maij Anno 1615. Im Halßbrunner Hoff / durch Jobst Petermann ein
@@ -150,10 +150,15 @@ rapporter:
         hema: >-
           En detaljerad samtida skildring av en Fechtschule med namngiven fäktmästare, två namngivna
           fäktare, vapnen (dolk och rapir), ett tekniskt förlopp (stöt, hugg, blotta, motstöt) och
-          rivaliteten mellan Marxbrüder och Freifechter. Inte i Lochner 1858 eller Boesch 1901 och
-          inte funnen på webben. Wassmannsdorff och Schaer har vi inte gått igenom, så vikten kan
-          bli 5 om händelsen är okänd även där.
-        uppfoljning: "Sök Hardter, Zapff och Petermann i Nürnbergs rådsprotokoll (Ratsverlässe) 1615 och i Staatsarchiv Nürnberg; kontrollera Wassmannsdorff och Schaer (1901); sök fler exemplar av bladet i VD17."
+          rivaliteten mellan Marxbrüder och Freifechter. Redan publicerat: Anton Kohutovič,
+          Fencing Guild Sources P418 (longsword.academy), transkription och engelsk översättning
+          av samma tryck och exemplar, daterad 19 november 2026. Werner Ueberschär,
+          Personenverzeichnis Nürnberger Fechter und Fechtmeister (version 28 oktober 2024),
+          har Zapf och Petermann 18 maj 1615 och ett senare tryck, "Ein Trauriges Klaglied" (1671),
+          enligt Weller 1862. Anders uppger att Keller 2017, s. 77, återger händelsen efter Soden
+          1860 med årtalet 1610 och namnet Kaspar Zapf; det har vi inte kunnat läsa själva.
+          Vikten är sänkt från 4 till 2. Det som är nytt här är bara den svenska översättningen.
+        uppfoljning: "Inget mer behövs för HEMA-forskningen. Möjligen: jämför trycket 1615 med Klaglied-trycket 1671 (Weller nr 514)."
         traffar: [ba9b0e5842d01f73]
 
       - rubrik: "Wolffgang Garscher, de kejserliga ädlingarnas fäktmästare 1562"
