@@ -1,0 +1,219 @@
+# Rapporter från Kör nu-körningen 2026-12-10 kl. 17 (två bevakningar, körda i förväg i stället för 17.07).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+# Belägg (bildutsnitt och brevtexter) i /mnt/project-files/bevakningar/2026-12-10/.
+
+rapporter:
+  - id: r-2026-12-10-medeltida-brev
+    titel: "Medeltida brev om brottning, fäktning och våld: första körningen"
+    typ: bevakning
+    kalla: gor-en-genomgang-av-alla-medeltida-brev-
+    bevakningar: [gor-en-genomgang-av-alla-medeltida-brev-]
+    datum: "2026-12-10"
+    syfte: >-
+      Gå igenom de medeltida breven för att se vad som finns om brottning, fäktning, våld och
+      slagsmål, särskilt sådant som pekar mot fäktning i organiserad form.
+    sammanfattning: |-
+      Inget brev visar fäktning i organiserad form: ingen fäktskola, inget gille och ingen fäktmästare. Det närmaste är ett tillnamn. I ett brev från Husby i Dalarna 1364 står bland vittnena "Niclis skyrmare". Söderwalls medeltidsordbok förklarar skirmare som "fäktare, gladiator", och samma ordbok har "skirmara skole" som översättning av amphiteatrum i en medeltida ordlista. I Stockholm 1405 finns en skomakare kallad "Nicolaus dictus Schermer", vilket är det tyska ordet för samma sak. Båda är namn, inte yrken, men de visar att ordet för fäktare fanns och användes om människor.
+
+      Det rikaste materialet är de svenska suppliker som präster skickade till påvens botgöringsämbete (Penitentiariet) på 1400- och 1500-talet. De berättar i detalj hur striderna gick till: en präst i Västerås stift brottades på skämt med en skolpojke 1498 och skadade honom av misstag, fem unga män i Tuna angrep en dominikan med "gladiis ligneis et ferreis", svärd av trä och järn, omkring 1510, en präst i Strängnäs stift tog emot ett hugg med sitt eget svärd år 1500, en klerk i Skara bar yxa "more patrie" och parerade ett hugg 1476, och studenter vid Uppsala universitet slogs med lans mot stadsborna 1515. Träsvärden är det mest intressanta för HEMA: de pekar på övningsvapen i en svensk sockenmiljö kring 1500.
+
+      Därtill ett påvebrev 1165 om att kyrkan inte godtar tvekamp som bevis, ett privilegium 1252 som skyddar Gotlandsköpmän i Flandern från att utmanas till tvekamp, och Visby 1358 där en häst skänks till ett kloster på villkor att den aldrig lånas ut till tornerspel (hastiludia). Allt citerat är läst i SDHK:s brevtext via Språkbanken (korpus SDHK). Originalbilderna i SDHK går inte att öppna från molnet; skärmbilder av brevtexterna finns i beläggsmappen.
+
+      Sökningen täckte de SDHK-brev som har fulltext i Språkbankens korpus (omkring 3,4 miljoner ord på svenska, latin, tyska med flera språk). Brev som bara finns som regest söktes inte.
+    grupper:
+      - rubrik: "Träsvärd och järnsvärd i Tuna omkring 1510 (supplik till Penitentiariet)"
+        vikt: 3
+        forklaring: >-
+          Dominikanen Magnus Bartholi från Uppsala stift berättar 21 juni 1510 att kaplanen Petrus
+          Ioannis i Tuna först förolämpat honom och nästa dag lät fem unga män anfalla honom:
+          "quinque iuvenes, qui exponentem ipsum gladiis ligneis et ferreis ad caput et tibias
+          pungebantet percutiebant", fem unga män som stack och slog honom mot huvud och ben med
+          svärd av trä och järn. Han flydde, blev förföljd och stack till slut kaplanen med en liten
+          kniv; kaplanen dog. Dominikanen ber om absolution. SDHK 42461.
+        hema: >-
+          Svärd av trä i händerna på unga män i en svensk socken kring 1510 är ett tidigt tecken på
+          övningsvapen. Det säger inget om undervisning, men det är ett av mycket få belägg för
+          träsvärd i Sverige före 1600. Supplikerna är utgivna (Risberg och Salonen, Auctoritate
+          papae, 2008) och har studerats för våldets språk (en uppsats vid Åbo universitet), men vi
+          har inte sett detta ställe i HEMA-litteraturen.
+        uppfoljning: "Läs Risberg och Salonens utgåva (Riksarkivet 2008) för kommentaren till brevet och vilken Tuna som avses. Sök gladius ligneus och träsvärd i domböcker och räkenskaper 1500–1600."
+        traffar: [ece213704d130ed6]
+
+      - rubrik: "Niclis skyrmare, vittne i Husby 1364, och Nicolaus Schermer i Stockholm 1405"
+        vikt: 3
+        forklaring: >-
+          I ett köpebrev från (Dala-)Husby 13 april 1364 nämns bland vittnena "Niclis skyrmare"
+          (SDHK 8499). Söderwalls ordbok över svenska medeltidsspråket har skirmare = "fäktare,
+          gladiator" (belagt i Codex Bildstenianus) och "skirmara skole" = amphiteatrum i en
+          ordlista (GU C 20). I Stockholm 1405 är "Nicolao dicto Schermer sutore", en skomakare som
+          kallas Schermer, vittne till ett notariatsinstrument (SDHK 16504); schermer/schirmer är
+          det tyska ordet för fäktare.
+        hema: >-
+          Det är tillnamn, inte titlar, och vi vet inte varför männen fick dem. Men "skyrmare" 1364 är
+          det äldsta svenska belägg för ordet fäktare som verktyget hittat, och det står på en
+          person i Dalarna. Ordet skirma (fäkta) var redan känt från Didrikskrönikan och Ivan
+          Lejonriddaren. Inget av namnen har vi sett i HEMA-litteraturen. Söderwalls uppgift är läst
+          i en digital utgåva av ordboken, inte på bild.
+        uppfoljning: "Läs Söderwall (skirmare, skirmara skole) på bild i Runeberg-utgåvan; leta upp ordlistan GU C 20 och se om skirmara skole står där. Sök fler personer med tillnamnet skirmare/skyrmare i SDHK:s register."
+        traffar: [f1d624be9257c812, 8d616fc1122d3088]
+
+      - rubrik: "Brottning på skämt, parader och svärdsstrider i supplikerna 1476–1517"
+        vikt: 3
+        forklaring: >-
+          1498: prästen Johannes Petri i Västerås stift har "causa ioci", på skämt, brottats med
+          skolpojken Nicolaus Andree ("luctatus fuisset seu cumillo dimicasset") och skadat honom
+          i benet; pojken dog fyra månader senare (SDHK 42410). 1500: prästen Nicolaus Magni i
+          Strängnäs stift tog emot motståndarens hugg med sitt eget svärd ("suo ense susciperet")
+          men blev huggen i armen bakifrån (SDHK 42423). 1476: en klerk i Skara bar yxa "more patrie
+          causa defensionis" och slog en lekman "non animo vulnerandi sed ictum reparandi", för att
+          avvärja ett hugg (SDHK 42265). 1517: prästen Laurentius Olavi i Åbo stift började slåss
+          med svärd ("mutuo gladiis suis dimicare"), efter att de först slitit varandra i håret, och
+          stack motståndaren i bröstet (SDHK 42494). 1493: en dominikan i Visby försvarade sig med
+          "parvo gladio" (SDHK 42367). 1515: studenter vid Uppsala universitet slogs med lans mot
+          stadsbor (SDHK 42487).
+        hema: >-
+          Berättelserna är skrivna för att visa självförsvar och är därför detaljerade om vem som
+          slog först och hur. De visar vilka vapen präster och studenter bar (yxa, svärd, kniv,
+          lans) och att brottning på lek var vanligt nog att nämnas. Ingen undervisning nämns.
+          Materialet är utgivet 2008 och använt i forskning om våld, men vi har inte sett det i
+          HEMA-litteraturen.
+        uppfoljning: "Gå igenom alla svenska suppliker i Auctoritate papae efter lek, brottning och övningar; jämför med Salonens studier av våld i penitentiariematerialet."
+        traffar: [c878b652d9c0225e, defeaca9b80df005, b161400323e2419a, ba545c52412a5875, 8b504a006f156af7, f5d731ff0f188cb1]
+
+      - rubrik: "Tornerspel i Visby 1358"
+        vikt: 2
+        forklaring: >-
+          Visbys borgmästare Johannes Kosfelt skänker 16 november 1358 en god häst till bröderna
+          (klosterbröderna i Visby) "sub tali condicione vt equus ille nec pro hastiludijs vel alijs lusibus
+          ... alicui penitus concedatur", på villkor att hästen aldrig lånas ut till tornerspel eller
+          andra lekar (SDHK 7480).
+        hema: >-
+          Visar att tornerspel (hastiludia) var en känd företeelse i Visby, så att man behövde
+          utesluta dem. Det är riddarlekar till häst, inte fäktning till fots.
+        uppfoljning: "Sök hastilud*, tornei* och 'dust' i Visby stads och Hansans källor."
+        traffar: [5d834bcf95c056b8]
+
+      - rubrik: "Tvekamp som rättsmedel: påvebrevet 1165 och Flandernprivilegiet 1252"
+        vikt: 2
+        forklaring: >-
+          Påvebrevet 1165 (SDHK 209) säger att kyrkan inte godtar järnbörd, vattenprov eller "duellum,
+          quod monomachia dicitur". Privilegiet 1252 för köpmän som besöker Gotland (SDHK 663) lovar
+          att "nullus mercatorum in comitatu Flandrensi duello provocetur".
+        hema: >-
+          Bakgrund till den rättsliga tvekampen. Kända texter.
+        uppfoljning: ""
+        traffar: [0c023049535a5aa9, e5a4fdf399dc9eff]
+
+      - rubrik: "Gladiator som hantverkare (Lund 1288, Uppsala 1305) och böter för sår och slag (Växjö 1347)"
+        vikt: 1
+        forklaring: >-
+          "Duas tabernas gladiatorum" i Lund 1288 och "Thidhemannus gladiator" bland skräddare, bagare
+          och smeder i Uppsala 1305 är troligen svärdfejare (svärdsmakare), inte fäktare. I Växjö 1347
+          fick en man jord "firi saar ok bardagæ", som ersättning för sår och slag. Brus för
+          fäktningen; tillnamn som Swærdh, Holmger och Kæmpe likaså.
+        hema: ""
+        uppfoljning: ""
+        traffar: [fb9452cebcdf4c6b, c41c664163362b26, 10add589ad8f4ac7]
+
+  - id: r-2026-12-10-forbisedda-fore-1650
+    titel: "Förbisedda källor till europeisk fäktning före 1650: första körningen"
+    typ: bevakning
+    kalla: sok-systematiskt-efter-forbisedda-kallor
+    bevakningar: [sok-systematiskt-efter-forbisedda-kallor]
+    datum: "2026-12-10"
+    syfte: >-
+      Systematisk sökning efter förbisedda källor till fäktningens historia före 1650 i
+      digitaliserade samlingar: okända fäkttexter, fäktmästare, undervisning, skolor och
+      fäktningens organisation.
+    sammanfattning: |-
+      Den här första körningen gick igenom Münchens digitaliseringscentrum (MDZ, Bayerische Staatsbibliothek) med fulltextsökning på Fechtschul, Fechtmeister, Schirmmeister, Marxbrüder och Federfechter i tryck 1400–1650. Sju träffar lästes på sidbild. Inga nya fäktböcker hittades, men flera tryck som inte handlar om fäktning gav konkreta uppgifter om fäktskolor och fäktmästare.
+
+      Det viktigaste är ett nyhetsblad från 1615: "Drey warhafftige trawrige newe Zeitungen". Den tredje visan berättar att knivsmeden och frifäktaren Joachim Zapff dödades på en Fechtschule i Halsbrunner Hof i Nürnberg 18 maj 1615, genomstungen genom vänstra näsborren av vävaren och Marxbrodern Jobst Petermann i "Dolchen vnd Rappier". Fäktmästaren som höll skolan hette Conrad Hardter, Marxbroder, "sonst der alt Sohn genennet". Bladet beskriver också begravningen med omkring 40 fäktare, knivsmedernas skrå och två skolherrar. Vi har inte hittat händelsen i Lochners och Boeschs artiklar om Nürnbergs fäktare eller på webben.
+
+      Därtill: Wolffgang Garscher, "der Edlen Knaben Fechtmeister" i kejsar Ferdinand I:s följe i Frankfurt 1562; en fäktskola på slottet i Köpenhamn 2 september 1596 vid Kristian IV:s kröning; Wittenbergs universitetsregler 1573 om att ingen fäktmästare får hålla skola utan rektors tillstånd; en fri fäktskola på Neuer Markt i Magdeburg 1579 där det fäktades "in vielen wehren" tills blodet flöt; krigsskolan i Siegen 1616 med en "Wolgeübte Fechtmeister"; och en jesuitpjäs i München 1641 där fäktmästaren och hans lärpojkar ger en fäktskola på scenen.
+
+      Allt citerat är läst på MDZ:s sidbilder, och utsnitten finns i beläggsmappen. Nästa steg är att söka på namnen (Hardter, Zapff, Petermann, Garscher) i Nürnbergs rådsprotokoll och i hovstaternas listor, och att gå vidare till fler bibliotek (Europeana, HAB Wolfenbüttel, SLUB Dresden, Gallica).
+    grupper:
+      - rubrik: "Nürnberg 18 maj 1615: Joachim Zapff dödad på Conrad Hardters fäktskola i Halsbrunner Hof"
+        vikt: 4
+        forklaring: >-
+          Titelbladet: "Warhaffter Bericht was massen Joachim Zapff von Nürnberg / ein Messerschmid
+          vnnd Freyfechter / den 18. Maij Anno 1615. Im Halßbrunner Hoff / durch Jobst Petermann ein
+          Weber vnd Marxbruder / Im Dolchen vnd Rappier ist erstochen worden". Visan (bild 7–8): "Wol
+          an dem Auffarts tage / in dem Halßbrunner Hof / als der Fechtmeister auffzoge / ... warde
+          Conrad Hardter genennet / der damals hielt die Schul / ein Marxbruder erkennet / sonst der
+          alt Sohn genennet". Först gick trumpetmakaren Hans Müller och Zapff "drey gäng mit
+          Fechters Namen". Sedan trädde Marxbrodern fram: Zapff "zierlich thet stossen ... haut
+          darnach / gab ein blosen", och Petermann stack honom "Ins linck Naßloch ... das hirn da
+          durch hat". Begravningen 20 maj: knivsmederna bar honom, "die Fechters Namen tragen /
+          wurden bey 40. zehlt", två "Schulherren" och över 400 borgare följde.
+        hema: >-
+          En detaljerad samtida skildring av en Fechtschule med namngiven fäktmästare, två namngivna
+          fäktare, vapnen (dolk och rapir), ett tekniskt förlopp (stöt, hugg, blotta, motstöt) och
+          rivaliteten mellan Marxbrüder och Freifechter. Inte i Lochner 1858 eller Boesch 1901 och
+          inte funnen på webben. Wassmannsdorff och Schaer har vi inte gått igenom, så vikten kan
+          bli 5 om händelsen är okänd även där.
+        uppfoljning: "Sök Hardter, Zapff och Petermann i Nürnbergs rådsprotokoll (Ratsverlässe) 1615 och i Staatsarchiv Nürnberg; kontrollera Wassmannsdorff och Schaer (1901); sök fler exemplar av bladet i VD17."
+        traffar: [ba9b0e5842d01f73]
+
+      - rubrik: "Wolffgang Garscher, de kejserliga ädlingarnas fäktmästare 1562"
+        vikt: 3
+        forklaring: >-
+          I förteckningen över dem som kom med kejsar Ferdinand I till valet och kröningen i
+          Frankfurt 24 oktober 1562 står, efter ädlingarnas tuktmästare och underpreceptor:
+          "Wolffgang Garscher der Edlen Knaben Fechtmeister." (VD16 ZV 18108, bild 12; rubriken på
+          bild 9.)
+        hema: >-
+          En namngiven fäktmästare vid kejsarhovet, anställd för pagerna. Vi har inte hittat namnet
+          på Wiktenauer eller på webben. Han är en tidig motsvarighet till hovfäktmästarna i Sverige
+          på 1600-talet.
+        uppfoljning: "Sök Garscher i Wiens hovstatlistor (Hofstaatsverzeichnisse, Hofzahlamtsbücher) 1550–1570."
+        traffar: [f67c2a3d312af2d0]
+
+      - rubrik: "Fäktskola på slottet i Köpenhamn vid Kristian IV:s kröning 1596"
+        vikt: 3
+        forklaring: >-
+          I beskrivningen av kröningen, "Angefangen anno 1596. Den 26. Augusti zu Koppenhagen" (bild
+          132), står: "Den 2. Septembris. Wardt im Schloß eine Fechtschul gehalten. Den 3. Septembris.
+          Ist ein Ring rennen gehalten." (bild 136). Trycket är en tysk krönika över de danska
+          kungarna, 1616.
+        hema: >-
+          En Fechtschule vid det danska hovet 1596, alltså i Norden och före de första kända
+          fäktmästarna i Sverige. Uppgiften är kort och säger inte vilka som fäktades. Kröningsfesterna
+          är välkända, men fäktskolan har vi inte sett nämnd i HEMA-litteraturen.
+        uppfoljning: "Sök danska beskrivningar av kröningen 1596 och Rigsarkivets hovräkenskaper för namn på fäktarna."
+        traffar: [72884393dcb5801e]
+
+      - rubrik: "Wittenberg 1573: ingen fäktmästare får hålla skola utan rektors tillstånd"
+        vikt: 3
+        forklaring: >-
+          Universitetets regler, avsnittet "Von den Fechtern": man har funnit att "aus den Fecht
+          Schulen allerley vnrhat entstehet", och därför får ingen fäktmästare sätta upp en
+          "Lere schule" utan rektors vetskap, och ingen får hålla "eine offene / freie Fechtschule"
+          utan tillstånd av alla tre domstolarna i staden: ämbetet, rektor och borgmästaren.
+        hema: >-
+          Visar att fäktmästare höll lärskolor för studenter i Wittenberg och att universitetet
+          började reglera dem 1573. Det är förebilden för hur svenska universitet senare anställde
+          fäktmästare. Universitetsreglerna kan vara kända i tysk forskning; vi har inte kontrollerat.
+        uppfoljning: "Kontrollera om stadgan är citerad i litteraturen om fäktning vid tyska universitet."
+        traffar: [ec39384b49b4bdd5]
+
+      - rubrik: "Magdeburg 1579: fri fäktskola på torget vid Joachim Fredriks intåg"
+        vikt: 2
+        forklaring: >-
+          Vid administratorn Joachim Fredriks intåg hölls "auff den Newen Marckt ... eine freye
+          Fechtschul", där furstarnas drabanter, stadens invånare och "frembde Fechter" fäktades
+          "in vielen wehren ... bis das Blut hernacher gangen". De som inte blev slagna fick pris.
+        hema: "Typisk skildring av en fäktskola vid en furstlig fest. Bakgrund."
+        uppfoljning: ""
+        traffar: [1730ae8ddbe311b6]
+
+      - rubrik: "Siegen 1616 och München 1641: fäktmästare i krigsskola och skolteater"
+        vikt: 2
+        forklaring: >-
+          Programmet för krigsskolan i Siegen 1616 lovar en "Wolgeübten Fechtmeister" och en
+          beridare. I jesuitgymnasiets pjäs Filius Prodigus i München 1641: "Gymnastes cum discipulis
+          parat ludos gladiatorios ... der Fechtmaister beraitet mit seinen Lehrjungen ein Fechtschul".
+        hema: "Krigsskolan i Siegen är känd i militärhistorien. Skolpjäsen visar att fäktskolan var så välbekant att den spelades på scen. Bakgrund."
+        uppfoljning: ""
+        traffar: [0291cabbbe2d57e2, af4a0a934f50a231]

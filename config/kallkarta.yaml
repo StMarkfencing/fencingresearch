@@ -5,7 +5,7 @@ kallor:
   - {id: ra-nad, grupp: Arkiv i Sverige, namn: "Riksarkivet, arkivförteckningar (NAD)", url: "https://sok.riksarkivet.se/", automatisk: ja,
      beskrivning: "Förteckningar över alla arkiv, även landsarkiv och enskilda arkiv. Hittar volymer som handlar om fäktning även när texten inte är tolkad."}
   - {id: ra-sdhk, grupp: Arkiv i Sverige, namn: "Svenskt Diplomatariums huvudkartotek (SDHK)", url: "https://sok.riksarkivet.se/sdhk", automatisk: delvis,
-     beskrivning: "Medeltidsbrev fram till 1540 med regester och ofta fulltext. Viktigt för gillen och skråväsen under medeltiden."}
+     beskrivning: "Medeltidsbrev fram till 1540 med regester och ofta fulltext. Viktigt för gillen och skråväsen under medeltiden. Webbsidan är spärrad från molnet, men brevtexterna går att söka i Språkbanken Korp (korpusarna SDHK-SVENSKA, -LATIN, -TYSKA, -OVRIGT, -NORSKA, med text_id = SDHK-nr). Hittad av bevakningen om medeltida brev 2026-12-10."}
   - {id: ra-rakenskaper, grupp: Arkiv i Sverige, namn: "Kammararkivet och hovets räkenskaper", url: "https://sok.riksarkivet.se/", automatisk: delvis,
      beskrivning: "Slottsräkenskaper, hovförtäring och avlöningslistor där fäktmästare och exercitiemästare fick lön. Delvis tolkade, i övrigt bildläsning."}
   - {id: stockholm, grupp: Arkiv i Sverige, namn: "Stockholms stadsarkiv", url: "https://sok.stadsarkivet.stockholm/", automatisk: delvis,
