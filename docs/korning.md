@@ -53,7 +53,8 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
 ## A. Sökkön (varje timme 08–22)
 
 1. Exportera `sokningar` och `bevakningar`. Om ingen sökning har `status: "väntar"` och
-   ingen bevakning har `kor_nu: "väntar"`, avsluta utan att skriva något.
+   ingen bevakning har `kor_nu: "väntar"`, komplettera äldre fynd (se *Fälten för varje
+   fynd*) och avsluta sedan.
    Bevakningar med `kor_nu: "väntar"` har Anders beställt med knappen Kör nu: se avsnittet
    *Kör nu* nedan. Ta dem först.
 2. Sätt varje väntande sökning till `status: "pågår"` (update med if_version).
@@ -117,8 +118,9 @@ Så skrivs rapporten:
 - `sammanfattning`: 2 till 4 stycken. Börja med svaret på sökningens syfte, även om svaret
   är att inget hittades. Lyft de viktigaste spåren och säg vad de kan användas till.
 - Allt brus i en eller två grupper med vikt 1 och en mening om varför det är brus.
-- Varje grupp med vikt 2 eller mer blir ett fynd med en egen sida på sajten. För vikt 3 och
-  högre ska gruppen också ha:
+- Varje grupp med vikt 2 eller mer blir ett fynd med en egen sida på sajten och ska ha fälten
+  i *Fälten för varje fynd* nedan (`kalla_info`, `citat`, `oversattning`, `kontroll`).
+  `fr.rapport` varnar när de saknas. För vikt 3 och högre ska gruppen också ha:
   - `utdrag`: ett längre sammanhängande utdrag ur källan (hela stycket, brevet eller kapitlet,
     inte bara träffraden). För Korp: hämta större kontext via API:t
     (`https://ws.spraakbanken.gu.se/ws/korp/v8/query`, `default_context=8 sentence`).
@@ -126,6 +128,42 @@ Så skrivs rapporten:
   - `oversattning`: översättning av utdraget till modern svenska, [?] vid osäkra ställen.
   - `kontext`: 2 till 4 stycken om källan (typ, datering, utgåva), personerna, orden och
     fäkttermerna i sin tid, och vad det betyder för fäktningens historia.
+
+### Fälten för varje fynd
+
+Fyndarkivet visar de senast inkomna fynden först och markerar nya fynd efter vikt. Varje
+fynd ska gå att förstå utan förkunskaper, så varje grupp med vikt 2 eller mer har:
+
+- `citat`: det viktigaste stället ordagrant i originalspråket, som det faktiskt står i källan
+  (läst på bild när det går). Kortare än `utdrag`. Utelämna fältet hellre än att gissa.
+- `oversattning`: citatet (eller utdraget) på modern svenska, [?] vid osäkra ställen. Är
+  källan redan på modern svenska: skriv det.
+- `kalla_info`: fyra korta svar på vanlig svenska:
+  - `vad`: vad det är för slags källa (ett kungligt brev, en räkenskap, ett domboksprotokoll,
+    en tryckt bok, en kyrkmålning) och vad den användes till.
+  - `nar`: när den skrevs eller trycktes, så exakt som källan säger.
+  - `vem`: vem som skrev, utfärdade eller förde den. "Framgår inte" om det inte går att se.
+  - `var`: var den finns i dag: arkiv eller bibliotek, referens och bildnummer.
+- `kontroll`: hur säkert det är, i en eller två meningar med orden *belagt* (läst i källan,
+  helst på bild), *tolkning* (vår slutsats) och *okontrollerat* (AI-tolkad text som inte
+  lästs på bild, eller uppgifter ur litteratur som inte kontrollerats).
+
+Hitta aldrig på något av detta. Står det inte i källan eller underlaget: skriv "Framgår inte".
+
+**Komplettering av äldre fynd.** Äldre fynd saknar ofta fälten. De ligger då i samlingen
+`fyndinfo`, med id `<rapport-id>__<index>` för en rapportgrupp och `f__<fynd-id>` för ett
+sparat fynd, och fälten `rubrik` (de 30 första tecknen av fyndets rubrik, som kontroll),
+`citat`, `oversattning`, `kontext`, `utdrag`, `utdrag_kalla`, `kalla_info` och `kontroll`.
+Sidan fyller bara i det som saknas i själva gruppen. Saknas `kalla_info` visar sidan arkiv
+och datum ur träffarna; öppnas ett fynd utan översättning låter sidan Claude göra ett
+okontrollerat utkast. När sökkön inte har något i kö (A1) ska den exportera `rapporter`,
+`fynd`, `fyndinfo` och `traffar` och i stället komplettera upp
+till 10 fynd, nyaste och viktigaste först: de som saknar `fyndinfo` eller vars
+`kontroll` säger att texten är skriven av Claude på sidan. Läs källan (bilden för
+Riksarkivet), skriv fälten ovan med `merge` och sätt `kontroll` efter vad som faktiskt
+lästs. Skriv inget annat i databasen den timmen.
+
+Vilka fynd som Anders sett ligger i `installningar/sedda` (`ids`). Rör inte den.
 
 ### Vikt
 
