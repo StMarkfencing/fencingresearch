@@ -49,9 +49,11 @@ def bygg(rapportfil: Path, traffar: dict[str, dict]):
                     saknas.append((r["id"], pref, "dubblett i " + sedda[m[0]]))
                 sedda[m[0]] = r["id"]
                 ids.append(m[0])
-            grupper.append({"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
-                            "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
-                            "traffar": ids})
+            grupp = {k: (v.strip() if isinstance(v, str) else v) for k, v in g.items() if k != "traffar"}
+            grupp.update({"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
+                          "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
+                          "traffar": ids})  # övriga fält (utdrag, oversattning, kontext, kalltyp ...) följer med
+            grupper.append(grupp)
         grupper.sort(key=lambda g: -g["vikt"])
         doc = {k: r.get(k, "") for k in ("titel", "typ", "kalla", "datum", "syfte", "sammanfattning")}
         doc["bevakningar"] = r.get("bevakningar") or ([r["kalla"]] if r.get("typ") == "bevakning" else [])
