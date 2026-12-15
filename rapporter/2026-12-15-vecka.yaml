@@ -1,0 +1,662 @@
+# Veckobevakningen 15 december 2026 (måndagens körning, avbruten och återupptagen 15 dec).
+rapporter:
+- id: r-2026-12-15-faktmastare-fore-1800
+  titel: 'Veckobevakning: överfallet i hovets fäktsal 1737, de Marets död 1741 och efterträdaren de Bada 1742, fäktmästaren som sakkunnig'
+  typ: bevakning
+  kalla: faktmastare-fore-1800
+  bevakningar:
+  - faktmastare-fore-1800
+  datum: '2026-12-15'
+  syfte: 'Kartlägga alla fäktmästare i Sverige före 1800: namn, anställning, undervisning, konflikter och efterlämnade papper.'
+  sammanfattning: 'Veckans stora nyhet är att Riksarkivet har AI-tolkat Övre och Nedre borgrättens protokoll (1690–1775). Borgrätterna
+    dömde hovets folk, och där syns hovfäktmästarna som parter, vittnen och sakkunniga. Startorden gav 41 nya träffar, och de viktigaste
+    är lästa på bild.
+
+
+    Viktigast (vikt 4): den 9 mars 1737 kom hovpager och hovjunkare in i hovfäktmästaren Pierre de Marets fäktsal, där floretterna hängde
+    på väggen; när de Maret vägrade fäkta med baron Falckenberg drogs värjor och det blev slagsmål. Pagerna kallas "De Marets Scholarer".
+    De Maret dog den 10 december 1741, och kapten Emanuel Fredrich de Bada antogs som fäktmästare den 28 maj 1742, ett namn som inte
+    finns i HEMA-litteraturen. Dessutom gav fäktmästaren Noël Grange ett sakkunnigutlåtande om stinget och kläderna när husaren Ladani
+    dödades vid Strömsholm.
+
+
+    Grange var dessutom Porats svärson och ärvde honom; han var död 1732. Ett rådsprotokoll 1714 citerar fäktmästarens regel att alltid
+    skydda "hiärtat och ögonen". Registerposterna om Grubb, Åbo och Boy är i stort sett kända.'
+  grupper:
+  - rubrik: Hovpagerna överfaller hovfäktmästaren Pierre de Maret i fäktsalen, 9 mars 1737
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - 3974a3eff994b708
+    - 1f93a2559039f371
+    - 1bc6aef4c9a8f91a
+    forklaring: 'Nedre borgrättens protokoll 29 mars 1737 (SE/RA/56113/A I/1, s. 26–28). Hovfäktmästaren Pierre de Maret har stämt hovjunkaren
+      baron Ulrich Scheffer för att denne den 9 mars "i följe med 6 andre personer" kommit in till honom "på Fächt Salen" i "ett ganska
+      wredt och ifrigt mod" och överfallit honom "med hugg och slag samt skiälsord". De Maret säger att de ville "Assassinera" honom.
+
+      Två pager hörs utan ed trots att Scheffer invänder att de är omyndiga "och dessutan De Marets Scholarer". Pagen baron Fredrich
+      Sparre, 11 år, kom in genom dörren och såg de Maret stå vid fönstret med de andra omkring sig. Pagen baron Gustaf Horn, 16 år,
+      berättar att när de kom in på fäktsalen tog baron Falckenberg "en Florett af wäggen och böd Fächtmästaren, men De Maret wille
+      intet fächta med honom". Falckenberg drog då sin värja; de Maret sprang efter en stång, satte den ifrån sig, tog en florett och
+      slog Falckenberg över axlarna, och tog sedan stången igen. En Axelson viskade så högt att alla hörde att han var en "hundsfott";
+      de Maret slog honom med stången i huvudet, Axelson slog tillbaka med händerna och Scheffer höll fast de Maret. "Alle talte då
+      Fransyska", så Horn förstod inte skällsorden; de Maret säger att de kallade honom "Jean Foutre". Enligt Horn var ingen arg "förr
+      än De Maret nekade at fächta".
+
+      Läst på bild (uppslagen A0070660_00032 till 00034). Två ord är osäkra: det Scheffer höll med läses "kläppen" eller "käppen" [?].'
+    hema: 'Nytt. Hovfäktmästaren Pierre de Maret är känd ur riksregistraturet (fullmakt 1698 för Dorpat, hovet från 1712), men detta
+      är den första skildringen av hans fäktsal: en sal vid hovet med floretter på väggen, där hovets pager var hans elever ("Scholarer"),
+      där man talade franska och där en utmaning att fäkta med florett kunde gå över i ett slagsmål med värja och stång. Ingenting om
+      de Maret finns på Wiktenauer (sökt 15 dec).'
+    uppfoljning: Läs resten av målet och resolutionen (A0070660_00035–00037, och s. d. 'Resolution emellan Hof Fächtmästaren Pierre
+      de Maret och HofJunckaren Baron Scheffer'). Sök var fäktsalen låg (slottet eller stallet) i hovstatens räkenskaper.
+    utdrag: 'Anno 1737 den 29 Martii. Kongl. Undre Borg Rätt. [...] Företogs ett hit remitterat och instämt måhl emellan Hof Fächt-Mästaren
+      Pierre de Maret och Hof Junckaren Baron Ulrich Scheffer ang:de den förrut deröfwer anförda klagomåhl, at H:r Hof Junckaren Bar:
+      Scheffer skall d. 9 näst[l.] Martii i följe med 6 andre personer hafwa kommit in til honom på Fächt Salen uti ett ganska wredt
+      och ifrigt mod och honom med hugg och slag samt skiälsord öfwerfallit. [...]
+
+      Pagen Baron Gustaf Horn inkallades, dess, som är på 16de åhret gammal, och har en gång warit til Herrans Nattward, berättade,
+      at han war tilstädes, när de kommo på Fächtsalen, då Baron Falckenberg tog en Florett af wäggen och böd Fächtmästaren, men De
+      Maret wille intet fächta med honom. Falckenberg drog då ut sin wärja, men De Maret sprang efter en stång, doch satte han den ifrån
+      sig och tog en Florett, hwarmed han slog Falckenberg öfwer axlarne, satte sedan Floretten ifrån sig, tog til stången och höll
+      den i handen, då kom en wid namn Axelson och wiskade honom i örat, at han wore en hundsfott, hwilket han giorde så högt, at alla
+      det hörde. De Maret slog honom med stången i hufwudet, men Axelson tog af honom stången och kastade bort den, och slog honom med
+      händerna, då kom Hofjunckaren Baron Scheffer och höll De Maret med kläppen [?]. Alle talte då Fransyska, som Bar: Horn intet förstår
+      [...]. Kongl. Rätten frågade, om de woro onde eller wrede, när de kommo in? Horn Sv. Ney, intet förr än De Maret nekade at fächta.'
+    utdrag_kalla: Nedre borgrätten, protokoll i renskrift 1737, SE/RA/56113/A I/1, s. 26–28, bilder A0070660_00032–00034. Egen läsning
+      av bilden (Riksarkivets ALTO-text gav 403 från molnet).
+    oversattning: 'Den 29 mars 1737 i Kunglig nedre borgrätten [...] togs upp ett mål mellan hovfäktmästaren Pierre de Maret och hovjunkaren
+      baron Ulrich Scheffer om klagomålet att baron Scheffer den 9 mars med sex andra personer kommit in till honom i fäktsalen mycket
+      arg och upphetsad och överfallit honom med hugg och slag och skällsord. [...]
+
+      Pagen baron Gustaf Horn, som går på sitt sextonde år och har gått till nattvarden en gång, kallades in och berättade att han var
+      där när de kom in i fäktsalen. Baron Falckenberg tog då en florett från väggen och utmanade fäktmästaren, men de Maret ville inte
+      fäkta med honom. Falckenberg drog då sin värja, men de Maret sprang efter en stång; han ställde ändå ifrån sig den och tog en
+      florett, som han slog Falckenberg över axlarna med. Sedan lade han ifrån sig floretten och tog stången igen. Då kom en som hette
+      Axelson och viskade i hans öra att han var en hundsfott, så högt att alla hörde det. De Maret slog honom i huvudet med stången,
+      men Axelson tog stången ifrån honom, kastade bort den och slog honom med händerna. Då kom hovjunkaren baron Scheffer och höll
+      fast de Maret med käppen [?]. Alla talade då franska, som baron Horn inte förstår [...]. Rätten frågade om de var arga när de
+      kom in. Horn svarade: nej, inte förrän de Maret vägrade att fäkta.'
+    kontext: 'Nedre borgrätten dömde i mål mellan hovets betjänte (Övre borgrätten i mål som rörde högre hovfolk). Protokollen är nyss
+      AI-tolkade av Riksarkivet och har inte använts i HEMA-forskningen förut. Pagerna var unga adelsmän vid hovet, och fäktning hörde
+      till deras uppfostran; att de kallas de Marets "Scholarer" visar att hovfäktmästaren undervisade dem.
+
+      Floretten är övningsvärjan med knapp; att den hängde på väggen och att en elev kunde ta ned den och "böda" (bjuda) fäktmästaren
+      visar hur en fäktsal såg ut och fungerade 1737. Att alla talade franska passar med att de Maret var fransman och att värjfäktningen
+      vid hovet var fransk.
+
+      Händelsen visar också gränsen mellan övning och allvar: när mästaren vägrade fäkta med floretten drogs en skarp värja.'
+  - rubrik: Fäktmästaren Noël Grange som sakkunnig om stinget när husaren Ladani dödades vid Strömsholm
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - 181da93e495c7805
+    forklaring: 'Övre borgrättens registratur (SE/RA/56112/B/1, 1690–1739, bild A0070588_00266, med föregående uppslag 00265). Målet
+      gäller husaren Ladani, som dog natten till 27 februari efter en strid med Beringer vid Strömsholm. Ladani hade länge retat och
+      förolämpat Beringer och sökte "revange". När de kom ut drog Ladani "i största hastighet" värjan och gick "med stor ifwer" på Beringer,
+      som vek undan, höll värjan för sig "och med den endast sökt att parera" och till slut drog sig mot ett plank. Domstolen bygger
+      då på ett utlåtande från fäktmästaren: "efter fächtmästaren Noels Granges och här om i anledning af stingets och dhe besichtigade
+      klädernes beskaffenhet gifne betänkande" skulle Ladani själv ha löpt på Beringers värja och tillfogat sig stinget. Livmedicus
+      von Horn och fältskären Wolf gav också attest om såret.
+
+      Läst på bild, men handstilen är svår; årtalet syns inte på de två uppslagen [?].'
+    hema: 'Nytt. En fäktmästare används som teknisk sakkunnig i ett dråpmål: han bedömer utifrån stickets läge och hålen i kläderna
+      hur stöten kommit till. Det visar att fäktmästarens kunskap räknades som expertis om hur en värjstrid går till. Noël Grange är
+      känd som hovfäktmästare från 1704, men inte i denna roll.'
+    uppfoljning: Läs uppslagen före 00265 för datum och parter; leta efter Granges skriftliga betänkande i akten (Övre borgrättens handlingar)
+      och efter målet i hovrättens protokoll.
+    utdrag: '[...] gått hastigt på Beringer som undanwikit och änteligen emot ett plank sig dragit, därest Ladani, efter fächtmästaren
+      Noels Granges och här om i anledning af stingets och dhe besichtigade klädernes beskaffenhet gifne betänkande, skall sielf lupit
+      [?] på Beringers wärja, då han lagat [?] sig att förswara, och således skall sielf tillfogat sig sitt sting och sår, som doch
+      efter besichtnings attesten ey i sig sielf warit [dödeligit], utan af den igenom Ladanis wårdslöshet [...] dödeligit blifwit.'
+    utdrag_kalla: Övre borgrätten, registratur (expeditioner) 1690–1739, SE/RA/56112/B/1, bild A0070588_00266, högra sidan. Egen läsning,
+      osäkra ord markerade.
+    oversattning: '[...] gått hastigt på Beringer, som vek undan och till slut drog sig mot ett plank, där Ladani, enligt det utlåtande
+      som fäktmästaren Noël Grange gett utifrån hur sticket och de besiktigade kläderna såg ut, ska ha sprungit [?] på Beringers värja
+      medan denne gjorde sig beredd att försvara sig, och alltså själv ha tillfogat sig sticket och såret, som ändå enligt besiktningsattesten
+      inte i sig var dödligt utan blev det genom Ladanis vårdslöshet [...].'
+    kontext: 'Övre borgrättens registratur innehåller utgående domar och skrivelser. Strömsholm var kungsgård med stuteri, och husarerna
+      där hörde till hovets eller livregementets folk, vilket förklarar varför borgrätten dömde.
+
+      Juridiskt gällde frågan om dråpet var nödvärn. Fäktmästarens uppgift var att avgöra om stöten var ett utfall från Beringer eller
+      om Ladani själv löpte på klingan, vilket är en fråga om fäktteknik.
+
+      Grange var hovfäktmästare cirka 1704 till sin död omkring 1730; målet bör därför höra till de åren [tolkning].'
+  - rubrik: Pierre de Maret dör 10 december 1741; kapten Emanuel Fredrich de Bada blir hovfäktmästare 28 maj 1742
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - 83777009e74d1d2d
+    - 0152f7fb7a7a5d4b
+    - 82da0ea7e58c7759
+    - b255c5e326a1f2e3
+    - 41d26105974597a0
+    - f88b9e15a941ac7b
+    forklaring: 'Nedre borgrättens inkvarteringslista 13 mars 1742 (SE/RA/56113/A I/4, s. 277): "Fächtmästaren Pierre de Marets Arfwingar
+      komma nu at til April månads början niuta Inqvartering, efter han emedlertid d. 10 Decemb: näst[l.] genom döden afgått." Senare
+      samma år sägs att de Maret nu stryks ur listan och att ingen ännu tagit hans plats.
+
+      Nedre borgrätten 23 februari 1744 (A I/5, s. 1369): "Fächtmästaren H:r Capitein Emanuel Fredrich de Bada är antagen d. 28. Maji
+      1742", enligt en attest av 11 april 1743, och ska föras upp för inkvartering från Michaelis 1742.
+
+      Äldre spår av de Maret i samma omgång: fullmakt som fäktmästare 1698 (adressatregistret), en supplik i rådet 1710/1712 ("Demaretz
+      fäktmästare suppl") och ett halvt års lön genom Statskontoret 1714.
+
+      Inkvarteringslistan och 1744 års post är lästa på bild; registerposterna är lästa i AI-texten.'
+    hema: 'Nytt. Ger de Marets dödsdag och namnet på efterträdaren. Emanuel Fredrich de Bada finns inte på Wiktenauer eller i den HEMA-litteratur
+      vi gått igenom. Därmed fortsätter raden av hovfäktmästare: Charlier 1647, Hans Jacob 1671, Porat 1677, Grange 1704, de Maret 1712,
+      de Bada 1742.'
+    uppfoljning: Sök de Bada i riksregistraturet och hovstatens räkenskaper 1742–1760, i Stockholms bouppteckningar och kyrkböcker;
+      sök de Marets bouppteckning 1741–42 (Stockholms rådhusrätt) för fäktsalens inventarier.
+    utdrag: '1742 d. 13 Martii. [...] Fächtmästaren Pierre de Marets Arfwingar komma nu at til April månads början niuta Inqvartering,
+      efter han emedlertid d. 10 Decemb: näst[l.] genom döden afgått.
+
+      1744 d. 23 Febr. [...] Fächtmästaren H:r Capitein Emanuel Fredrich de Bada är antagen d. 28 Maji 1742, efter en honom a part gifwen
+      attest d. 11 April 1743 [...] ifrån Michaelis 1742.'
+    utdrag_kalla: Nedre borgrätten, protokoll i renskrift 1742–1743, SE/RA/56113/A I/4, bild A0070663_00093 (s. 277), och 1744–1745,
+      A I/5, bild A0070664_00021 (s. 1369). Egen läsning av bilderna.
+    oversattning: '13 mars 1742: Fäktmästaren Pierre de Marets arvingar får behålla inkvarteringen till början av april, eftersom han
+      under tiden avled den 10 december förra året.
+
+      23 februari 1744: Fäktmästaren kapten Emanuel Fredrich de Bada antogs den 28 maj 1742, enligt en särskild attest av den 11 april
+      1743, och förs upp [för inkvartering] från mikaelidagen 1742.'
+    kontext: 'Hovets betjänte hade rätt till inkvartering (bostad eller hyresbidrag) i Stockholm, och Nedre borgrätten förde listor
+      över vem som skulle ha den. Därför syns fäktmästarna där när de anställs och när de dör.
+
+      Att de Bada var kapten visar att hovfäktmästaren vid den här tiden kunde vara officer, som Grange före honom (kallad kapten).'
+  - rubrik: 'Hovfäktmästaren Johan Friedrich Noël Grange: gift med Porats dotter, arvet efter Porat och barnen, död före 1732'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 22dfccb5732eea7c
+    - 0b61f486602b7a8f
+    - b84dfeb9607bb2b3
+    - 5a70924ff838df0d
+    - 9ab0d69f2287818c
+    - 5575d07b6dd8d883
+    - 0eb8f330b9440b8f
+    - 140dd01219a6db65
+    - 309909be11f5466f
+    - 836b86df5f777982
+    - e262f38131c5727e
+    - 8b8a50cec54cf83a
+    - b55b86c753650be3
+    - 479e29f987322e5e
+    - 2d13c716b95dd066
+    forklaring: 'Övre borgrättens protokoll ger Granges familj. 1724–25: i ett arvsmål visar en part "Capitain Noëls attest, som intygar,
+      at hans fader Fächtmästarens Noël Grange fått anseenligit arf efter sin Swärfader Fächtmästarens Porat"; Grange protesterar mot
+      attesten. Samma år tvistar han med sin svärson Johan Wijkbaum om hustruns mödernearv. 1733–34: dottern Ulrica Noël bor i Petersburg,
+      och "arfstwisten efter Fadren Hof Fächtmästaren Noel Grange" avgjordes 1732.
+
+      1701–05: Porats döttrar hade platser i kyrkbänk, och hovauditören klagar på "fächtmästaren Noël, som trädt uthi Echtenskap" [läsningen
+      av resten osäker]. 1704: Stenbock skriver om "en Fäcktmästare i Porats ställe". 1711: Grange ber rådet om ersättning för 3050
+      daler kopparmynt i utlägg. 1711–12 och 1722–23 står han i borgrättens förteckningar över hovets folk.
+
+      Lästa på bildutsnitt; 1701–05 års sidor är svårlästa.'
+    hema: Grange är känd som Porats efterträdare 1704. Nytt är att han var Diedrich Porats svärson, alltså att tjänsten gick vidare
+      inom familjen, att han hade en son som var kapten och en dotter i Petersburg, och att han var död 1732. Det stämmer med att arvet
+      efter Porat (död 1703) var "anseenligit".
+    uppfoljning: 'Läs 1701–05 års mål (A0070557_00224–225) i helhet: gäller det Granges giftermål med Porats dotter? Sök Granges bouppteckning
+      omkring 1730 och vigseln i Stockholms församlingar.'
+  - rubrik: '''En soldats metier är synonimum med en fächtmästares metier'', rådsprotokoll 1714'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 7e6fa0c1330679ad
+    forklaring: 'Rådsprotokoll augusti–oktober 1714 (SE/RA/1111/A1/117). Schoutbynacht Ankarstierna skriver att "en Soldats metier är
+      relatum och correlatum samt Synonimum med en fächtmästares metier och den samma altid söker, att conservera hiärtat och ögonen",
+      och tillämpar det på amiralens eskader: man ska skydda det viktigaste. Läst på bildutsnitt.'
+    hema: Nytt citat. En sjöofficer använder fäktmästarens grundregel, att alltid skydda hjärtat och ögonen, som bild för krigföring.
+      Visar att fäktlärans princip om skydd var allmänt känd bland officerare 1714.
+    uppfoljning: Läs hela anförandet på uppslaget (R0003482_00062) och notera sammanhanget (flottan 1714).
+  - rubrik: Hovfäktmästaren i Nedre borgrättens förteckning 1775 (namnet osäkert)
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - d5bee932100a683e
+    forklaring: 'Nedre borgrätten 1775 (SE/RA/56113/A I/21): i en förteckning över hovets folk står "Hof Fäcktmästaren Fick [?]" mellan
+      konsertmästaren Ferling och hovkirurgen Herenius. Namnet är svårläst på bildutsnittet.'
+    hema: Okontrollerat namn. Om det är en ny person fyller det luckan efter de Bada; jämför med kända namn från 1770-talet.
+    uppfoljning: Läs hela sidan och listans rubrik (A0070680_00641) och jämför namnet med hovstaten 1775.
+  - rubrik: En fäktmästare slår på sin värja i ett gräl, Övre borgrätten 1708–1710
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 771cb7e73908e052
+    forklaring: 'Övre borgrätten 1708–1710 (SE/RA/56112/A I/4): ett vittne har sagt något om en som skickats till Holstenius, "hwilke
+      ord ... fächtmästaren förtrutit, och så slagit på des wärja". Fäktmästarens namn står inte i utsnittet; troligen Grange [tolkning].'
+    hema: Ett exempel på hur hovfäktmästaren uppträdde; för lite för att säga mer.
+    uppfoljning: Läs hela målet på bild A0070559_00287.
+  - rubrik: 'Registerposter om kända fäktmästare: Grubb 1683 och 1687, Hans Jacob 1671, Åbo 1684, 1688 och 1694, Boy 1716'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - cbb968fd1c94bab0
+    - faaebbf381be2b60
+    - b7ed18f9f1ab7cba
+    - 982a1915378700e6
+    - 5342c5f33bcb72ad
+    - 5eff7c221389e787
+    - 88cbd720b61fb64f
+    - 933784d38f3402a0
+    - b01140eb219410a3
+    forklaring: 'Adressatregistret till riksregistraturet: Uppsala konsistorium om fäktmästaren Johan Grubb 1683 och Bengt Oxenstierna
+      för Grubbs änka 1687; Hans Jacobs bestallning 1671; Creutz om fäktmästaren vid Åbo akademi 1684 och om språk- och fäktmästaren
+      1688; Statskontoret om fäktmästarlönen i Åbo 1694–95; Boy till fäktmästare i Uppsala i Johan Brasks ställe 1716; Rudbeck får uppbära
+      dans- och fäktmästarlönerna.'
+    hema: Kända personer och redan rapporterade brev. Ny är bara posten 1688 om Åbo, som visar att Åbo hade en fäktmästare även då.
+    uppfoljning: Slå upp brevet 1688 (Creutz om språk- och fäktmästaren i Åbo) i riksregistraturet för namnet.
+  - rubrik: Brus
+    vikt: 1
+    traffar:
+    - c8f58109cb3fcab6
+    forklaring: '''lanistane'' i rådsprotokollet 1674–75 är en feltolkning av AI-texten, inte ordet lanista.'
+    hema: ''
+    uppfoljning: ''
+- id: r-2026-12-15-exercitier-universitet
+  titel: 'Veckobevakning: rådet om exercitiernas kostnad 1669–1671 och en fransk dansmästares dråp 1679'
+  typ: bevakning
+  kalla: exercitier-universitet
+  bevakningar:
+  - exercitier-universitet
+  - faktmastare-fore-1800
+  datum: '2026-12-15'
+  syfte: Ta reda på när, varför och hur exercitiemästare anställdes vid universitet, gymnasier, Riddarhuset och hovet 1550–1799, med
+    fokus på fäktningen.
+  sammanfattning: '60 nya träffar, de flesta militär exercis och brus. Det som svarar på frågan är rådets diskussion 1669–70: ridskolan
+    var den stora kostnaden, medan språk-, dans- och fäktmästaren i Uppsala kunde betalas med lite hjälp från Kammarkollegium. 1671
+    beviljades en supplik om att underhålla exercitiemästare, och 1697 bad stallmästaren och fäktmästaren om pengar till stallet.
+
+
+    Bakgrund: beridarhusets underhåll 1665, akademiska exercitier 1689 och en fransk dansmästare som begått dråp 1679. Hovfäktmästarna
+    i borgrättens protokoll står i rapporten om fäktmästare.'
+  grupper:
+  - rubrik: 'Rådet om akademiernas exercitier 1669–1671: ''Berydare Scholan drager det meste'''
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 5ea37336cbddcb71
+    - 3e29cab728f16766
+    - c68a83a5332a817c
+    forklaring: 'Rådsprotokoll 1669–70 (Francs protokoll, SE/RA/1111/A1/53): om exercitierna sägs att "Berydare Scholan drager det meste,
+      dhe andra exercitier, som Språkmestaren, Danse och fechtmestaren kan man i Ubsala något så när finna rådh före, allenast någon
+      hielp kommer uthur CammarColl[egium]".
+
+      Rådsprotokoll 1671 (Lindschölds protokoll, A1/58): en supplik om att kunna "underhålla någre Exercitiemästrar såsom fächtmästare,
+      Språkmästare" beviljas; nästa ärende är Claes Flemings supplik om akademin [vilken akademi är oklart].
+
+      Rådsprotokoll 1697 (A1/93): stallmästaren och fäktmästaren ber kungen bestå en kostnad på 348 [daler] för reparation av stallet.
+
+      Lästa på bildutsnitt.'
+    hema: 'Ny primärkälla för hur exercitierna finansierades: ridskolan var dyrast, medan fäkt-, dans- och språkmästare i Uppsala kunde
+      betalas med lite hjälp från Kammarkollegium. Komplement till exercitiestaten 1663.'
+    uppfoljning: Läs hela uppslagen för att se vilken akademi 1671 och 1697 gäller.
+  - rubrik: Akademiernas exercitier och beridarhus 1665 och 1689
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 27be97e9be536346
+    - 759d1457eeb3e285
+    forklaring: 'Riksregistraturet juni–juli 1665 (B/367): eftersom akademin inte själv kan avlöna dem som förrättar exercitierna beviljas
+      ett visst bidrag till beridarhusets underhåll. Riksregistraturet juli–augusti 1689 (B/526): en akademis inrättning, där de akademiska
+      exercitierna ska sättas i gång [troligen Dorpat/Pernau].'
+    hema: Bakgrund till exercitiemästarnas anställning; bekräftar mönstret från tidigare rapporter.
+    uppfoljning: Läs breven i helhet för att se vilken akademi som avses.
+  - rubrik: En fransk dansmästares dråp, 1679
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - e0182b951ab40f5d
+    forklaring: 'Adressatregistret, missiver 1679: "Hans Mörner om Frantz: Dantzmest:s begångne dråp", 27 augusti, fol. 768.'
+    hema: En exercitiemästare som dödat någon; kan ge namn och sammanhang.
+    uppfoljning: Slå upp fol. 768 i riksregistraturet augusti 1679.
+  - rubrik: 'Brus: militär exercis och adelsbrevens ''Ritterlichen Exercitien'''
+    vikt: 1
+    traffar:
+    - 65e38048089888d9
+    - 4adea575787e5958
+    - 3f822983e79c5c68
+    - 54969791fa7f00c3
+    - f1e5601cb0e14881
+    - fa477ee319b5849a
+    - 59a2e11d88ae7911
+    - 68339d4f5ea49591
+    - 8d4cf6b4ee4076f8
+    - 71afa5ca68d675a4
+    - 88d9cfee8d5b9772
+    - c28c3a1c4e60f10d
+    - 7090cc66a41c7559
+    - 10c7b9f953498504
+    - e4be94a376d538fb
+    - 0e42bbcaf6fc07f0
+    - 2538c9a104337646
+    - e1de59806a3a697d
+    - 2fc45874df658978
+    - bfaa5a2c584aef41
+    - e3d4657d53fe74e5
+    - 2a852c6d8dd726e1
+    - d6d2b4e7acb20279
+    - e1b33bdafda30d0d
+    - b1fa9c759689dec9
+    - 9b604816b4fb7afb
+    - 18e422257911415d
+    - 53dd27f50c325dce
+    - b96f2f4a8fdfbe3f
+    - a7fbe9ceadac9c09
+    - e53bf3acfc24b84a
+    - 267d842f56afa176
+    - b626cf0356e6551d
+    - 8d9c8b087064e30d
+    - b85e3bd97e0661ef
+    - e73d302f8986ee9c
+    - 098a3471e3d9ad4c
+    - 00d99564a276b97f
+    - 35bbcef87a4cfcdf
+    - 9023211c97cdaad2
+    - 3945bbc48d28c078
+    - 2067f4a3adf54352
+    - a3b21bf77c300e11
+    - fe051b081563e9fc
+    - 9a8b3efcfd5361c4
+    - 35c1da5329cef4f6
+    - 00c7008a67775f9d
+    - 344a356289f986ad
+    - c309c8f617310304
+    - b925bea60e0d010c
+    - 41d3ee15b2e0ebb4
+    - a734e337ae483207
+    - 801f6efb13f3f083
+    - 72d4cfe531336d4c
+    - af7e941a020ea778
+    - 201d54e3a25b97c5
+    - 602dd33be63116e7
+    forklaring: Handgreppen och de nya exercitierna för infanteri och kavalleri 1685–1717, exercisläger, religionis exercitium och vapenformeln
+      i adelsbrev. Inget om exercitiemästare.
+    hema: ''
+    uppfoljning: ''
+- id: r-2026-12-15-holmgang-envig
+  titel: 'Veckobevakning: duellmål i nya serier, mest brus; pistolduell 1798 och upprepad duell 1695'
+  typ: bevakning
+  kalla: holmgang-envig
+  bevakningar:
+  - holmgang-envig
+  datum: '2026-12-15'
+  syfte: Hitta källor om holmgång, envig och dueller i Sverige före 1800 som säger något om hur man faktiskt slogs.
+  sammanfattning: '209 nya träffar på duell* i nyss AI-tolkade serier (rådsprotokoll, Svea hovrätt, borgrätterna och krigsrätterna),
+    men nästan alla nämner bara duellplakatet. Inget mål nämner fäktmästare eller fäktskola.
+
+
+    Det som säger något om stridssättet: en upprepad duell 1695 där motparten blev "slagen, huggen och stucken", ett duelldråp vid Fellin
+    1703 och en pistolduell 1798. Det närmaste fäktningen den här veckan är i stället slagsmålet i hovets fäktsal 1737, som står i rapporten
+    om fäktmästare.'
+  grupper:
+  - rubrik: 'Pistolduell 1798: löjtnant von Stockenström dödad av major baron von Höpken'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 631cd2840b7ea3a3
+    - a0ec7ddf5e4feec7
+    forklaring: 'Svea hovrätt, renskrivna protokoll mars–april 1798 (A I a 1/309): motparten hade bett att vid duellen få använda den
+      ena av baronens pistoler, vilket beviljades; löjtnant von Stockenström dog av skadan som major baron von Höpken tillfogat honom
+      i duell.'
+    hema: Sen pistolduell, utanför fäktningens historia men visar övergången från värja till pistol.
+    uppfoljning: Läs målet om fler detaljer om regler och sekundanter behövs.
+  - rubrik: Duelldråp och upprepad duell i krigsrätterna 1695 och 1703
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - e1cb6321376761b1
+    - e59c4b62180b7009
+    forklaring: 'Högre krigsrätt 1695 (krigsfiskal Falckenclou): en officer har trots arrest stigit av hästen och ''andra gången duellerat'',
+      så att motparten blivit ''slagen, huggen och stucken''. Riksregistraturet 1703: en man har vid Fellin ''uti Duell ihiälsturket
+      en Auditeur benämd Tiscorius''.'
+    hema: Visar hur dueller gick till (till häst och till fots, hugg och stick), men utan fäktmästare.
+    uppfoljning: Läs akten 1695 (A0065910_00101) för vapen och förlopp.
+  - rubrik: 'Brus: duellplakatet, registerposter och feltolkningar'
+    vikt: 1
+    traffar:
+    - 2c29c1e5c55d58c8
+    - 3ebd51aee3315611
+    - 095438ac35ac413d
+    - 0fcc96f7dd171a6a
+    - 0b1e036b451ce944
+    - 7a172891649b1a52
+    - ded28a218715444b
+    - d36c3461cafeee4e
+    - 65d61ccf4c878aca
+    - ac315f9849b56338
+    - 1334037e444717cb
+    - 896e36fd5d2fd390
+    - a96d411b1bbb0667
+    - c94a3ad06ea2b1c1
+    - 71bac206247cb66d
+    - d10f89d944308682
+    - e6ffe7fcecec1b89
+    - 1d68c582b82c32c8
+    - da500ee992526b8f
+    - 275ae3883743b589
+    - b2d8c0c22b63da63
+    - 36a8d6aa37a6ca61
+    - 47e50a7395c58549
+    - 1a6d5efd4a856ec7
+    - f8c610454a35c9f9
+    - d4a78fc6aa124913
+    - a141f36aef65a431
+    - ea61ae2139c71b1d
+    - 3b840d427a782169
+    - 37c207a28a9550b3
+    - c403c44e4baf120c
+    - 5a6e1794098182d2
+    - 8a86abc1e1019b4c
+    - 87c9071fbc8ab0b5
+    - cd314ab4b1344895
+    - c175fcc586f3785b
+    - bc1ee531ececfe6f
+    - 35d3ad90973d8a45
+    - 5d9f20479fb67b66
+    - 9e0dcd0da9636625
+    - ab4c57054f2f26ac
+    - 66bb52ec69b02672
+    - d181a8ee46e47cdc
+    - 81c8368a7f2b1cfe
+    - a996e6aef693950d
+    - 91ed0baa2a929234
+    - 571fb4a1c9e24397
+    - 47f1b32fe4acbf9d
+    - 79163bae40a44ccc
+    - 7db5893a9c6c60da
+    - 974227e278f18421
+    - 11ab0051d2b5b56d
+    - 5eafad0637665b70
+    - 68ab03be276c5d00
+    - eb8768d4849c36c6
+    - 9e4529e42bb79787
+    - 73698ef7bd6ebc65
+    - e246825ac0632ecf
+    - 570aa61e12914838
+    - 6cc7bf3cdb9f8c1b
+    - 0df2526f7916903a
+    - 105d84c79cdd4f71
+    - 17b804d6f01e263f
+    - 069bcdaa727c9094
+    - 6182b9c04471a808
+    - 8a1bb8c770520295
+    - 024462b30b611d0b
+    - 3dcc1e132831a4a3
+    - 117ca6d101c21059
+    - 5d011c49188769cb
+    - 138759a78a2adf2b
+    - b6b73f36a81d194c
+    - c3f15b94e4c10174
+    - e9ec60efe2b1cbe7
+    - 14ebeddbd86a6ccc
+    - a040d998c97c0430
+    - 8599bd74c3db9060
+    - 65f0e3c016faf6ef
+    - b0c79838457372b4
+    - 813b9cec1b354017
+    - 77b0b6073a09bf46
+    - 75dae0c243d4d94c
+    - df81dc7a45b12242
+    - d7115463a4c81d1c
+    - 3952e4b98242a3c6
+    - 7c13b2fe46c36a13
+    - 0650ea3135e008ed
+    - a7b51e5e26bbbb70
+    - dbc41e1816b1827d
+    - 4dc3145ceb41b344
+    - 8bbb52b9bd9dd415
+    - b0b05c5e16e86525
+    - 60038e2688da8d79
+    - 5436f83d3b6eb446
+    - e70e986412548d7f
+    - 0c9084ab05b075f5
+    - bc3652840bc4fdb6
+    - 031eb0c4120ef25f
+    - 2b544d103cd6af78
+    - e3f7591be3210ed0
+    - 032071ca9da48036
+    - e3c995b1c53e9244
+    - f2fb48ec8fa4e759
+    - a1e605a5e1bacff9
+    - d75399898598391a
+    - 6f8e77a16ccfe026
+    - 512e675eb4477bc4
+    - d96420a30355125a
+    - 4d28fa998fc5610d
+    - e18699361dc0a65b
+    - 813b415a6a261aad
+    - ee9639688aa513c9
+    - 4c0c9070bef251b8
+    - 00065acfcdc6cb17
+    - b5bc936d5887981f
+    - cd46ac3d5dcf1f01
+    - f704e3da09e468c0
+    - 7c626386ca3fcd2a
+    - e4e3c18392bb27a8
+    - 68ec215d21df8307
+    - bee9921e4176b63e
+    - 2489c09ca96b1e2a
+    - 5b0b972171099536
+    - d7fa5ce4af055332
+    - 217c5007193cd434
+    - 04f52c6c7af72539
+    - 3f122dbc8dad01a7
+    - 51f3f704a08d73d7
+    - 93d03c7da693748b
+    - c7078ce74c64f3ac
+    - c3d57da6c09929ff
+    - 6883f5d73b1c44b3
+    - 2809c8c28efca4ae
+    - d3efa7ef416a02d1
+    - 7976fa29553c2ed4
+    - a2cff753c0b7637d
+    - 7a685849c5c7a183
+    - b9c92ba80f18773b
+    - 59d85b7ddfe348cf
+    - 16e4f6a4bff96f39
+    - 5fca56029d6158c8
+    - aa3d36c600e589c2
+    - c157d9153492793d
+    - 421ab302a01c87c5
+    - 695e34d396ebdf73
+    - 1acd2a7a07ba271c
+    - 3d976c5eb40eeabd
+    - 49b3aa0a2bdf1cd6
+    - ab3eb6cf380a669d
+    - c34608e6880c93fd
+    - 3f744ba46d86c5dc
+    - ff889dae2ff2b8bf
+    - 71d72b153581be47
+    - 52d203a5d69c524a
+    - f6c39f3eb1e12ec2
+    - cd516b8ff7de8870
+    - dfa32736d3d6a63d
+    - 5fe43b238602a8eb
+    - e7f4078835d29d95
+    - d045f50f551c13be
+    - fb8a6f955d561e5d
+    - 1e43551aeb7ab82d
+    - 945de6dde34046c0
+    - de78c1ce415dbe5c
+    - 97f9c69912e393be
+    - 74fa5484532ad664
+    - 6c3c286e56fb32ef
+    - 5bbe1ebae51ab228
+    - 91ab7e362b665aa6
+    - 2882c3e0db6b5294
+    - b006a0c24079f58a
+    - 0976dd26c9998410
+    - 8bc74082fc31a271
+    - dc311b9715dfd7f0
+    - e0342f9ca16b871e
+    - c7335e240c03dd27
+    - 3e9118af650af50c
+    - 9d919d4d008263f3
+    - eb71e7ca9cb7d686
+    - 7a03a37f21332c98
+    - 4b59ce479d408bb9
+    - 12695633dc4a6827
+    - 7d4dfbfea0546cd4
+    - 17087a7a4ef46815
+    - 6c85ecb2d609d41c
+    - cf62f15bba2ba05a
+    - 2430c06e13ab8e9e
+    - 6053c47a87c1bd75
+    - 3fec666bb21ec48a
+    - 2a9604add4640f56
+    - c63546f63328c968
+    - 34512e3821397e71
+    - 19e9697a0964a893
+    - 310307d10c39e400
+    - 6de6ac2cc919c2a2
+    - 416a0aaedad74cb8
+    - c07000b49d14e877
+    - 280e85f3709e09b2
+    - ec34fb9820d0d4ec
+    - 51a23b1060d85d0c
+    - af82fc1a943fa8a7
+    - 0b18c6f66af9a1bc
+    - ac4e5a341b85cfca
+    - 57f2f5bceb173a6d
+    - 2f9bdf9bea817123
+    forklaring: Över 200 nya träffar i nyss AI-tolkade serier (rådsprotokoll, Svea hovrätt, borgrätterna, krigsrätter 1661–1774). Nästan
+      alla är hänvisningar till brott mot duellplakatet utan beskrivning av striden, registerrader, 'Envigen' som feltolkning av envoyén
+      och adelsbrevens vapenformel.
+    hema: ''
+    uppfoljning: Sortera de enskilda duellmålen 1720–1757 i Svea hovrätt om bevakningen ska gå djupare.
+- id: r-2026-12-15-fechtbocker
+  titel: 'Veckobevakning: tyska fäktböcker till salu i Stockholm 1767 och 1776'
+  typ: bevakning
+  kalla: fechtbocker
+  bevakningar:
+  - fechtbocker
+  datum: '2026-12-15'
+  syfte: Hitta okända fäktböcker och fäktlitteratur i svenska samlingar, och proveniens för kända fäktböcker.
+  sammanfattning: 'Startorden gav inga nya träffar i Libris, K-samsök eller Riksarkivet. Medeltidsbevakningens Korpsökning på fecht*
+    fångade däremot två bokannonser: Holmbergs boklåda i Stockholm sålde 1776 "Ein Fechtbuch mit hundert Figuren" för 6 daler, och en
+    boklista 1767 tar upp "Fecht Buch" med figurer. Det är inga okända fäktböcker, men det visar att tyska fäktböcker med bilder såldes
+    i Stockholm, och tidningsannonserna är en ny väg till proveniens.'
+  grupper:
+  - rubrik: 'Fäktböcker till salu i Stockholm: ''Ein Fechtbuch mit hundert Figuren'' 1776 och ''Fecht Buch'' 1767'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - dd87dad3c9306d72
+    - b76e7c2c99962c8e
+    forklaring: 'Dagligt Allehanda 18 september 1776: i Holmbergs boklåda vid Stora Nygatan säljs, mellan Puységurs krigskonst och Rhyzelius
+      biskopskrönika, "Ein Fechtbuch mit hundert Figuren, 6 dal." Posttidningar 16 juli 1767: i en boklista står "Ritter Exercitien
+      Lexicon. Fecht Buch. m. fig." Lästa i Korp med större sammanhang.'
+    hema: Visar att tyska fäktböcker med bilder såldes i Stockholm på 1760- och 1770-talen. Vilken bok det var går inte att se; kandidater
+      är tyska 1700-talsfäktböcker. Nytt som proveniensspår men inte en okänd fäktbok.
+    uppfoljning: Sök fler annonser i KB:s tidningar 1730–1800 på Fechtbuch, Fecht-Kunst och fäktkonst, och auktionskataloger där köparen
+      kan synas.
+    utdrag: Uti Holmbergs Boklada wid Stora Nygatan [...] Herrn Marschalls von Puysegurs Grundsätze und Regeln der Kriegskunst, 2 Theile
+      mit viele Tabellen, 6 daler. Dryselii Kyrko-Historia [...] Ein Fechtbuch mit hundert Figuren, 6 dal. Burchlinii Genesis Hebraice,
+      4 daler 16 öre. Rhyzelii Biskops-Krönicka med Auctors Porträtt, 9 dal. [...]
+    utdrag_kalla: Dagligt Allehanda 1776-09-18, Korp KUBHIST2-DAGLIGTALLEHANDA-1770 (OCR, normaliserad stavning i hakparentes inte gjord).
+    oversattning: I Holmbergs bokhandel vid Stora Nygatan säljs bland annat Puységurs grundsatser och regler för krigskonsten (2 delar
+      med tabeller, 6 daler), Dryselius kyrkohistoria, en fäktbok med hundra bilder (6 daler), Burchlinus Genesis på hebreiska och Rhyzelius
+      biskopskrönika.
+    kontext: Dagligt Allehanda var Stockholms annonstidning. Bokhandlarnas listor visar vad som fanns att köpa. En 'Fechtbuch mit hundert
+      Figuren' bredvid krigsvetenskap tyder på att köparna var officerare eller adelsmän. OCR-texten har fel; priset och titeln är tydliga.

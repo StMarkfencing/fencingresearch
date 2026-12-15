@@ -20,8 +20,6 @@ from pathlib import Path
 
 import yaml
 
-# Valfria fält i en grupp som förs vidare till databasen (se docs/korning.md, "Fältet för varje fynd").
-EXTRA = ("kalltyp", "citat", "utdrag", "utdrag_kalla", "oversattning", "kontext", "kalla_info", "kontroll")
 KALLA_INFO = ("var", "nar", "vem", "vad")
 VIKT = {5: "Mycket stort", 4: "Stort", 3: "Intressant", 2: "Bakgrund", 1: "Brus"}
 
@@ -52,19 +50,16 @@ def bygg(rapportfil: Path, traffar: dict[str, dict]):
                     saknas.append((r["id"], pref, "dubblett i " + sedda[m[0]]))
                 sedda[m[0]] = r["id"]
                 ids.append(m[0])
-            ny = {"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
-                  "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
-                  "traffar": ids}
-            # Fälten som fyndsidan visar: citat, översättning, sammanhang och en beskrivning av källan.
-            for k in EXTRA:
-                if g.get(k):
-                    ny[k] = g[k].strip() if isinstance(g[k], str) else g[k]
+            grupp = {k: (v.strip() if isinstance(v, str) else v) for k, v in g.items() if k != "traffar"}
+            grupp.update({"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
+                          "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
+                          "traffar": ids})  # övriga fält (utdrag, oversattning, kontext, kalltyp ...) följer med
             if g["vikt"] >= 2:
                 brist = [k for k in ("kalla_info", "oversattning", "kontroll") if not g.get(k)]
                 brist += [f"kalla_info.{k}" for k in KALLA_INFO if g.get("kalla_info") and not g["kalla_info"].get(k)]
                 if brist:
                     saknas.append((r["id"], g["rubrik"][:40], "saknar " + ", ".join(brist)))
-            grupper.append(ny)
+            grupper.append(grupp)
         grupper.sort(key=lambda g: -g["vikt"])
         doc = {k: r.get(k, "") for k in ("titel", "typ", "kalla", "datum", "syfte", "sammanfattning")}
         doc["bevakningar"] = r.get("bevakningar") or ([r["kalla"]] if r.get("typ") == "bevakning" else [])
