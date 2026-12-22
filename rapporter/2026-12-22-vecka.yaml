@@ -1,8 +1,8 @@
-# Veckobevakningen 22 december 2026 (körningen för 21 dec, avbruten och återupptagen 22 dec).
+# Veckobevakningen 22 december 2026 (körningen för 21 dec, avbruten och återupptagen 22 dec). Rättad 22 dec: Reutercrantz straff och Cederhielms frikännande 26 juli 1722, kontrollerat på bild.
 rapporter:
 - id: r-2026-12-22-holmgang-envig
-  titel: 'Veckobevakning: beridaren Reutercrantz rider ner gardesfouriren Granatenhielm 1697, Karl IX avvisar Zamoyskis duell 1602, duellmål vid hovet och
-    i hovrätterna'
+  titel: 'Veckobevakning: beridaren Reutercrantz rider ner gardesfouriren Granatenhielm 1697, Karl IX avvisar den polske kanslerns duell 1602, duellmål
+    vid hovet och i hovrätterna'
   typ: bevakning
   kalla: holmgang-envig
   bevakningar:
@@ -16,13 +16,13 @@ rapporter:
 
     Viktigast (vikt 3): Övre borgrättens dom 7 december 1697 mot beridaren vid kungliga stallet Carl Reutercrantz. Den 16 juli 1697 red han flera gånger
     in på fouriren vid livgardet Carl Georg Granatenhielm, slog efter honom med ridspöet, grep efter värjan och följde honom till ambassadörens hus. Han
-    dömdes efter duellplakatet 1682 att mista tjänsten, till böter och till skriftlig och muntlig avbön. Fallet visar en av hovets exercitiemän, en ridlärare,
-    i ett slagsmål till häst, och vittnesmålen beskriver rörelserna noga.
+    dömdes efter duellplakatet 1682 att mista tjänsten, till två års fängelse, 2 000 daler silvermynt i böter och till skriftlig och muntlig avbön. Fallet
+    visar en av hovets exercitiemän, en ridlärare, i ett slagsmål till häst, och vittnesmålen beskriver rörelserna noga.
 
 
     Bakgrund (vikt 2): Karl IX:s latinska svar 1602 till den polske kanslern, där han avvisar en erbjuden duell eftersom motparten inte är hans jämlike
     i börd, och säger att han helst skulle möta honom med en käpp. Dessutom ett tjugotal duellmål med värja i hovrätterna 1690 till 1733 och hovjunkaren
-    baron Cederhielms duellmål 1722 till 1723, som redan fanns som träffar från 1720 till 1721.'
+    baron Cederhielms duellmål, där han friades den 26 juli 1722, som redan fanns som träffar från 1720 till 1721.'
   grupper:
   - rubrik: Beridaren Carl Reutercrantz rider in på gardesfouriren Carl Georg Granatenhielm och griper efter värjan, 16 juli 1697
     vikt: 3
@@ -68,9 +68,9 @@ rapporter:
 
       Domen (bild 00105, läst på bild): beridaren Reutercrantz, som "medh rijdande in på och effter Granatenhielm, medh hotande och spörs slående och medh
       tagandet i wärjan" förbrutit sig, "bör effter be:de 5 § uthi Kongl. May:tz förbudh om Dueller och slagsmåhl, wara sin tienst förlustig" och straffas
-      vidare med böter i silvermynt [beloppet osäkert] och "giöra både skrifft och Mundtlig afbön" åt Granatenhielm. Domen är undertecknad av bland andra
-      Bengt Rosenhane och Claes Bonde. Rättens protokoll om målet finns också i protokollbandet SE/RA/56112/A I/1 (bild A0070556_00128, 22 november 1697,
-      läst på bild).'
+      "medh twänne åhrs fängelse" och böter på "twå tusende daler Silfwer Myntt" samt "giöra både skrifft och Mundtlig afbön" åt Granatenhielm. Domen är
+      undertecknad av bland andra Bengt Rosenhane och Claes Bonde. Rättens protokoll om målet finns också i protokollbandet SE/RA/56112/A I/1 (bild A0070556_00128,
+      22 november 1697, läst på bild).'
     hema: Inte känt i HEMA-litteraturen (sökt i Fyndarkivet, rapporterna och träffarna; namnet Reutercrantz fanns inte). Beridaren vid stallet hörde till
       hovets lärare i ridkonst, samma krets som hovfäktmästarna, och målet är ett tidigt exempel på att duellplakatet användes mot ett slagsmål till häst
       med spö och värja. Det kompletterar de borgrättsfall som redan finns (Grange 1709, de Maret 1737).
@@ -85,8 +85,9 @@ rapporter:
 
       [...] öfwerwägande af alt sådant, kan den Kongl. Öfwer BorgRätten ey annat finna än att beridaren ReuterCrantz som sig på öfwanbem:te sätt medh rijdande
       in på och effter Granatenhielm, medh hotande och spörs slående och medh tagandet i wärjan förseedt hafwer, bör effter be:de 5 § uthi Kongl. May:tz
-      förbudh om Dueller och slagsmåhl, wara sin tienst förlustig, och sedan dertill straffas medh [?] [...] daler Silfwermyntt, sampt effter 10 § giöra
-      både skrifft och Mundtlig afbön åth Granatenhielm, hwilken han i så måtte lederat hafwer; och sådant alt medh rätta. Actum ut supra.'
+      förbudh om Dueller och slagsmåhl, wara sin tienst förlustig, och sedan dertill straffas medh twänne åhrs fängelse, så och uthi böter erläggia twå
+      tusende daler Silfwer Myntt, sampt effter 10 § giöra både skrifft och Mundtlig afbön åth Granatenhielm, hwilken han i så måtte lederat hafwer; och
+      sådant alt medh rätta. Actum ut supra.'
     utdrag_kalla: Övre borgrätten, Registratur (expeditioner) 1690–1739, SE/RA/56112/B/1, bild A0070588_00099 (rubriken) och A0070588_00105 (domslutet,
       högra sidan). Läst på bild; utsnitt i /mnt/project-files/bevakningar/2026-12-22/holmgang/.
     oversattning: 'Kungliga Övre borgrättens utslag och dom i den klagan som kunglig hovauditör, ädel och välboren Magnus Palmcrantz på ämbetets vägnar
@@ -97,8 +98,8 @@ rapporter:
 
       [...] Efter att ha övervägt allt detta kan Kungliga Övre borgrätten inte finna annat än att beridaren Reutercrantz, som på ovan nämnda sätt har förgått
       sig genom att rida in på och efter Granatenhielm, genom att hota och slå med spöet och genom att gripa efter värjan, enligt 5 § i Kunglig Majestäts
-      förbud mot dueller och slagsmål ska mista sin tjänst och dessutom straffas med böter på [?] daler silvermynt, och enligt 10 § göra både skriftlig
-      och muntlig avbön åt Granatenhielm, som han på så sätt har skadat [?]. Allt detta med rätta. Givet som ovan.'
+      förbud mot dueller och slagsmål ska mista sin tjänst och dessutom straffas med två års fängelse och böter på två tusen daler silvermynt, och enligt
+      10 § göra både skriftlig och muntlig avbön åt Granatenhielm, som han på så sätt har skadat [?]. Allt detta med rätta. Givet som ovan.'
     kontext: 'Övre borgrätten dömde i mål mot dem som tjänade vid hovet och i slottets jurisdiktion; hovauditören var dess åklagare. Registraturen är rättens
       kopiebok över utgångna domar, och protokollen för 1697 till 1700 finns i ett eget band. Båda har nyligen AI-tolkats av Riksarkivet.
 
@@ -140,11 +141,12 @@ rapporter:
     - b5b50f3b03602072
     - b60d8668579dc9ca
     - dd8c0b42e8b59877
-    forklaring: Övre borgrättens protokoll 1722–1723 (SE/RA/56112) om hovauditören Zacharias Folchers åtal mot hovjunkaren baron Cederhielm för ett "Duells
-      project"; Cederhielm frias 1723 eftersom inget vittne under ed berättat något. Dessutom ett mål 1701–1705 och två registraturposter efter 1700 om
-      dueller och "Kongl. Håf articlarne öfwer Duels måhl". Bara AI-texten är läst.
+    forklaring: Övre borgrättens protokoll 1722 (SE/RA/56112, bandet för 1722–1723) om hovauditören Zacharias Folchers åtal mot hovjunkaren baron Cederhielm
+      för ett "Duells project"; Cederhielm frias genom rättens resolution den 26 juli 1722 (protokollet s. 245, bild A0070562_00129, läst på bild) eftersom
+      inget vittne under ed berättat något. Dessutom ett mål 1701–1705 och två registraturposter efter 1700 om dueller och "Kongl. Håf articlarne öfwer
+      Duels måhl". Bara AI-texten är läst.
     hema: Cederhielmmålet fanns redan som två träffar från 1720–1721 i bevakningen, men inte i någon rapport. Det säger inget om fäktteknik.
-    uppfoljning: Sök "Cederhielm*" i Övre borgrätten 1720–1723 och se om fäktsal eller fäktmästare nämns.
+    uppfoljning: Sök "Cederhielm*" i Övre borgrätten 1720–1722 och se om fäktsal eller fäktmästare nämns.
   - rubrik: Dueller med värja i hovrätterna och krigsrätten 1690–1733
     vikt: 2
     kalltyp: primar
