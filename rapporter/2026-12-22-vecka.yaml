@@ -1,0 +1,331 @@
+# Veckobevakningen 22 december 2026 (körningen för 21 dec, avbruten och återupptagen 22 dec).
+rapporter:
+- id: r-2026-12-22-holmgang-envig
+  titel: 'Veckobevakning: beridaren Reutercrantz rider ner gardesfouriren Granatenhielm 1697, Karl IX avvisar Zamoyskis duell 1602, duellmål vid hovet och
+    i hovrätterna'
+  typ: bevakning
+  kalla: holmgang-envig
+  bevakningar:
+  - holmgang-envig
+  datum: '2026-12-22'
+  syfte: Hitta spår av holmgång, envig och duell i svenska källor och vad de säger om hur man slogs.
+  sammanfattning: 'Startordet duell* gav 126 nya träffar i Riksarkivet, nästan alla från 1660 till 1733: rådsprotokollen kring duellplakaten, riksregistraturet,
+    Svea och Göta hovrätt och Övre borgrätten. Ingen träff gäller holmgång eller envig i medeltida mening. Jag följde upp det bästa fallet med en egen sökning
+    på namnen och lade till 16 träffar ur samma dom.
+
+
+    Viktigast (vikt 3): Övre borgrättens dom 7 december 1697 mot beridaren vid kungliga stallet Carl Reutercrantz. Den 16 juli 1697 red han flera gånger
+    in på fouriren vid livgardet Carl Georg Granatenhielm, slog efter honom med ridspöet, grep efter värjan och följde honom till ambassadörens hus. Han
+    dömdes efter duellplakatet 1682 att mista tjänsten, till böter och till skriftlig och muntlig avbön. Fallet visar en av hovets exercitiemän, en ridlärare,
+    i ett slagsmål till häst, och vittnesmålen beskriver rörelserna noga.
+
+
+    Bakgrund (vikt 2): Karl IX:s latinska svar 1602 till den polske kanslern, där han avvisar en erbjuden duell eftersom motparten inte är hans jämlike
+    i börd, och säger att han helst skulle möta honom med en käpp. Dessutom ett tjugotal duellmål med värja i hovrätterna 1690 till 1733 och hovjunkaren
+    baron Cederhielms duellmål 1722 till 1723, som redan fanns som träffar från 1720 till 1721.'
+  grupper:
+  - rubrik: Beridaren Carl Reutercrantz rider in på gardesfouriren Carl Georg Granatenhielm och griper efter värjan, 16 juli 1697
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 0832b0ce70cf2567
+    - 0c60dcc3a30adc44
+    - 112b8b88ac1ca2e5
+    - 24f9cd7bb48bcb34
+    - 2b32b48b9c407fa6
+    - 46f8d41214c9ef32
+    - 473d7c6803835f3e
+    - 48457be63ac436b5
+    - 645d39c3d20b0dd0
+    - 71965e5537d5ce90
+    - 7d0426aaad94d659
+    - 80a7c964d8040027
+    - 985c5e3a89fa5c42
+    - 9a6643e6f88ab86d
+    - 9ef70452d290d229
+    - 9f375a560e34476c
+    - a1137f23dafdb45e
+    - ab4cc07695b43cf3
+    - b00d9fe3125188df
+    - ca56ee0ddf9006ee
+    - d7383127099c2f3d
+    - dae1a405cb8a4ee2
+    - dc6e98029b291121
+    - e1860a03a79b9355
+    - edc94ee6fb486ebc
+    forklaring: 'Övre borgrätten (domstolen för hovets folk) dömde den 7 december 1697 i hovauditören Magnus Palmcrantz klagan "ratione officii" mot "beridaren
+      widh Kongl. May:tz Stall" Carl Reutercrantz, för det som den 16 juli förelupit mellan honom och "Fourieren under Kongl. May:tz Garde" Carl Georg Granatenhielm,
+      varigenom Reutercrantz brutit mot kungens "förbudh om Dueller och slagzmåhl" (registraturen SE/RA/56112/B/1, bild A0070588_00099, läst på bild).
+
+
+      Enligt AI-texten av domskälen (bild 00100 till 00104, ej lästa rad för rad på bild) gällde åtalet fem punkter: att han hotat Granatenhielm med spöet,
+      slagit honom, gett honom skällsord, fattat värjan och ridit på honom. Vittnet Lars Holm berättar att Granatenhielm bad Reutercrantz låta honom vara,
+      men att Reutercrantz "rydit på honom åhtskillige gånger medh hästen", följt honom till "Ambachadeurens huus" och tagit efter värjan. Gardeskarlen
+      Olof Hällström vittnade att han slog Granatenhielm "öfwer hufwudet medh spört" men jävades eftersom han var Granatenhielms tjänare. Granatenhielm
+      bar en käpp. Reutercrantz försvarade sig med att han inte kände Granatenhielm, att det var skämt "mot en godh wän" och att han var drucken; rätten
+      godtog inget av det.
+
+
+      Domen (bild 00105, läst på bild): beridaren Reutercrantz, som "medh rijdande in på och effter Granatenhielm, medh hotande och spörs slående och medh
+      tagandet i wärjan" förbrutit sig, "bör effter be:de 5 § uthi Kongl. May:tz förbudh om Dueller och slagsmåhl, wara sin tienst förlustig" och straffas
+      vidare med böter i silvermynt [beloppet osäkert] och "giöra både skrifft och Mundtlig afbön" åt Granatenhielm. Domen är undertecknad av bland andra
+      Bengt Rosenhane och Claes Bonde. Rättens protokoll om målet finns också i protokollbandet SE/RA/56112/A I/1 (bild A0070556_00128, 22 november 1697,
+      läst på bild).'
+    hema: Inte känt i HEMA-litteraturen (sökt i Fyndarkivet, rapporterna och träffarna; namnet Reutercrantz fanns inte). Beridaren vid stallet hörde till
+      hovets lärare i ridkonst, samma krets som hovfäktmästarna, och målet är ett tidigt exempel på att duellplakatet användes mot ett slagsmål till häst
+      med spö och värja. Det kompletterar de borgrättsfall som redan finns (Grange 1709, de Maret 1737).
+    uppfoljning: Läs domskälen 00100 till 00104 rad för rad på bild och skriv av vittnesmålen. Leta i hovstatens räkenskaper efter Reutercrantz lön som
+      beridare, och utred om han är son till landshövdingen Mårten Reutercrantz (riksregistraturet 1683, A0038976_00375–376) eller släkt med stallmästaren
+      Esbjörn Reutercrantz (Svea hovrätt 1679, A0068485_00348).
+    utdrag: 'Kongl. Öfwer BorgRättens Sentens och dom uthi den af Kongl. HofAuditeuren Ädel och Wälb. Magnus Palmcrantz ratione officii anstälte klagan
+      emot beridaren widh Kongl. May:tz Stall Ädel och Wälb. Carl ReuterCrantz öfwer det som d. 16 sistledne Julij förelupit mellan honom och Fourieren
+      under Kongl. May:tz Garde Ädel och Wälb. Carl Georg Granatenhielm, hwarigenom ReuterCrantz mot Kongl. May:tz förbudh om Dueller och slagzmåhl sigh
+      förbrutet medh hwadh mehra HofAuditeuren påstår och acta widlyfftigare innehålla. Afsagd i Stockholm d. 7 December åhr 1697.
+
+
+      [...] öfwerwägande af alt sådant, kan den Kongl. Öfwer BorgRätten ey annat finna än att beridaren ReuterCrantz som sig på öfwanbem:te sätt medh rijdande
+      in på och effter Granatenhielm, medh hotande och spörs slående och medh tagandet i wärjan förseedt hafwer, bör effter be:de 5 § uthi Kongl. May:tz
+      förbudh om Dueller och slagsmåhl, wara sin tienst förlustig, och sedan dertill straffas medh [?] [...] daler Silfwermyntt, sampt effter 10 § giöra
+      både skrifft och Mundtlig afbön åth Granatenhielm, hwilken han i så måtte lederat hafwer; och sådant alt medh rätta. Actum ut supra.'
+    utdrag_kalla: Övre borgrätten, Registratur (expeditioner) 1690–1739, SE/RA/56112/B/1, bild A0070588_00099 (rubriken) och A0070588_00105 (domslutet,
+      högra sidan). Läst på bild; utsnitt i /mnt/project-files/bevakningar/2026-12-22/holmgang/.
+    oversattning: 'Kungliga Övre borgrättens utslag och dom i den klagan som kunglig hovauditör, ädel och välboren Magnus Palmcrantz på ämbetets vägnar
+      har anställt mot beridaren vid Kunglig Majestäts stall, ädel och välboren Carl Reutercrantz, över det som hände den 16 juli i år mellan honom och
+      fouriren vid Kunglig Majestäts garde, ädel och välboren Carl Georg Granatenhielm, varigenom Reutercrantz har brutit mot Kunglig Majestäts förbud mot
+      dueller och slagsmål, med mera som hovauditören yrkar och handlingarna utförligare innehåller. Avkunnad i Stockholm den 7 december 1697.
+
+
+      [...] Efter att ha övervägt allt detta kan Kungliga Övre borgrätten inte finna annat än att beridaren Reutercrantz, som på ovan nämnda sätt har förgått
+      sig genom att rida in på och efter Granatenhielm, genom att hota och slå med spöet och genom att gripa efter värjan, enligt 5 § i Kunglig Majestäts
+      förbud mot dueller och slagsmål ska mista sin tjänst och dessutom straffas med böter på [?] daler silvermynt, och enligt 10 § göra både skriftlig
+      och muntlig avbön åt Granatenhielm, som han på så sätt har skadat [?]. Allt detta med rätta. Givet som ovan.'
+    kontext: 'Övre borgrätten dömde i mål mot dem som tjänade vid hovet och i slottets jurisdiktion; hovauditören var dess åklagare. Registraturen är rättens
+      kopiebok över utgångna domar, och protokollen för 1697 till 1700 finns i ett eget band. Båda har nyligen AI-tolkats av Riksarkivet.
+
+
+      Domen hänvisar till 5 § och 10 § i "Kongl. May:tz förbudh om Dueller och slagsmåhl" och nämner plakatet av år 1682 (vänstra sidan av bild 00105).
+      Vad paragraferna säger har jag inte läst i plakatet självt. Här tillämpas förbudet på två adelsmän vid hovet, en beridare vid stallet och en fourir
+      vid livgardet, som enligt Reutercrantz inte ens kände varandra.
+
+
+      En beridare var ridlärare och hästtämjare vid stallet, en av de exercitiemästare som undervisade adelns söner i ridning. Händelsen äger rum två månader
+      efter slottsbranden i maj 1697, under förmyndarregeringens sista år. Målet visar hur en strid till häst såg ut i praktiken: hästen används som vapen,
+      spöet för att slå och hota, och värjan grips men dras kanske inte, medan motparten har en käpp.'
+  - rubrik: 'Karl IX avvisar en duell med den polske kanslern 1602: hellre en käpp än jämbördig strid'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 74f2948919632415
+    - b931afe9f419ee76
+    forklaring: 'Riksregistraturet juli 1602 (SE/RA/1112.1/B/96, bild A0038591_00043, läst på bild): "Cedell i Stor Cantzlerens bref", på latin "Schedula
+      literis Cancellarii inclusa". Kungen skriver att kanslern i sitt svar "nobis duellum offers", och svarar att om han vore kungens like "et genere et
+      dignitate" skulle det inte nekas, men att han inte vill bruka andra vapen mot honom än "solo baculo", bara en käpp. Kanslern bör hålla sig inom sina
+      gränser och låta sina jämlikar möta honom. Att stor-kanslern är den polske kanslern Jan Zamoyski, som förde befälet i Livland 1601–1602, är min tolkning
+      av sammanhanget; namnet står inte i den del jag har läst.'
+    hema: Episoden med Karl IX och Zamoyski är omtalad i historisk litteratur. Värdet här är att registraturens text kan läsas direkt, med kungens syn på
+      duell som något bara jämlikar i börd kan erbjuda varandra.
+    uppfoljning: Läs hela brevet och kanslerns föregående brev; sök "Zamoyski" och "Samoiski*" i riksregistraturet 1601–1602.
+  - rubrik: Duellmål vid hovet i Övre borgrätten 1701–1723, bland annat hovjunkaren baron Cederhielm
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 29fcbc2e6bc7047b
+    - 33d4bf88cacb6981
+    - 60188bc852e54755
+    - 6138a21fb623520f
+    - 7afeb807aec99187
+    - 838e3a7b2de6e2a6
+    - ab07afaa769dabb5
+    - ad2645666e1e5442
+    - b5b50f3b03602072
+    - b60d8668579dc9ca
+    - dd8c0b42e8b59877
+    forklaring: Övre borgrättens protokoll 1722–1723 (SE/RA/56112) om hovauditören Zacharias Folchers åtal mot hovjunkaren baron Cederhielm för ett "Duells
+      project"; Cederhielm frias 1723 eftersom inget vittne under ed berättat något. Dessutom ett mål 1701–1705 och två registraturposter efter 1700 om
+      dueller och "Kongl. Håf articlarne öfwer Duels måhl". Bara AI-texten är läst.
+    hema: Cederhielmmålet fanns redan som två träffar från 1720–1721 i bevakningen, men inte i någon rapport. Det säger inget om fäktteknik.
+    uppfoljning: Sök "Cederhielm*" i Övre borgrätten 1720–1723 och se om fäktsal eller fäktmästare nämns.
+  - rubrik: Dueller med värja i hovrätterna och krigsrätten 1690–1733
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 04b8bd0edbc8796a
+    - 0867da7841cab0e1
+    - 100037def1af4fc4
+    - 1524225d2df1bf23
+    - 185097c5517cc2b8
+    - 1cb065009d1aa88e
+    - 1e90249bb758d933
+    - 21986505d1117b56
+    - 24f6579ae32ace3a
+    - 27fa6d8285cb3880
+    - 28abe5710f0e78fc
+    - 2e00f3ded9fb6ba9
+    - 460c22f7f1f428e0
+    - 4f7f8d8b4ab7ea16
+    - 5738cae4f08032d5
+    - 671d1b2ad71f74ea
+    - 69d0fd3d835b2066
+    - 6cfa418fe15a477b
+    - 76308b08212b882d
+    - 793412efa7bce820
+    - 79f9796bcc11abef
+    - 84c6e9d435a87aba
+    - 85329e7874af3a94
+    - 9912e73129af05b5
+    - 9e579e81ddbe857f
+    - af82ebf925daffd9
+    - b19ef28a7688bc20
+    - b5f9050b033548e3
+    - b7c609cead88d712
+    - ba18f3a1f2b282fb
+    - c98176c4942a9554
+    - db145dcbf1695191
+    - e15bee676436576d
+    - e4a4fcb2174573ce
+    - f03d9b26511d5833
+    - f241072df9ffd199
+    - fbe9011ef288b06c
+    - fc9b6d156af9dd44
+    forklaring: 'Svea hovrätt, Göta hovrätt, högre krigsrätt och en kronofogdeskrivelse. Exempel: i Göta hovrätt 1718–1724 gick två officerare ut "och sedan
+      kommit i duell med hwarannan", där majoren "med wärjan gifvet Corneten ett dödeliget sting"; rätten fann att det var dråp under duell. Svea hovrätt
+      1709 (Hindrich von Schmidt den yngre), 1714 (fänriken Cronhiort och Conrad Lohe), 1723 (generalmajor Wilhelm Binell och översten greve Carl Frölich,
+      med ledamöternas vota), 1733 (fänriken von Hinsen och notarien Bergengren, "hugg och slag"). Bara AI-texten är läst.'
+    hema: Bakgrund om dueller med värja och hur rätten skilde duell från slagsmål. Inga fäktmästare eller fäktsalar nämns i träffraderna.
+    uppfoljning: Göta hovrätt 1718–1724 (stinget) kan läsas på bild om bevakningen vill samla beskrivningar av sår och vapen.
+  - rubrik: Rådet, duellplakaten och benådningar 1660–1699
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 0e5ba0bf37bfcf0d
+    - 166abefab0b7cbe6
+    - 183ad9f37e605e57
+    - 1a6af71c156f3e9e
+    - 1e6a001b52b2e76b
+    - 267fca9d7a1a399d
+    - 2ae1479a974fb1c3
+    - 2bfbdf653be2446c
+    - 2d260448a558d7be
+    - 303249cc279cd1e4
+    - 3d83f80e20d0cec0
+    - 40fb8824f9a1f6fc
+    - 498d8a61a78ffa8e
+    - 4a7c9dfc1f5fecb5
+    - 4e27b9470ef87b51
+    - 52186e59884709df
+    - 59973a789a2f89b8
+    - 5afbb9d618056e48
+    - 5b199be3dfbdbcbd
+    - 5c1740a5a2269fbb
+    - 5dfbc303da63e00c
+    - 60db85a85794d99e
+    - 63a6054045b6e78e
+    - 641c2c75c28e7e0e
+    - 6a0023cc2e766668
+    - 6fe22a49e96e2025
+    - 6ff035f13d714207
+    - 7893c8bdb0c4df52
+    - 807950ac715de0f6
+    - 80a441eaf4d90761
+    - 835750444484ae49
+    - 8ab2686742ccbd04
+    - 8c4be4f666b2ccef
+    - 8e2e92515277f40c
+    - 99ec06b25acbf40c
+    - a0db7a24417b6513
+    - acb2b8795b2b3a16
+    - b224b84b75854997
+    - b31fb507f20bac09
+    - b5e711a6f7079692
+    - b6787ca108d85309
+    - bf4154bdb35c9254
+    - c1aaaeeb3efebe78
+    - c2c5ab9fe96a524a
+    - c346c6e06187eafe
+    - c73f69b07720f5ad
+    - c91d509881a3d864
+    - d11f4734e643a602
+    - d26a06014c0d867c
+    - d42c389bb9e036d2
+    - d48e6b636ada8657
+    - d96a2f2ba4f2e825
+    - debec33b13dca375
+    - e2015f170b423707
+    - e4eb23a5ed115d1f
+    - ed5d1fdd571a96f4
+    - f0d268fc447ee463
+    - f886e20a7c70df3c
+    - fc28ae87dbcdf617
+    - fc95f18221931abf
+    - fd53a0b0f2f0532f
+    - fe470ab2fe975c76
+    forklaring: 'Rådsprotokoll 1662–1683 och riksregistraturet 1664–1699: förslaget 1662 om ett plakat mot dueller ("mehra och mehra sådana abuser"), tvisten
+      mellan greve Johan Stenbock och greve Königsmark, Ludwig Mörner och Gustaf Persson 1664, Claes Horn 1684, Ulfsparre och Utter, böter och benådningar
+      enligt duellplakatet. Bara AI-texten är läst.'
+    hema: Känd rättshistoria. Duellplakatet 1662 finns redan i Fyndarkivet (sökkön 5 december). Användbart som sammanhang, inte som nytt fynd.
+    uppfoljning: Ingen, utom om en artikel om dueller behöver rådets diskussion.
+  - rubrik: 'Brus: Duell som personnamn och tyg'
+    vikt: 1
+    traffar:
+    - 02a3988eccd1b93a
+    - 1f02ab79c431b24a
+    - 66ff6964b6d97022
+    - dcf8ed44981897bc
+    forklaring: Albrecht Duell 1611, fru Duell 1699 och baron Duell 1776 är personnamn; "blå duell" 1671 är ett tyg i en skräddarräkning.
+    hema: Brus.
+    uppfoljning: ''
+- id: r-2026-12-22-exercitier-universitet
+  titel: 'Veckobevakning: exercitier i riksregistraturet 1666–1716 är militär exercis; "ritterliche Exercitien" i tyska adelsbrev'
+  typ: bevakning
+  kalla: exercitier-universitet
+  bevakningar:
+  - exercitier-universitet
+  datum: '2026-12-22'
+  syfte: Hitta exercitiemästare (fäkt-, dans-, rid- och språkmästare) vid universitet och hov och när och varför de anställdes.
+  sammanfattning: 'Startordet exercitie* gav 24 nya träffar i riksregistraturet 1666–1716. Ingen gäller exercitiemästare vid universitet eller hov. Nästan
+    alla handlar om militär exercis vid regementena (handgrepen, piker, instruktioner till överstar).
+
+
+    Fem träffar är en fast formel i tyskspråkiga privilegiebrev 1666–1693, där mottagaren får använda sitt namn och vapen i "Ritterlichen Exercitien, Fahnen,
+    Insiegeln" och gravskrifter. Den visar att riddarövningar räknades till adelns kännetecken, men den är en formel och inget nytt fynd. Hovets ridlärare
+    syns i stället i veckans holmgångsrapport (beridaren Reutercrantz 1697).'
+  grupper:
+  - rubrik: '"Ritterliche Exercitien" som formel i tyska adels- och privilegiebrev 1666–1693'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 3a050adce17e3ad3
+    - 43815e458522af01
+    - 4e0acffbfafb255e
+    - 5d7bf9c2171f4f19
+    - dc06761e87f008a0
+    forklaring: 'Riksregistraturet 1666, 1668, 1684, 1687 och 1693: tyska brev som ger rätt att föra namn och vapen "in allen so wohl publiq als privat
+      handlungen, Reichstagen, Zusammenkunfften, Ritterlichen Exercitien, Fahnen, Insiegeln, Gebäuden, Grabschrifften". Bara AI-texten är läst.'
+    hema: Bakgrund. Visar att riddarövningar (ridning, ringränning, fäktning) räknades som en arena där adelns vapen visades, men säger inget om undervisning.
+    uppfoljning: Ingen.
+  - rubrik: 'Brus: militär exercis vid regementena 1684–1716'
+    vikt: 1
+    traffar:
+    - 005b418420aab85e
+    - 1abda3382c8156b6
+    - 30124f6ac870242e
+    - 483dc9510eae63a9
+    - 515bc4785351521e
+    - 5c32403447a509ab
+    - 68611fe820206c8b
+    - 835dd78ba4e6a8a2
+    - 8877a75ca2a703c9
+    - 894e23b1fa2ba4aa
+    - a255782f8efd01a6
+    - b6768430b97b68b1
+    - be7a61af3f602a5f
+    - d4f293f45bed3ca5
+    - df05f513692671ce
+    - e05773d468628642
+    - e4143cc9128f3e98
+    - e810e4b3deac2b4a
+    - e97d1f0e767557dc
+    forklaring: 'Exercitierne betyder här drill med musköt och pik: instruktioner till överstar, sönderbrutna piker, en tryckt "beskrifning öfwer exercitierne"
+      1696 till officerarna, och en skola vars övningar varar till jul (1686).'
+    hema: Brus för bevakningen.
+    uppfoljning: ''
