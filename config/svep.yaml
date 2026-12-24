@@ -25,6 +25,10 @@ teman:
     la: ["magister digladiandi", "magister artis gladiatoriae", "exercitiorum magister", "academiae lanista"]
     fr: ["maître d'armes", "maître en fait d'armes", "maître d'escrime", "prévôt de salle"]
     da: ["fægtemester", "fegtemester", "fechtemester"]
+    # kallord: extra ord för en enda källa. Riksarkivets index är stammat, så "Fechtmeister*" ger 0 träffar
+    # men "fechtmei*" ger 6 (prövat 2026-12-24). Använd korta stammar i tidens stavning.
+    kallord:
+      riksarkivet: ["fechtm", "fechtmei", "fechtemest", "fächtm", "fächtem", "fäcktm", "fecktm", "voltigierm", "woltig"]
   uppvisning:
     fraga: "Offentliga fäktuppvisningar, prisfäktningar och Fechtschulen, också som nöje eller störning."
     sv: ["fäktarspel", "fächtspel", "fäkta om pris", "kämpaspel", "fäkteskola", "klopffäktare"]
@@ -46,6 +50,8 @@ teman:
     la: ["ars gladiatoria", "arte digladiatoria", "exercitia equestria et gladiatoria"]
     fr: ["leçons d'armes", "apprendre à tirer des armes", "fleurets"]
     da: ["lære at fægte", "fægteskolen", "fægtekunst"]
+    kallord:
+      riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "rapper", "fächtewärj"]
   bocker:
     fraga: "Fäktböcker och fäkthandskrifter i bouppteckningar, auktionskataloger, boklistor och biblioteksförteckningar."
     sv: ["fäktbok", "fäktebok", "fächtebok", "konsten att fäkta", "fäktarekonst"]

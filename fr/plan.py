@@ -110,7 +110,8 @@ def kor_svep(kalla: str, tema: str, max_poster: int = 40, logg=print) -> dict:
     tak = ord som slog i taget för antal träffar, där det alltså finns mer att hämta."""
     plan = svepplan()
     k, t = plan["kallor"][kalla], plan["teman"][tema]
-    ord_ = list(dict.fromkeys(o for s in k["sprak"] for o in t.get(s) or []))
+    # kallord = ord som bara passar en viss källa, t.ex. tidens stavningar i handskrifter
+    ord_ = list(dict.fromkeys([o for s in k["sprak"] for o in t.get(s) or []] + (t.get("kallord") or {}).get(kalla, [])))
     fel: list[str] = []
     tak: list[str] = []
     monster = []

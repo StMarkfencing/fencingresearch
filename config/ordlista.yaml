@@ -10,6 +10,8 @@ begrepp:
     monster:
       - "fechtm*"          # fechtmästare, fechtmestare, fechtmeister
       - "fecktm*"
+      - "fechtemest*"
+      - "fächtem*"         # även fächtemästare och fächtemeister
       - "fäktm*"
       - "fäcktm*"
       - "fächtm*"
