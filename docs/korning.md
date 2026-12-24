@@ -50,6 +50,28 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
 
+### Citerad litteratur: hämta den, fråga inte Anders
+
+När en rapport, en artikel eller en källa hänvisar till ett tryckt verk (bok, kapitel,
+tidskriftsartikel, utgåva) ska du själv försöka få tag på texten innan den hamnar på
+Anders lista. Anders ska aldrig behöva leta upp något som ligger fritt på nätet.
+
+1. Sök efter fri fulltext, i den här ordningen: LUP (lup.lub.lu.se), DiVA, Libris
+   (e-resurs/länk i posten), Runeberg, Litteraturbanken, KB:s tidningar och
+   tidskrifter, Alvin, Doria, MDZ/digitale-sammlungen, HathiTrust, Google Books,
+   archive.org, tidskriftens egen webbplats (t.ex. Acta Periodica Duellatorum),
+   författarens eller föreningens webbplats. Prova WebFetch om curl spärras, och den
+   inbyggda webbläsaren på Anders dator för Anubis/Cloudflare-spärrade sidor.
+2. Hittar du texten: läs de sidor som berörs, citera dem i rapporten med sida och
+   länk, och lägg länken i artikelns `tryckta` med `digital: true`.
+3. Följ hänvisningarna bakåt. Bygger verket på arkivhandlingar eller äldre tryck
+   (konsistorieprotokoll, riksregistraturet, lagutgåvor, Olaus Magnus), hämta och läs
+   dem i stället, och bygg på primärkällan. Det moderna verket blir då bara en
+   hänvisning till vad som redan är känt.
+4. Först när allt detta har misslyckats får verket stå med `digital: false`, och då
+   med `sokt`: var du har letat (t.ex. "LUP, DiVA, Libris, Google Books: ingen fri
+   text") och vad Anders behöver kontrollera.
+
 ## A. Sökkön (varje timme 08–22)
 
 1. Exportera `sokningar` och `bevakningar`. Om ingen sökning har `status: "väntar"` och
@@ -68,6 +90,41 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen. Har den fältet
    `lucka` ska rapportens sammanfattning börja med om luckan gick att fylla, och de
    relevanta grupperna läggs till i artikelns `underlag` (id `g:<rapport-id>:<index>`).
+
+### Bildbeställningar
+
+Sökningar med `typ: "bilder"` kommer från artikelverktyget (knappen Beställ under
+*Bilder ur källorna*, eller när Anders ber Claude i artikelchatten om bilder). De ska inte
+ge en rapport, utan bilder i artikelns fält `bilder`. Ta dem i samma körning som sökkön.
+
+1. Sätt `status: "pågår"`. Läs artikeln (`artiklar/<artikel>`): `beskrivning` säger vad som
+   ska hämtas, texten och källförteckningen säger var. Hoppa över bildid som redan finns i
+   `bilder`.
+2. Skriv en beställningsfil (JSON-lista) med en post per sida: `bildid` (Riksarkivet och
+   Stockholms stadsarkiv) eller `iiif` (bas-URL för annan IIIF-tjänst), `region` (x,y,b,h
+   kring det citerade stället; finns ofta i träffens `bild_url`), annars `sok` (ett sökmönster
+   som hittar stället i Riksarkivets AI-text), samt `referens`, `datum`, `avsnitt` (artikelns
+   mellanrubrik) och `bildtext` på artikelns språk. Se `artiklar/bildbestallning_*.json`.
+3. `python -m fr.bilder <fil> --ut ~/bilder-<id>` hämtar hela uppslaget (2000 px) och
+   utsnittet (1600 px) och skriver `manifest.json` med länkar och rättigheter.
+   Filerna måste ligga under hemkatalogen, inte /tmp, för att kunna laddas upp.
+4. Ladda upp filerna som assets på sajten (upload_asset, högst 10 per anrop). Para ihop
+   svaren med filerna via sha256.
+5. Lägg till posterna i artikelns `bilder` (update med if_version, behåll de befintliga):
+   `{bildid, utsnitt: "/_blob/…", helsida: "/_blob/…", bildtext, referens, datum, avsnitt,
+   lank, iiif, region, rattigheter, kalla, hamtad}`. Spara också listan i
+   `artiklar/bilder_<artikel>.json` i repot.
+6. Sätt `status: "klar"`, `klar`, `antal` (antal nya bilder). Vid fel `status: "fel"` och `fel`.
+
+Källor som är spärrade från molnet (Alvin, DiVA, Tartu, Doria): öppna sidan i den
+inbyggda webbläsaren på Anders dator om den är ansluten. Alvin och Doria har IIIF; hittar du
+IIIF-adressen i sidan, försök med `iiif` från molnet först. Går bilden inte att hämta, lägg
+en post utan `utsnitt`/`helsida` men med `lank` och `bildtext`, och skriv i `fel` vad som
+saknas så att Anders kan spara bilden själv. Kontrollera rättigheterna: Riksarkivets bilder
+är märkta Public Domain Mark (fältet `rights` i info.json), andra arkiv kan ha villkor.
+
+Bilder till fynd: fyndsidorna visar redan Riksarkivets utsnitt direkt (träffens `bild_url`).
+Behövs en uppladdad kopia, lägg den i fyndets eller rapportgruppens fält `bild`.
 
 ### Kör nu
 
