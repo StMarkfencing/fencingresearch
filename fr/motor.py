@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from .kallor import Traff, europeana, kbtidningar, korp, ksamsok, libris, mdz, riksarkivet
+from .kallor import Traff, archiveorg, europeana, googlebooks, kbtidningar, korp, ksamsok, libris, mdz, riksarkivet
 
 ROT = Path(__file__).resolve().parent.parent
 KALLOR = {
@@ -24,6 +24,9 @@ KALLOR = {
     "kb-tidningar": kbtidningar.sok,
     "europeana": europeana.sok,
     "mdz": mdz.sok,
+    "google-books": googlebooks.sok,
+    "archive-org": archiveorg.sok,
+    "archive-org-text": archiveorg.sok_text,
 }
 SEDDA = ROT / "data" / "sedda.json"
 

@@ -21,6 +21,7 @@ KORT = {
     "libris": "Libris", "ksamsok": "K-samsök",
     "riksdag": "Ståndsriksdagens protokoll", "kb-tidningar": "KB, Svenska dagstidningar",
     "europeana": "Europeana", "mdz": "MDZ, Bayerische Staatsbibliothek", "alvin": "Alvin",
+    "google-books": "Google Books", "archive-org": "Internet Archive", "archive-org-text": "Internet Archive, fulltext",
 }
 
 
