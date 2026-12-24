@@ -19,6 +19,8 @@ from .kallor import hamta
 KORT = {
     "riksarkivet": "Riksarkivet", "korp": "Språkbanken Korp",
     "libris": "Libris", "ksamsok": "K-samsök",
+    "riksdag": "Ståndsriksdagens protokoll", "kb-tidningar": "KB, Svenska dagstidningar",
+    "europeana": "Europeana", "mdz": "MDZ, Bayerische Staatsbibliothek", "alvin": "Alvin",
 }
 
 

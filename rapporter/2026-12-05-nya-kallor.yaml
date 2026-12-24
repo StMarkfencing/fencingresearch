@@ -1,0 +1,208 @@
+# Provsökningar i de nya källorna (tråden "Lägg till nya arkivkällor", 5 december 2026).
+# Vikt: 5 = mycket stort, 4 = stort, 3 = intressant, 2 = bakgrund, 1 = brus.
+
+rapporter:
+  - id: r-2026-12-05-nya-kallor
+    titel: "Nya källor: ståndsriksdagens protokoll, KB:s tidningar, MDZ, Europeana och Alvin"
+    typ: sokning
+    kalla: nya-kallor-2026-12-05
+    datum: "2026-12-05"
+    syfte: >-
+      Lägga till och provsöka nya källor: Alvin, Svenska dagstidningar (KB), Doria (Åbo),
+      Tartu (Dorpat), Europeana och tyska portaler. Startord: fäktmästare i alla tidstypiska
+      stavningar, fäktskola, Porath.
+    sammanfattning: |-
+      Den största vinsten kom från en källa som inte stod på listan: ståndsriksdagens protokoll 1627–1865 i Språkbanken (65 miljoner ord, sökbara på samma sätt som Korp). De ger tre nya spår. Riddarhuset planerades redan 1633 och 1636 med en egen "fechtschola" och en fäktmästare vid sidan av ridskola, dansskola och språkmästare, och 1640 bestämde adeln att huset skulle byggas så att fäktmästaren fick kvarter där. Det besvarar artikelns öppna fråga om Riddarhuset: tanken fanns, men belägg för en anställd fäktmästare saknas fortfarande.
+
+      Släkten Porath syns tydligare än i den tryckta litteraturen. 1726 ber "fächtmästaren Borath" ständerna att bli publik fäktmästare i Stockholm. 1731 ber fäktmästaren Porat, som inte kan försörja sig i Lund, att bli ständernas fäktmästare och hålla en "publiqve fechtschola" i Stockholm, och adeln bestämmer att han ska få 600 daler ur avgifterna för biljardspel. 1738 söker kapten Porat titeln Riddarhusets fäktmästare och ett rum på Riddarhuset för en fäktskola. 1756 döms "löjtnanten och fäktmästaren Borath" för delaktighet i hovpartiets kuppförsök.
+
+      KB:s tidningar (data.kb.se) ger fäktmästare i annonser och notiser från 1763: Carl Porath i Lund 1763, Eric Gustaf Fick i Åbo 1771–1774, exercitie- och fäktmästaren Maas 1776, Rubaud vid flottan 1779 och den nyss anlände Bequer i Stockholm 1780. MDZ visar att Porath listades i tyska akademikalendrar 1762–1803. Alvin har Palaestra svecana digitaliserad med Reitz illustrationer. Europeana gav inget svenskt.
+
+      Doria (Åbos konsistorieprotokoll) gick inte att läsa: sidan kräver en Cloudflare-kontroll som Anders behöver klicka i en gång. Tartu och DiVA (Uppsalas konsistorieprotokoll 1624–1720-tal, Sallanders utgåva) nås via webbläsaren på Anders dator men inte från molnet.
+    grupper:
+      - rubrik: "Riddarhuset planerar fäktskola och fäktmästare 1633–1640"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Adelsståndets protokoll 1633 (och samma text i 1636 års utgåva): kanslern Axel
+          Oxenstierna föreslår att Riddarhuset byggs och att man där i Stockholm ordnar "nödige
+          adelige exercitier ... såsom vore en fechtschola, en ridschola och en dantzeschola" och
+          en språkmästare. Ridderskapet ska tänka på barnens uppfostran så att "uthi Ridderhuset
+          och vedh hoffvet må haffvas allehanda ridderlige exercitia, såsom särdeles ähre en
+          rijdschola, en fechtschola, en dantzeschola, en språkschola", så att unga adelsmän
+          lägger grunden hemma innan de reser utomlands. Kanslern räknar upp de officerare huset
+          måste underhålla: sekreterare, berejdare, dansmästare, språkmästare och "en
+          fechtmest[are]". Svaret 1633 är att kungen ändå håller sådana mästare vid hovet, där
+          ungdomen kan öva. 1640 beslutar adeln att Riddarhuset ska byggas så att "alla
+          ridderlige öfninger med språkmestare, beridare, dantzsare och fechtmestere der kunna
+          hafva dehres qvarter och lägenhett".
+        hema: >-
+          Första kända planen på en fast fäktskola för adeln i Stockholm, fem år före Weidigh i
+          Uppsala 1638. Visar att fäktning räknades till adelns "ridderliga exercitier" och att
+          idén var att slippa skicka ungdomen utomlands. Inte sett i HEMA-litteraturen. Svarar
+          delvis på artikelns fråga om Riddarhuset: planen fanns 1633–1640, men vi har fortfarande
+          inget belägg för att en fäktmästare faktiskt anställdes.
+        uppfoljning: >-
+          Sök i Riddarhusets arkiv (Riddarhusdirektionens protokoll 1640–1680) efter fäktmästare
+          och fäktskola. Kontrollera om Collegium illustre 1626 och 1633 års plan hänger ihop.
+        utdrag: |-
+          [1633] 2. Att dee också ville derhoos taga i betänckiande, huru Ridderhuuset kunde komma i byggningh, och der hos anrättes nödige adelige exercitier här i Stockholm med allahanda ridderlige speel och öffninger, såsom vore en fechtschola, en ridschola och en dantzeschola; och att här skaffades vedh handen en språkmästere i allahanda bruklige språck.
+          [1633] 6. Så fordras och högeligen, att Ridderskapet sielfft betänker deres barns och förvanters opfödssell och optuchtelse, så att uthi Ridderhuset och vedh hoffvet må haffvas allehanda ridderlige exercitia, såsom särdeles ähre en rijdschola, en fechtschola, en dantzeschola, en språkschola. Först att ungdommen, som i hoffvet tiäna eller elliest sigh oppehålla ... måge haffva tillfälle att lära sådanne ridderlige och hofföffningar så hemma som borta och ju förr ähn dee reesa i fremmande land haffva tillfälle att läggia fundamentet där till, så mycket snarere sedan att komma till perfection.
+          [1633] K. C[antzleren]: Der moste underhollas desse officier: en Secreterare och hans underhafvande, en beridere, en dantzmestere, en språkmest[are], en fechtmest[are] och seden flere officier.
+          [1633] 6. Punct. Om dantzmestare, beridare etc. och andra officier, som skulle vara vidh Ridderhusett, hvarutaf de skole underhollas. Respond[erades]: Effter H:s K. M:t uthan dess till sijn kongelige respect och hofholdning moste försöria och holla sådana karlar, att då ungdommen, som vidh hofvet versera, under dehres exercitier sig måge exercera för en billig giord ordning. Hvilken mening alle bijfölle.
+          [1640] ... att ett fullkombligit Ridderhuss med dess reqvisita och hvad dertill hörer med alla commoditeter motte blifva försedd, att alla ridderlige öfninger med språkmestare, beridare, dantzsare och fechtmestere der kunna hafva dehres qvarter och lägenhett.
+        utdrag_kalla: "Sveriges ridderskaps och adels riksdagsprotokoll 1633, 1636 och 1640, i Språkbankens korpus STANDSRIKSDAGEN-ADELSSTANDET (OCR av den tryckta utgåvan)."
+        oversattning: |-
+          [1633] De bör också fundera på hur Riddarhuset ska kunna byggas, och hur man där i Stockholm kan ordna de övningar adeln behöver, med alla slags ridderliga lekar och övningar, till exempel en fäktskola, en ridskola och en dansskola, och att man skaffar en språkmästare i alla vanliga språk.
+          Ridderskapet måste själv tänka på hur barn och släktingar fostras, så att det i Riddarhuset och vid hovet finns alla slags ridderliga övningar, särskilt en ridskola, en fäktskola, en dansskola och en språkskola, så att ungdomen kan lära sig grunderna här hemma innan de reser utomlands och därefter snabbare nå fulländning.
+          Kanslern: Där måste man hålla följande tjänstemän: en sekreterare med biträde, en berejdare, en dansmästare, en språkmästare, en fäktmästare och flera.
+          Svar: Eftersom kungen ändå måste försörja sådana mästare för sitt hov, kan ungdomen vid hovet öva hos dem mot en rimlig avgift. Alla höll med.
+          [1640] Riddarhuset ska byggas så att alla ridderliga övningar, med språkmästare, berejdare, dansare och fäktmästare, kan ha sina rum där.
+        kontext: |-
+          Riddarhuset grundades formellt 1625–1626, och adelsståndets protokoll från 1630-talet handlar mycket om att skaffa ståndet ett hus. Axel Oxenstierna drev tanken på adlig utbildning hemma: Collegium illustre i Stockholm (1626–omkring 1629) hade redan haft exercitier. 1633 och 1636 års text är samma förslag, återgivet i två riksdagar.
+
+          "Ridderliga exercitier" var den tidens samlingsnamn för ridning, fäktning, dans, språk och ibland voltige och matematik. Modellen var de tyska Ritterakademien och de franska akademierna. Att fäktmästaren räknas upp bland de tjänstemän huset "måste underhålla" visar att man tänkte sig en fast tjänst, inte bara tillfälliga lektioner.
+
+          Riddarhuset började byggas först 1641 och stod färdigt på 1670-talet. Om fäktskolan någonsin inrättades vet vi inte. 1738 ber kapten Porat om ett rum i Riddarhuset för en fäktskola (se nästa grupp), vilket tyder på att det då inte fanns någon.
+        traffar: [eb3f589a, 529e22e9, 2ceee2fb, 2c24f48f, 938c3e64, ad98391e]
+
+      - rubrik: "Poraths ansökningar till ständerna 1726–1738: publik fäktskola i Stockholm, lön ur biljardavgifter"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Prästeståndet 1726: "Fächtmästaren Boraths memorial" om att ständerna ska anta honom
+          som "publique fächtmästare här i Stockholm" med lön; avvisas eftersom det inte gått
+          via urskillningsdeputationen. Adelsståndet 1731: Ridderschantz lägger fram ett memorial
+          från "Fechtmestaren Porat", som vid akademien i Lund varken kan försörja sig eller
+          undervisa som han vill, och därför ber att bli ständernas fäktmästare med årlig lön och
+          få hålla en "publiqve fechtschola" i Stockholm, "hvarest mästa riksens ungdom samlas",
+          och undervisa ett antal fattiga ungdomar gratis, så att "denne ädle fechtarekonsten"
+          åter kommer i flor. Samma riksdag beslutar adeln att biljardbord får hållas mot avgift,
+          "hvaraf Fechtmestaren Porat får sexhundrade Dahl. smt". Adelsståndet 1738: "Capitain
+          Porats ansökning at få caractere af R. o. A:ns Fäcktmästare, samt at honom et rum på
+          Riddarhuset må upplåtas at hålla fäkt-schola uti" remitteras till Riddarhusdirektionen.
+          Registren kallar honom Christoffer von Porat, kapten, fäktmästare.
+        hema: >-
+          Bröderna Porath i Lund är kända (Tersmeden 2012), men ansökningarna till ständerna,
+          planen på en offentlig fäktskola i Stockholm med fria platser för fattiga, lönen ur
+          biljardavgifterna och ansökan om att bli Riddarhusets fäktmästare har vi inte sett i
+          HEMA-litteraturen. Memorialet 1731 är dessutom en sällsynt text där en svensk
+          fäktmästare själv beskriver sin konst och sina villkor.
+        uppfoljning: >-
+          Leta upp själva memorialen 1726 och 1731 (Riksarkivet, riksdagsarkivet; urskillnings-
+          och sekreta utskottens handlingar) och Riddarhusdirektionens protokoll 1738–1739.
+          Kontrollera i Lunds konsistorieprotokoll om Porat lämnade Lund 1731.
+        utdrag: |-
+          [Prästeståndet 1726] 22. Föredrogs Fächtmästaren Boraths memorial, at Riksens Ständer wille antaga honom til en publique fächtmästare här i Stockholm och honom derföre tilräckel[ig] lön anordna. Ståndet yttrade sig likaledes, at det icke kunde uptaga denna ansökning, aldenstund den icke gådt igenom Urskilningzdeputationen.
+          [Adelsståndet 1731] Hr Ridderschantz begiärte, at han måtte få gifva fram ett Memorial från Fechtmestaren Porat. Berörde Memorial uplästes, hvaruti Fechtmestaren Porat beder Riksens Ständer at i nådgunstigt behjertande af så väl hans egen som dess sahl. faders i denne metier giorde långlige tienst, samt at han vid Academien i Lund hvarken kan finna sitt nödtorftige uppehälle, eller har tillfelle medelst ungdomens undervisande sig till Rikets och deras tienst så bruka låta, som han gierna önskade, till förtigande af andras vedervilja och misshag, han därsammastädes till denne exercice måst förspörja; det Riksens Ständer nådgunstigt täcktes honom till deras Fechtmestare antaga, och jemte den löhn, som han i underdånighet förmodar Riksens Ständer honom åhrligen lära tilläggia, och så förunna honom här i Stockholm, hvarest mästa riksens ungdom samlas, få hålla en publiqve fechtschola, i hvilket fall han sig och villigt underkastar at efter Riksens Ständers godtfinnande informera uthom särskilt vedergiällning ett vist antal af ungdom, som äre i torftigt och medellöst tillstånd, förmodandes at därvid genom en flitig upvachtning giöra den nytta och tienst, at denne ädle fechtarekonsten nu vidare här blifver å nyo i flor brakt ... hvarigenom han och sielf kan hafva den hugnad at, innan åldren annalkas, lemna något dugeligit subjectum efter sig och få i sitt kiära fädernesland bröd och uppehälle för den konsten, som uthom lands allestädes närer och försörjer dem, hvilka däruti rätt kundskap till en behörig undervisning vunnit.
+          [Adelsståndet 1731, senare] R. o. A. [resolverade], at Billiarder få hållas och betale etthundrade Dahl. smt, hvaraf Fechtmestaren Porat får sexhundrade Dahl. smt, om afgiften sig så högt bestiger, men K. May:t tager praecautioner, at ungdomen ey försummar sin tid med detta spelet.
+          [Adelsståndet 1738] Capitain Porats ansökning at få caractere af R. o. A:ns Fäcktmästare, samt at honom et rum på Riddarhuset må upplåtas at hålla fäkt-schola uti; Remitterades til Herrar Riddarhus-Directeurerne.
+        utdrag_kalla: "Prästeståndets riksdagsprotokoll 1726 och Sveriges ridderskaps och adels riksdagsprotokoll 1731 (s. 287–288) och 1738–1739 (s. 535), i Språkbankens korpusar STANDSRIKSDAGEN-PRASTESTANDET och -ADELSSTANDET."
+        oversattning: |-
+          1726: Fäktmästaren Boraths skrivelse lästes upp: han vill att ständerna anställer honom som offentlig fäktmästare i Stockholm med tillräcklig lön. Prästeståndet kunde inte ta upp den, eftersom den inte gått den formella vägen.
+          1731: Fäktmästaren Porat ber ständerna, med hänsyn till hans egen och hans salige faders långa tjänst i yrket, och till att han vid akademien i Lund varken kan försörja sig eller få undervisa ungdomen som han önskar, eftersom han där mötts av motvilja och missnöje mot denna övning [?], att de antar honom som sin fäktmästare med årlig lön och låter honom hålla en offentlig fäktskola här i Stockholm, där det mesta av rikets ungdom samlas. Han lovar att utan extra betalning undervisa ett antal fattiga ungdomar, så att den ädla fäktkonsten åter kommer i blom, och att han innan han blir gammal ska kunna lämna en duglig efterträdare och få sitt bröd i fäderneslandet för en konst som utomlands överallt föder dem som behärskar den.
+          Senare samma riksdag: adeln beslutar att biljard får hållas mot en avgift, och av avgifterna ska fäktmästaren Porat få 600 daler silvermynt om de räcker, men kungen ska se till att ungdomen inte slösar tid på spelet.
+          1738: Kapten Porat söker titeln Riddarhusets fäktmästare och ett rum på Riddarhuset där han kan hålla fäktskola. Ärendet skickas till Riddarhusdirektionen.
+        kontext: |-
+          Diederich Porath, hovfäktmästare och författare till Palaestra svecana (1693), dog 1703. Hans söner och brorsöner fortsatte som fäktmästare i Stockholm, Lund och Uppsala under hela 1700-talet. Kapten Christoffer von Porat (i registren 1719–1739) är den som ansöker 1731 och 1738; "salig fader i denne metier" pekar på Diederich eller Hans Porat.
+
+          Under frihetstiden kunde enskilda vända sig direkt till ständerna med memorial, och protokollen visar hur ärendena hanterades. Att adeln finansierade en fäktmästare med biljardavgifter säger något om hur exercitierna sågs: som en nyttig motvikt till spel och lättja, för adelns ungdom.
+
+          "Publique fechtschola" betyder en öppen fäktsal där vem som helst kunde ta lektioner mot avgift, i motsats till privatlektioner vid hovet eller universitetet.
+        traffar: [a041f8fa, a5ecef8d, 6cf8435b, 0dc40f0e, bc9f849d, ac248daa, 8fe28fe7, da3a236c, 97f36ecb, f5fff267]
+
+      - rubrik: "Löjtnanten och fäktmästaren Borath dömd för delaktighet i 1756 års kuppförsök"
+        vikt: 4
+        kalltyp: primar
+        forklaring: >-
+          Ständernas kommissionsdom över Eric Wrangel, Johan Ludvig Hård och Thure Gyllenspetz,
+          avkunnad 5 oktober 1756 (tryck, Wildiska tryckeriet), s. 4: "För thetta Lieutenanten
+          och Fäktmästaren Borath, hwilken för kunskap och delaktighet uti stämplingar och
+          anläggningar emot Rikets Fri- och säkerhet blifwit dömd, har under then öfwer honom
+          ransakningen hållen, ibland annat bekändt, at han för Riksdagens början låtit af Baron
+          Wrangel förleda sig, at emottaga af honom pengar til at anställa tracteringar, och
+          thärwid söka öfwertala them han af Ridderskapet och Adelen kände, til at wälja then nu
+          mera för uproriske anläggningar afrättade Eric Brahe til Land-Marskalk." Registren till
+          bondeståndets protokoll 1751–1760 har "Borath (Porath), Kristoffer, löjtnant,
+          fäktmästare", och 1760 skjuts en fråga om fäktmästaren Porath till kungen.
+        hema: >-
+          En fäktmästare mitt i 1700-talets stora politiska drama: hovpartiets kuppförsök 1756,
+          där Eric Brahe avrättades. Han använde sitt nätverk bland adelns ungdom, som han
+          undervisade, för att värva röster. Det säger mycket om fäktmästarens sociala ställning.
+          Inte sett i HEMA-litteraturen.
+        uppfoljning: >-
+          Läs ransakningsprotokollet över Borath (Riksarkivet, 1756 års kommission) och domen
+          över honom. Klargör om han är samme Christoffer som i Lund 1769–1773.
+        utdrag: |-
+          För thetta Lieutenanten och Fäktmästaren Borath, hwilken för kunskap och delaktighet uti stämplingar och anläggningar emot Rikets Fri- och säkerhet blifwit dömd, har under then öfwer honom ransakningen hållen, ibland annat bekändt, at han för Riksdagens början låtit af Baron Wrangel förleda sig, at emottaga af honom pengar til at anställa tracteringar, och thärwid söka öfwertala them han af Ridderskapet och Adelen kände, til at wälja then nu mera för uproriske anläggningar afrättade Eric Brahe til Land-Marskalk wid nu påstående Riksdag, och thet för ...
+        utdrag_kalla: "Riksens högloflige ständers commissions dom öfwer Eric Wrangel ... Johan Ludwig Hård ... Thure Gyllenspetz, afsagd wid riksdagen i Stockholm then 5 octobr. 1756, s. 4 (KB, tidningar.kb.se). Läst på bilden."
+        oversattning: >-
+          Löjtnanten och fäktmästaren Borath, som dömts för att ha känt till och deltagit i
+          sammansvärjningen mot rikets frihet och säkerhet, har i förhöret bland annat erkänt att
+          han före riksdagen lät baron Wrangel förleda honom att ta emot pengar för att ordna
+          middagar och där försöka övertala de adelsmän han kände att välja Eric Brahe, som nu
+          avrättats för sina upproriska planer, till lantmarskalk.
+        kontext: |-
+          1756 försökte hovpartiet kring drottning Lovisa Ulrika genomföra en statskupp för att stärka kungamakten. Den avslöjades, och greve Eric Brahe och flera andra avrättades. Ständerna tillsatte en kommission som dömde de inblandade; domarna trycktes och spreds.
+
+          Borath (Porath) var löjtnant och fäktmästare. Som fäktmästare kände han många unga adelsmän, och det var därför Wrangel ville använda honom. Lantmarskalken valdes av adeln och var riksdagens mäktigaste post, så värvningen var central i planen.
+        traffar: [b1086796, 390311ac, 8b2b46a0, 80d64010, 4b1151cc]
+
+      - rubrik: "Fäktmästare i tidningarna 1763–1780: Porath i Lund, Fick i Åbo, Maas, Rubaud och Bequer"
+        vikt: 3
+        kalltyp: primar
+        forklaring: >-
+          Inrikes tidningar 21 april 1763: Carl Porath har den 7 april blivit förordnad till
+          fäktmästare vid akademien i Lund. Lunds tidningar 1773: löjtnanten Christopher Porath
+          fäktmästare sedan 1769. Åbo tidningar 1771–1774: fäktmästaren Eric Gustaf Fick, först
+          "ännu ej ankommen", sedan "underwisar i Fäktkonsten". Karlskrona 1766: en räkenskap med
+          2 riksdaler i månaden åt fäktmästaren. Posttidningar 1776: exercitie- och fäktmästaren
+          Maas, som en tid uppehållit sig [i staden]. Stockholmsposten 1779: fäktmästaren Rubaud
+          vid marinen. Inrikes tidningar 1780: den nyss anlände fäktmästaren Bequer i Apoteks-
+          huset vid Slottsbacken, med vederbörligt tillstånd.
+        hema: >-
+          Fick i Åbo, Maas, Rubaud och Bequer är nya namn för oss. Annonserna visar hur
+          fäktmästare marknadsförde sig i Stockholm och Åbo efter 1760. Porath i Lund är känd.
+        uppfoljning: >-
+          Läs hela annonserna på bild. Kör kb-tidningar för 1780–1830 och för stavningarna
+          fächtmästare, fäktsal, fäktkonst och floret.
+        traffar: [e4c4fea8, e0d5f65a, 70c6c8a0, e8bb1e2d, 13815b28, ad56aff3, 271b5f79, 795db99b, 95c5c8d2]
+
+      - rubrik: "Porath i tyska akademikalendrar 1762–1803"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          De tyska förteckningarna över lärare vid akademier "in und auserhalb Teutschland"
+          (Erlangen 1762, 1770, 1774) har "Carl Porath, Fechtmeister", och Allgemeine
+          Literatur-Zeitung 1803 återger en svensk universitetskatalog med "Christoph Porath,
+          Fechtmeister, ertheilt Unterricht in seinem Fache" och "der Fechtmeister Karl Christoph
+          Porath" bredvid dansmästaren Ristell.
+        hema: >-
+          Visar att de svenska universitetens fäktmästare var kända i den tyska akademiska
+          världen. Inget nytt om personerna.
+        uppfoljning: "Läs vilken akademi kalendrarna listar Porath under (Lund eller Uppsala)."
+        traffar: [31114521, 6fb3eb8c, b1b09a42, 6bcf2127, 3f9578b8, ac14813e]
+
+      - rubrik: "Palaestra svecana digitaliserad i Alvin och KB, och en Porath-brevsamling"
+        vikt: 2
+        kalltyp: primar
+        forklaring: >-
+          Alvin har två digitaliserade exemplar av Diederich Poraths Palaestra svecana (1693) ur
+          Leufstabiblioteket samt Erik Reitz frontespis och illustrationer (Cr. 5:23). KB har
+          boken med OCR-text i sin tidningsdatabas ("aff DIEDERICH PORATH. Hans Kongl. May:tz
+          Haff-Fächtmästare"). Alvin har också brev från Carl Carlsson Porath (1761–1832) till
+          Carl Peter Thunberg 1822–1823 (UUB G 300 v).
+        hema: >-
+          Boken är känd. Nytt är att den nu går att söka i fulltext via data.kb.se, vilket gör det
+          möjligt att jämföra terminologin med andra källor.
+        uppfoljning: "Använd KB:s OCR-text av Palaestra svecana för termjämförelser."
+        traffar: [51cefb07, 797741a1, 74ba52bb]
+
+      - rubrik: "Brus: utländska notiser och tyska träffar utan svensk koppling"
+        vikt: 1
+        forklaring: >-
+          Hyde Park-duellen 1772 och berättelsen 1777 är utlandsnotiser. Stockholms weckoblad 1774
+          gäller en okänd person. Europeanas träffar (Fechtmeister von Stuckhard 1605, ett
+          holländskt grafiskt blad 1698, Kahns fäktbok 1739) och en Porath som borgmästare i
+          Westfalen 1810 saknar svensk koppling.
+        traffar: [8456c286, f176106d, 3c29f7e8, 74ba9328, 1d830272, 78f2a68a, ad3e057c]
