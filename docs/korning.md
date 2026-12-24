@@ -37,7 +37,8 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    det du hittat, så att rapporten kan säga vad som redan är känt och vad som är nytt.
 5. **Hitta nya källor.** Notera arkiv, samlingar, databaser och tryckta utgåvor som
    borde genomsökas. Lägg till dem i `kallor` (grupp, namn, url, automatisk ja/delvis/nej,
-   beskrivning med "hittad av <bevakning>") och i `config/kallkarta.yaml`. Om en källa går
+   `tillagd`: dagens datum ÅÅÅÅ-MM-DD, beskrivning med "hittad av <bevakning>"). Källkartan visar
+   dem överst med märket Nytt tills Anders har läst dem. Lägg dem också i `config/kallkarta.yaml`. Om en källa går
    att söka via ett API: skriv en ny modul i `fr/kallor/` och registrera den.
 6. **Utöka ordlistan.** Nya stavningar och termer som gav träffar läggs i
    `config/ordlista.yaml`.
@@ -45,7 +46,7 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `lagesbild`: 2 till 4 meningar om vad som är känt nu och vad som fattas
    - `sokord`: alla sökord som använts hittills (lägg till nya)
    - `termer_nya`: [{term, varfor}] för nya tidstypiska termer
-   - `kallor`: källor som genomsökts, `kallor_nya`: [{namn, url, varfor}]
+   - `kallor`: källor som genomsökts, `kallor_nya`: [{namn, url, varfor, datum}]
    - `litteratur`: [{titel, kommentar}] som gåtts igenom
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
