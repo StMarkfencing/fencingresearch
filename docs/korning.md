@@ -38,7 +38,8 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    det du hittat, så att rapporten kan säga vad som redan är känt och vad som är nytt.
 5. **Hitta nya källor.** Notera arkiv, samlingar, databaser och tryckta utgåvor som
    borde genomsökas. Lägg till dem i `kallor` (grupp, namn, url, automatisk ja/delvis/nej,
-   beskrivning med "hittad av <bevakning>") och i `config/kallkarta.yaml`. Om en källa går
+   `tillagd`: dagens datum ÅÅÅÅ-MM-DD, beskrivning med "hittad av <bevakning>"). Källkartan visar
+   dem överst med märket Nytt tills Anders har läst dem. Lägg dem också i `config/kallkarta.yaml`. Om en källa går
    att söka via ett API: skriv en ny modul i `fr/kallor/` och registrera den.
 6. **Utöka ordlistan.** Nya stavningar och termer som gav träffar läggs i
    `config/ordlista.yaml`.
@@ -46,7 +47,7 @@ startpunkter. Claude ska arbeta som en forskare med uppdraget:
    - `lagesbild`: 2 till 4 meningar om vad som är känt nu och vad som fattas
    - `sokord`: alla sökord som använts hittills (lägg till nya)
    - `termer_nya`: [{term, varfor}] för nya tidstypiska termer
-   - `kallor`: källor som genomsökts, `kallor_nya`: [{namn, url, varfor}]
+   - `kallor`: källor som genomsökts, `kallor_nya`: [{namn, url, varfor, datum}]
    - `litteratur`: [{titel, kommentar}] som gåtts igenom
    - `spar`: [{text, status: "öppet"|"följt"}]; markera följda spår och lägg till nya
    - `logg`: lägg till {datum, gjort} med en mening om körningen
@@ -75,7 +76,7 @@ Anders lista. Anders ska aldrig behöva leta upp något som ligger fritt på nä
 
 ## Källor i verktyget
 
-Automatiska källor (`-k`), alla nås från molnet:
+Automatiska källor (`-k`):
 
 | Källa | Vad | Tips |
 |---|---|---|
@@ -86,6 +87,9 @@ Automatiska källor (`-k`), alla nås från molnet:
 | `kb-tidningar` | KB:s tidningar och småtryck från 1645 (data.kb.se) | Jokertecken; årtal skickas till API:t. Bild på hela sidan i `bild_url`. |
 | `mdz` | Bayerische Staatsbibliothek, OCR-fulltext | Flera ord = något av dem; `+ord +ord` för och, "fras". Ger bildutsnitt. |
 | `europeana` | Europeiska museer och bibliotek | Mest bilder; årtalsfiltret utesluter poster utan år. |
+| `google-books` | Fulltext i alla skannade böcker, även de som bara visas som utdrag | Kräver API-nyckel, annars svar 429. Inga jokertecken: skriv hela stavningar och fraser. Årtalet är den skannade bokens. |
+| `archive-org` | Internet Archives katalog | Titel, ämne, beskrivning. Fulltext i en bok: WebFetch på `archive.org/stream/<id>/<id>_djvu.txt`. |
+| `archive-org-text` | Fulltext i alla böcker på archive.org | Inofficiell tjänst; svarade med fel 2026-12-24 och är därför inte prövad med riktiga svar. |
 | `libris`, `ksamsok` | Bibliotek, museer | Libris är lågprio (modern litteratur). |
 
 Källor med bot-spärr som bara nås via webbläsaren på Anders dator (Claude-appens
@@ -102,8 +106,8 @@ nämner dem som öppna spår.
 ## A. Sökkön (varje timme 08–22)
 
 1. Exportera `sokningar` och `bevakningar`. Om ingen sökning har `status: "väntar"` och
-   ingen bevakning har `kor_nu: "väntar"`, komplettera äldre fynd (se *Fälten för varje
-   fynd*) och avsluta sedan.
+   ingen bevakning har `kor_nu: "väntar"`, gör ett självgående varv (avsnitt *A2*). En tom
+   kö betyder alltså att Claude själv väljer vad som ska sökas, aldrig att inget görs.
    Bevakningar med `kor_nu: "väntar"` har Anders beställt med knappen Kör nu: se avsnittet
    *Kör nu* nedan. Ta dem först.
 2. Sätt varje väntande sökning till `status: "pågår"` (update med if_version).
@@ -118,6 +122,56 @@ nämner dem som öppna spår.
    `artikel` kommer den från artikelverktyget: nämn det i sammanfattningen. Har den fältet
    `lucka` ska rapportens sammanfattning börja med om luckan gick att fylla, och de
    relevanta grupperna läggs till i artikelns `underlag` (id `g:<rapport-id>:<index>`).
+
+### A2. Självgående varv (när kön är tom)
+
+Anders 2026-12-24: verktyget ska söka djupare och bredare och hela tiden fortsätta leta, i
+befintliga och nya källor. Varje varv är en avgränsad undersökning som blir klar i samma
+körning. Kör ett varv varannan timme (udda klockslag, svensk tid: 9, 11 ... 21), så att
+användningsgränsen räcker till Anders egna beställningar. Jämna timmar med tom kö avslutas.
+
+1. **Krocka inte.** Finns en sökning med `auto: true` och `status: "pågår"` som är yngre än
+   två timmar (`startad`) kör en annan körning redan: avsluta. Är den äldre har den avbrutits:
+   ta över den med samma uppdrag.
+2. **Välj varv.** `python -m fr.plan nasta --bevakningar /tmp/dbx/bevakningar`. Skriptet
+   växlar mellan fyra slags varv och håller reda på vad som är gjort i `data/tackning.json`:
+   - **spår**: ett öppet spår ur en bevakning. Lös det: läs akten, boken eller brevet och
+     följ det tills det är besvarat eller bevisligen inte går att nå. Sätt spåret till
+     `följt` med svaret, eller låt det stå `öppet` och skriv till vad som hindrade.
+   - **svep**: en källa och ett tema ur `config/svep.yaml`, på flera språk och period för
+     period (`python -m fr.plan svep <källa> <tema> -o /tmp/svep.json`). Läs listan "Slog i
+     taget": där finns mer att hämta, så sök vidare med högre `--max` eller en snävare fras.
+   - **kedja**: ta en person, plats eller institution ur de 20 senaste fynden som inte har
+     följts upp. Sök namnet med alla stavningar i alla källor, och sedan arbetsgivare, elever
+     och kollegor som dyker upp. Nyckel i loggen: namnet.
+   - **ny källa**: ta reda på ett arkiv, en databas eller en digital samling som vi inte
+     söker i (se `kallkarta.yaml` och `kallor` först). Prova den på riktigt med tre sökord. Lägg
+     till den i `kallor` med `tillagd`, och skriv en modul i `fr/kallor/` och en rad i
+     `config/svep.yaml` om den går att söka automatiskt. Nås den inte: skriv vilket värdnamn
+     som är spärrat. Nyckel i loggen: källans namn.
+3. **Visa vad som pågår.** Skapa `sokningar/auto-<ÅÅÅÅMMDD>-<TT>`: `namn` (vad som söks, i
+   klartext), `uppdrag`, `auto: true`, `status: "pågår"`, `startad`, `skapad`, `kallor`, `sokord`,
+   `begrepp: []`, `fran`, `till`.
+4. **Sålla hårt, läs djupt.** Ett svep ger ofta hundratals träffar. Gå igenom utdragen,
+   släng ordböcker, bildliga uttryck ("förfäktare", teologiska Federfechter) och antika gladiatorer,
+   och välj de tre till sex bästa. Läs dem på bild med sidan före och efter. Följ sedan
+   minst en av dem vidare i en annan källa.
+5. **Känt eller nytt?** Kontrollera varje kandidat mot `traffar` och `rapporter` i databasen,
+   Wiktenauer, Fencing Guild Sources och webben. Säg i `hema` vad som kontrollerats. `traffar`
+   har fler än 1 000 poster: bläddra med `cursor`.
+6. **Rapportera.** Publicera de valda träffarna (inte hela svepet) och en rapport med
+   `kalla` = sökningens id och `bevakningar` = de bevakningar fynden hör till, enligt
+   *Rapporter*. Gav varvet inget med vikt 2 eller mer: skriv ingen rapport.
+7. **Lär av varvet.** Nya stavningar och fraser som gav träff läggs i `config/svep.yaml`, ord
+   som bara gav brus tas bort med en kommentar. Nya spår läggs i bevakningens `arbete.spar`.
+8. **Avsluta.** Sätt sökningen till `klar` med `antal` och `rapport`, eller, utan
+   rapport, `anteckning` med en mening om vad som söktes. Logga varvet:
+   `python -m fr.plan klar <typ> "<nyckel>" --traffar N --nya N --anteckning "..." [--fil /tmp/svep.json]`
+   och committa `data/tackning.json`, `data/sedda.json`, `rapporter/` och `config/`. Hela svepfilen
+   committas inte.
+
+Svarar en källa med fel: skriv det i anteckningen och välj en annan ruta med
+`python -m fr.plan nasta ... --hoppa <källa>`. Logga inte rutan som klar.
 
 ### Bildbeställningar
 
@@ -263,12 +317,12 @@ sparat fynd, och fälten `rubrik` (de 30 första tecknen av fyndets rubrik, som 
 `citat`, `oversattning`, `kontext`, `utdrag`, `utdrag_kalla`, `kalla_info` och `kontroll`.
 Sidan fyller bara i det som saknas i själva gruppen. Saknas `kalla_info` visar sidan arkiv
 och datum ur träffarna; öppnas ett fynd utan översättning låter sidan Claude göra ett
-okontrollerat utkast. När sökkön inte har något i kö (A1) ska den exportera `rapporter`,
-`fynd`, `fyndinfo` och `traffar` och i stället komplettera upp
+okontrollerat utkast. Den schemalagda kompletteringen ska exportera `rapporter`,
+`fynd`, `fyndinfo` och `traffar` och komplettera upp
 till 10 fynd, nyaste och viktigaste först: de som saknar `fyndinfo` eller vars
 `kontroll` säger att texten är skriven av Claude på sidan. Läs källan (bilden för
 Riksarkivet), skriv fälten ovan med `merge` och sätt `kontroll` efter vad som faktiskt
-lästs. Skriv inget annat i databasen den timmen.
+lästs. Den ska inte skriva något annat i databasen.
 
 Vilka fynd som Anders sett ligger i `installningar/sedda` (`ids`). Rör inte den.
 

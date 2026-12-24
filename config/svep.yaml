@@ -22,14 +22,14 @@ teman:
     fraga: "Fäktmästare med andra titlar än de vanliga: skärmmästare, voltigemästare, fäktlärare, provost."
     sv: ["fäktmästare", "skärmmästare", "fäktlärare", "fäktemästare", "fächtemästare", "fecktemestare", "voltigemästare"]
     de: ["Fechtmeister", "Schirmmeister", "Fechtlehrer", "Fechtmeister in Stockholm", "schwedischer Fechtmeister", "Vorfechter", "Voltigiermeister"]
-    la: ["lanista", "magister digladiandi", "gladiatoriae magister", "armorum magister"]
+    la: ["magister digladiandi", "magister artis gladiatoriae", "exercitiorum magister", "academiae lanista"]
     fr: ["maître d'armes", "maître en fait d'armes", "maître d'escrime", "prévôt de salle"]
     da: ["fægtemester", "fegtemester", "fechtemester"]
   uppvisning:
     fraga: "Offentliga fäktuppvisningar, prisfäktningar och Fechtschulen, också som nöje eller störning."
     sv: ["fäktarspel", "fächtspel", "fäkta om pris", "kämpaspel", "fäkteskola", "klopffäktare"]
     de: ["Fechtschule halten", "öffentliche Fechtschule", "Fechtschul gehalten", "Klopffechter", "Kampfstück"]
-    la: ["ludus gladiatorius", "spectaculum gladiatorium", "gladiatorum ludi"]
+    la: ["schola gladiatoria", "ludos gladiatorios exhibuit", "publice digladiari"]  # "ludus gladiatorius" ger bara antika gladiatorer (prövat 2026-12-24)
     fr: ["assaut d'armes", "jouer le prix", "salle d'armes"]
     da: ["fægteskole", "fegteskole", "klopfægter"]
   gille:

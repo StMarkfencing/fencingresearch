@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><title>Fäktarkivet</title>
+<title>Fäktarkivet</title>
 <meta name="claude:search" content="Ett forskningsarkiv för historisk fäktning med fynd ur arkiv och tryck, rapporter, bevakningar och ett artikelverktyg. Fynden listas senast inkomna först med märkning av nya fynd efter vikt, översättning av citaten till modern svenska och en beskrivning av varje källa. Vänstermeny som ett registerskåp och fyndkort med citat och utsnitt ur originalen.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,6 @@ a{color:var(--steel)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
 .tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:2px 9px;margin:2px 4px 2px 0;color:var(--mute)}
 .tag.hog{border-color:var(--red);color:var(--red)}
-.tag.ny{background:var(--red);border-color:var(--red);color:#fff}
 .list .item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;border-top:1px solid var(--line);padding:16px 4px;cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;color:var(--ink);font:inherit}
 .list .item:hover{background:var(--card)}
 .item h3{margin:0;font:400 22px/1.2 "IM Fell English",Georgia,serif}
@@ -114,6 +113,7 @@ dialog input[type=text]{width:100%}
 .vikt.v5,.vikt.v4{color:var(--red)}
 .ny{display:inline-block;font:700 11px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:4px;margin-right:8px;vertical-align:2px;color:#fff;background:var(--mute)}
 .ny.v5{background:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 25%,transparent)}.ny.v4{background:var(--red)}.ny.v3{background:#b7791f}.ny.v2{background:var(--steel)}
+.src section.nyfynd{border-left:4px solid var(--red);padding-left:12px}
 .slip.nyfynd{border-left:4px solid var(--mute);padding-left:16px;margin-left:-20px}.slip.nyfynd.v5,.slip.nyfynd.v4{border-left-color:var(--red)}.slip.nyfynd.v3{border-left-color:#b7791f}.slip.nyfynd.v2{border-left-color:var(--steel)}
 .nyrad{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:6px 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .dagrubrik{font:600 13px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin:26px 0 0;padding-bottom:6px}
@@ -153,7 +153,7 @@ details .slip{padding:14px 0}
   <div class="navgrp">Skriva</div>
   <button data-v="artiklar">Artiklar <span class="n" id="nArt"></span></button>
   <div class="navgrp">Verktyget</div>
-  <button data-v="kallor">Källkarta</button>
+  <button data-v="kallor">Källkarta <span class="n hot" id="nKall"></span></button>
   <button data-v="om">Så fungerar det</button>
   <button disabled title="Kommer senare">Användare <span class="n">snart</span></button>
 </aside>
@@ -184,16 +184,19 @@ function readHash() {
   try { const [v, id] = decodeURIComponent(location.hash.slice(1)).split('/'); if (v) route = {v, id: id || ''}; } catch(e) {}
 }
 function go(v, id) {
+  if (route.v === 'fynd' && !route.id) window._fyndY = window.scrollY;
   route = {v, id: id || ''};
   try { history.replaceState(null, '', '#' + v + (id ? '/' + id : '')); } catch(e) {}
   window.scrollTo(0, 0); render();
 }
+/* Tillbaka från ett fynd: samma plats i listan som innan. */
+function tillbaka(v) { const y = v === 'fynd' && route.id ? window._fyndY || 0 : 0; go(v); if (y) window.scrollTo(0, y); }
 document.querySelectorAll('aside button[data-v]').forEach(b => b.addEventListener('click', () => go(b.dataset.v)));
 window.addEventListener('hashchange', () => { readHash(); render(); });
 
 const bevTraffar = b => S.traffar.filter(t => t.bevakning === b.id || t.bevakning === b.namn);
 /* Moderna källor (tryckta efter 1800, eller fynd som bara bygger på litteratur) är lågprio. */
-const arModern = (g, tr) => g.kalltyp ? g.kalltyp === 'litteratur' : (!tr.length || tr.every(t => (t.ar || 0) > 1800));
+const arModern = (g, tr) => g.kalltyp ? g.kalltyp === 'litteratur' : (tr.length ? tr.every(t => (t.ar || 0) > 1800) : !(g.traffar || []).length);
 function grupFynd(r, i) {
   const g = r.grupper[i], T = new Map(S.traffar.map(t => [t.id, t])), tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean), t = tr[0] || {};
   const ar = tr.map(x => x.ar).filter(Boolean);
@@ -228,19 +231,65 @@ function traffInfo(f) {
   const var_ = [arkiv, ref].filter(Boolean).join(', ');
   return (var_ || dat) ? {var: var_, nar: String(dat), harlett: true} : null;
 }
-/* Nya fynd: de som inte finns i listan installningar/sedda. Finns ingen lista räknas fynd från de senaste tre dagarna som nya. */
-const sedda = () => { const d = S.installningar.find(x => x.id === 'sedda'); return d ? new Set(d.ids || []) : null; };
-function arNy(f, s = sedda()) {
-  if (s) return !s.has(f.id);
-  const tre = new Date(Date.now() - 3*864e5).toLocaleDateString('sv-SE'); return String(f.sparad || '') >= tre;
+/* Nytt: fynd och källor vars id saknas i installningar/sedda och installningar/sedda_kallor. En post räknas som sedd när den
+   scrollats förbi eller öppnats. SETT är det som setts här men kanske inte hunnit sparas; det slås alltid ihop med det sparade. */
+const SETT = {sedda: new Set(), sedda_kallor: new Set()}, laddat = new Set();
+const sparadeIds = dok => S.installningar.find(x => x.id === dok)?.ids || null;
+const sedda = () => { const ids = sparadeIds('sedda'); return ids || SETT.sedda.size ? new Set([...(ids || allaFynd().filter(f => !arNyligen(f)).map(f => f.id)), ...SETT.sedda]) : null; };
+const seddaKallor = () => new Set([...(sparadeIds('sedda_kallor') || []), ...SETT.sedda_kallor]);
+/* Finns ingen sparad lista räknas fynd från de senaste tre dagarna som nya. */
+const arNyligen = f => String(f.sparad || '') >= new Date(Date.now() - 3*864e5).toLocaleDateString('sv-SE');
+const arNy = (f, s = sedda()) => laddat.has('installningar') && (s ? !s.has(f.id) : arNyligen(f));
+function markeraSedda(ids, dok = 'sedda') {
+  // Skriv aldrig innan den sparade listan är läst, annars skulle den ersättas av en tom.
+  if (!db || !laddat.has('installningar')) return;
+  const s = dok === 'sedda' ? (sedda() || new Set()) : seddaKallor(), nya = ids.filter(i => !s.has(i)); if (!nya.length) return;
+  if (dok === 'sedda' && !sparadeIds(dok)) allaFynd().filter(f => !arNyligen(f)).forEach(f => SETT.sedda.add(f.id));
+  nya.forEach(i => SETT[dok].add(i));
+  sparaSedda(); visaSedda();
 }
-let seddaKo = null; const tolkade = new Set();
-function markeraSedda(ids) {
-  if (!db || !ids.length) return; const s = sedda() || new Set(allaFynd().filter(f => !arNy(f, null)).map(f => f.id));
-  if (ids.every(i => s.has(i))) return; ids.forEach(i => s.add(i));
-  const finns = S.installningar.some(x => x.id === 'sedda');
-  clearTimeout(seddaKo); seddaKo = setTimeout(() => skriv('installningar/sedda', {ids: [...s]}, finns), 400);
+let seddaKo = null, seddaSkriver = false;
+function sparaSedda(ms = 1200) { clearTimeout(seddaKo); seddaKo = setTimeout(skrivSedda, ms); }
+async function skrivSedda() {
+  if (seddaSkriver) return sparaSedda();
+  seddaSkriver = true;
+  for (const dok of Object.keys(SETT)) {
+    const fore = sparadeIds(dok), har = new Set(fore || []);
+    if ([...SETT[dok]].some(i => !har.has(i))) await skriv('installningar/' + dok, {ids: [...new Set([...har, ...SETT[dok]])]}, !!fore);
+  }
+  seddaSkriver = false;
 }
+document.addEventListener('visibilitychange', () => { if (document.hidden && seddaKo) { clearTimeout(seddaKo); skrivSedda(); } });
+/* Tar bort märkningen på plats, utan att rita om listan, så att sidan inte hoppar medan man läser. */
+function visaSedda() {
+  const f = sedda() || new Set(), k = seddaKallor();
+  document.querySelectorAll('#view [data-ny]').forEach(el => {
+    if (!(el.dataset.nydok === 'sedda_kallor' ? k : f).has(el.dataset.ny)) return;
+    el.classList.remove('nyfynd'); el.querySelectorAll('.ny').forEach(x => x.remove()); el.removeAttribute('data-ny');
+  });
+  const rad = $('#nyrad'); if (rad) rad.innerHTML = route.v === 'kallor' ? nyradKallor() : nyradFynd();
+  raknare();
+}
+/* Körs vid scroll och en gång i sekunden. En oläst post ska ha varit synlig en stund innan den räknas som läst,
+   så att det man bara hoppar förbi ligger kvar som nytt. Längst ner på sidan räcker det att hela posten har synts i tre sekunder. */
+function kollaSedda() {
+  if (document.hidden) return;
+  const alla = document.querySelectorAll('#view [data-ny]'); if (!alla.length) return;
+  const nu = Date.now(), h = window.innerHeight, sida = $('#side').getBoundingClientRect();
+  const topp = sida.width > window.innerWidth * .6 ? Math.max(0, sida.bottom) : 0; // på telefon ligger menyn över listan
+  const botten = window.scrollY + h >= document.documentElement.scrollHeight - 4, klara = {sedda: [], sedda_kallor: []};
+  alla.forEach(el => {
+    const r = el.getBoundingClientRect(); if (!r.height) return;
+    if (r.bottom > topp && r.top < h) el._synlig ||= nu;
+    const tid = el._synlig ? nu - el._synlig : 0;
+    if ((r.bottom <= topp && tid > 300) || (botten && r.bottom <= h && tid > 3000)) klara[el.dataset.nydok || 'sedda'].push(el.dataset.ny);
+  });
+  for (const dok in klara) if (klara[dok].length) markeraSedda(klara[dok], dok);
+}
+let kollRam = 0;
+window.addEventListener('scroll', () => { if (!kollRam) kollRam = requestAnimationFrame(() => { kollRam = 0; kollaSedda(); }); }, {passive: true});
+setInterval(kollaSedda, 1000);
+const tolkade = new Set();
 const dagText = d => { const t = new Date(d + 'T12:00:00'); return isNaN(t) ? (d || 'Utan datum') : t.toLocaleDateString('sv-SE', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}); };
 const KI = [['vad','Vad det är'],['nar','När'],['vem','Vem som skrev'],['var','Var källan finns']];
 function kallaKort(k) { if (!k) return ''; return `<p class="kallrad">${KI.filter(([n]) => k[n]).map(([n, l]) => `<b>${l}:</b> ${esc(k[n])}`).join(' · ')}</p>`; }
@@ -252,7 +301,7 @@ const sig = o => `<div class="sig">${esc(o.arkivplats_kort || o.kalla || '')}${o
 function slipFynd(f, s) {
   const img = safeUrl(f.bild), ny = arNy(f, s), v = f.vikt || 2;
   const links = [['Originalet', f.url], ['Arkivposten', f.post]].filter(x => safeUrl(x[1]));
-  return `<article class="slip ${img ? '' : 'noimg'} ${ny ? 'nyfynd v' + v : ''}">
+  return `<article class="slip ${img ? '' : 'noimg'} ${ny ? 'nyfynd v' + v : ''}"${ny ? ` data-ny="${esc(f.id)}"` : ''}>
     ${img ? `<a href="${esc(safeUrl(f.url) || img)}"><img src="${esc(img)}" alt="Utsnitt ur originalet: ${esc(f.titel)}" loading="lazy"></a>` : ''}
     <div>${sig(f)}${ny ? `<span class="ny v${v}">Nytt</span>` : ''}${viktTag(f.vikt)}<h3><a href="#fynd/${esc(f.id)}" data-open="fynd" data-id="${esc(f.id)}" style="color:inherit;text-decoration:none">${esc(f.titel)}</a></h3>
       ${(f.taggar||[]).map(t => `<span class="tag ${t==='okänd i HEMA-litteraturen'?'hog':''}">${esc(t)}</span>`).join('')}
@@ -279,11 +328,11 @@ function rapportRad(r) {
     <p class="meta">${esc(sm.split('\n')[0].slice(0,260))}${sm.split('\n')[0].length > 260 ? '…' : ''}</p></div>
     <div class="num">${esc(r.antal ?? 0)}<small>träffar</small></div></button>`;
 }
-function slipTraff(t, knappar = true) {
+function slipTraff(t, ny = false) {
   const u = safeUrl(t.url);
   return `<article class="slip noimg" data-id="${esc(t.id)}"><div>${sig(t)}
       <h3>${esc(t.titel || t.referens)}</h3>
-      ${t.status === 'ny' ? '<span class="tag ny">ny</span>' : `<span class="tag">${esc(t.status)}</span>`}<span class="tag">${esc(t.sokord)}</span>
+      ${ny ? '<span class="ny">Nytt</span>' : ''}<span class="tag">${esc(t.sokord)}</span>
       <p class="quote">${quote(t.text)}</p>
       <p class="meta">${u ? `<a href="${esc(u)}">Öppna originalet</a> · ` : ''}${t.kalla === 'riksarkivet' ? 'AI-tolkad text, kontrollera mot bilden.' : esc(kallNamn(t.kalla))}</p>
       
@@ -323,9 +372,13 @@ function vFyndet(f) {
     ${sec('Sammanhang', f.kontext ? `<div class="prose">${stycken(f.kontext)}</div>` : '')}
     ${f.uppfoljning ? `<p class="meta"><b>Nästa steg:</b> ${esc(f.uppfoljning)}</p>` : ''}
     ${sec('Bilder ur originalet', bilder.map(b => `<a href="${esc(b)}"><img src="${esc(b)}" alt="Utsnitt ur originalet" loading="lazy" style="max-width:100%;border:1px solid var(--line);border-radius:4px;margin:0 0 10px"></a>`).join(''))}
-    ${tr.length ? (f.utdrag ? `<details><summary>Träffarna i källan (${tr.length})</summary>${tr.map(t => slipTraff(t, false)).join('')}</details>` : sec(`Källorna (${tr.length})`, tr.map(t => slipTraff(t, false)).join(''))) : ''}
+    ${tr.length ? (f.utdrag ? `<details><summary>Träffarna i källan (${tr.length})</summary>${tr.map(t => slipTraff(t, ny)).join('')}</details>` : sec(`Källorna (${tr.length})`, tr.map(t => slipTraff(t, ny)).join(''))) : ''}
     ${f.kallhanvisning ? `<p class="meta"><b>Källhänvisning:</b> ${esc(f.kallhanvisning)}</p>` : ''}
     <div class="row" style="margin-top:18px"><button class="btn" data-act="artikel" data-u="${esc(u)}">Skriv artikel om detta</button><button class="btn quiet" data-do="markBrus" data-u="${esc(u)}">Markera som brus</button></div>`;
+}
+function nyradFynd() {
+  const s = sedda(), nya = allaFynd().filter(f => arNy(f, s)), per = [5,4,3,2].map(v => [v, nya.filter(f => (f.vikt||2) === v).length]).filter(x => x[1]);
+  return nya.length ? `<div class="nyrad"><span><b>${nya.length} ${nya.length === 1 ? 'oläst fynd' : 'olästa fynd'}:</b> ${per.map(([v, n]) => `${n} ${VIKT[v].toLowerCase()}`).join(', ')}.</span><button class="btn quiet" data-do="allaSedda">Markera alla som sedda</button></div>` : '';
 }
 function vFynd() {
   if (route.id) return vFyndet(allaFynd().find(f => f.id === route.id));
@@ -335,11 +388,10 @@ function vFynd() {
   const viktigast = (a, b) => (b.vikt||0) - (a.vikt||0) || String(b.sparad || '').localeCompare(String(a.sparad || ''));
   const alla = allaFynd().filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort(ord === 'nyast' ? nyast : viktigast);
   const l = alla.filter(x => !x.modern), mod = alla.filter(x => x.modern);
-  const nya = alla.filter(f => arNy(f, s)), per = [5,4,3,2].map(v => [v, nya.filter(f => (f.vikt||2) === v).length]).filter(x => x[1]);
   let dag = null;
   const lista = arr => arr.map(f => { let h = ''; if (ord === 'nyast' && f.sparad !== dag) { dag = f.sparad; h = `<h2 class="dagrubrik">${esc(dagText(f.sparad))}</h2>`; } return h + slipFynd(f, s); }).join('');
-  return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat, ${ord === 'nyast' ? 'senast inkomna först' : 'viktigast först'}. Nya fynd är märkta <span class="ny v4">Nytt</span> i färg efter hur intressanta de är: rött för stort och mycket stort, gult för intressant, blått för bakgrund. Märkningen försvinner när du har öppnat fyndet. Moderna källor och litteratur ligger längst ner som lågprio, och brus syns inte.</p>
-    ${nya.length ? `<div class="nyrad"><span><b>${nya.length} nya fynd</b> sedan du senast tittade: ${per.map(([v, n]) => `${n} ${VIKT[v].toLowerCase()}`).join(', ')}.</span><button class="btn quiet" data-do="allaSedda">Markera alla som sedda</button></div>` : ''}
+  return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat, ${ord === 'nyast' ? 'senast inkomna först' : 'viktigast först'}. Nya fynd är märkta <span class="ny v4">Nytt</span> i färg efter hur intressanta de är: rött för stort och mycket stort, gult för intressant, blått för bakgrund. Märkningen försvinner när du har scrollat förbi fyndet eller öppnat det. Moderna källor och litteratur ligger längst ner som lågprio, och brus syns inte.</p>
+    <div id="nyrad">${nyradFynd()}</div>
     <div class="tools"><input type="search" id="q" placeholder="Sök i namn, platser, text" value="${esc(window._q||'')}">
     <select id="ord"><option value="nyast" ${ord==='nyast'?'selected':''}>Senast inkomna först</option><option value="viktigast" ${ord==='viktigast'?'selected':''}>Viktigast först</option></select>
     <select id="p"><option value="">Alla projekt</option>${S.projekt.map(x => `<option value="${esc(x.id)}" ${p===x.id?'selected':''}>${esc(x.namn)}</option>`).join('')}</select></div>
@@ -356,14 +408,14 @@ function vRapporter() {
 }
 function vRapport(r) {
   if (!r) return empty('Rapporten finns inte', '');
-  const T = new Map(S.traffar.map(t => [t.id, t]));
+  const T = new Map(S.traffar.map(t => [t.id, t])), sett = sedda();
   const grp = (g, i) => {
-    const gid = r.id + ':' + i, tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean);
-    return `<section class="grp">${viktTag(g.vikt)}<h3>${esc(g.rubrik)}</h3>
+    const gid = r.id + ':' + i, fid = S.fynd.find(f => f.grupp_id === gid)?.id || 'g:' + gid, ny = g.vikt >= 2 && !g.brus && arNy({id: fid, sparad: r.datum}, sett), tr = (g.traffar||[]).map(id => T.get(id)).filter(Boolean);
+    return `<section class="grp"${ny ? ` data-ny="${esc(fid)}"` : ''}>${ny ? `<span class="ny v${g.vikt}">Nytt</span>` : ''}${viktTag(g.vikt)}<h3>${esc(g.rubrik)}</h3>
       <p class="prose">${esc(g.forklaring)}</p>
       ${g.hema ? `<div class="hema"><b>Betydelse för HEMA-forskningen</b>${esc(g.hema)}</div>` : ''}
       ${g.uppfoljning ? `<p class="meta"><b>Nästa steg:</b> ${esc(g.uppfoljning)}</p>` : ''}
-      <details><summary>Visa källorna (${tr.length})</summary>${tr.map(t => slipTraff(t, false)).join('')}</details>
+      <details><summary>Visa källorna (${tr.length})</summary>${tr.map(t => slipTraff(t, ny)).join('')}</details>
       ${g.vikt >= 2 && !g.brus ? `<div class="row"><span class="tag hog">I fyndarkivet</span><button class="btn" data-do="artGrupp" data-r="${esc(r.id)}" data-i="${i}">Skriv artikel om detta</button><button class="btn quiet" data-do="markBrus" data-u="g:${esc(gid)}">Markera som brus</button></div>` : ''}
     </section>`;
   };
@@ -451,7 +503,7 @@ function arbete(b) {
 function vBevakning(b) {
   if (!b) return empty('Bevakningen finns inte', '');
   if (window._edit) return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button><h1>Ändra bevakning</h1>${sokForm(b)}`;
-  const t = bevTraffar(b), ids = new Set(t.map(x => x.id)), fy = fyndFor(ids, b.id).sort((x, y) => (y.vikt || 0) - (x.vikt || 0) || (x.ar || 0) - (y.ar || 0));
+  const t = bevTraffar(b), ids = new Set(t.map(x => x.id)), fy = fyndFor(ids, b.id).sort((x, y) => String(y.sparad || '').localeCompare(String(x.sparad || '')) || (y.vikt || 0) - (x.vikt || 0) || (x.ar || 0) - (y.ar || 0));
   const per = b.fran || b.till ? `${b.fran || 'tidigaste'}–${b.till || 'senaste'}` : 'Alla år';
   return `<button class="crumb" data-go="bevakningar">‹ Alla bevakningar</button>
     <h1>${esc(b.namn)}</h1>
@@ -602,12 +654,33 @@ async function bestallBilder(a, beskrivning) {
   const uppdrag = `Bildbeställning till artikeln "${a.titel || 'utan rubrik'}" (artiklar/${route.id}): ${beskrivning}\n\nHämta bilder ur källorna enligt docs/korning.md, avsnittet Bildbeställningar: hela sidan och ett utsnitt kring det citerade stället, via IIIF (Riksarkivet: lbiiif.riksarkivet.se/v3/arkis!<bildid>/<x,y,b,h>/1600,/0/default.jpg) eller den inbyggda webbläsaren på Anders dator för källor som är spärrade från molnet. Ladda upp dem som assets på sajten och lägg till dem i artikelns fält bilder (bildid, utsnitt, helsida, bildtext på artikelns språk, referens, datum, avsnitt, lank, rattigheter). Ta inte bort bilder som redan finns.`;
   return await skriv(`sokningar/${id}`, {typ: 'bilder', namn: ('Bilder: ' + beskrivning).slice(0, 80), beskrivning: beskrivning.slice(0, 1000), uppdrag, artikel: route.id, sokord: [], kallor: [], begrepp: [], fran: null, till: null, status: 'väntar', skapad: idag()}, false) ? id : null;
 }
+/* Källkartans poster plus de källor som bevakningarna hittat (arbete.kallor_nya) men som inte lagts in i kartan. */
+const kallUrl = k => String(k.url || '').replace(/^https?:\/\/(www\.)?|\/$/g, '');
+const kallOrd = k => String(k.namn || '').toLowerCase().split(/[^\p{L}\d]+/u).filter(o => o.length > 3);
+/* Samma källa: samma adress och minst ett gemensamt ord i namnet. Bara adressen räcker inte, många samlingar delar söksida. */
+const sammaKalla = (a, b) => kallUrl(a) === kallUrl(b) && kallOrd(a).some(o => kallOrd(b).includes(o));
+function allaKallor() {
+  const ut = S.kallor.map(k => ({...k}));
+  S.bevakningar.forEach(b => (b.arbete?.kallor_nya || []).forEach(k => {
+    if (!k.namn || ut.some(x => sammaKalla(x, k))) return;
+    ut.push({id: 'bev:' + slug(k.namn), namn: k.namn, url: k.url, beskrivning: k.varfor || '', tillagd: k.datum || '', grupp: 'Hittade av bevakningarna', hittad: b.namn});
+  }));
+  return ut;
+}
+/* Finns ingen sparad lista räknas bara daterade källor och sådana som bevakningarna hittat som nya. */
+const nyKalla = (k, s = seddaKallor()) => laddat.has('installningar') && !s.has(k.id) && !!(sparadeIds('sedda_kallor') || k.tillagd || k.hittad);
+function nyradKallor() {
+  const s = seddaKallor(), n = allaKallor().filter(k => nyKalla(k, s)).length;
+  return n ? `<div class="nyrad"><span><b>${n} ${n === 1 ? 'oläst källa' : 'olästa källor'}</b></span><button class="btn quiet" data-do="allaKallorSedda">Markera alla som sedda</button></div>` : '';
+}
 function vKallor() {
-  const g = [...new Set(S.kallor.map(k => k.grupp))];
-  return `<h1>Källkarta</h1><p class="lead">Var man letar, och vilka källor verktyget kan söka i automatiskt.</p>` + (S.kallor.length ? g.map(x => `<h2>${esc(x)}</h2><div class="src">${
-    S.kallor.filter(k => k.grupp === x).map(k => `<section><h4>${safeUrl(k.url) ? `<a href="${esc(k.url)}">${esc(k.namn)}</a>` : esc(k.namn)}</h4>
-      <span class="st ${esc(k.automatisk)}">${k.automatisk === 'ja' ? 'Söks automatiskt' : k.automatisk === 'delvis' ? 'Delvis automatiskt' : 'Manuell sökning'}</span>
-      <p class="meta">${esc(k.beskrivning)}</p></section>`).join('')}</div>`).join('') : empty('Källkartan saknas', ''));
+  const s = seddaKallor(), alla = allaKallor().sort((a, b) => String(b.tillagd || '').localeCompare(String(a.tillagd || ''))), nya = alla.filter(k => nyKalla(k, s)), ovr = alla.filter(k => !nyKalla(k, s));
+  const kort1 = (k, ny) => `<section${ny ? ` class="nyfynd" data-ny="${esc(k.id)}" data-nydok="sedda_kallor"` : ''}><h4>${ny ? '<span class="ny v4">Nytt</span>' : ''}${safeUrl(k.url) ? `<a href="${esc(k.url)}">${esc(k.namn)}</a>` : esc(k.namn)}</h4>
+      ${k.automatisk ? `<span class="st ${esc(k.automatisk)}">${k.automatisk === 'ja' ? 'Söks automatiskt' : k.automatisk === 'delvis' ? 'Delvis automatiskt' : 'Manuell sökning'}</span>` : ''}
+      <p class="meta">${esc(k.beskrivning)}</p>${k.hittad || k.tillagd ? `<p class="meta">${[k.hittad ? 'Hittad av bevakningen ' + esc(k.hittad) : '', k.tillagd ? 'tillagd ' + esc(k.tillagd) : ''].filter(Boolean).join(' · ')}</p>` : ''}</section>`;
+  const del = (rub, l, ny) => `<h2>${esc(rub)}</h2><div class="src">${l.map(k => kort1(k, ny)).join('')}</div>`;
+  return `<h1>Källkarta</h1><p class="lead">Var man letar, och vilka källor verktyget kan söka i automatiskt. Nytillkomna källor ligger överst tills du har scrollat förbi dem.</p><div id="nyrad">${nyradKallor()}</div>` + (alla.length ? (nya.length ? del('Nya källor', nya, true) : '')
+    + [...new Set(ovr.map(k => k.grupp))].map(x => del(x, ovr.filter(k => k.grupp === x), false)).join('') : empty('Källkartan saknas', ''));
 }
 function vOm() {
   return `<h1>Så fungerar det</h1><div class="prose">
@@ -618,9 +691,14 @@ function vOm() {
     <p><b>Koden</b> finns i repot StMarkfencing/fencingresearch. Ordlistan med historiska stavningar ligger i config/ordlista.yaml.</p></div>`;
 }
 
+function raknare() {
+  const af = allaFynd(), s = sedda(), nn = af.filter(f => arNy(f, s)).length, sk = seddaKallor();
+  $('#nFynd').textContent = nn ? nn + ' nya' : (af.length || ''); $('#nFynd').classList.toggle('hot', nn > 0);
+  const nk = allaKallor().filter(k => nyKalla(k, sk)).length; $('#nKall').textContent = nk ? nk + ' nya' : '';
+}
 function render(force) {
   const vecka = new Date(Date.now() - 7*864e5).toLocaleDateString('sv-SE'), nya = S.rapporter.filter(r => (r.hogsta_vikt||0) >= 4 && String(r.datum||'') >= vecka).length;
-  $('#nNya').textContent = nya || ''; { const af = allaFynd(), s = sedda(), nn = af.filter(f => arNy(f, s)).length; $('#nFynd').textContent = nn ? nn + ' nya' : (af.length || ''); $('#nFynd').classList.toggle('hot', nn > 0); } $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
+  $('#nNya').textContent = nya || ''; raknare(); $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
   $('#nProj').textContent = S.projekt.length || ''; $('#nArt').textContent = S.artiklar.length || '';
   document.querySelectorAll('aside button[data-v]').forEach(b => { if (b.dataset.v === route.v) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
   const active = document.activeElement, aid = active?.id, pos = active?.selectionStart;
@@ -676,7 +754,7 @@ async function skriv(path, data, merge = true) {
 }
 $('#view').addEventListener('click', async e => {
   const el = e.target.closest('[data-act],[data-do],[data-open],[data-go]'); if (!el) return;
-  if (el.dataset.go) { window._edit = false; window._ny = false; artDraft = null; return go(el.dataset.go); }
+  if (el.dataset.go) { window._edit = false; window._ny = false; artDraft = null; return tillbaka(el.dataset.go); }
   if (el.dataset.open) {
     window._edit = false; return go(el.dataset.open, el.dataset.id);
   }
@@ -704,6 +782,7 @@ $('#view').addEventListener('click', async e => {
       if (await skriv(`bevakningar/${id}`, data, finns)) { window._edit = false; window._ny = false; status('Bevakningen är sparad. Den körs första gången vid nästa körning.'); go('bevakningar', id); }
     }
   }
+  if (d === 'allaKallorSedda') { markeraSedda(allaKallor().map(k => k.id), 'sedda_kallor'); return; }
   if (d === 'allaSedda') { markeraSedda(allaFynd().map(f => f.id)); return; }
   if (d === 'avbryt') { window._edit = false; window._ny = false; render(); }
   if (d === 'nyBevSida') { window._ny = true; render(); }
@@ -935,14 +1014,37 @@ const timer = setTimeout(() => status('Arkivet svarar inte just nu. Ladda om sid
   use('sample').then(s => { sample = s; if (route.v === 'artiklar') { const el = document.querySelector('[data-do=utkast]'); if (el && s) { el.disabled = false; document.querySelector('[data-do=disposition]').disabled = false; } } });
   db = await use('db');
   if (!db) { clearTimeout(timer); status('Databasen är inte tillgänglig i den här vyn.'); return; }
-  const lasta = new Set();
-  for (const c of Object.keys(S)) {
+  const lasta = new Set(), kollektioner = Object.keys(S);
+  const fel = c => err => { clearTimeout(timer); status('Kunde inte läsa ' + c + ': ' + (err.code || err.message)); };
+  const klar = (c, snap) => {
+    if (!snap.metadata?.fromCache) laddat.add(c);
+    lasta.add(c);
+    if (lasta.size === kollektioner.length) { clearTimeout(timer); if ($('#status').textContent.startsWith('Hämtar')) status(''); }
+  };
+  const docs = (c, snap) => { if (snap.docs.length >= 1000) status('Samlingen ' + c + ' är större än sidan kan läsa på en gång. Några poster saknas.'); return snap.docs.map(d => ({id: d.id, ...d.data()})); };
+  for (const c of kollektioner.filter(c => c !== 'traffar')) {
     db.collection(c).limit(1000).onSnapshot(snap => {
-      S[c] = snap.docs.map(d => ({id: d.id, ...d.data()}));
-      lasta.add(c);
-      if (lasta.size === Object.keys(S).length) { clearTimeout(timer); if ($('#status').textContent.startsWith('Hämtar')) status(''); }
-      render();
-    }, err => { clearTimeout(timer); status('Kunde inte läsa ' + c + ': ' + (err.code || err.message)); });
+      S[c] = docs(c, snap); klar(c, snap);
+      // En ändring i listan över sedda poster ritas på plats, så att läsningen inte störs.
+      if (c === 'installningar' && $('#view [data-ny]')) visaSedda(); else render();
+      hamtaSaknade();
+    }, fel(c));
+  }
+  /* En fråga ger högst 1000 poster. Träffarna läses därför i delar efter år, och de som saknar år hämtas när en rapport hänvisar till dem. */
+  const ar = [null, 1600, 1660, 1680, 1700, 1750, null], delar = new Map(), enskilda = new Map(), sokta = new Set(), T = db.collection('traffar');
+  const fragor = ar.slice(1).map((till, i) => { let q = T; if (ar[i] != null) q = q.where('ar', '>=', ar[i]); if (till != null) q = q.where('ar', '<', till); return q; }).concat(T.where('ar', '==', null));
+  const samla = () => { S.traffar = [...new Map([...enskilda, ...[...delar.values()].flat().map(t => [t.id, t])]).values()]; render(); };
+  fragor.forEach((q, i) => q.limit(1000).onSnapshot(snap => {
+    delar.set(i, docs('traffar', snap));
+    if (delar.size < fragor.length) return;
+    klar('traffar', snap); samla(); hamtaSaknade();
+  }, fel('traffar')));
+  async function hamtaSaknade() {
+    if (!lasta.has('traffar') || !lasta.has('rapporter')) return;
+    const har = new Set(S.traffar.map(t => t.id)), ids = [...new Set(S.rapporter.flatMap(r => (r.grupper || []).flatMap(g => g.traffar || [])))].filter(i => !har.has(i) && !sokta.has(i));
+    if (!ids.length) return; ids.forEach(i => sokta.add(i));
+    for (const i of ids) { try { const d = await T.doc(i).get(); if (d.exists) enskilda.set(i, {id: i, ...d.data()}); } catch(e) { sokta.delete(i); } }
+    samla();
   }
 })();
 }
