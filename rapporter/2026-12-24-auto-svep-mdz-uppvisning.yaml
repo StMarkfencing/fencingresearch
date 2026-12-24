@@ -27,7 +27,7 @@ rapporter:
       vad: 'En tryckt reseskildring av en tysk furstes utlandsresa.'
       nar: 'Tryckt i Leipzig 1620. Resan började den 27 mars 1613.'
       vem: 'Johann Wilhelm Neumayr von Ramssla.'
-      var: 'Bayerische Staatsbibliothek (MDZ), bsb11748187, tryckt s. 257, bild 273. Även bsb10366705 och bsb11922304.'
+      var: 'Staatsbibliothek Bamberg via MDZ, bsb11748187, tryckt s. 257, bild 273. Även bsb10366705 och bsb11922304.'
     kontroll: 'Belagt: s. 257 läst på bild, sidorna 255 och 256 om Gent lästa som maskintolkad text. Tolkning: kopplingen till ett fäktgille. Okontrollerat: om stället är känt i belgisk litteratur.'
     kontext: |-
       Neumayrs bok är en dagbokslik skildring, sida för sida och stad för stad. Den beskriver kyrkor, slott, befästningar och seder. Fäktskolan nämns i samma stycke som skyttarnas övningsplatser, som något en resenär kunde gå och se.
@@ -69,7 +69,7 @@ rapporter:
     traffar: [118889dad2764f96]
     citat: 'Am Sontag den Sibenden Martij/ nach gebreüchlichem vnnd Christlichem verrichten Gottsdienst/ auch genomenem Fürstlichem frümal/ ist in der Neuvest herunden im Hoff ain Fechtschul gehalten/ vnd vil künstlicher Fechter darinn gesehen worden.'
     oversattning: 'Söndagen den 7 mars, efter sedvanlig kristlig gudstjänst och efter furstarnas förmiddagsmåltid, hölls en fäktskola nere på gården i Neuveste, och många skickliga fäktare sågs där.'
-    forklaring: 'Den officiella festbeskrivningen av hertig Wilhelm av Bayerns bröllop med Renata av Lothringen. Fäktskolan hölls på residenset Neuvestes gård, och efteråt for sällskapet till ännu ett Kröndlgstäch, en form av tornerspel.'
+    forklaring: 'Den tryckta festbeskrivningen av hertig Wilhelm av Bayerns bröllop med Renata av Lothringen. Fäktskolan hölls på residenset Neuvestes gård, och efteråt for sällskapet till ännu ett Kröndlgstäch, en form av tornerspel.'
     hema: 'Bröllopet är mycket välkänt och boken likaså. Vi har inte undersökt om fäktskolan har tagits upp i HEMA-litteraturen, bara att en webbsökning inte gav något. Den passar ihop med andra fäktskolor vid furstebröllop.'
     uppfoljning: 'Sök i hovets räkenskaper för bröllopet 1568 efter betalning till fäktarna, som skulle ge namn.'
     kalla_info:
