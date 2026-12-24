@@ -1,4 +1,5 @@
-<title>Fäktarkivet</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><title>Fäktarkivet</title>
+<meta name="claude:search" content="Ett forskningsarkiv för historisk fäktning med fynd ur arkiv och tryck, rapporter, bevakningar och ett artikelverktyg. Fynden listas senast inkomna först med märkning av nya fynd efter vikt, översättning av citaten till modern svenska och en beskrivning av varje källa. Vänstermeny som ett registerskåp och fyndkort med citat och utsnitt ur originalen.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -111,6 +112,14 @@ dialog input[type=text]{width:100%}
 .vikt{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--mute)}
 .vikt i{display:inline-block;width:46px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--red) calc(var(--v)*20%),var(--line) 0)}
 .vikt.v5,.vikt.v4{color:var(--red)}
+.ny{display:inline-block;font:700 11px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:4px;margin-right:8px;vertical-align:2px;color:#fff;background:var(--mute)}
+.ny.v5{background:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 25%,transparent)}.ny.v4{background:var(--red)}.ny.v3{background:#b7791f}.ny.v2{background:var(--steel)}
+.slip.nyfynd{border-left:4px solid var(--mute);padding-left:16px;margin-left:-20px}.slip.nyfynd.v5,.slip.nyfynd.v4{border-left-color:var(--red)}.slip.nyfynd.v3{border-left-color:#b7791f}.slip.nyfynd.v2{border-left-color:var(--steel)}
+.nyrad{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:6px 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.dagrubrik{font:600 13px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin:26px 0 0;padding-bottom:6px}
+.oms{background:var(--card);border-left:3px solid #b7791f;padding:10px 14px;margin:10px 0;border-radius:0 6px 6px 0}.oms b{display:block;font-size:13px;color:#b7791f}
+.kallrad{font-size:13px;color:var(--mute);margin:6px 0}.kallrad b{color:var(--ink);font-weight:600}
+.kontroll{font-size:13px;margin:8px 0;padding:8px 12px;border-radius:6px;background:color-mix(in srgb,var(--steel) 10%,transparent)}
 .hema{background:var(--card);border-left:3px solid var(--steel);padding:10px 14px;margin:10px 0;border-radius:0 6px 6px 0}
 .hema b{display:block;font-size:13px;color:var(--steel)}
 details>summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--steel);padding:6px 0;list-style-position:inside}
@@ -168,7 +177,7 @@ const safeUrl = u => (typeof u === 'string' && (u.startsWith('https://') || u.st
 const quote = t => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const kallNamn = k => (KALLOR.find(x => x[0] === k) || [k, k])[1];
 const idag = () => new Date().toLocaleDateString('sv-SE');
-const S = {rapporter: [], fynd: [], traffar: [], bevakningar: [], projekt: [], kallor: [], sokningar: [], artiklar: []};
+const S = {rapporter: [], fynd: [], traffar: [], bevakningar: [], projekt: [], kallor: [], sokningar: [], artiklar: [], fyndinfo: [], installningar: []};
 let db = null, sample = null, route = {v: 'fynd', id: ''}, current = null, artDraft = null, artCtl = null;
 
 function readHash() {
@@ -193,27 +202,63 @@ function grupFynd(r, i) {
     arkivplats_kort: t.arkivplats_kort || '', url: t.url || '', post: t.post || '', kallhanvisning: t.kallhanvisning || '', bild: '',
     projekt: r.typ === 'projekt' ? r.kalla : '', taggar: ['att verifiera'], vikt: g.vikt, traff: t.id || '', traffar: g.traffar || [], grupp_id: r.id + ':' + i,
     uppfoljning: g.uppfoljning || '', bevakningar: r.bevakningar || (r.typ === 'bevakning' ? [r.kalla] : []), sparad: r.datum || '', rapport: r.id,
-    modern: arModern(g, tr), forklaring: g.forklaring || '', hema: g.hema || '', utdrag: g.utdrag || '', utdrag_kalla: g.utdrag_kalla || '', oversattning: g.oversattning || '', kontext: g.kontext || '', rapport_titel: r.titel || ''};
+    modern: arModern(g, tr), forklaring: g.forklaring || '', hema: g.hema || '', utdrag: g.utdrag || '', utdrag_kalla: g.utdrag_kalla || '', oversattning: g.oversattning || '', kontext: g.kontext || '', kalla_info: g.kalla_info || null, kontroll: g.kontroll || '', citat: g.citat || '', rapport_titel: r.titel || ''};
 }
 /* Allt som hittats och inte är brus är ett fynd: sparade fynd plus rapportgrupper med vikt 2 eller mer. */
 function allaFynd() {
   const lagrade = new Set(S.fynd.map(f => f.grupp_id).filter(Boolean)), ut = S.fynd.filter(f => !f.brus);
   S.rapporter.forEach(r => (r.grupper||[]).forEach((g, i) => { if (g.vikt >= 2 && !g.brus && !lagrade.has(r.id + ':' + i)) ut.push(grupFynd(r, i)); }));
-  return ut;
+  return ut.map(medInfo);
 }
+/* Översättning och källbeskrivning kan ligga i samlingen fyndinfo (id: rapport__index för rapportgrupper, f__id för sparade fynd).
+   Fälten i själva gruppen eller fyndet går före; fyndinfo fyller bara det som saknas, och bara om fyndets rubrik börjar med fyndinfo.rubrik. */
+const infoId = f => f.auto ? String(f.grupp_id).replace(/:(\d+)$/, '__$1') : 'f__' + f.id;
+function medInfo(f) {
+  const inf = S.fyndinfo.find(x => x.id === infoId(f)), g = {...f};
+  if (inf && !(inf.rubrik && !String(f.titel || '').startsWith(inf.rubrik)))
+    for (const k of ['citat','oversattning','kontext','utdrag','utdrag_kalla','kalla_info','kontroll']) if (!g[k] && inf[k]) g[k] = inf[k];
+  if (!g.kalla_info) g.kalla_info = traffInfo(g);
+  return g;
+}
+/* Saknas en källbeskrivning tas det som träffarna själva säger: arkiv, referens och datum. Vad det är och vem som skrev fylls i senare. */
+function traffInfo(f) {
+  const T = new Map(S.traffar.map(t => [t.id, t])), tr = (f.traffar || (f.traff ? [f.traff] : [])).map(id => T.get(id)).filter(Boolean);
+  const arkiv = f.arkivplats_kort || tr[0]?.arkivplats_kort || '', ref = f.referens || [...new Set(tr.map(t => t.referens).filter(Boolean))].slice(0, 3).join('; ');
+  const dat = [...new Set(tr.map(t => t.datum || t.ar).filter(Boolean))].slice(0, 4).join(', ') || f.datum || f.ar || '';
+  const var_ = [arkiv, ref].filter(Boolean).join(', ');
+  return (var_ || dat) ? {var: var_, nar: String(dat), harlett: true} : null;
+}
+/* Nya fynd: de som inte finns i listan installningar/sedda. Finns ingen lista räknas fynd från de senaste tre dagarna som nya. */
+const sedda = () => { const d = S.installningar.find(x => x.id === 'sedda'); return d ? new Set(d.ids || []) : null; };
+function arNy(f, s = sedda()) {
+  if (s) return !s.has(f.id);
+  const tre = new Date(Date.now() - 3*864e5).toLocaleDateString('sv-SE'); return String(f.sparad || '') >= tre;
+}
+let seddaKo = null; const tolkade = new Set();
+function markeraSedda(ids) {
+  if (!db || !ids.length) return; const s = sedda() || new Set(allaFynd().filter(f => !arNy(f, null)).map(f => f.id));
+  if (ids.every(i => s.has(i))) return; ids.forEach(i => s.add(i));
+  const finns = S.installningar.some(x => x.id === 'sedda');
+  clearTimeout(seddaKo); seddaKo = setTimeout(() => skriv('installningar/sedda', {ids: [...s]}, finns), 400);
+}
+const dagText = d => { const t = new Date(d + 'T12:00:00'); return isNaN(t) ? (d || 'Utan datum') : t.toLocaleDateString('sv-SE', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}); };
+const KI = [['vad','Vad det är'],['nar','När'],['vem','Vem som skrev'],['var','Var källan finns']];
+function kallaKort(k) { if (!k) return ''; return `<p class="kallrad">${KI.filter(([n]) => k[n]).map(([n, l]) => `<b>${l}:</b> ${esc(k[n])}`).join(' · ')}</p>`; }
 const fyndFor = (ids, bid) => allaFynd().filter(f => ids.has(f.traff) || (bid && ((f.bevakningar || []).includes(bid) || rapporterFor(bid).some(r => String(f.grupp_id || '').startsWith(r.id + ':')))));
 const status = t => { $('#status').textContent = t || ''; };
 const empty = (h, p) => `<div class="empty"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`;
 const sig = o => `<div class="sig">${esc(o.arkivplats_kort || o.kalla || '')}${o.referens ? ' · ' + esc(o.referens) : ''}${o.datum ? ' · ' + esc(o.datum) : ''}</div>`;
 
-function slipFynd(f) {
-  const img = safeUrl(f.bild);
+function slipFynd(f, s) {
+  const img = safeUrl(f.bild), ny = arNy(f, s), v = f.vikt || 2;
   const links = [['Originalet', f.url], ['Arkivposten', f.post]].filter(x => safeUrl(x[1]));
-  return `<article class="slip ${img ? '' : 'noimg'}">
+  return `<article class="slip ${img ? '' : 'noimg'} ${ny ? 'nyfynd v' + v : ''}">
     ${img ? `<a href="${esc(safeUrl(f.url) || img)}"><img src="${esc(img)}" alt="Utsnitt ur originalet: ${esc(f.titel)}" loading="lazy"></a>` : ''}
-    <div>${sig(f)}${viktTag(f.vikt)}<h3><a href="#fynd/${esc(f.id)}" data-open="fynd" data-id="${esc(f.id)}" style="color:inherit;text-decoration:none">${esc(f.titel)}</a></h3>
+    <div>${sig(f)}${ny ? `<span class="ny v${v}">Nytt</span>` : ''}${viktTag(f.vikt)}<h3><a href="#fynd/${esc(f.id)}" data-open="fynd" data-id="${esc(f.id)}" style="color:inherit;text-decoration:none">${esc(f.titel)}</a></h3>
       ${(f.taggar||[]).map(t => `<span class="tag ${t==='okänd i HEMA-litteraturen'?'hog':''}">${esc(t)}</span>`).join('')}
-      ${f.transkription ? `<p class="quote">${quote(kort(f.transkription, 260))}</p>` : ''}
+      ${(f.citat || f.utdrag || f.transkription) ? `<p class="quote">${quote(kort(f.citat || f.utdrag || f.transkription, 260))}</p>` : ''}
+      ${f.oversattning ? `<div class="oms"><b>Översättning</b>${esc(kort(f.oversattning, 360))}</div>` : ''}
+      ${kallaKort(f.kalla_info)}
       ${f.varfor ? `<div class="why"><b>Varför det är viktigt</b>${esc(kort(f.hema || f.varfor, 420))}</div>` : ''}
       ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
       ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
@@ -255,20 +300,26 @@ function vFyndet(f) {
   const bilder = [...new Set([f.bild, f.bild_iiif, ...tr.map(t => t.bild_url)].map(safeUrl).filter(Boolean))].slice(0, 6);
   const forkl = f.auto ? f.forklaring : f.varfor, hema = f.auto ? f.hema : '';
   const sec = (rub, inner) => inner ? `<h2>${rub}</h2>${inner}` : '';
+  const ny = arNy(f); if (ny) setTimeout(() => markeraSedda([f.id]), 1500);
+  if (!f.oversattning && (f.utdrag || f.citat || f.transkription || tr.length) && sample && !tolkade.has(f.id)) { tolkade.add(f.id); setTimeout(() => { const b = document.querySelector('[data-do="tolka"]'); if (b && !b.disabled) b.click(); }, 300); }
+  const k = f.kalla_info;
   return `<button class="crumb" data-go="fynd">‹ Fyndarkivet</button>
-    ${sig(f)}${viktTag(f.vikt)}<h1>${esc(f.titel)}</h1>
+    ${sig(f)}${ny ? `<span class="ny v${f.vikt || 2}">Nytt</span>` : ''}${viktTag(f.vikt)}<h1>${esc(f.titel)}</h1>
     <div class="facts">
       <div><b>Tid</b>${esc(f.datum || f.ar || 'Okänd')}</div>
       <div><b>Arkiv eller bibliotek</b>${esc(f.arkivplats_kort || kallNamn(tr[0]?.kalla || '') || '–')}</div>
       <div><b>Referens</b>${esc(f.referens || '–')}</div>
       <div><b>Hittad</b>${esc(f.sparad || '–')}${f.rapport ? ` i <a href="#rapporter/${esc(f.rapport)}" data-open="rapporter" data-id="${esc(f.rapport)}">${esc(f.rapport_titel || 'rapporten')}</a>` : ''}</div>
     </div>
+    ${k ? `<h2>Om källan</h2><div class="facts">${KI.map(([n, l]) => `<div><b>${l}</b>${esc(k[n] || 'Inte utrett ännu')}</div>`).join('')}</div>${k.harlett ? '<p class="meta">Arkiv och datum är hämtade ur träffarna. Vad källan är och vem som skrev den är inte utrett ännu.</p>' : ''}` : ''}
+    ${f.kontroll ? `<p class="kontroll"><b>Hur säkert är det?</b> ${esc(f.kontroll)}</p>` : ''}
     ${sec('Vad källan säger', forkl ? `<div class="prose">${stycken(forkl)}</div>` : '')}
     ${hema ? `<div class="hema"><b>Betydelse för HEMA-forskningen</b>${esc(hema)}</div>` : ''}
     ${f.tidigare ? `<p class="meta"><b>Tidigare publicerat:</b> ${esc(f.tidigare)}</p>` : ''}
     ${f.personer?.length ? `<p class="meta"><b>Personer och platser:</b> ${f.personer.map(esc).join(', ')}</p>` : ''}
+    ${f.citat && !f.utdrag ? sec('Citat ur källan', `<p class="quote" style="white-space:pre-wrap">${quote(f.citat)}</p>`) : ''}
     ${sec('Utdrag ur källan', f.utdrag ? `<p class="quote" style="white-space:pre-wrap">${quote(f.utdrag)}</p>${f.utdrag_kalla ? `<p class="meta">${esc(f.utdrag_kalla)}</p>` : ''}` : (f.transkription && !tr.length ? `<p class="quote">${quote(f.transkription)}</p>` : ''))}
-    ${sec('Översättning till modern svenska', f.oversattning ? `<div class="prose">${stycken(f.oversattning)}</div>` : `<p class="meta">Ingen översättning ännu.</p><div class="row"><button class="btn" data-do="tolka" data-u="${esc(u)}">Be Claude översätta och förklara</button></div><div id="tolkUt" class="prose"></div>`)}
+    ${sec('Översättning till modern svenska', f.oversattning ? `<div class="prose">${stycken(f.oversattning)}</div><p class="meta">Översättningen är gjord av Claude utifrån citatet eller utdraget ovan. Osäkra ställen är markerade [?].</p>` : `<p class="meta">Ingen översättning ännu.</p><div class="row"><button class="btn" data-do="tolka" data-u="${esc(u)}">Be Claude översätta och förklara</button></div><div id="tolkUt" class="prose"></div>`)}
     ${sec('Sammanhang', f.kontext ? `<div class="prose">${stycken(f.kontext)}</div>` : '')}
     ${f.uppfoljning ? `<p class="meta"><b>Nästa steg:</b> ${esc(f.uppfoljning)}</p>` : ''}
     ${sec('Bilder ur originalet', bilder.map(b => `<a href="${esc(b)}"><img src="${esc(b)}" alt="Utsnitt ur originalet" loading="lazy" style="max-width:100%;border:1px solid var(--line);border-radius:4px;margin:0 0 10px"></a>`).join(''))}
@@ -279,13 +330,21 @@ function vFyndet(f) {
 function vFynd() {
   if (route.id) return vFyndet(allaFynd().find(f => f.id === route.id));
   const q = (window._q || '').toLowerCase(), p = window._p || '';
-  const alla = allaFynd().filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort((a,b) => (b.vikt||0) - (a.vikt||0) || (a.ar||9999) - (b.ar||9999));
+  const ord = window._ord || 'nyast', s = sedda();
+  const nyast = (a, b) => String(b.sparad || '').localeCompare(String(a.sparad || '')) || (b.vikt||0) - (a.vikt||0) || (a.ar||9999) - (b.ar||9999);
+  const viktigast = (a, b) => (b.vikt||0) - (a.vikt||0) || String(b.sparad || '').localeCompare(String(a.sparad || ''));
+  const alla = allaFynd().filter(x => (!p || x.projekt === p) && (!q || JSON.stringify(x).toLowerCase().includes(q))).sort(ord === 'nyast' ? nyast : viktigast);
   const l = alla.filter(x => !x.modern), mod = alla.filter(x => x.modern);
-  return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat i primärkällor, viktigast först. Moderna källor och litteratur ligger längst ner som lågprio. Det som Claude bedömt som brus syns inte här. Ser du något som ändå är brus kan du markera det.</p>
+  const nya = alla.filter(f => arNy(f, s)), per = [5,4,3,2].map(v => [v, nya.filter(f => (f.vikt||2) === v).length]).filter(x => x[1]);
+  let dag = null;
+  const lista = arr => arr.map(f => { let h = ''; if (ord === 'nyast' && f.sparad !== dag) { dag = f.sparad; h = `<h2 class="dagrubrik">${esc(dagText(f.sparad))}</h2>`; } return h + slipFynd(f, s); }).join('');
+  return `<h1>Fyndarkiv</h1><p class="lead">Allt som sökningar och bevakningar hittat, ${ord === 'nyast' ? 'senast inkomna först' : 'viktigast först'}. Nya fynd är märkta <span class="ny v4">Nytt</span> i färg efter hur intressanta de är: rött för stort och mycket stort, gult för intressant, blått för bakgrund. Märkningen försvinner när du har öppnat fyndet. Moderna källor och litteratur ligger längst ner som lågprio, och brus syns inte.</p>
+    ${nya.length ? `<div class="nyrad"><span><b>${nya.length} nya fynd</b> sedan du senast tittade: ${per.map(([v, n]) => `${n} ${VIKT[v].toLowerCase()}`).join(', ')}.</span><button class="btn quiet" data-do="allaSedda">Markera alla som sedda</button></div>` : ''}
     <div class="tools"><input type="search" id="q" placeholder="Sök i namn, platser, text" value="${esc(window._q||'')}">
+    <select id="ord"><option value="nyast" ${ord==='nyast'?'selected':''}>Senast inkomna först</option><option value="viktigast" ${ord==='viktigast'?'selected':''}>Viktigast först</option></select>
     <select id="p"><option value="">Alla projekt</option>${S.projekt.map(x => `<option value="${esc(x.id)}" ${p===x.id?'selected':''}>${esc(x.namn)}</option>`).join('')}</select></div>
-    ${l.length ? l.map(slipFynd).join('') : empty('Inga fynd', 'Fynden dyker upp här när sökningar och bevakningar har hittat något.')}
-    ${mod.length ? `<details class="grp" style="margin-top:24px"><summary>Moderna källor och litteratur, lågprio (${mod.length})</summary><p class="meta">Fynd som bara bygger på böcker och artiklar tryckta efter 1800. De används främst för att se vad som redan är publicerat.</p>${mod.map(slipFynd).join('')}</details>` : ''}`;
+    ${l.length ? lista(l) : empty('Inga fynd', 'Fynden dyker upp här när sökningar och bevakningar har hittat något.')}
+    ${mod.length ? `<details class="grp" style="margin-top:24px"><summary>Moderna källor och litteratur, lågprio (${mod.length}${mod.some(f => arNy(f, s)) ? ', varav ' + mod.filter(f => arNy(f, s)).length + ' nya' : ''})</summary><p class="meta">Fynd som bara bygger på böcker och artiklar tryckta efter 1800. De används främst för att se vad som redan är publicerat.</p>${(dag = null, lista(mod))}</details>` : ''}`;
 }
 function vRapporter() {
   if (route.id) return vRapport(S.rapporter.find(r => r.id === route.id));
@@ -406,7 +465,7 @@ function vBevakning(b) {
     <div class="row"><button class="btn" data-do="redigera">Ändra</button><button class="btn" data-do="paus" data-id="${esc(b.id)}">${b.aktiv === false ? 'Starta igen' : 'Pausa'}</button>${b.kor_nu ? '' : `<button class="btn red" data-do="korNu" data-id="${esc(b.id)}">Kör nu</button>`}</div>
     ${korStatus(b)}
     ${arbete(b)}
-    <h2>Fynd från bevakningen</h2>${fy.length ? fy.map(slipFynd).join('') : '<p class="meta">Inga sparade fynd ännu.</p>'}
+    <h2>Fynd från bevakningen</h2>${fy.length ? fy.map(f => slipFynd(f)).join('') : '<p class="meta">Inga sparade fynd ännu.</p>'}
     <h2>Rapporter</h2><div class="list">${rapporterFor(b.id).map(rapportRad).join('') || '<p class="meta">Ingen rapport ännu. Den skrivs efter nästa körning.</p>'}</div>`;
 }
 function vProjekt() {
@@ -561,7 +620,7 @@ function vOm() {
 
 function render(force) {
   const vecka = new Date(Date.now() - 7*864e5).toLocaleDateString('sv-SE'), nya = S.rapporter.filter(r => (r.hogsta_vikt||0) >= 4 && String(r.datum||'') >= vecka).length;
-  $('#nNya').textContent = nya || ''; $('#nFynd').textContent = allaFynd().length || ''; $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
+  $('#nNya').textContent = nya || ''; { const af = allaFynd(), s = sedda(), nn = af.filter(f => arNy(f, s)).length; $('#nFynd').textContent = nn ? nn + ' nya' : (af.length || ''); $('#nFynd').classList.toggle('hot', nn > 0); } $('#nBev').textContent = S.bevakningar.filter(b => b.aktiv !== false).length || '';
   $('#nProj').textContent = S.projekt.length || ''; $('#nArt').textContent = S.artiklar.length || '';
   document.querySelectorAll('aside button[data-v]').forEach(b => { if (b.dataset.v === route.v) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
   const active = document.activeElement, aid = active?.id, pos = active?.selectionStart;
@@ -597,6 +656,7 @@ function lokaltUtkast(a) {
 }
 $('#view').addEventListener('change', e => {
   if (e.target.id === 'p') { window._p = e.target.value; render(); }
+  if (e.target.id === 'ord') { window._ord = e.target.value; render(); }
   if (e.target.id === 'f') { window._f = e.target.value; render(); }
   if (e.target.id === 'k') { window._k = e.target.value; render(); }
 });
@@ -644,6 +704,7 @@ $('#view').addEventListener('click', async e => {
       if (await skriv(`bevakningar/${id}`, data, finns)) { window._edit = false; window._ny = false; status('Bevakningen är sparad. Den körs första gången vid nästa körning.'); go('bevakningar', id); }
     }
   }
+  if (d === 'allaSedda') { markeraSedda(allaFynd().map(f => f.id)); return; }
   if (d === 'avbryt') { window._edit = false; window._ny = false; render(); }
   if (d === 'nyBevSida') { window._ny = true; render(); }
   if (d === 'redigera') { window._edit = true; render(); }
@@ -652,19 +713,19 @@ $('#view').addEventListener('click', async e => {
   if (d === 'tolka') {
     const u = el.dataset.u, f = allaFynd().find(x => (x.auto ? x.id : 'f:' + x.id) === u); if (!f) return;
     const T = new Map(S.traffar.map(t => [t.id, t])), tr = (f.traffar || []).map(id => T.get(id)).filter(Boolean);
-    const kallt = f.utdrag || [f.transkription, ...tr.map(t => `${t.titel || ''} (${t.datum || t.ar || ''}): ${String(t.text || '').replace(/\*/g, '')}`)].filter(Boolean).join('\n\n');
+    const kallt = f.utdrag || [f.citat, f.transkription, ...tr.map(t => `${t.titel || ''} (${t.datum || t.ar || ''}): ${String(t.text || '').replace(/\*/g, '')}`)].filter(Boolean).join('\n\n');
     el.disabled = true; el.textContent = 'Claude arbetar …'; const ut = $('#tolkUt');
-    const prompt = `Du hjälper en HEMA-forskare (historisk fäktning) att läsa en källa. Skriv på svenska utan tankstreck.\n\nFynd: ${f.titel}\nTid: ${f.datum || f.ar || ''}\nVad vi vet: ${f.forklaring || f.varfor || ''}\n\nKälltext:\n${kallt.slice(0, 12000)}\n\nSvara i exakt två delar:\nOVERSATTNING:\n(översätt källtexten till modern svenska, troget men läsbart; markera osäkra ställen med [?])\nKONTEXT:\n(2 till 4 stycken: vilken typ av källa det är, vilka personerna är, vad orden och fäkttermerna betyder i sin tid, och vad det betyder för fäktningens historia. Hitta inte på fakta; säg när något är osäkert.)`;
+    const prompt = `Du hjälper en HEMA-forskare (historisk fäktning) att läsa en källa. Skriv på svenska utan tankstreck.\n\nFynd: ${f.titel}\nTid: ${f.datum || f.ar || ''}\nVad vi vet: ${f.forklaring || f.varfor || ''}\n\nKälltext:\n${kallt.slice(0, 12000)}\n\nArkiv och referens: ${[f.arkivplats_kort, f.referens].filter(Boolean).join(', ')}\n\nSvara i exakt fyra delar:\nOVERSATTNING:\n(översätt källtexten till modern svenska, troget men läsbart; markera osäkra ställen med [?]. Är texten redan på modern svenska, skriv bara: Texten är redan på modern svenska.)\nVAD:\n(en mening på vanlig svenska om vad det är för slags källa, till exempel ett kungligt brev, en räkenskap, ett domboksprotokoll; skriv \"Framgår inte\" om det inte syns i underlaget)\nVEM:\n(en mening om vem som skrev eller utfärdade den, bara om det framgår av underlaget, annars \"Framgår inte\")\nKONTEXT:\n(2 till 4 stycken: vilken typ av källa det är, vilka personerna är, vad orden och fäkttermerna betyder i sin tid, och vad det betyder för fäktningens historia. Hitta inte på fakta; säg när något är osäkert.)`;
     try {
       if (!sample) throw new Error('Claude är inte tillgänglig här');
       const res = await sample(prompt, {modelTier: 'complex', cache: false, onText: e => { if (ut) ut.textContent = e.text; }});
-      const txt = res.text || '', m = txt.split(/^\s*KONTEXT:\s*$/m);
-      const oversattning = (m[0] || '').replace(/^\s*OVERSATTNING:\s*/m, '').trim(), kontext = (m[1] || '').trim();
-      if (f.auto) {
-        const [, rid, i] = u.match(/^g:(.*):(\d+)$/) || [], r = S.rapporter.find(x => x.id === rid); if (!r) return;
-        const grupper = (r.grupper || []).map((g, j) => j === Number(i) ? {...g, oversattning, ...(g.kontext ? {} : {kontext})} : g);
-        await skriv(`rapporter/${r.id}`, {grupper});
-      } else await skriv(`fynd/${f.id}`, {oversattning, ...(f.kontext ? {} : {kontext})});
+      const txt = res.text || '', del = n => ((txt.split(new RegExp('^\\s*' + n + ':\\s*$', 'm'))[1] || '').split(/^\s*(?:OVERSATTNING|VAD|VEM|KONTEXT):\s*$/m)[0] || '').trim();
+      const oversattning = del('OVERSATTNING'), kontext = del('KONTEXT'), vad = del('VAD'), vem = del('VEM');
+      if (!oversattning) throw new Error('svaret saknade översättning');
+      const iid = infoId(f), fore = S.fyndinfo.find(x => x.id === iid);
+      const { id: _x, ...rest } = fore || {}, tinf = traffInfo(f) || {};
+      const kalla_info = rest.kalla_info || {var: tinf.var || '', nar: tinf.nar || '', vad: vad || 'Framgår inte', vem: vem || 'Framgår inte'};
+      await skriv(`fyndinfo/${iid}`, {...rest, rubrik: String(f.titel || '').slice(0, 30), oversattning, kalla_info, ...(f.kontext ? {} : {kontext}), kontroll: (rest.kontroll ? rest.kontroll + ' ' : '') + 'Översättningen, sammanhanget och beskrivningen av källan är skrivna av Claude på sidan utifrån träffarnas text och inte kontrollerade mot originalet.'}, false);
       status('Översättningen är sparad.');
     } catch (e) { el.disabled = false; el.textContent = 'Be Claude översätta och förklara'; status('Det gick inte: ' + (e.message || e)); }
     return;
@@ -765,7 +826,8 @@ Vad du kan och inte kan läsa: Du har bara det som står i det här meddelandet$
 1. Digitala källor som de schemalagda körningarna kan hämta: Riksarkivet och Stockholms stadsarkiv (sok.riksarkivet.se), KB:s tidningar, Libris, Runeberg, Alvin, DiVA, Doria, Bayerische Staatsbibliothek/MDZ, Europeana, Litteraturbanken. Behövs något därifrån: beställ det via SOKNINGAR eller BILDER, så finns det i underlaget nästa gång.
 Till de digitala hör också tryckta verk som finns fritt på nätet enligt listan ovan (till exempel Tersmeden 2012 i LUP, Annerstedt och Söderwall på Runeberg, Schlyters lagutgåvor): beställ en läsning via SOKNINGAR med verk och sidor i varfor.
 Innan du kallar något för tryckt och oåtkomligt: kontrollera att det inte redan finns fritt (LUP, DiVA, Runeberg, Litteraturbanken, HathiTrust, Google Books, MDZ, tidskriftens webbplats). Om du inte vet det: beställ en sökning via SOKNINGAR med uppdraget att hitta och läsa texten, i stället för att be forskaren leta. Följ också verkets hänvisningar bakåt: bygger det på arkivhandlingar eller äldre tryck, beställ dem och bygg på dem.
-2. Tryckta verk som bevisligen bara finns på papper eller bakom inloggning (till exempel Holmbäck och Wessén, Granlunds kommentar, tidskriftsartiklar utan fri digital utgåva). Dem kan varken du eller körningarna läsa. Skriv dem i SVAR under rubriken "Att slå upp själv:" med verk, sida om den är känd och exakt vad forskaren ska kontrollera. Låt inte påståenden som bara bygger på sådana verk se ut som att du har läst dem.
+2. Be aldrig forskaren kontrollera något som en körning kan läsa. Det gäller alla bilder i Riksarkivet och Stockholms stadsarkiv (sok.riksarkivet.se), archive.org, Google Books, LUP, DiVA, Runeberg, MDZ, Alvin, SAOB och fria PDF:er. Ge honom aldrig länkar att kontrollera, och be honom aldrig läsa ett ord, en initial, ett årtal eller ett citat. Kan du inte själv avgöra något i bilderna eller med verktyget: köa en kontroll i SOKNINGAR med "typ":"kontroll", där varfor säger exakt vilka bildid, sidor eller URL:er som ska läsas och vilka ord eller uppgifter som ska avgöras. Körningen läser källan, rättar texten och tar bort [verifiera] själv. Skriv i SVAR bara en rad om vad som är köat.
+3. Bara det som bevisligen inte går att nå digitalt (handlingar som bara finns i original i ett arkiv, böcker som bara finns på papper eller bakom inloggning) får gå till forskaren, och bara om det redan har sökts. Vet du inte att det har sökts: köa en sökning i stället. Skriv det då under "Att slå upp själv:" med en punkt per sak, högst två rader: vad han ska göra (till exempel beställa en kopia från Lunds universitetsarkiv), exakt vad han ska titta efter och var det redan har sökts utan resultat. Låt inte påståenden som bara bygger på sådana källor se ut som att du har läst dem.
 Om bilder: Du kan inte själv hämta nya bilder eller ta skärmdumpar, men du kan beställa dem. Skriv då på raden BILDER vad som ska hämtas (vilka källor, sidor eller bildid). Den schemalagda körningen hämtar dem inom en timme (kl. 08–22) och lägger dem under Bilder ur källorna. Säg det i SVAR i stället för att säga att det inte går.
 Nuvarande text:
 <<<
@@ -774,9 +836,9 @@ ${a.text}
 Forskarens begäran: ${fraga}
 
 Svara exakt i detta format:
-SVAR: <svar till forskaren på svenska: vad du gjorde, vilka bilder och källor du kontrollerade och med vilket resultat, vad du inte kunde göra och varför; avsluta vid behov med "Att slå upp själv:" och en punkt per tryckt verk>
+SVAR: <kort svar till forskaren på svenska: vad du ändrade i texten och med stöd av vilken källa, och vad som är köat. Ingen genomgång av sådant som inte ändrades och inga länkar att kontrollera. Avsluta bara vid behov med "Att slå upp själv:" enligt punkt 3 ovan>
 UNDERLAG: <kommaseparerade id ur övrigt underlag som du har använt och som ska läggas till, eller tomt>
-SOKNINGAR: <JSON-lista, högst 3, med {"namn","varfor","sokord":[...],"kallor":["riksarkivet"],"fran","till"} om begäran kräver arkivsökning som underlaget inte räcker till, annars []>
+SOKNINGAR: <JSON-lista, högst 5: {"namn","varfor","sokord":[...],"kallor":["riksarkivet"],"fran","till"} för arkivsökningar som underlaget inte räcker till, och {"typ":"kontroll","namn","varfor"} för källor som en körning ska läsa och kontrollera åt dig; annars []>
 BILDER: <beskrivning på en rad av bilder som ska beställas ur källorna, eller tomt>
 ===TEXT===
 <hela den reviderade artikeltexten, eller ingenting alls efter raden om texten inte ska ändras>`;
@@ -794,11 +856,12 @@ BILDER: <beskrivning på en rad av bilder som ska beställas ur källorna, eller
     const und = ((huvud.match(/UNDERLAG:\s*(.*)/) || [, ''])[1]).split(',').map(x => x.trim()).filter(x => finns.has(x) && !a.underlag.includes(x));
     let plan = []; try { plan = JSON.parse((huvud.match(/SOKNINGAR:\s*(\[[\s\S]*?\])\s*(\n|$)/) || [, '[]'])[1]); } catch(e) {}
     const nya = [];
-    for (const [n, x] of (plan || []).slice(0, 3).entries()) {
-      const sokord = (x.sokord || []).map(String).map(t => t.trim()).filter(t => t && t.length < 40).slice(0, 12); if (!sokord.length) continue;
+    for (const [n, x] of (plan || []).slice(0, 5).entries()) {
+      const kontroll = x.typ === 'kontroll';
+      const sokord = (x.sokord || []).map(String).map(t => t.trim()).filter(t => t && t.length < 40).slice(0, 12); if (!sokord.length && !kontroll) continue;
       const kallor = (x.kallor || ['riksarkivet']).filter(k => KALLOR.some(q => q[0] === k && k !== 'korp'));
       const id = 's' + Date.now().toString(36) + n;
-      if (await skriv(`sokningar/${id}`, {namn: String(x.namn || sokord.join(', ')).slice(0, 80), uppdrag: String(x.varfor || fraga).slice(0, 500), varfor: String(x.varfor || '').slice(0, 300), sokord, kallor: kallor.length ? kallor : ['riksarkivet'], fran: Number(x.fran) || null, till: Number(x.till) || null, begrepp: [], status: 'väntar', skapad: idag(), artikel: route.id}, false)) nya.push(id);
+      if (await skriv(`sokningar/${id}`, {namn: String(x.namn || sokord.join(', ')).slice(0, 80), uppdrag: (kontroll ? 'Kontroll till artikeln (läs källan själv, rätta texten och ta bort [verifiera] där den stämmer; se docs/korning.md, Kontroller): ' : '') + String(x.varfor || fraga).slice(0, kontroll ? 1500 : 500), varfor: String(x.varfor || '').slice(0, kontroll ? 1500 : 300), sokord, kallor: kallor.length ? kallor : ['riksarkivet'], fran: Number(x.fran) || null, till: Number(x.till) || null, begrepp: [], status: 'väntar', skapad: idag(), artikel: route.id, ...(kontroll ? {typ: 'kontroll'} : {})}, false)) nya.push(id);
     }
     const bildBest = ((huvud.match(/BILDER:[ \t]*(.*)/) || [, ''])[1]).trim();
     if (bildBest && !/^(tomt|ingen|inga|-)\.?$/i.test(bildBest)) { const bid = await bestallBilder(a, bildBest); if (bid) nya.push(bid); }
@@ -884,3 +947,4 @@ const timer = setTimeout(() => status('Arkivet svarar inte just nu. Ladda om sid
 })();
 }
 </script>
+</body></html>
