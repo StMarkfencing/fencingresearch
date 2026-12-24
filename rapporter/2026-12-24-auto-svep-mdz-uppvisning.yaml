@@ -1,0 +1,80 @@
+# Första självgående varvet 24 december 2026: svep "mdz x uppvisning". Alla fyra ställen lästa på bild.
+rapporter:
+- id: r-2026-12-24-auto-svep-mdz-uppvisning
+  titel: 'Självgående varv: offentliga fäktskolor i Gent 1613, Breslau 1635 och 1755 och München 1568'
+  typ: sokning
+  kalla: auto-20261224-23
+  bevakningar: [gillen-fechtschulen, sok-systematiskt-efter-forbisedda-kallor]
+  datum: '2026-12-24'
+  syfte: Söka igenom Bayerische Staatsbibliotheks tryck 1450–1800 efter offentliga fäktuppvisningar med fraser som inte har prövats förut.
+  sammanfattning: |-
+    Svepet gav 487 träffar. De flesta är ordböcker, bildliga uttryck och texter om antikens gladiatorer. Fyra ställen gäller verkliga fäktskolor och har lästs på bild. Inget av dem gäller Sverige.
+
+    Viktigast (vikt 3) är en ögonvittnesskildring från Gent. Johann Wilhelm Neumayr von Ramssla följde hertig Johann Ernst av Sachsen på en resa som började 1613. Han skriver att det i Gent finns två platser där skyttarna övar med båge och intill dem ett ställe där det varje söndag hålls offentlig fäktskola, och att vem som helst får se på gratis.
+
+    Bakgrund (vikt 2) är fäktskolan i Breslau 1635, som redan är känd genom en kronika från 1805 men som här finns i ett äldre tryck från 1733, en geografisk handbok från 1755 som säger att Breslau har en offentlig fäktskola, och fäktskolan på borggården vid hertigbröllopet i München 1568.
+  grupper:
+  - rubrik: 'Gent 1613: offentlig fäktskola varje söndag, gratis för alla att se'
+    vikt: 3
+    kalltyp: primar
+    traffar: [3d8e32a661207de1]
+    citat: 'Allhier seynd auch zweene Plätz/ auff welchen sich die Schützen mit den Bogen üben/ dabey dann auch ein Ort/ da alle Sontage öffentliche Fechtschul gehalten wird. Mag jederman vmbsonst zusehen.'
+    oversattning: 'Här finns också två platser där skyttarna övar med båge, och intill dem ett ställe där det varje söndag hålls offentlig fäktskola. Vem som helst får se på gratis.'
+    forklaring: 'Johann Wilhelm Neumayr von Ramssla beskriver hertig Johann Ernst den yngre av Sachsens resa genom Frankrike, England och Nederländerna. I avsnittet om Gent, efter besöket i slottet där Karl V föddes, nämner han två övningsplatser för bågskyttar och intill dem platsen för fäktskolan.'
+    hema: 'Uppgiften visar en regelbunden, veckovis och avgiftsfri fäktskola i Gent, alltså inte bara enstaka uppvisningar. Att den ligger intill skyttarnas platser passar med att Gents fäktare, liksom skyttarna, var ordnade i gillen, men texten nämner inget gille. Vi hittade inte stället i Wiktenauer eller med en webbsökning 24 december 2026. Fencing Guild Sources har inte kunnat genomsökas för den här tiden.'
+    uppfoljning: 'Jämför med litteraturen om S:t Mikaelsgillet i Gent och ta reda på var skyttarnas platser låg 1613. Läs resten av reseskildringen efter fäktning i Paris, London och Nederländerna.'
+    kalla_info:
+      vad: 'En tryckt reseskildring av en tysk furstes utlandsresa.'
+      nar: 'Tryckt i Leipzig 1620. Resan började den 27 mars 1613.'
+      vem: 'Johann Wilhelm Neumayr von Ramssla.'
+      var: 'Bayerische Staatsbibliothek (MDZ), bsb11748187, tryckt s. 257, bild 273. Även bsb10366705 och bsb11922304.'
+    kontroll: 'Belagt: s. 257 läst på bild, sidorna 255 och 256 om Gent lästa som maskintolkad text. Tolkning: kopplingen till ett fäktgille. Okontrollerat: om stället är känt i belgisk litteratur.'
+    kontext: |-
+      Neumayrs bok är en dagbokslik skildring, sida för sida och stad för stad. Den beskriver kyrkor, slott, befästningar och seder. Fäktskolan nämns i samma stycke som skyttarnas övningsplatser, som något en resenär kunde gå och se.
+
+      Fechtschul betyder här en offentlig tillställning där fäktare möts inför publik, inte en skola med lektioner.
+  - rubrik: 'Breslau 22 oktober 1635: fri fäktskola och pengar till folket vid hyllningen av kejsaren'
+    vikt: 2
+    kalltyp: primar
+    traffar: [e5c22b847b4ae058]
+    citat: 'den 22. Octob. ließ das Königl. Ober-Amt im Fürstl. Hause eine offentliche freye Fechtschule halten, und Geld unter das Volck auswerffen.'
+    oversattning: 'Den 22 oktober lät det kungliga överämbetet hålla en offentlig fri fäktskola i det furstliga huset och kasta ut pengar bland folket.'
+    forklaring: 'Efter att rådet och borgerskapet i Breslau hade svurit ny trohet till kejsaren inför hertig Heinrich Wenzel av Oels och Bernstadt firades det med en offentlig fäktskola. Året 1635 står på föregående sida.'
+    hema: 'Händelsen är redan känd: Topographische Chronik von Breslau (1805) har den med samma datum. Det här trycket är drygt 70 år äldre. Det visar fäktskolan som en del av ett politiskt firande mitt under trettioåriga kriget.'
+    uppfoljning: 'Sök bokens källa, troligen en stadskrönika från 1600-talet, och övriga delar av samma verk efter fler fäktskolor.'
+    kalla_info:
+      vad: 'En tryckt beskrivning av ceremonier och sedvänjor i Breslau.'
+      nar: 'Tryckt 1733, om en händelse 1635.'
+      vem: 'Framgår inte.'
+      var: 'Bayerische Staatsbibliothek (MDZ), bsb10915602, tryckt s. 40, bild 44.'
+    kontroll: 'Belagt: s. 40 läst på bild. Året 1635 är läst i den maskintolkade texten till s. 39 och bekräftas av kronikan från 1805. Okontrollerat: vilken äldre källa boken bygger på.'
+  - rubrik: 'Breslau 1755: en offentlig fäktskola där Klopffechter roar sig på andras bekostnad'
+    vikt: 2
+    kalltyp: primar
+    traffar: [e5c85fdece1ccb23]
+    citat: 'Es ist auch eine öffentliche Fechtschule daselbst, worinnen sich die Klopffechter auf anderer Leute Unkosten öfters lustig machen.'
+    oversattning: 'Där finns också en offentlig fäktskola, där Klopffechter ofta roar sig på andra människors bekostnad.'
+    forklaring: 'Johann Georg Hagers geografiska handbok räknar upp fäktskolan bland stadens sevärdheter, direkt efter rådhuset och tyghuset. Ordet daselbst kan syfta på staden eller på tyghuset.'
+    hema: 'Uppgiften talar för att fäktskolor fortfarande var något man förknippade med Breslau vid mitten av 1700-talet. Handböcker av det här slaget kunde upprepa äldre uppgifter, så den visar inte säkert läget just 1755.'
+    uppfoljning: 'Jämför med tidigare upplagor och äldre geografier för att se hur gammal uppgiften är.'
+    kalla_info:
+      vad: 'En tryckt geografisk handbok.'
+      nar: 'Tryckt 1755 i Chemnitz.'
+      vem: 'Johann Georg Hager, rektor i Chemnitz.'
+      var: 'Bayerische Staatsbibliothek (MDZ), bsb10802893, tryckt s. 1106, bild 1132.'
+    kontroll: 'Belagt: s. 1106 läst på bild. Tolkning: att uppgiften gäller författarens egen tid.'
+  - rubrik: 'München 7 mars 1568: fäktskola på borggården vid hertig Wilhelms bröllop'
+    vikt: 2
+    kalltyp: primar
+    traffar: [118889dad2764f96]
+    citat: 'Am Sontag den Sibenden Martij/ nach gebreüchlichem vnnd Christlichem verrichten Gottsdienst/ auch genomenem Fürstlichem frümal/ ist in der Neuvest herunden im Hoff ain Fechtschul gehalten/ vnd vil künstlicher Fechter darinn gesehen worden.'
+    oversattning: 'Söndagen den 7 mars, efter sedvanlig kristlig gudstjänst och efter furstarnas förmiddagsmåltid, hölls en fäktskola nere på gården i Neuveste, och många skickliga fäktare sågs där.'
+    forklaring: 'Den officiella festbeskrivningen av hertig Wilhelm av Bayerns bröllop med Renata av Lothringen. Fäktskolan hölls på residenset Neuvestes gård, och efteråt for sällskapet till ännu ett Kröndlgstäch, en form av tornerspel.'
+    hema: 'Bröllopet är mycket välkänt och boken likaså. Vi har inte undersökt om fäktskolan har tagits upp i HEMA-litteraturen, bara att en webbsökning inte gav något. Den passar ihop med andra fäktskolor vid furstebröllop.'
+    uppfoljning: 'Sök i hovets räkenskaper för bröllopet 1568 efter betalning till fäktarna, som skulle ge namn.'
+    kalla_info:
+      vad: 'En tryckt beskrivning av ett furstebröllop.'
+      nar: 'Tryckt i München 1568.'
+      vem: 'Framgår inte av den lästa sidan.'
+      var: 'Bayerische Staatsbibliothek (MDZ), bsb00085154, blad 64, bild 191.'
+    kontroll: 'Belagt: blad 64 läst på bild. Okontrollerat: om uppgiften redan är känd i fäktlitteraturen.'
