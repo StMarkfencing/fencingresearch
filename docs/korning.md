@@ -209,6 +209,18 @@ saknas så att Anders kan spara bilden själv. Kontrollera rättigheterna: Riksa
 
 Bilder till fynd: fyndsidorna visar redan Riksarkivets utsnitt direkt (träffens `bild_url`).
 Behövs en uppladdad kopia, lägg den i fyndets eller rapportgruppens fält `bild`.
+### Läsa och söka inne i en bok hos MDZ
+
+Google Books ger bara ett utdrag, och sidan går inte att läsa därifrån. Samma bok finns ofta hos MDZ:
+sök titeln eller två ovanliga ord med `mdz`. Provat 25 december 2026, utan nyckel:
+
+- Sök i en bok: `https://api.digitale-sammlungen.de/iiif/services/search/v1/<bsb-id>?q=fechtm*`.
+  Ger bildnummer och text runt varje träff. Jokertecken fungerar.
+- Text på en sida: `https://api.digitale-sammlungen.de/ocr/<bsb-id>/<bildnr>`.
+- Bild: `https://api.digitale-sammlungen.de/iiif/image/v2/<bsb-id>_<bildnr med fem siffror>/full/1100,/0/default.jpg`.
+
+Hos Google Books visar en ny sökning på en fras ur utdraget texten före eller efter.
+
 ### Uppsala universitets konsistorieprotokoll (DiVA)
 
 Sedan 25 december 2026 går PDF:erna att ladda ner från molnet på `www.diva-portal.org`

@@ -29,6 +29,7 @@ teman:
     da: ["fægtemester", "fegtemester", "fegtmester", "fægtmester", "fegtemesteren"]  # "fechtemester" gav 0 (2026-12-25)
     # kallord: extra ord för en enda källa. Riksarkivets index är stammat, så "Fechtmeister*" ger 0 träffar
     # men "fechtmei*" ger 6 (prövat 2026-12-24). Använd korta stammar i tidens stavning.
+    # google-books: "fecktemestare" och "fegtemester" ger ticketmaster och Fightmaster, "Schirmmeister" ger körkarlar (2026-12-25)
     kallord:
       riksarkivet: ["fechtm", "fechtmei", "fechtemest", "fächtm", "fächtem", "fäcktm", "fecktm", "voltigierm", "woltig"]
       # riksdagsutgåvorna behåller tidens stavning (2026-12-25)

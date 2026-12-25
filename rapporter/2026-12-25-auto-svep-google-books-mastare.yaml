@@ -1,0 +1,273 @@
+rapporter:
+- id: r-2026-12-25-auto-svep-google-books-mastare
+  titel: 'Självgående varv: en fäktmästare på scen i Linköping 1645, Kemnitz i Reval 1684 och Köpenhamns fäktskolor'
+  typ: sokning
+  kalla: auto-20261225-21
+  bevakningar:
+  - faktmastare-fore-1800
+  - exercitier-universitet
+  - gillen-fechtschulen
+  - holmgang-envig
+  datum: '2026-12-25'
+  syfte: Fäktmästare i skannade äldre böcker på Google Books 1500 till 1930, följda till bild i Bayerische Staatsbibliothek.
+  sammanfattning: 'Svepet gav inga nya fäktböcker eller gillen, men en pjäs och en räkning som säger mer om fäktmästarens
+    vardag än mycket annat i arkivet.
+
+
+    I Samuel Brasks komedi, spelad i Linköping 1645, skryter en fäktmästare med prim, tiers, quart och tempo. Han begär fyra
+    riksdaler i månaden och vill ha halva summan i förskott. Det är det tidigaste stället på svenska i Fyndarkivet med de
+    termerna samlade.
+
+
+    Abraham Chemnitz, som hittills bara var känd som död fäktmästare i Dorpat 1698, dyker troligen upp redan 1684 som lärare
+    för två unga adelsmän i Reval. Han fick 32 riksdaler på knappt tio månader.
+
+
+    Från Köpenhamn kommer fem kungliga tillstånd för fäktmästare 1668 till 1710. De hjälper också till att förklara vem den
+    Hans Wilhelm var som Uppsalas Grubb ville resa till 1671. Allt citerat är läst på bild. Av 460 träffar var de flesta ordböcker,
+    romaner eller redan kända uppgifter om Ling, Lund och Uppsala.'
+  grupper:
+  - rubrik: '1645: en fäktmästare i en svensk pjäs räknar upp prim, tiers, quart och tempo och tar fyra riksdaler i månaden'
+    vikt: 4
+    traffar:
+    - 1324737be03a87bb
+    - 1faedb5d3dd4643e
+    - f785239323cc59c4
+    citat: Min degen jagh wäll legger an, Och i een prim wäll stöta kan; Dernäst i en tiers och så, Wet ock när thet skall
+      een quart gåå. Passera jagh weet mycket wäl; Och tempo taga medh godh skäl. Jagh quarterar ock medh godh grace, Och
+      retirerar på een platz.
+    oversattning: Min värja lägger jag väl an, och i en prim kan jag stöta bra, därnäst i en ters, och jag vet också när det
+      ska gå en kvart. Passera kan jag mycket bra, och ta tempo på goda grunder. Jag kvarterar också med god grace och drar
+      mig tillbaka på samma plats [?].
+    utdrag: 'Jochim: "Och skole j nu tänkia så, Att j här een godh mäster få, Then sin konst lärdt hafwe ricktigt I Italien
+      och Frankerijk, I Österijk och Engeland, I Spanien troo det försan. Och har desslijkest månge länder Beseedt, och mång
+      mecktige städer, Der som min konst är approberat, Wäll gillat och godh declarerat. Ingen mäster migh förköp gör, Och
+      ey medh hugh eller stick rör, Min degen jagh wäll legger an, Och i een prim wäll stöta kan; Dernäst i en tiers och så,
+      Wet ock när thet skall een quart gåå. Passera jagh weet mycket wäl; Och tempo taga medh godh skäl. Jagh quarterar ock
+      medh godh grace, Och retirerar på een platz. Här i beståår mitt mesterstyck, Hwar är een mester så färdigh?" [...] "Hwar
+      månadt jagh fyra rickzdaler Gemenligt aff mine escohers tager."'
+    utdrag_kalla: Hansellis utgåva 1878, s. 31 till 32 (bild 45 och 46), akt 2, scen 5. Läst på bild. Ordet escohers är tryckt
+      så i utgåvan, troligen ett tryckfel för escoliers, elever.
+    kalla_info:
+      vad: En komedi på vers om den förlorade sonen, tryckt samma år som den spelades. Här läst i en utgåva från 1878.
+      nar: Spelad i Linköping på Persmässomarknaden den 29 juni 1645 och tryckt där 1645
+      vem: Samuel Petri Brask, lektor vid Linköpings gymnasium. Rollerna spelades av gymnasister. Fäktmästaren gjordes av
+        Johannes Clavidi Westerwichensis.
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11377710, bild 45 till 47. Trycket från 1645 finns skannat på
+        runeberg.org/filiusprod.
+    kontext: 'Den unge Acolastus kommer till Amsterdam och vill lära sig det som gör en adelsman: fäkta, dansa, rida, språk
+      och juridik. Han skickar tjänaren efter fäktmästaren Monsieur Jochim, som skryter, kräver halva betalningen i förskott
+      och tar emot på "Fäcktbodhan". Dansmästaren begär tre riksdaler i månaden, en mindre än fäktmästaren.
+
+
+      Prim, tiers och quart är handställningar för stötar. Passera är att gå förbi med bakre foten, och ta tempo är att stöta
+      i rätt ögonblick. Quarterar är troligen att vrida undan kroppen i en kvartstöt, det italienska inquartata.
+
+
+      Brask hade själv varit utomlands 1641 till 1644, först i Amsterdam och sedan femton månader i Leiden. Hans publik i
+      Linköping var marknadsbesökare, så skämtet byggde på att en fäktmästares fackspråk gick att känna igen.'
+    forklaring: 'Scenen visar hur en fäktmästare sålde sin undervisning: referenser från utlandet, facktermer, månadspris
+      och förskott. Acolastus vill lära sig för att kunna svara dem som aldrig varit utomlands men ändå vill bråka. Senare
+      i pjäsen tröttnar han på lektionerna och ångrar förskottet.'
+    hema: Det är det tidigaste stället på svenska i Fyndarkivet där prim, ters, kvart, passering och tempo nämns tillsammans,
+      nästan femtio år före Palaestra Svecana 1693. Pjäsen är känd i litteraturhistorien, och An Duits-Godschalk har skrivit
+      om fäktboden i en artikel om pjäsens Amsterdam. Webbsökning den 25 december 2026 gav ingen fäkthistorisk text som tar
+      upp termerna. Den tyska pjäsen med samma namn från München 1641, som redan finns i arkivet, är ett annat verk.
+    kontroll: 'Belagt: citatet, priset och rollistan är lästa på bild i utgåvan från 1878. Tolkning: vad quarterar betyder,
+      och att publiken förstod orden. Okontrollerat: ordalydelsen är inte jämförd bild mot bild med trycket från 1645. Scenen
+      utspelas i Amsterdam och är dikt, så priset visar inte vad det kostade i Sverige.'
+    uppfoljning: Jämför scenen med trycket från 1645 (s. 27 till 29) och sök fäktmästare i andra svenska skoldramer från 1600-talet.
+    kalltyp: primar
+  - rubrik: '1684: Abraham Kemnitz undervisar två unga Stael von Holstein i fäktning, före tjänsten i Dorpat'
+    vikt: 4
+    traffar:
+    - f691a6cd49d348e4
+    - 6463bf399613d4d8
+    citat: An den Fechtmeister Abraham Kemnitz
+    oversattning: Till fäktmästaren Abraham Kemnitz [10 riksdaler]
+    utdrag: '1684: "März 24. An Herrn Prof. Woltemate vor Beiden Eltesten Söhnen Information und Kost 30 [...] An den Fechtmeister
+      Abraham Kemnitz 10". Mellan 1 och 18 juni: "An den Fechtmeister Kemnitz 6". "1685 Jan. 2. An den Fechtmeister Kemnitz
+      16". Utgivarens not: "Chemnitzius Quittung Nr. 4 über 10 Rth. spec. vor Messieurs Stahlen ihre Exercice."'
+    utdrag_kalla: Nachrichten über das Geschlecht Stael von Holstein (1873), Urkunde 188, s. 136 till 137, bild 144 och 145.
+      Läst på bild.
+    kalla_info:
+      vad: En förmyndares räkning över utgifter för de föräldralösa barnen Stael von Holstein, tryckt i en släktbok
+      nar: Utgifterna är från 1684 till 1686. Räkningen lämnades in den 28 mars 1703.
+      vem: Förmyndaren Gustaf Christian von der Pahlen
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11747470, bild 143 till 146. Originalet fanns då i släkten Stael
+        von Holsteins arkiv. Var det finns i dag framgår inte.
+    kontext: 'Pojkarna bodde och läste hos Heinrich Julius Woltemate, professor i matematik vid gymnasiet i Reval, dagens
+      Tallinn. I samma räkning betalas en fäktmästare tre gånger, sammanlagt 32 riksdaler på knappt tio månader. Kvittot kallar
+      det pojkarnas exercis. En dansmästare får fyra riksdaler enligt en not. Woltemate får 30 riksdaler i mars och 66 i december
+      för undervisning och kost.
+
+
+      I slutet av 1684 får de två äldsta pojkarna pengar för resan till Stockholm. Reval var svenskt till 1710.'
+    forklaring: Fäktmästaren skrivs Kemnitz i räkningen och Chemnitzius i kvittot. I Fyndarkivet finns redan Abraham Chemnitz,
+      akademins fäktmästare i Dorpat, som var död i april 1698 när Peter de Maret fick hans tjänst. Samma ovanliga namn, yrke
+      och landsdel talar för att det är samma man, och då är han belagd fjorton år tidigare.
+    hema: Chemnitz var hittills bara känd genom sin efterträdares fullmakt. Nu syns vad han tjänade och vilka han undervisade
+      innan universitetet öppnade igen 1690. Det passar in i artikeln om 1600-talets fäktmästare och den om fäktmästarens
+      villkor. Webbsökning den 25 december 2026 gav inget om honom.
+    kontroll: 'Belagt: betalningarna, namnet och noten om kvittot, lästa på bild i den tryckta källan. Tolkning: att Kemnitz
+      verkade i Reval, vilket bygger på att pojkarna bodde hos professorn där, och att han är samme man som Chemnitz i Dorpat.
+      Okontrollerat: originalräkningen och kvittona.'
+    uppfoljning: Sök Kemnitz och Chemnitz i Revals stadsarkiv och kyrkböcker 1680 till 1690 och i Dorpats akademihandlingar
+      från 1690.
+    kalltyp: primar
+  - rubrik: 'Köpenhamn 1668 till 1710: kungliga tillstånd för stadens fäktskolor, fyra fäktmästare och en ensamrätt'
+    vikt: 4
+    traffar:
+    - 077ebccbb06046ad
+    - 21c82456487232da
+    - 61f9fe541a3994b3
+    - cf13bf3574ca5dd7
+    - 38194b33a51b8c2c
+    citat: at Wolf Christopher Cratz maa her udj vor residentz stad Kiøbenhafn holde fegteskolle for alle oc een huer, som
+      sig udj slig kunst i alle slags gewehr saavel som udj fannesvingen lyst hafuer at exercere oc øfue
+    oversattning: att Wolf Christopher Cratz får hålla fäktskola här i vår residensstad Köpenhamn för alla och envar som har
+      lust att öva sig i denna konst med alla slags vapen och i fansvingning
+    utdrag: '1668: citatet ovan. 1672: "at Hans Eller maa være stadsfichtmester her etc. og frj fichteboed andrette og holde
+      for alle og enhver, ind- eller udlændske, som udj samme konst lyst hafver sig at exercere". 1703: "samt fegtemesteren
+      Hans Henrich Ellers tilstaaelse [...] at Christian Friderich Dyssel maa, indtil vj anderledis herom tilsiger, alleene
+      være fægtemester her". 1710: "at Niels Thorlund, som i sex aar haver staaet som forfegter i voris kongelig ridderlig
+      academie, maa være fægtemester her i voris etc. Kiøbenhavn og sammestæds en publiq fægt-skole holde".'
+    utdrag_kalla: Kjøbenhavns Diplomatarium VI, s. 456 och 595, VII, s. 702, VIII, s. 122. Läst på bild.
+    kalla_info:
+      vad: Kungliga danska tillstånd, avskrivna i kansliets register och tryckta i en källutgåva på 1880-talet
+      nar: 21 mars 1668, 25 juni 1672, 7 januari 1678, 3 april 1703 och 24 maj 1710
+      vem: Kungarna Fredrik III, Kristian V och Fredrik IV genom kansliet
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11622437 (bild 470, 609, 706), bsb11622438 (bild 712) och bsb11622439
+        (bild 130). Utgåvan hänvisar till kansliets Sjællandske Registre.
+    kontext: 'Tillstånden visar hur fäktundervisningen i en nordisk huvudstad gick från fri till reglerad. Cratz får öppna
+      skola 1668. Hans Eller blir stadsfäktmästare 1672, och 1678 får Hans Henrich Eller ensamrätt på titeln, men de som redan
+      hade tillstånd får fortsätta. 1703 tar Dyssel över ensamrätten med Ellers medgivande.
+
+
+      Niels Thorlund hade varit förfäktare, alltså fäktmästarens biträde, vid riddarakademin i sex år innan han fick egen
+      skola. Det är samma väg från förfäktare till mästare som i Uppsala på 1680-talet.'
+    forklaring: Skolorna skulle vara öppna för alla, även utlänningar. Fansvingning lärdes ut på samma skola som vapnen. Enligt
+      historikern O. Nielsen fick Pierre de Bellegarde ett liknande tillstånd redan 1666.
+    hema: Ger ett nordiskt jämförelsematerial till Stockholm, där hovfäktmästaren hade en liknande ställning. Texterna har
+      legat i tryck sedan 1880-talet och är kända för Köpenhamns stadshistoria. I Fyndarkivet är Cratz, Dyssel, Thorlund och
+      stadsfäktmästaren Eller nya. Webbsökning den 25 december 2026 gav ingen fäkthistorisk text om dem.
+    kontroll: 'Belagt: alla fem tillstånden är lästa på bild i källutgåvan. Tolkning: att Hans Eller 1672 och Hans Henrich
+      Eller 1678 är samma person, vilket också Nielsen skriver. Okontrollerat: originalen i Rigsarkivet och tillståndet för
+      Bellegarde.'
+    uppfoljning: Läs Ellers ansökan från 1670-talet, som Nielsen bygger på, och jämför villkoren med hovfäktmästarnas i Stockholm.
+    kalltyp: primar
+  - rubrik: Hans Wilhelm i Köpenhamn, som Uppsalas Grubb ville resa till 1671, var troligen Sorømästaren Hans Wilhelm Eller
+    vikt: 3
+    traffar:
+    - 59991613c246f888
+    - 1b5b5871aa78e057
+    - 8b575e3c9b91675f
+    citat: Hans Fader havde i sin Tid været Fægtemester ved Sorø Akademi og siden hos Prins Jørgen og tjent Kongen til sin
+      Død i 29 Aar.
+    oversattning: Hans far hade på sin tid varit fäktmästare vid Sorø akademi och sedan hos prins Jørgen, och hade tjänat
+      kungen till sin död i 29 år.
+    utdrag: 'Om stadsfäktmästaren Eller: "Hans Fader havde i sin Tid været Fægtemester ved Sorø Akademi og siden hos Prins
+      Jørgen og tjent Kongen til sin Død i 29 Aar. Han selv havde forsøgt sig udenlands og var Fægtemester hos Grev Ditlev
+      Rantzau, førend han blev Stadsfægtemester." Om hovets lönelista: "Fegtemesteren (Hans Vilhelm)".'
+    utdrag_kalla: O. Nielsen, Kjøbenhavns Historie og Beskrivelse V (1889), s. 331 till 332, och Nyt historisk tidsskrift
+      1 (1847), s. 490. Läst på bild.
+    kalla_info:
+      vad: 'Två danska 1800-talsarbeten som återger handlingar från 1600-talet: en stadshistoria och en artikel om Kristian
+        V:s egna anteckningsböcker'
+      nar: Tryckt 1889 och 1847. Lönelistan hör till kungens böcker från 1680 och närmast följande år.
+      vem: O. Nielsen skrev stadshistorien. Vem som skrev artikeln 1847 är inte kontrollerat.
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11622571 (bild 353 och 354) och bsb10452671 (bild 556)
+    kontext: 'Den 3 maj 1671 bad Johan Grubb i Uppsala om en rekommendation till "Hans Wilhelm fächtem:n i Kiöpenhamn" för
+      att få mästarbrev där. Det fyndet finns redan i arkivet, och frågan var vem Hans Wilhelm var.
+
+
+      Hans Wilhelm Eller från Strassburg var fäktmästare i Sorø 1642 till 1664 eller 1665 enligt Sørensen (2016). Stadsfäktmästaren
+      Ellers far hade enligt Nielsen varit just fäktmästare i Sorø och sedan hos prins Jørgen, kungens son. Då bör han ha
+      flyttat från Sorø till hovet i Köpenhamn.'
+    forklaring: Pusselbitarna pekar på att Grubb ville till hovets fäktmästare, en man från Strassburg som van Noort och Schaefer
+      kopplar till en bevarad fäkthandskrift, Cod. Guelf. 264.23.
+    hema: Om det stämmer finns en tråd från Strassburgs fäktning över Sorø till en svensk universitetsfäktmästare. Van Noort
+      och Schaefer (HROARR 2014) och Sørensen (2016) har skrivit om Eller, men såvitt vi har sett inte om kopplingen till
+      Uppsala.
+    kontroll: 'Belagt: att de tryckta arbetena säger detta, läst på bild. Tolkning: att Hans Wilhelm 1671 är Eller. Ingen
+      källa nämner efternamnet det året. Okontrollerat: om han levde vid lönelistan omkring 1680. Tjänade han i 29 år från
+      1642 bör han ha dött omkring 1671, så listans Hans Vilhelm kan vara någon annan.'
+    uppfoljning: Sök Hans Wilhelm Eller i danska hovets räkenskaper 1665 till 1682 och ta reda på om Grubb någonsin kom till
+      Köpenhamn.
+    kalltyp: primar
+  - rubrik: 'Köpenhamn 1711 och 1723: fäktskola i skomakarnas gilleshus och ett prov med florett'
+    vikt: 3
+    traffar:
+    - c99f8d08f7ce2f46
+    - 2036c7145cb501c2
+    citat: Skomagernes Lavshus i Endeløsstræde, hvor der holdtes Fægteskole, havde en Sal paa 3 Fag.
+    oversattning: Skomakarnas gilleshus i Endeløsstræde, där det hölls fäktskola, hade en sal på tre fack.
+    utdrag: '1711: citatet ovan. 1723: "Prøve paa Færdighed som Fægtemester bestod i „saavel med en Floret imod en derudi
+      erfaren Person som ved at give Lektioner". Magistraten mente, at en enkelt Person ikke skulde have Monopol, men Tilladelse
+      til at søge sit Brød som en anden Borger".'
+    utdrag_kalla: O. Nielsen, Kjøbenhavns Historie og Beskrivelse VI (1892), s. 247 och 468. Läst på bild.
+    kalla_info:
+      vad: En dansk stadshistoria som återger magistratens skrivelser
+      nar: Tryckt 1892. Listan över lokaler hör till krigs- och pestavsnittet 1711, och magistratens skrivelse är från den
+        20 december 1723 enligt fotnoten.
+      vem: O. Nielsen, efter Köpenhamns magistrat
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11622572, bild 257 och 478
+    kontext: 'Magistraten räknade upp stora lokaler i staden, bland dem hantverkarnas gilleshus. Fäktskolan i skomakarnas
+      hus nämns i förbigående.
+
+
+      År 1723 ville magistraten inte ge en enda person ensamrätt utan jämförde fäktmästare med dansmästare och andra lärare.
+      1726 blev ändå I. C. Reersløf stadsfäktmästare, med plikt att hålla öppen skola mot skälig betalning.'
+    forklaring: 'Två konkreta uppgifter om villkoren: var man höll till, och hur en ny fäktmästare prövades. Han skulle fäkta
+      med florett mot en erfaren person och visa att han kunde ge lektioner.'
+    hema: Ett prov i både fäktning och undervisning liknar det offentliga prov som krävdes i Uppsala 1686. En fäktskola i
+      ett gilleshus kan jämföras med tyska städers fäktskolor i hantverkarnas lokaler. Användbart till artikeln om fäktmästarens
+      villkor.
+    kontroll: 'Belagt: Nielsens text är läst på bild. Tolkning: att fäktskolan hyrde salen, och att den fanns där 1711. Okontrollerat:
+      magistratens originalskrivelser.'
+    uppfoljning: Sök magistratens skrivelse den 20 december 1723 och bilagorna till Kjøbenhavns Diplomatarium VIII, s. 117
+      till 118.
+    kalltyp: primar
+  - rubrik: 'Wien 1655 och 1656: greve Strozzis fäktmästare dör i duell och en fransk fäktmästare sticks ihjäl på gatan'
+    vikt: 2
+    traffar:
+    - 256c028e0fbc2a31
+    - 29a29ea98a71565a
+    citat: Letztlichen ist im Eingang des Decembers zu Wien ein Frantzösischer Fechtmeister von deß Jungen Merode Leib-Diener
+      einem/ auff offener Gasse erstochen
+    oversattning: Slutligen blev en fransk fäktmästare i början av december ihjälstucken på öppen gata i Wien av en av den
+      unge Merodes livtjänare.
+    kalla_info:
+      vad: En tryckt tysk nyhetskrönika i Theatrum Europaeums serie
+      nar: Tryckt 1685. Händelserna är från slutet av augusti 1655 och början av december 1656.
+      vem: Framgår inte av de lästa sidorna
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11048511, bild 420 och 605
+    forklaring: I augusti 1655 slogs nya värvare utanför Schottentor. Greve Strozzis fäktmästare och en till dog, och fem
+      sårades dödligt. Året därpå greps en livtjänare för mordet på den franske fäktmästaren. Krönikan vet inte hur det gick
+      för honom.
+    hema: Exempel på hur farligt yrket kunde vara, som jämförelse till de svenska bråken kring fäktmästare. Ingen av dem har
+      namn i texten.
+    kontroll: 'Belagt: båda ställena är lästa på bild. Årtalen kommer från sidhuvudena i maskintexten. Okontrollerat: vilka
+      fäktmästarna var.'
+    uppfoljning: Ingen planerad.
+    kalltyp: primar
+  - rubrik: '1656: fäktmästare synar vapen och kläder före dueller, i en skrift om Polen'
+    vikt: 2
+    traffar:
+    - c4f3083d7c57c639
+    citat: sind die Fechtmeister bescheiden/ die Gewehre/ vnd Kleydung zu besichtigen/ damit keiner keinen Vortheil vor dem
+      andern habe
+    oversattning: så kallas fäktmästarna dit för att syna vapnen och kläderna, så att ingen har någon fördel framför den andre
+    kalla_info:
+      vad: En tryckt politisk skrift där Polen klagar inför guden Apollo och gamla härskare talar
+      nar: Tryckt 1656
+      vem: Framgår inte av de lästa sidorna
+      var: Digitalt hos Bayerische Staatsbibliothek (MDZ), bsb11765169, s. 31, bild 37
+    forklaring: Fäktmästarna får också gå emellan om striden blir för hätsk, och sedan antingen låta de två börja om eller
+      förhandla om fred. Att överfalla någon utan skiljemän kallas ohederligt.
+    hema: Det här löser spåret om Königlicher Schwedischer Stamm-Baum från 1657. Google Books visar samma mening där, men
+      den handlar om Polens forntid och inte om svenska dueller.
+    kontroll: 'Belagt: citatet är läst på bild i Polonia Suspirans. Tolkning: texten är sagohistoria och visar vad författaren
+      tyckte var rimligt, inte hur det gick till. Okontrollerat: sidan i Stamm-Baum är bara sedd som utdrag hos Google Books.'
+    uppfoljning: Ingen planerad.
+    kalltyp: primar
