@@ -1,0 +1,172 @@
+rapporter:
+  - id: r-2026-12-25-auto-kedja-arme-faktvarjor
+    titel: "Självgående varv: fäktvärjor åt vanliga ryttare i Karl XI:s kavalleri 1695 till 1700"
+    typ: sokning
+    kalla: auto-20261225-09
+    bevakningar: [faktmastare-fore-1800]
+    datum: "2026-12-25"
+    syfte: "Följa upp gårdagens fynd om fleuretter åt meniga ryttare 1696: vilka regementen fick övningsvapen, var tillverkades de och vad hände med dem?"
+    sammanfattning: |-
+      Uppföljningen lyckades. Fem kungliga beslut från 1695 till 1700, alla lästa på bild, visar att fäktvärjor beställdes till, behövdes vid eller redan fanns vid flera kavalleriregementen. Beslutet från januari 1696, som redan fanns i Fyndarkivet, var alltså en del av något större.
+
+      I maj 1695 beställdes florettklingor hos inspektor Ehrenpreus i Arboga åt Livregementets fyra kompanier i Uppland. I juli samma år var fäktvärjor för två överstars regementen på väg till Skåne. Hösten 1696 räknades fäktvärjor till den utrustning som saknades vid Nylands och Tavastehus läns kavalleri, men inköpet fick vänta. Våren 1700, när Smålands kavalleri skulle bryta upp, beslutades att ryttarnas fäktvärjor skulle lämnas hemma.
+
+      Källorna säger inte vem som undervisade eller hur övningarna gick till. Tre webbsökningar om fäktvärjor och fäktövning i den karolinska armén gav ingen litteratur om saken. Det bevisar inte att uppgifterna är okända för militärhistorikerna.
+    grupper:
+      - rubrik: "1695: florettklingor från Arboga åt Livregementets kompanier i Uppland"
+        vikt: 4
+        kalltyp: primar
+        traffar: [5540743693d0e718, 1775b47461218abc]
+        citat: "de florette Klingor skole passera Tullfritt, hwilka hoos Inspectoren Ehrenpreus i Arboga äre bestälte för de fyra uti Vpland stående Compagnier af Wårt Lyf Regemente"
+        oversattning: >-
+          Eftersom vi i nåder har beslutat att de florettklingor ska passera tullfritt som är beställda hos inspektor Ehrenpreus
+          i Arboga för de fyra kompanier av vårt livregemente som står i Uppland, och som nu ska sändas till Uppsala, är det
+          vår nådiga vilja och befallning att ni ger vederbörande de order som behövs.
+        utdrag: >-
+          Till Stats Contoiret om Tullfryheet på ett partie florette Klingor. Carl. Wår p. Såsom Wij i nåder hafwe resolverat att de
+          florette Klingor skole passera Tullfritt, hwilka hoos Inspectoren Ehrenpreus i Arboga äre bestälte för de fyra uti Vpland
+          stående Compagnier af Wårt Lyf Regemente och nu till Upsala skole blifwa afsände; Altså är härmed till Eder Wår nådige willie
+          och befallning, att I till wederbörande därom ställen behörige Ordres.
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/574, fol. 472v till 473, 29 maj 1695, bild A0039069_00479"
+        kalla_info:
+          vad: "Kungligt brev till Statskontoret, avskrivet i kansliets kopiebok över utgående brev"
+          nar: "29 maj 1695, Stockholm"
+          vem: "Karl XI, kontrasignerat av C. Piper"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/574, bild A0039069_00479"
+        kontext: |-
+          Under våren 1695 skickade kungen ut ett nytt tryckt reglemente för kavalleriets övningar till överstarna. Ett sådant brev av den 30 mars är läst på bild (A0039068_00499). Där ska officerarna öva underofficerare och meniga så att de blir "wäl öfwade och perfecte" i exercitier och handgrepp. Brevet nämner inte fäktning.
+
+          Två månader senare kommer beställningen av florettklingor. Att den hänger ihop med reglementet är en rimlig tolkning men står inte i källan.
+
+          Klingorna beställdes i Arboga, alltså inom landet, och skulle vidare till Uppsala. Antalet framgår inte. Tullfriheten gällde transporten.
+        forklaring: "Det är det äldsta belägget i den här kedjan för övningsvapen till ett svenskt regemente, och det visar var de beställdes."
+        hema: "Floretter för fäktövning beställdes i parti inom Sverige och var inte bara en vara för hovet och fäktsalarna. Uppgiften fanns inte i Fyndarkivet, och webbsökningarna gav ingen tidigare litteratur."
+        kontroll: >-
+          Belagt: brevet, Ehrenpreus i Arboga och de fyra kompanierna är lästa på bild. Tolkning: att florettklingor avser
+          övningsvapen, vilket stöds av beslutet i januari 1696 där "Fleuretter eller fächte-wärjor" förklaras som vapen för övning i fäktning,
+          och sambandet med det nya reglementet. Okontrollerat: registret över mottagare (bild A0039300_00302) är bara läst i maskintolkning.
+        uppfoljning: "Läs det tryckta reglementet 1695 (Beskrifning huru de exercitier rätt och på ett maneer giöras skola, Libris 2515295) och se om det nämner fäktning."
+      - rubrik: "1695: fäktvärjor åt Strömbergs och Rehnskiölds regementen på väg till Skåne"
+        vikt: 4
+        kalltyp: primar
+        traffar: [f573bd27f6dc8e49, 038c990da3aa7afb, 1d64fa54620f2cf9, b11e8134885a1fac, a78ac62bc67cf2a6]
+        citat: "de Fäcktwärior, som I uppå Eder Öfwerstes, Carl Rehnschöldz ordre lären till Skåne framföra, för deß anförtrodde Regimente"
+        oversattning: >-
+          Eftersom överste Alexander Strömberg hos inspektor Ehrenpreus har beställt och redan betalt ett parti fäktvärjor för sitt
+          regemente, och dessa nu lär vara färdiga, är det vår nådiga vilja att ni, när ni ändå för ner de fäktvärjor som ni på er
+          överste Carl Rehnskiölds order lär föra till Skåne för hans regemente, också tar med er på samma farkost de
+          övningsvärjor som överste Strömberg har beställt.
+        utdrag: >-
+          Såsom Öfwersten Alexander Strömberg, hoos Inspectoren Ehrenpreutz, har bestält och redan betalt, et Partie Fäcktwärior,
+          för deß anförtrodde Regimente, lärandes desamma nu mehra wara färdiga, och Wår nådige willie är, det I med detsamma at I
+          nederbringen de Fäcktwärior, som I uppå Eder Öfwerstes, Carl Rehnschöldz ordre lären till Skåne framföra, för deß anförtrodde
+          Regimente, jemwähl skolen på samma farkåst med Eder taga, åfwanbemälte, af Öfwerste Strömberg bestälte exercer wärior
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/576, fol. 420 till 421 och 426 till 427, 18 juli 1695, bild A0039071_00421, 00422, 00427 och 00428"
+        kalla_info:
+          vad: "Två kungliga brev samma dag: ett till en kornett om transporten och ett till Statskontoret om tullfrihet, avskrivna i kansliets kopiebok"
+          nar: "18 juli 1695, Kungsör"
+          vem: "Karl XI till kornetten Lybecker och till Statskontoret, kontrasignerat av C. Piper"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/576"
+        kontext: |-
+          Samma vapen kallas i brevet både fäktvärjor och "exercer wärior", alltså övningsvärjor. Det visar vad de var till för.
+
+          Strömberg hade betalat partiet själv i förväg. Tillverkaren är samma Ehrenpreus som två månader tidigare hade fått beställningen till Livregementet.
+
+          Carl Rehnschöld är med stor sannolikhet Carl Gustaf Rehnskiöld, senare fältmarskalk. Han blev överste för ett skånskt kavalleriregemente 1693 enligt Wikipedias biografi.
+        forklaring: "Två regementen i Skåne fick fäktvärjor med samma transport sommaren 1695."
+        hema: "Här syns att fäktvärjor köptes till hela förband och att en av de främsta karolinska befälhavarna själv beställde fram dem. Uppgiften fanns inte i Fyndarkivet."
+        kontroll: >-
+          Belagt: båda breven är lästa på bild. Tolkning: att Carl Rehnschöld är Carl Gustaf Rehnskiöld. Okontrollerat:
+          namnen på regementena står inte i breven, och hans utnämning är bara kontrollerad i Wikipedia. Hur många värjorna var framgår inte.
+        uppfoljning: "Sök beställningen i Krigskollegiets och regementenas handlingar i Krigsarkivet och i Arboga faktoris räkenskaper."
+      - rubrik: "1700: Smålands kavalleri ska lämna fäktvärjorna hemma när det bryter upp"
+        vikt: 4
+        kalltyp: primar
+        traffar: [a70eded0eb5a84f6]
+        citat: "at de skole lemnas hemma, sammaledes förhålles med fäktwärjorne"
+        oversattning: >-
+          Angående överstens fråga om överofficerarna ska få lämna hemma sina kyller och paradharnesk, och om de meniga ska ta med sig
+          sina kyller, fäktvärjor och nya hattar: vad gäller de menigas kyller har översten redan fått Kungl. Maj:ts nådiga beslut att
+          de ska lämnas hemma. På samma sätt görs med fäktvärjorna och överofficerarnas kyller och paradharnesk, men ryttarnas nya hattar tas med.
+        utdrag: >-
+          Anbelangande Öfwerstens underd. förfrågan om Öfwer Officerarne skole få lembna hemma deras Kölrar och Parade harnesk, samt om de
+          gemena skole taga med sig deras Kölrar, fäktwärj och nya hattar; Så har Öfwersten hwad de gemenas Kölrar anbelangar, allaredan
+          undfått K. M:ttz nådige Resolution at de skole lemnas hemma, sammaledes förhålles med fäktwärjorne sampt Öfwer Officerarnes
+          Kölrar och Parade harnesk, men Ryttarnes nye hattar tagas med.
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/616, fol. 1310v till 1311v, 25 april 1700, bild A0039111_01326 och A0039111_01327"
+        kalla_info:
+          vad: "Kungligt beslut på frågor från en överste, avskrivet i kansliets kopiebok"
+          nar: "25 april 1700, Karlskrona"
+          vem: "Karl XII:s kansli till Carl Printzsköld, överste för Smålands kavalleriregemente"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/616"
+        kontext: |-
+          Beslutet kom i krigets första månader, när regementet förberedde sig för uppbrott. Översten gick igenom vad ryttarna skulle ha med sig.
+
+          Fäktvärjorna nämns i samma mening som ryttarnas kyller och hattar, som en vanlig del av deras utrustning. De räknades alltså som övningsmateriel för fredstid.
+
+          År 1711 skrev Frölich att övningen med rapper och floretter hade varit befalld av den döde kungen men inte längre användes. Det finns redan i Fyndarkivet. Beslutet 1700 kan vara en del av förklaringen till att övningen upphörde, men det är en tolkning.
+        forklaring: "De vanliga ryttarna i Smålands kavalleri hade fäktvärjor, och de stannade hemma när kriget kom."
+        hema: "Det visar att fäktvärjor verkligen fanns hos ett regemente och inte bara hade beställts. Uppgiften fanns inte i Fyndarkivet."
+        kontroll: >-
+          Belagt: frågan och beslutet är lästa på bild. Tolkning: att värjorna var till för övning i fredstid, och kopplingen
+          till att fäktövningen senare upphörde.
+        uppfoljning: "Sök Smålands kavalleris mönstringsrullor och generalmönstringar 1696 till 1700 efter fäktvärjor."
+      - rubrik: "1698: Hedvig Eleonoras livregemente får floretter från Stockholm"
+        vikt: 3
+        kalltyp: primar
+        traffar: [bdf08fa65088350b, 688225684a97e8b6]
+        citat: "Carpuser och Floretter samt wärjor för under officerarne"
+        oversattning: >-
+          Eftersom det här har tillverkats karpuser och floretter samt värjor för underofficerarna åt Hennes Majestäts, vår högtärade
+          fru farmors, livregemente till häst, och dessa munderingssorter nu ska sändas härifrån till regementet, är det vår vilja att ni
+          ordnar så att de skickas med den farkost som ska föra krut till Göteborg.
+        utdrag: >-
+          Såßom här är blefwen förfärdigat för Hennes Maij:ttz Wår högtährade Fru Fader Moders Lijf Regemente till häst, Carpuser och
+          Floretter samt wärjor för Vnder Officerarne, och samma monderings Sorter nu skole här ifrån sändas till förbem:te Regemente
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/602, fol. 340v till 341 och 351 till 352, 19 juli 1698, bild A0039097_00679, 00689 och 00690"
+        kalla_info:
+          vad: "Kungligt brev till Krigskollegium och ett beslut samma dag på överstens frågor, avskrivna i kansliets kopiebok"
+          nar: "19 juli 1698, Stockholm"
+          vem: "Karl XII till Krigskollegium och till översten greve Christian Ludvig Ascheberg, kontrasignerat av C. Piper"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/602"
+        kontext: |-
+          Karl XII:s farmor var änkedrottning Hedvig Eleonora. Hennes livregemente till häst fördes av greve Ascheberg.
+
+          I januari 1696 fick en överste greve Christian von Ascheberg lov att köpa fleuretter åt de meniga ryttarna. Det beslutet finns redan i Fyndarkivet, men regementets namn saknades. Är det samma person, vilket är sannolikt, var det alltså detta regemente det gällde, och floretterna var färdiga först två och ett halvt år senare.
+
+          En karpus är en sorts mössa. Lydelsen lämnar öppet om floretterna var till alla ryttare eller bara till underofficerarna.
+        forklaring: "Brevet ger troligen svaret på vilket regemente beslutet 1696 gällde och visar att floretterna verkligen tillverkades."
+        hema: "Det binder ihop ett beslut om fäktövning med en faktisk leverans. Leveransen fanns inte i Fyndarkivet, men beslutet från 1696 gjorde det."
+        kontroll: >-
+          Belagt: båda handlingarna är lästa på bild. Tolkning: att översten 1698 är samma person som 1696, att farmodern är Hedvig
+          Eleonora och att floretterna är de som tilläts 1696.
+        uppfoljning: "Rätta kommentaren om regementets namn vid 1696 års fynd när identiteten är kontrollerad i Lewenhaupts officersmatrikel."
+      - rubrik: "1696: Nylands och Tavastehus kavalleri saknar fäktvärjor, men köpet får vänta"
+        vikt: 3
+        kalltyp: primar
+        traffar: [4f9d3a222273d312]
+        citat: "såsom Harnesk, Wärior, Fäcktwärior, Patron Kiök"
+        oversattning: >-
+          Översten meddelar att det i år blir för svårt för rusthållarna att skaffa medel till all den utrustning som ännu
+          saknas vid regementet, såsom harnesk, värjor, fäktvärjor, patronkök, näbbar på karbinremmarna, knappar i kyllerärmarna, rockar,
+          handskar, hårpungar, hattar och schabrak, och frågar vad som ska skaffas först. Kungl. Maj:t svarar att översten i år ska
+          beställa harnesk och värjor, eftersom de värjor som finns är helt odugliga, samt patronkök, knappar och
+          näbbar. Med det övriga får man vänta till en annan gång.
+        utdrag: >-
+          alle de munderings perseler, som ännu felas wid Regementet såsom Harnesk, Wärior, Fäcktwärior, Patron Kiök, näbbar på
+          Carabinremmarne, Knappar i Kyllerärmarne, Råckar, handskar, hårpungar, hattar och Schabraquer [...] men med det öfrige kan
+          til en annan gång hafwas anstand.
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/587, fol. 441v till 442, 7 oktober 1696, bild A0039082_00461"
+        kalla_info:
+          vad: "Kungligt beslut på frågor från en överste, avskrivet i kansliets kopiebok"
+          nar: "7 oktober 1696, Stockholm"
+          vem: "Karl XI till Johan Ribbing, överste för Nylands och Tavastehus läns kavalleriregemente, kontrasignerat av C. Piper"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/587"
+        kontext: |-
+          Rusthållarna var de gårdar som bekostade ryttarna. Översten beskriver fäktvärjorna som något som ännu saknas, alltså något regementet väntades ha.
+
+          Kungen satte de vanliga värjorna först. Fäktvärjorna nämns inte bland det som skulle köpas genast och hör därför till det som fick vänta. Ingenting tyder på att han avvisade dem.
+        forklaring: "Även ett regemente i Finland räknade med fäktvärjor i sin utrustning."
+        hema: "Fäktvärjorna framstår som en förväntad del av kavalleriets utrustning även i Finland. Uppgiften fanns inte i Fyndarkivet."
+        kontroll: "Belagt: beslutet är läst på bild. Tolkning: att fäktvärjor var allmänt förväntade. Något reglemente som kräver dem är inte funnet."
+        uppfoljning: "Sök om regementet köpte fäktvärjor 1697 till 1700."

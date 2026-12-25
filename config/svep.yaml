@@ -1,0 +1,82 @@
+# Svepplanen: vad de självgående varven söker igenom när kön är tom.
+# En ruta = en källa x ett tema. fr/plan.py håller reda på vilka rutor som är gjorda
+# (data/tackning.json) och väljer nästa. Lägg gärna till teman, ord och källor:
+# nya rutor hamnar automatiskt först i kön.
+#
+# Orden är valda för att hitta det som de vanliga startorden missar: omskrivningar,
+# andra språk, och miljöer där fäktning nämns i förbigående.
+
+kallor:
+  riksarkivet:       {sprak: [sv, de, fr, la], jokertecken: true, perioder: [[1500, 1649], [1650, 1699], [1700, 1749], [1750, 1799]]}
+  riksdag:           {sprak: [sv], jokertecken: true, perioder: [[1627, 1799]]}
+  kb-tidningar:      {sprak: [sv, de, fr], jokertecken: true, perioder: [[1645, 1750], [1751, 1800], [1801, 1850]]}
+  kubhist:           {sprak: [sv], jokertecken: true, perioder: [[1645, 1750], [1751, 1800], [1801, 1829]]}
+  mdz:               {sprak: [de, la, fr], jokertecken: true, perioder: [[1450, 1599], [1600, 1650], [1651, 1720], [1721, 1800]]}
+  google-books:      {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1700], [1701, 1800], [1801, 1930]]}
+  archive-org-text:  {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1800], [1801, 1930]]}
+  archive-org:       {sprak: [de, la, fr], jokertecken: true, perioder: [[1450, 1800]]}
+  nb-no:             {sprak: [da], jokertecken: false, perioder: [[1500, 1750], [1751, 1814], [1815, 1850]]}
+  europeana:         {sprak: [sv, de, fr, da], jokertecken: true, perioder: [[1400, 1800]]}
+  ksamsok:           {sprak: [sv], jokertecken: true, perioder: [[1200, 1850]]}
+
+teman:
+  mastare:
+    fraga: "Fäktmästare med andra titlar än de vanliga: skärmmästare, voltigemästare, fäktlärare, provost."
+    sv: ["fäktmästare", "skärmmästare", "fäktlärare", "fäktemästare", "fächtemästare", "fecktemestare", "voltigemästare"]
+    de: ["Fechtmeister", "Schirmmeister", "Fechtlehrer", "Fechtmeister in Stockholm", "schwedischer Fechtmeister", "Vorfechter", "Voltigiermeister"]
+    la: ["magister digladiandi", "magister artis gladiatoriae", "exercitiorum magister", "academiae lanista"]
+    fr: ["maître d'armes", "maître en fait d'armes", "maître d'escrime", "prévôt de salle"]
+    da: ["fægtemester", "fegtemester", "fegtmester", "fægtmester", "fegtemesteren"]  # "fechtemester" gav 0 (2026-12-25)
+    # kallord: extra ord för en enda källa. Riksarkivets index är stammat, så "Fechtmeister*" ger 0 träffar
+    # men "fechtmei*" ger 6 (prövat 2026-12-24). Använd korta stammar i tidens stavning.
+    kallord:
+      riksarkivet: ["fechtm", "fechtmei", "fechtemest", "fächtm", "fächtem", "fäcktm", "fecktm", "voltigierm", "woltig"]
+      # riksdagsutgåvorna behåller tidens stavning (2026-12-25)
+      # OCR-fel hanteras i källan, så korta stammar räcker (2026-12-25)
+      kubhist: ["fäktmäst*", "fägtmäst*", "fäktsal*", "fäktskol*", "fächtsal*"]
+      riksdag: ["fecktmäst*", "fäcktmäst*", "fechtmest*", "fächtmäst*", "exercitiem*"]
+  uppvisning:
+    fraga: "Offentliga fäktuppvisningar, prisfäktningar och Fechtschulen, också som nöje eller störning."
+    sv: ["fäktarspel", "fächtspel", "fäkta om pris", "kämpaspel", "fäkteskola", "klopffäktare"]
+    de: ["Fechtschule halten", "öffentliche Fechtschule", "Fechtschul gehalten", "Klopffechter", "Kampfstück"]
+    la: ["schola gladiatoria", "ludos gladiatorios exhibuit", "publice digladiari"]  # "ludus gladiatorius" ger bara antika gladiatorer (prövat 2026-12-24)
+    fr: ["assaut d'armes", "jouer le prix", "salle d'armes"]
+    da: ["fægteskole", "fegteskole", "klopfægter"]
+  gille:
+    fraga: "Gillen och privilegier: Marxbrüder, Federfechter, gesäller som fäktare i svenska och nordtyska städer."
+    sv: ["fäktareämbetet", "mästare av långa svärdet", "mästare af långa swärdet", "marxbröder"]
+    de: ["Marxbrüder", "Federfechter", "Meister des langen Schwerts", "Freifechter", "Lucasbrüder"]
+    la: ["magister longi gladii", "fraternitas sancti Marci"]
+    fr: ["confrérie de Saint-Michel escrime", "maîtres joueurs d'épée"]
+    da: ["marxbrødre", "federfægter"]
+  undervisning:
+    fraga: "Elever, lektioner, lektionspengar och övningsvapen i räkenskaper, resor, brev och studentliv."
+    sv: ["lärt fäkta", "lära fäkta", "lärt sig fächta", "fäktvärja", "fäktsvärd", "fäkthandskar", "fäktarskor", "floretter"]
+    de: ["Fechtboden", "Fechten gelernt", "Fechtdegen", "Rappier und Dolch", "Fechthandschuh", "Tanzen und Fechten"]
+    la: ["ars gladiatoria", "arte digladiatoria", "exercitia equestria et gladiatoria"]
+    fr: ["leçons d'armes", "apprendre à tirer des armes", "fleurets"]
+    da: ["lære at fægte", "fægteskolen", "fægtekunst", "fegtekonst", "fægtesal", "fægtning information", "fegtning information"]  # tidens annonser: "Information i Fægtning"
+    kallord:
+      # "florett" ger mest florettband (tyg) i Svea hovrätts räkningar, men riksregistraturets träffar är övningsvapen (2026-12-25)
+      riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "florett", "rapper", "fächtw", "fäktwär", "fäcktwär"]
+  bocker:
+    fraga: "Fäktböcker och fäkthandskrifter i bouppteckningar, auktionskataloger, boklistor och biblioteksförteckningar."
+    sv: ["fäktbok", "fäktebok", "fächtebok", "konsten att fäkta", "fäktarekonst"]
+    de: ["Fechtbuch", "Fecht-Kunst", "Fechtkunst Handschrift", "von der Kunst des Fechtens", "Ringbuch", "Ringerkunst"]
+    la: ["de arte gladiatoria", "de arte dimicandi", "palaestra suecana"]
+    fr: ["traité des armes", "l'exercice des armes", "académie de l'espée"]
+    da: ["fægtebog", "fechtebog"]
+  brak:
+    fraga: "Våld där fäktkunskap syns: slagsmål med fäktmästare, dråp vid övning, studentbråk, parerande och garder."
+    sv: ["fäktat med", "på lek fäktat", "fäktade med", "slogos med värjor", "parerade", "stickvärja"]
+    de: ["im Fechten erstochen", "auf dem Fechtboden erstochen", "mit dem Rappier", "Balger", "Rauffhandel"]
+    la: ["duellum", "in arena digladiatoria occisus", "rixa gladiis"]
+    fr: ["duel", "coup d'épée", "blessé en faisant des armes"]
+    da: ["duel", "slagsmål med kårder"]
+  brottning:
+    fraga: "Brottning, stav, dolk, kämpalekar och annan närkamp som övning."
+    sv: ["brottas", "brottning", "ryggkast", "glima", "bältesspänning", "käppfäktning", "sabelfäktning"]
+    de: ["Ringen und Fechten", "Ringkunst", "Dolchen", "Halbe Stange", "Dusack"]
+    la: ["ars luctandi", "lucta", "palaestra"]
+    fr: ["la lutte", "bâton à deux bouts"]
+    da: ["brydekunst", "brydning"]

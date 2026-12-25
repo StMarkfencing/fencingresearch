@@ -1,0 +1,191 @@
+rapporter:
+  - id: r-2026-12-24-auto-svep-riksarkivet-mastare
+    titel: "Självgående varv: fäktmästare och fäktövning i Riksarkivets handskrifter"
+    typ: sokning
+    kalla: auto-20261224-23b
+    bevakningar: [exercitier-universitet, faktmastare-fore-1800, holmgang-envig]
+    datum: "2026-12-24"
+    syfte: "Hitta fäktmästare och fäktövning som de vanliga sökorden missar i Riksarkivets maskinlästa handskrifter 1500 till 1799."
+    sammanfattning: >-
+      Tre fynd är särskilt viktiga. År 1639 beordrade regeringen att en hyrd sal i Uppsala skulle säkras åt adliga
+      studenter som fäktade, med hyran betald av kronan. År 1696 fick ett kavalleriregemente köpa fleuretter åt de
+      meniga ryttarna, och flera andra regementen hade redan fått det. År 1711 begärde överstelöjtnant Frölich att
+      regementena åter skulle öva med rapper och floretter, men Magnus Stenbock avslog. Alla fynd är lästa på bild.
+      Inget av dem fanns i Fyndarkivet. Riktade webbsökningar om 1711 gav ingen tidigare litteratur, men det bevisar
+      inte att uppgifterna är okända för forskningen. Svepet med moderna stavningar gav bara tre nya träffar. Resten
+      hittades med tidens egna stavningar, och sökorden är nu utökade så att nästa varv använder dem.
+    grupper:
+      - rubrik: "1639: kronan betalar hyran för studenternas fäktsal i Uppsala"
+        vikt: 4
+        kalltyp: primar
+        traffar: [115cecb5, 5dba7ec0]
+        citat: "att accordera medh een wedh nampn Adolph dersammastädes, om een Saal för dem Vnge aff Adell, till att fechta vthj"
+        oversattning: >-
+          Eftersom vi får veta, Engelbrecht Svensson, att den studerande ungdomen, särskilt den av adel, som vistas i
+          Uppsala, sedan en tid tillbaka ska ha haft en sal hos en man vid namn Adolph, boende där i staden, för sina
+          exercitier i fäktande och annat liknande bruk och övning, och att nämnde Adolph nu ska ha sagt upp salen och
+          inte vill låta dem ha den längre, befaller vi dig nådigt att förhandla och tala med Adolph, så att han hädanefter
+          som hittills upplåter salen åt de studerande av adel, och försäkra honom att han får en skälig hyra av våra och
+          kronans medel.
+        utdrag: >-
+          Mädan Wij förnimme Engellbrecht Swenßon, att den Studerande Vngdommen, serdeles den aff Adell, som vthj Vpsala
+          wistas, skole på någon tijdh till giörandes, haffua hafft een Saal hoos een widh nampn Adolph der i Staden
+          boendes, till sine exercitiers aff fechtande och mehra deßlijke bruk och öffning; Och förbe:te Adolph dem nu mehr
+          samma Saal skall vpsacht haffua, intet williandes dem den lenger effterlåta att niuta: Hwarföre befalle Wij digh
+          här medh nådeligen [...] att du fördenskuld handlar och talar medh mehrbe:te Adolph, dett han så här effter som
+          här till vplåter och inrymmer dem Studerande aff Adell, omberörde Saal, försäkrandes honom, att aff wåre och
+          Cronones medell för den samme, een tillbörligh och billigh hyra bekomma.
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/199, fol. 937 till 937v, 2 november 1639, bild A0038694_00255 och A0038694_00256"
+        kalla_info:
+          vad: "Avskrift av ett kungligt brev, införd i kansliets kopiebok över utgående brev"
+          nar: "2 november 1639. Orten läses som Nyköping, men förkortningen är svårläst"
+          vem: "Förmyndarregeringen i drottning Kristinas namn till befallningsmannen Engelbrecht Svensson i Uppsala"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/199"
+        kontext: |-
+          Kristina var tolv år gammal, och riket styrdes av en förmyndarregering. Brevet visar att regeringen grep in i en så vardaglig sak som en uppsagd lokal, eftersom de adliga studenternas exercitier ansågs viktiga.
+
+          I maj 1638 hade Johan Weidigh fått fullmakt som fäktmästare och dansmästare i Uppsala, vilket redan finns i Fyndarkivet. Brevet nämner inte honom. Att det var han som undervisade i Adolphs sal är rimligt men en tolkning.
+
+          Salen låg i ett privat hus. Studenterna hade alltså en hyrd fäktsal i staden. Vem Adolph var och hur tvisten slutade framgår inte.
+        forklaring: "Brevet visar var fäktningen ägde rum i Uppsala 1639: i en hyrd sal hos en privatperson, med löfte om hyra ur kronans medel."
+        hema: "Det är ett konkret belägg för en fast övningslokal i Sverige under samma tid som den första kände fäktmästaren vid universitetet."
+        kontroll: >-
+          Belagt: brevet, salen, uppsägningen och löftet om hyra är lästa på bild, och brevet står i registret över mottagare.
+          Tolkning: att Weidigh höll sina lektioner i salen, och läsningen av orten som Nyköping. Okontrollerat: Annerstedts
+          kapitel om åren kring 1639 är inte läst i sin helhet, så brevet kan vara nämnt där.
+        uppfoljning: "Sök Adolph i Uppsalas rådhusrätt och i konsistoriets protokoll 1639 och 1640."
+      - rubrik: "1696: Karl XI låter ett kavalleriregemente köpa fleuretter åt meniga ryttare"
+        vikt: 4
+        kalltyp: primar
+        traffar: [5f3abbed]
+        citat: "Fleuretter eller fächte-wärjor till dhe gemehne Ryttares Exercering uti fäktande"
+        oversattning: >-
+          Översten frågar underdånigt om det inte också för hans regemente, liksom redan har skett för en del av de andra
+          kavalleriregementena, får anskaffas fleuretter eller fäktvärjor för de meniga ryttarnas övning i fäktning. Han
+          vågar inte utan kunglig order påbjuda något vid regementet som kostar rusthållarna pengar. Därför tillåter Kungl.
+          Maj:t i nåder att fleuretterna köps in.
+        utdrag: >-
+          Såßom Öfwersten sig underdånigst förfrågar, om icke äfwen som för en dhel af dhe andre Cavallerie Regementen är
+          skedt, iemwäl för des anförtrodde Regemente måtte anskaffas Fleuretter eller fächte-wärjor till dhe gemehne
+          Ryttares Exercering uti fäktande, fördristandes han sig icke, utan Kongl. May:ttz nådige ordres, att påbiuda något
+          wid Regementet, som Rusthållarne till någon omkostnad länder; Altså tillåter Kongl. May:tt i nåder det bemelte
+          Fleuretter måge warda opkiöpte.
+        utdrag_kalla: "Riksregistraturet, SE/RA/1112.1/B/581, fol. 76 till 77, 5 januari 1696, bild A0039076_00088 och A0039076_00089"
+        kalla_info:
+          vad: "Kungligt beslut på frågor från en överste, avskrivet i kansliets kopiebok"
+          nar: "5 januari 1696"
+          vem: "Karl XI till översten greve Christian von Ascheberg, kontrasignerat av C. Piper"
+          var: "Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/581"
+        kontext: |-
+          Rusthållarna var de gårdar som höll en ryttare med häst och utrustning. Därför behövde översten tillstånd innan han lade en ny kostnad på dem.
+
+          Texten säger att en del av de andra kavalleriregementena redan hade fått sådana övningsvapen. Beslutet gäller alltså inte ett ensamt försök. Vilka de andra var står inte här.
+
+          Fleurett betyder här övningsvapen för fäktning, vilket texten själv förklarar med orden "eller fächte-wärjor". Vapnens utseende beskrivs inte.
+        forklaring: "Vanliga ryttare, inte bara officerare och adelsmän, skulle övas i fäktning med särskilda övningsvapen."
+        hema: "Det vidgar bilden av svensk fäktning på 1690-talet från hov, universitet och fäktsalar till den indelta armén."
+        kontroll: >-
+          Belagt: frågan, beslutet och uppgiften om andra regementen är lästa på bild. Okontrollerat: regementets namn står inte
+          på de lästa sidorna, och varken inköpen eller själva övningarna är följda i räkenskaper.
+        uppfoljning: "Sök besluten för de andra kavalleriregementena i registraturet under 1690-talet och följ inköpen i Krigsarkivet."
+      - rubrik: "1711: Frölich vill återinföra övning med rapper och floretter, Stenbock säger nej"
+        vikt: 4
+        kalltyp: primar
+        traffar: [d7fcac7b, d2785087, 39b27665, 04e48bf5]
+        citat: "bruka en slik öfning med Rapper och Floretter"
+        oversattning: >-
+          Därigenom kunde de få undervisning i hur en karl med värjan kan sätta in ett hugg och parera samt ge en stöt, med
+          mera, vilket näst Guds hjälp är ett medel varigenom mycket gott kan uträttas mot fienden. För det ändamålet hade
+          högstsalig Hans Kungl. Maj:t också befallt att både kavalleri och infanteriregementena skulle bruka en sådan övning
+          med rapper och floretter.
+        utdrag: >-
+          hwar igenom dhe kunde blifwa underwiste, på hwad sätt en Karl kan med wärian försättia ett hugg och parera, sampt
+          gifwa en stöt, med hwad mehra som näst Gudz hielp är ett medell, hwarigenom myckit godt emot fienden uträttas kan,
+          til hwilken ända högstsahl. Hans Kongl: Maij:ts glorwyrdigst i åminnelse jemwähl befalt, att både wid Cavallerie och
+          Infanterie Regementerne bruka en slik öfning med Rapper och Floretter
+        utdrag_kalla: "Riksregistraturet, rådets registratur, SE/RA/1112.1/B/653, fol. 542v till 545, 7 juli 1711, bild A0039148_00547 till A0039148_00549"
+        kalla_info:
+          vad: "Rådets brev i kansliets kopiebok, och rådets protokoll där svaret refereras"
+          nar: "Brevet 7 juli 1711, protokollet 7 augusti 1711"
+          vem: "Rådet i Stockholm till Magnus Stenbock, om en skrivelse från överstelöjtnant Frölich vid Västgöta kavalleriregemente"
+          var: "Riksarkivet, SE/RA/1112.1/B/653 och rådsprotokollet SE/RA/1111/A1/103b (bild R0002776_00034)"
+        kontext: |-
+          Karl XII var i Turkiet och rådet styrde hemma. Frölich skrev att övningen hade varit befalld av den döde kungen, och han kände inte till något förbud.
+
+          Rådet svarade att det inte heller mindes något förbud, men att övningen inte fanns med i det nya exercisreglemente som kungen själv hade skickat hem. Rådet oroade sig också för att soldaterna redan var hårt ansträngda, "folcket tyckes wid desse tider komma för mycket att fatigeras". Frågan lämnades till Stenbock.
+
+          En månad senare lästes Stenbocks svar av den 31 juli upp i rådet. Enligt protokollet "aldeles förkastar" han förslaget om "Cavalleriets exercerande med rapper och Floretter at lära försättia ett hugg och där å gifwa en stöt ifrån sig". Skälen står inte i protokollet.
+        forklaring: "Källorna visar en diskussion om huruvida vanliga soldater skulle lära sig fäkta, och vad undervisningen skulle innehålla: ta hugg, parera och svara med stöt."
+        hema: "Här beskrivs själva övningens innehåll. Att möta hugget och sedan stöta är just en sådan teknisk uppgift som annars är sällsynt i svenska arkivkällor."
+        kontroll: >-
+          Belagt: brevet och protokollet är lästa på bild. Tolkning: att "högstsalig Hans Maj:t" är Karl XI, vilket stöds av
+          beslutet från 1696. Okontrollerat: Stenbocks eget brev av den 31 juli och Frölichs skrivelse är inte lästa. Webbsökning
+          gav ingen litteratur om saken.
+        uppfoljning: "Läs Stenbocks brev till rådet 31 juli 1711 för hans skäl, och sök Karl XI:s ursprungliga order."
+      - rubrik: "1705: sergeant dör när han visar hur man parerar undan en ters"
+        vikt: 3
+        kalltyp: primar
+        traffar: [fd00d39c, 2e0fd20c]
+        citat: "huru man skulle rätt parera undan en ters"
+        oversattning: >-
+          Men så snart han gick ut hade Lindberg tagit sin värja och sagt sig vilja visa Hans Görgen hur man rätt skulle parera
+          undan en ters. Därför tog också Hans Görgen Lidins värja, och de började med båda baljorna på att fäkta på narri och
+          lustighet. När Hans Görgen skulle ge en stöt ska Lindberg ha slagit undan hans värja så högt att den träffade Lindberg
+          under ögat.
+        utdrag: >-
+          men så snart han går uth, hade Lindberg tagit sin wärja, och sagdt sig willja wijsa Hans Görgen, huru man skulle rätt
+          parera undan en ters, hwarföre och Hans Görgen tagit Lidins wärja då de med bägge baljorne uppå begynt att fächta på
+          narrij och lustighet och wijd det Hans Görgen skulle gifwa uth en stöt, skall Lindberg slagit undan hans wärja så högt
+          att han träffat Lindberg under ögat
+        utdrag_kalla: "Stockholms rådhusrätt, kriminalmålsprotokoll, SE/SSA/0138/A 2 a/37, 19 mars 1705, bild A0054835_00478 till A0054835_00482"
+        kalla_info:
+          vad: "Protokoll och utslag i ett brottmål"
+          nar: "Avkunnat 19 mars 1705. Dagsiffran är något ändrad i handskriften"
+          vem: "Stockholms rådhusrätt, i ett mål från Norra förstadens kämnärsrätt"
+          var: "Stockholms stadsarkiv, SE/SSA/0138/A 2 a/37, digitalt hos Riksarkivet"
+        kontext: |-
+          Männen var vänner och satt i en arrest. Furiren Lidin hade berättat om ett gatuslagsmål och ville visa hur han hade parerat undan stötarna. Vakthavande sergeanten hade förbjudit sådan fäktning, men när han gick ut fortsatte de.
+
+          Baljorna satt alltså kvar på värjorna. Doktor Olof Winge och kirurgen Hans Schultz bedömde att såret inte var dödligt i sig, utan att Lindberg dog genom brist på vård.
+
+          Rätten dömde inte för dråp utan för sårnad av våda. Den skrev att Lindberg själv hade bidragit "igenom oförsichtigt parerande". Hans Görgen skulle böta sex mark silvermynt och gå vådaed, och målet gick vidare till Svea hovrätt.
+        forklaring: "Målet är en ögonblicksbild av informell fäktundervisning mellan soldater i Stockholm, där en namngiven teknisk term används."
+        hema: "Det är ovanligt att se vanliga soldater använda ordet ters och visa varandra pareringar. Det visar också hur man övade med baljan på värjan som skydd."
+        kontroll: >-
+          Belagt: händelsen, orden om ters, läkarutlåtandet och domen är lästa på bild. Okontrollerat: läsningen av Lindbergs
+          regemente som livdragonerna är osäker, och hovrättens utslag är inte sökt.
+        uppfoljning: "Sök hovrättens utslag 1705."
+      - rubrik: "1711: herretjänare dör vid lekfullt fäktande på Hamra säteri"
+        vikt: 2
+        kalltyp: primar
+        traffar: [e2672f9f]
+        citat: "denn lilla wärjan och sielf taget en stor att fäkta mäd på narrij"
+        oversattning: "den lilla värjan och själv tagit en stor att fäkta med på skämt"
+        forklaring: >-
+          Natten mellan den 3 och 4 april 1711 dog herretjänaren Anders Persson på Hamra säteri i Kinda härad när han fäktade på
+          skämt med sin vän Daniel Svensson. Ingen märkte skadan förrän pojken Johan Stodt sade att Daniel hade stuckit hål i Anders rock.
+          Göta hovrätt befriade Daniel från dödsstraff men dömde till 100 daler silvermynt i mansbot, förlikning och kyrkoplikt.
+          Kunde han inte betala väntade sju gatulopp.
+        hema: "Tjänstefolk fäktade för nöjes skull med skarpa värjor av olika storlek."
+        kalla_info:
+          vad: "Brottmålsprotokoll"
+          nar: "26 april 1711"
+          vem: "Göta hovrätt"
+          var: "Riksarkivet i Vadstena, SE/VaLA/03825/01/A II/7, s. 939 till 940, bild 40005339_00531 och 40005339_00532"
+        kontroll: "Belagt: läst på bild. Häradsrättens protokoll är inte sökt."
+      - rubrik: "Häxprocess: trollpackorna fäktas med träsvärd i helvetet"
+        vikt: 2
+        kalltyp: primar
+        traffar: [e4cdd69f]
+        citat: "medh dhee andre Trållpackorna fechtas medh Trääswärdh"
+        oversattning: "med de andra trollpackorna fäktas med träsvärd"
+        forklaring: >-
+          En flicka berättar vid en rådstuga den 26 juni att hustru Ingrid har en man i helvetet och där fäktas med de andra
+          trollpackorna med träsvärd. Uppgiften är ett vittnesmål om en fantasivärld och inte ett belägg för verklig fäktning.
+        hema: "Träsvärd var tydligen en så vanlig föreställning att den passade in i ett barns berättelse."
+        kalla_info:
+          vad: "Protokoll i en häxprocess"
+          nar: "26 juni, inget år på de lästa sidorna. Volymen omfattar 1669 till 1728"
+          vem: "En rådstugurätt, staden är inte namngiven på de lästa sidorna"
+          var: "Riksarkivet, SE/RA/420096/1, bild A0060209_00013"
+        kontroll: "Belagt: orden är lästa på bild. Okontrollerat: år och stad. Tolkning: att träsvärd var en vanlig föreställning."

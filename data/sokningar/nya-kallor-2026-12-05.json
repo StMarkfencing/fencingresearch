@@ -1,0 +1,856 @@
+{
+ "nya-kallor-2026-12-05": {
+  "namn": "Provsökningar i nya källor (5 december)",
+  "totalt": 46,
+  "nya": [
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1633|C [ antzleren ] : Der moste underhollas desse officier : en Secreterare ] och ha",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1633",
+    "datum": "1633",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1633",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "C [ antzleren ] : Der moste underhollas desse officier : en Secreterare ] och hans underhafvande , en beridere , en dantzmestere , en språkmest [ are ] , en *fechtmest* [ are ] och seden flere officier .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fechtmest%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "eb3f589a040661c6"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1633|Att dee också ville derhoos taga i betänckiande , huru Ridderhuuset kunde komma ",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1633",
+    "datum": "1633",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1633",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Att dee också ville derhoos taga i betänckiande , huru Ridderhuuset kunde komma i byggningh , och der hos anrättes nödige adelige exercitier här i Stockholm med allahanda ridderlige speel och öffninger , såsom vore en *fechtschola* , en ridschola och en dantzeschola ; och att här skaffades vedh handen en språkmästere i allahanda bruklige språck .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fechtschola%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtschol*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "529e22e95ebb9bed"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1633|Så fordras och högeligen , att Ridderskapet sielfft betänker deres barns och för",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1633",
+    "datum": "1633",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1633",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Så fordras och högeligen , att Ridderskapet sielfft betänker deres barns och förvanters opfödssell och optuchtelse , så att uthi Ridderhuset och vedh hoffvet må haffvas allehanda ridderlige exercitia , såsom särdeles ähre en rijdschola , en *fechtschola* , en dantzeschola , en språkschola .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fechtschola%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtschol*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "2ceee2fb1dc4e24f"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1636|och hans vnderhafwende , En Beridere , En Dantzmestere , En Språkmest : En *Fech",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1636",
+    "datum": "1636",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1636",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "och hans vnderhafwende , En Beridere , En Dantzmestere , En Språkmest : En *Fechtmest* : och seden flere officier Landt M : om Russtiensten kunde någott förslå 2 .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtmest%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "2c24f48fe997d873"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1636|Att dee också wille derhoos taga j betänckiande , huru Ridderhuuset kunde komma ",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1636",
+    "datum": "1636",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1636",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Att dee också wille derhoos taga j betänckiande , huru Ridderhuuset kunde komma j byggningh , och der hos anrättes nödige Adelige Exercitier här j Stockholm , med allahanda Ridderlige speel och öffninger , såsom wore en *Fechtschola* , en Ridschola och en Dantzeschola ; Och att här skaffades wedh handen en Språkmästere j allahanda bruklige Språck .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtschola%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtschol*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "938c3e6425d48e9f"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1640|Dock inthet mera herom at tala , uthan de blifva vid dehres förra resolution , a",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1640",
+    "datum": "1640",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1640",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Dock inthet mera herom at tala , uthan de blifva vid dehres förra resolution , att den platzen skall Ridderhuset oppå byggias , med begäran att dett motte med sådana invention byggias , att ett fullkombligit Ridderhuss med dess reqvisita och hvad dertill hörer med alla commoditeter motte blifva försedd , att alla ridderlige öfninger med språkmestare , beridare , dantzsare och *fechtmestere* der kunna hafva dehres qvarter och lägenhett .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fechtmestere%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "ad98391e12cc590d"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1719|Porat , Christoffer von , kapten , *fäktmästare* 1731 , 6 : 287 , 288 , 460 ; 17",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1719",
+    "datum": "1719",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1719",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Porat , Christoffer von , kapten , *fäktmästare* 1731 , 6 : 287 , 288 , 460 ; 1738 — 39 , 11 : 535 .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "da3a236c50996751"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-PRASTESTANDET|STANDSRIKSDAGEN-PRASTESTANDET|1726|Föredrogs *Fächtmästaren* Boraths memorial , at Riksens Ständer wille antaga hon",
+    "titel": "Ståndsriksdagens protokoll, prästeståndet 1726",
+    "datum": "1726",
+    "referens": "Korp STANDSRIKSDAGEN-PRASTESTANDET, 1726",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Föredrogs *Fächtmästaren* Boraths memorial , at Riksens Ständer wille antaga honom til en publique fächtmästare här i Stockholm och honom derföre tilräckel .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-prastestandet&cqp=%5Bword%20%3D%20%22Fächtmästaren%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fächtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-PRASTESTANDET"
+    },
+    "id": "a041f8fac2bf9106"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-PRASTESTANDET|STANDSRIKSDAGEN-PRASTESTANDET|1726|Föredrogs Fächtmästaren Boraths memorial , at Riksens Ständer wille antaga honom",
+    "titel": "Ståndsriksdagens protokoll, prästeståndet 1726",
+    "datum": "1726",
+    "referens": "Korp STANDSRIKSDAGEN-PRASTESTANDET, 1726",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Föredrogs Fächtmästaren Boraths memorial , at Riksens Ständer wille antaga honom til en publique *fächtmästare* här i Stockholm och honom derföre tilräckel .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-prastestandet&cqp=%5Bword%20%3D%20%22fächtmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fächtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-PRASTESTANDET"
+    },
+    "id": "a5ecef8d2596e76b"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-BORGARSTANDET|STANDSRIKSDAGEN-BORGARSTANDET|1726|*Fäktmästare* 409 .",
+    "titel": "Ståndsriksdagens protokoll, borgarståndet 1726",
+    "datum": "1726",
+    "referens": "Korp STANDSRIKSDAGEN-BORGARSTANDET, 1726",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "*Fäktmästare* 409 .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-borgarstandet&cqp=%5Bword%20%3D%20%22Fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-BORGARSTANDET"
+    },
+    "id": "f5fff267f709e299"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-PRASTESTANDET|STANDSRIKSDAGEN-PRASTESTANDET|1726|Porat , Christoffer von , kapten , *fäktmästare* 651 Posse , Carl , greve , över",
+    "titel": "Ståndsriksdagens protokoll, prästeståndet 1726",
+    "datum": "1726",
+    "referens": "Korp STANDSRIKSDAGEN-PRASTESTANDET, 1726",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Porat , Christoffer von , kapten , *fäktmästare* 651 Posse , Carl , greve , överste 389 , 404 , 410 f. , 445 , 448 , 459 , 475 , 651 Possieth , Johan , kyrkoherde i Riddarholmen och Bromma ( Uppsala stift ) 163 Post , Vilhelm Maurits von , generalmajor 660 — Hans änka Edla Christina Rosenstierna 660 Printz , Carl , komminister i Jumkihl ( Uppsala stift ) , slutl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-prastestandet&cqp=%5Bword%20%3D%20%22fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-PRASTESTANDET"
+    },
+    "id": "97f36ecb3d53538b"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1731|Hr Ridderschantz begiärte , at han måtte få gifva fram ett Memorial från *Fechtm",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1731",
+    "datum": "1731",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1731",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Hr Ridderschantz begiärte , at han måtte få gifva fram ett Memorial från *Fechtmestaren* Porat .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtmestaren%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "6cf8435b1c2fba4f"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1731|Berörde Memorial uplästes , hvaruti *Fechtmestaren* Porat beder Riksens Ständer ",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1731",
+    "datum": "1731",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1731",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Berörde Memorial uplästes , hvaruti *Fechtmestaren* Porat beder Riksens Ständer at i nådgunstigt behjertande af så väl bans egen som dess sahl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtmestaren%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "0dc40f0e9d41bf3f"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1731|faders i denne metier giorde långlige tienst , samt at han vid Academien i Lund ",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1731",
+    "datum": "1731",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1731",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "faders i denne metier giorde långlige tienst , samt at han vid Academien i Lund hvarken kan finna sitt nödtorftige uppehälle , eller har tillfelle medelst ungdomens undervisande sig till Rikets och deras tienst så bruka låta , som han gierna önskade , till förtigande af andras vedervilja och misshag , han därsammastädes till denne exercice måst förspörja ; det Riksens Ständer nådgunstigt täcktes honom till deras *Fechtmestare* antaga , och jemte den löhn , som han i underdånighet förmodar Riksens Ständer honom åhrligen lära tilläggia , och så förunna honom här i Stockholm , hvarest mästa riksens ungdom samlas , få hålla en publiqve fechtschola , i hvilket fall han sig och villigt underkastar at efter Riksens Ständers godtfinnande informera uthom särskilt vedergiällning ett vist antal af ungdom , som äre i torftigt och medellöst tillstånd , förmodandes at därvid genom en flitig upvachtning giöra den nytta och tienst , at denne ädle fechtarekonsten nu vidare här blifver å nyo i flor brakt , och han ey framdeles skattas ovärdig af den nåd och höga gunst , som Riksens Ständer honom härutinnan visa täckes ; hvarigenom han och sielf kan hafva den hugnad at , innan åldren annalkas , lemna något dugeligit subjectum efter sig och få i sitt kiära fädernesland bröd och uppehälle för den konsten , som uthom lands allestädes 288 Ees .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtmestare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "bc9f849db47a0bf7"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1731|smt , hvaraf *Fechtmestaren* Porat får sexhundrade Dahl .",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1731",
+    "datum": "1731",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1731",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "smt , hvaraf *Fechtmestaren* Porat får sexhundrade Dahl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fechtmestaren%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fechtm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "ac248daa23b98c3c"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1738|*Fäktskola* .",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1738",
+    "datum": "1738",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1738",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "*Fäktskola* .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22Fäktskola%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktskol*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "8fe28fe7790659cc"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-BONDESTANDET|STANDSRIKSDAGEN-BONDESTANDET|1751|Borath , ( Porath ) , Kristoffer , löjtnant , *fäktmästare* , slutl .",
+    "titel": "Ståndsriksdagens protokoll, bondeståndet 1751",
+    "datum": "1751",
+    "referens": "Korp STANDSRIKSDAGEN-BONDESTANDET, 1751",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Borath , ( Porath ) , Kristoffer , löjtnant , *fäktmästare* , slutl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-bondestandet&cqp=%5Bword%20%3D%20%22fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-BONDESTANDET"
+    },
+    "id": "390311ace50b65d7"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-ADELSSTANDET|STANDSRIKSDAGEN-ADELSSTANDET|1760|Borath , Kristoffer , *fäktmästare* , 21 : bil .",
+    "titel": "Ståndsriksdagens protokoll, adelsståndet 1760",
+    "datum": "1760",
+    "referens": "Korp STANDSRIKSDAGEN-ADELSSTANDET, 1760",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Borath , Kristoffer , *fäktmästare* , 21 : bil .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-adelsstandet&cqp=%5Bword%20%3D%20%22fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-ADELSSTANDET"
+    },
+    "id": "8b2b46a0f42cf1c3"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-BONDESTANDET|STANDSRIKSDAGEN-BONDESTANDET|1760|3:o . Som *Fäktmästaren* Porath ej til någon blifwit anmäld , så blifwer sådant ",
+    "titel": "Ståndsriksdagens protokoll, bondeståndet 1760",
+    "datum": "1760",
+    "referens": "Korp STANDSRIKSDAGEN-BONDESTANDET, 1760",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "3:o . Som *Fäktmästaren* Porath ej til någon blifwit anmäld , så blifwer sådant tils Hans Kongl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-bondestandet&cqp=%5Bword%20%3D%20%22Fäktmästaren%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-BONDESTANDET"
+    },
+    "id": "80d6401064dbef89"
+   },
+   {
+    "kalla": "korp",
+    "kalla_id": "STANDSRIKSDAGEN-BONDESTANDET|STANDSRIKSDAGEN-BONDESTANDET|1760|Borath ( Porath ) , Kristoffer , löjtnant , *fäktmästare* , slutl .",
+    "titel": "Ståndsriksdagens protokoll, bondeståndet 1760",
+    "datum": "1760",
+    "referens": "Korp STANDSRIKSDAGEN-BONDESTANDET, 1760",
+    "arkivplats": "Ståndsriksdagens protokoll (Språkbanken Text)",
+    "text": "Borath ( Porath ) , Kristoffer , löjtnant , *fäktmästare* , slutl .",
+    "url": "https://spraakbanken.gu.se/korp/?#?corpus=standsriksdagen-bondestandet&cqp=%5Bword%20%3D%20%22fäktmästare%22%5D&search=cqp",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "fäktm*",
+    "begrepp": "eget",
+    "extra": {
+     "korpus": "STANDSRIKSDAGEN-BONDESTANDET"
+    },
+    "id": "4b1151cc91a6bdfc"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-28251191/part/1/page/9",
+    "titel": "Palæstra svecana",
+    "datum": "1693-01-15",
+    "referens": "Palæstra svecana 1693-01-15, s. 9",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "aff DIEDERICH PORATH. Hans Kongl. May.tz Haff-*Fächtmästare*. Lum OrsliL Sc krivUeZlo 8: ReZ:",
+    "url": "https://tidningar.kb.se/wf7bm2l74zd2gmr/part/1/page/9",
+    "bild_url": "https://data.kb.se/iiif/3/dark-28251191%2FPROD_JP2000%2F001240977%2C1_0009.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-28251191%2FPROD_JP2000%2F001240977%2C1_0009.jp2/full/1400,/0/default.jpg",
+    "sokord": "fächtmäst*",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Palæstra svecana"
+    },
+    "id": "51cefb078a24ea62"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-31276691/part/1/page/4",
+    "titel": "Riksens högloflige ständers commissions dom, öfwer ... Eric Wrangel, lieutenanten wid kongl. maj:ts lif-drabante-corps ... Johan Ludwig Hård, samt capitainen ... Thure Gyllenspetz, hwilka för hwarjehanda mot rikets säkerhet förrädeliga anläggningar, samt kunskap thärom, med mera, blifwit angifne, och förrän the wid commissionen thäröfwer kommit at höras, riket afwikit; emot hwilka then tillförordnade actor, commissarien ... Olof Bidenius Renhorn thesz påstående gjordt. : Afsagd wid riksdagen i Stockholm then 5 octobr. 1756. =(Rubr.)= (Tryckt uti Wildiska tryckeriet. [Stockholm.] )",
+    "datum": "1756-01-01",
+    "referens": "Riksens högloflige ständers commissions dom, öfwer ... Eric Wrangel, lieutenanten wid kongl. maj:ts lif-drabante-corps ... Johan Ludwig Hård, samt capitainen ... Thure Gyllenspetz, hwilka för hwarjehanda mot rikets säkerhet förrädeliga anläggningar, samt kunskap thärom, med mera, blifwit angifne, och förrän the wid commissionen thäröfwer kommit at höras, riket afwikit; emot hwilka then tillförordnade actor, commissarien ... Olof Bidenius Renhorn thesz påstående gjordt. : Afsagd wid riksdagen i Stockholm then 5 octobr. 1756. =(Rubr.)= (Tryckt uti Wildiska tryckeriet. [Stockholm.] ) 1756-01-01, s. 4",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "wore sinnad. För thetta L.ierlcenaEn och *Fäktmästaren* 8oraeki, hwilken för kunffap och delaktighet",
+    "url": "https://tidningar.kb.se/7swmr1x25f7v9bgj/part/1/page/4",
+    "bild_url": "https://data.kb.se/iiif/3/dark-31276691%2FPROD_JP2000%2F000707126%2Cpm%2C0004.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-31276691%2FPROD_JP2000%2F000707126%2Cpm%2C0004.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Riksens högloflige ständers commissions dom, öfwer ... Eric Wrangel, lieutenanten wid kongl. maj:ts lif-drabante-corps ... Johan Ludwig Hård, samt capitainen ... Thure Gyllenspetz, hwilka för hwarjehanda mot rikets säkerhet förrädeliga anläggningar, samt kunskap thärom, med mera, blifwit angifne, och förrän the wid commissionen thäröfwer kommit at höras, riket afwikit; emot hwilka then tillförordnade actor, commissarien ... Olof Bidenius Renhorn thesz påstående gjordt. : Afsagd wid riksdagen i Stockholm then 5 octobr. 1756. =(Rubr.)= (Tryckt uti Wildiska tryckeriet. [Stockholm.] )"
+    },
+    "id": "b1086796d31ae76d"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-8344161/part/1/page/2",
+    "titel": "INRIKES TIDNINGAR 1763-04-21",
+    "datum": "1763-04-21",
+    "referens": "Inrikes tidningar 1763-04-21, s. 2",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "mindre mödosamt. Dito, den ig April. Häf, *Fäktmästare*» Cart Porath har, under den 7:de … denne Mänad, blifwit förordnad at wara *Fäktmästare* här wid Kongl. Acadcimcn. Luhlea, den",
+    "url": "https://tidningar.kb.se/m5zdnpxz3fwhvlg/part/1/page/2",
+    "bild_url": "https://data.kb.se/iiif/3/dark-8344161%2Fbib11653806_17630421_145120_31_0002.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-8344161%2Fbib11653806_17630421_145120_31_0002.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 2,
+     "tidning": "Inrikes tidningar"
+    },
+    "id": "e4c4fea83e5f1020"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-8156143/part/2/page/2",
+    "titel": "CARLSCRONAS WEKOBLAD 1766-03-08",
+    "datum": "1766-03-08",
+    "referens": "Carlscronas wekoblad (1764) 1766-03-08, s. 2",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "dera z.Rixdal. om mänaden och ät *Fäktmästaren* 2 Rixdal. Facit för iv Mänader -",
+    "url": "https://tidningar.kb.se/2ldtvbcd1sbh6t1/part/2/page/2",
+    "bild_url": "https://data.kb.se/iiif/3/dark-8156143%2Fbib19223423_17660308_145063_10_0004.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-8156143%2Fbib19223423_17660308_145063_10_0004.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Carlscronas wekoblad (1764)"
+    },
+    "id": "ad56aff312a3373d"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-17355919/part/1/page/8",
+    "titel": "TIDNINGAR UTGIFNE AF ET SÄLLSKAP I ÅBO 1771-11-30",
+    "datum": "1771-11-30",
+    "referens": "Tidningar utgifne af et sällskap i Åbo 1771-11-30, s. 8",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "dem som det astunda. Eric Gujlaf Fick, *Fäktmästare*, ar ej annu ankommen. Gabriel Nordberg",
+    "url": "https://tidningar.kb.se/l07nwr8sjxx5rtgd/part/1/page/8",
+    "bild_url": "https://data.kb.se/iiif/3/dark-17355919%2Fbibv6f58nv9st1nbnz1_17711130_164577_22_0008.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-17355919%2Fbibv6f58nv9st1nbnz1_17711130_164577_22_0008.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Tidningar utgifne af et sällskap i Åbo"
+    },
+    "id": "70c6c8a0d8de0302"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-17357416/part/1/page/8",
+    "titel": "TIDNINGAR UTGIFNE AF ET SÄLLSKAP I ÅBO 1772-11-12",
+    "datum": "1772-11-12",
+    "referens": "Tidningar utgifne af et sällskap i Åbo 1772-11-12, s. 8",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": " wid Domkyrkan, Herr Fric Luii. kick, *Fäktmästare*, och Herr 6ab. Nordberg, Ritm. lofwahwar",
+    "url": "https://tidningar.kb.se/8nwbvhkb6s018xtl/part/1/page/8",
+    "bild_url": "https://data.kb.se/iiif/3/dark-17357416%2Fbibv6f58nv9st1nbnz1_17721112_164577_46_0008.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-17357416%2Fbibv6f58nv9st1nbnz1_17721112_164577_46_0008.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Tidningar utgifne af et sällskap i Åbo"
+    },
+    "id": "e8bb1e2d33fdac5d"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-10582419/part/1/page/3",
+    "titel": "HWAD NYTT? 1772-06-29",
+    "datum": "1772-06-29",
+    "referens": "Hwad nytt 1772-06-29, s. 3",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "morgonen, i Hydc-park. Olika par, enDans-ocd *Fäktmästare*! Den sednare drog sin warja; men",
+    "url": "https://tidningar.kb.se/cmxpl0g89vb7l8sr/part/1/page/3",
+    "bild_url": "https://data.kb.se/iiif/3/dark-10582419%2Fbib22576920_17720629_153059_36_0003.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-10582419%2Fbib22576920_17720629_153059_36_0003.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Hwad nytt"
+    },
+    "id": "8456c28679433716"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-22819175/part/1/page/4",
+    "titel": "TIDNINGAR UTGIFTNE I LUND 1773-01-16",
+    "datum": "1773-01-16",
+    "referens": "Academiska och stifts tidningar utg. i Lund för år 1773 af G.S. 1773-01-16, s. 4",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "Herr Dieutenanten Chriftopher Porath *FäktMästare* sedan 176g.",
+    "url": "https://tidningar.kb.se/xd441rtcvktx45pk/part/1/page/4",
+    "bild_url": "https://data.kb.se/iiif/3/dark-22819175%2Fbib08667xhcx8zwx7mj_17730116_154795_2_0004.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-22819175%2Fbib08667xhcx8zwx7mj_17730116_154795_2_0004.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Academiska och stifts tidningar utg. i Lund för år 1773 af G.S."
+    },
+    "id": "e0d5f65a4e68395b"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-17356525/part/1/page/7",
+    "titel": "TIDNINGAR UTGIFNE AF ET SÄLLSKAP I ÅBO 1774-12-31",
+    "datum": "1774-12-31",
+    "referens": "Tidningar utgifne af et sällskap i Åbo 1774-12-31, s. 7",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "hwad forn astundas. Eric Gustaf Fick, *Fäktmästare*, underwifar i Fäktkonsten. GABRIEL dloRDBERG,",
+    "url": "https://tidningar.kb.se/ft2htgcxcqcj0n1n/part/1/page/7",
+    "bild_url": "https://data.kb.se/iiif/3/dark-17356525%2Fbibv6f58nv9st1nbnz1_17741231_164577_24_0007.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-17356525%2Fbibv6f58nv9st1nbnz1_17741231_164577_24_0007.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Tidningar utgifne af et sällskap i Åbo"
+    },
+    "id": "13815b28479124e3"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-16206062/part/1/page/4",
+    "titel": "STOCKHOLMS WECKOBLAD 1774-09-03",
+    "datum": "1774-09-03",
+    "referens": "Stockholms weckoblad (Stockholm : 1745) 1774-09-03, s. 4",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "war kand bade för god ryttare och *fäktmästare*, Lfwen uti utöfningen deraf til senaste",
+    "url": "https://tidningar.kb.se/hwkl3wf7f04lf7nw/part/1/page/4",
+    "bild_url": "https://data.kb.se/iiif/3/dark-16206062%2Fbib4fxwsv3q2t63m97r_17740903_160740_35_0004.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-16206062%2Fbib4fxwsv3q2t63m97r_17740903_160740_35_0004.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Stockholms weckoblad (Stockholm : 1745)"
+    },
+    "id": "3c29f7e8361cbc75"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-8544864/part/1/page/6",
+    "titel": "POSTTIDNINGAR 1776-08-19",
+    "datum": "1776-08-19",
+    "referens": "Posttidningar 1776-08-19, s. 6",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "efterrättelse kimgöres, at Erercitie- ock *Fäktmästaren* Maas, som någga tid upvehällit sia",
+    "url": "https://tidningar.kb.se/dxq5nncq5pd4l3r/part/1/page/6",
+    "bild_url": "https://data.kb.se/iiif/3/dark-8544864%2Fbib11653825_17760819_145134_65_0006.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-8544864%2Fbib11653825_17760819_145134_65_0006.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Posttidningar"
+    },
+    "id": "271b5f791e1569ab"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-10581409/part/1/page/6",
+    "titel": "HWAD NYTT? 1777-04-02",
+    "datum": "1777-04-02",
+    "referens": "Hwad nytt 1777-04-02, s. 6",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "c» mindre än hans skicklighet ^ §n *Fäktmästare*, svin, efter dessa barbariska tider vlägsed … wundna summan, kil Enkorna ester de zne *Fäktmästare*, som dcnne öfwersictaren dödat. Denne",
+    "url": "https://tidningar.kb.se/s2c4v86gqfpshgr4/part/1/page/6",
+    "bild_url": "https://data.kb.se/iiif/3/dark-10581409%2Fbib22576920_17770402_153059_26_0006.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-10581409%2Fbib22576920_17770402_153059_26_0006.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 2,
+     "tidning": "Hwad nytt"
+    },
+    "id": "f176106d87a3b4fc"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-6937686/part/1/page/2",
+    "titel": "STOCKHOLMSPOSTEN 1779-04-22",
+    "datum": "1779-04-22",
+    "referens": "Stockholms Posten (Online) 1779-04-22, s. 2",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "flere Kapare»Farry» an någonsin warit. En *Fäktmästare* tvid Marinen, benamd Rubaud, hade egnipetat",
+    "url": "https://tidningar.kb.se/p71djkh13kzp3rz/part/1/page/2",
+    "bild_url": "https://data.kb.se/iiif/3/dark-6937686%2Fbib11653828_17790422_144028_82_0002.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-6937686%2Fbib11653828_17790422_144028_82_0002.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Stockholms Posten (Online)"
+    },
+    "id": "795db99b24cd690a"
+   },
+   {
+    "kalla": "kb-tidningar",
+    "kalla_id": "https://data.kb.se/dark-8356308/part/1/page/3",
+    "titel": "INRIKES TIDNINGAR 1780-12-21",
+    "datum": "1780-12-21",
+    "referens": "Inrikes tidningar 1780-12-21, s. 3",
+    "arkivplats": "Kungliga biblioteket, Svenska dagstidningar",
+    "text": "Högwcderbörligt tilstand, har iiyligrn hitkomne *Fäktmästare*» Bequcr i Apoclrovtsta Huset wid Slottsbacken",
+    "url": "https://tidningar.kb.se/5phx7hzh15dgft9/part/1/page/3",
+    "bild_url": "https://data.kb.se/iiif/3/dark-8356308%2Fbib11653806_17801221_145120_100_0003.jp2/full/1400,/0/default.jpg",
+    "helsida_url": "https://data.kb.se/iiif/3/dark-8356308%2Fbib11653806_17801221_145120_100_0003.jp2/full/1400,/0/default.jpg",
+    "sokord": "fäktmästare",
+    "begrepp": "eget",
+    "extra": {
+     "traffar_pa_sidan": 1,
+     "tidning": "Inrikes tidningar"
+    },
+    "id": "95c5c8d20b317082"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10447303|bsb10447303_00173",
+    "titel": "Akademischer Addreßkalender : auf das Jahr ..., worinne, nebst andern wichtigen Nachrichten, die Namen und Aemter aller jetztlebenden Lehrer auf Akademien in und auserhalb Teutschland befindlich sind. 1761/62",
+    "datum": "1762",
+    "referens": "H.lit.u. 8-1761/62, Erlangen, 1762",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "*Porath*, *Fechtmeiſter*.",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10447303?page=173",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10447303_00173/0,861,779,550/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10447303_00173/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 3
+    },
+    "id": "311145219399dbbd"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10447304|bsb10447304_00186",
+    "titel": "Akademischer Addreßkalender : auf das Jahr ..., worinne, nebst andern wichtigen Nachrichten, die Namen und Aemter aller jetztlebenden Lehrer auf Akademien in und auserhalb Teutschland befindlich sind. 1769/70",
+    "datum": "1770",
+    "referens": "H.lit.u. 8-1769/70, Erlangen, 1770",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "Joh. Friedr. Grise Zeichenmeister. Carl *Porath*, *Fechtmeister*.",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10447304?page=186",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10447304_00186/13,151,1049,593/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10447304_00186/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 12
+    },
+    "id": "6fb3eb8c6d70fecb"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10734167|bsb10734167_00243",
+    "titel": "Akademische Nachrichten : auf das Jahr ... ; worinnen nebst andern wichtigen Nachrichten die Namen und Aemter aller jetztlebenden Lehrer auf Akademien in und ausserhalb Deutschland befindlich sind. 1773/74",
+    "datum": "1774",
+    "referens": "H.lit.p. 259-1773/74, Erlangen, 1774",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "12 *Porath*",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10734167?page=243",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10734167_00243/470,1229,572,543/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10734167_00243/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 14
+    },
+    "id": "b1b09a423808e21d"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10502030_00599_u001|bsb10502030_00601",
+    "titel": "Allgemeine Literatur-Zeitung : ALZ ; auf das Jahr .... 1803, 2 ## Intelligenzblatt, 04.06.1803",
+    "datum": "04.06.1803",
+    "referens": "4 Eph.lit. 23-1803,2, Halle, S.; Leipzig, 04.06.1803",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "allgemeineu Staatsrechts. Chriſtoph *Porath*, *Fechtmeiſter*, ertheilt Unterricht in ſeinem Fache. Chriſtian Wenfer, Muſik-Direktor,",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10502030_00599_u001?page=601",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00601/0,367,1300,620/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00601/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 1
+    },
+    "id": "6bcf212759077ac9"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10502030_00431_u001|bsb10502030_00440",
+    "titel": "Allgemeine Literatur-Zeitung : ALZ ; auf das Jahr .... 1803, 2 ## Intelligenzblatt, 25.05.1803",
+    "datum": "25.05.1803",
+    "referens": "4 Eph.lit. 23-1803,2, Halle, S.; Leipzig, 25.05.1803",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "Ahlberg. Der Muſiklehrer La «r. Fr. Leizel. Der Tanzmeiſter Nik. Riſtell. Der *Fechtmeiſter* Karl Chriſtoph *Porath*.",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10502030_00431_u001?page=440",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00440/1077,2224,1303,625/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00440/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 1
+    },
+    "id": "3f9578b87c1a0197"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10502030|bsb10502030_00601",
+    "titel": "Allgemeine Literatur-Zeitung : ALZ ; auf das Jahr .... 1803, 2",
+    "datum": "1803",
+    "referens": "4 Eph.lit. 23-1803,2, Halle, S., 1803",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "allgemeineu Staatsrechts. Chriſtoph *Porath*, *Fechtmeiſter*, ertheilt Unterricht in ſeinem Fache. Chriſtian Wenfer, Muſik-Direktor,",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10502030?page=601",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00601/0,367,1300,620/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10502030_00601/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 4
+    },
+    "id": "ac14813e196112c8"
+   },
+   {
+    "kalla": "mdz",
+    "kalla_id": "bsb10486158|bsb10486158_00284",
+    "titel": "Le Moniteur westphalien : gazette officielle = Westphälischer Moniteur : offizielle Zeitung. 1810,10/12",
+    "datum": "1810",
+    "referens": "2 Eph.pol. 7 f-1810,10/12, Kassel, 1810",
+    "arkivplats": "München, Bayerische Staatsbibliothek",
+    "text": "J. J. Oehlschlager, adj. Lomitz, J. H. Schulz , maire, et J. H. Hahlbohm , adj. Niedendorff, J. H. Benssel, maire, et J. C. Bollmann, adj. Holtorff, C. *Porath*, maire, et M. C. Klare, adj. Schnackenbourg, J. A. Blumenthal, maire, et J. Kubel, adj.",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10486158?page=284",
+    "bild_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10486158_00284/0,563,2464,619/1400,/0/default.jpg",
+    "helsida_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10486158_00284/full/1400,/0/default.jpg",
+    "sokord": "+Porath +Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "typ": "print",
+     "traffar_i_verket": 2
+    },
+    "id": "ad3e057ce08d1a87"
+   },
+   {
+    "kalla": "europeana",
+    "kalla_id": "/2048445/item_RM4SBJMYR6XIDP3PVSVJKUES35QOYAHD",
+    "titel": "Abschriften alchemischer Schreiben von Fechtmeister von Stuckhard und Berghauptmann Georg Stange",
+    "datum": "1605",
+    "referens": "Von Stuckhard; Stange, Georg, TEXT, 1605",
+    "arkivplats": "Kassel University Library (Germany)",
+    "text": "citation/reference: Broszinski, Hartmut: Katalog der Alchemica in Folio (Typoskript)original version: Teils autograph von Johann Daniel Mylius und Georg Stangesource dimensions: 32,5 x 20,5 cm",
+    "url": "https://www.europeana.eu/item/2048445/item_RM4SBJMYR6XIDP3PVSVJKUES35QOYAHD",
+    "bild_url": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Forka.bibliothek.uni-kassel.de%2Fviewer%2Fcontent%2F1548067623751%2F800%2F0%2F00000001.jpg&type=TEXT",
+    "helsida_url": "",
+    "sokord": "Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "sprak": "de",
+     "rattigheter": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "id": "74ba9328297918b8"
+   },
+   {
+    "kalla": "europeana",
+    "kalla_id": "/90402/RP_P_1896_A_19368_1603",
+    "titel": "Vechtmeester; Der Fechtmeister in Postur",
+    "datum": "1698",
+    "referens": "IMAGE, 1698",
+    "arkivplats": "Rijksmuseum (Netherlands)",
+    "text": "Vechtmeester; Der Fechtmeister in Postur",
+    "url": "https://www.europeana.eu/item/90402/RP_P_1896_A_19368_1603",
+    "bild_url": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fwww.rijksmuseum.nl%2Fassetimage2.jsp%3Fid%3DRP-P-1896-A-19368-1603&type=IMAGE",
+    "helsida_url": "",
+    "sokord": "Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "sprak": "nl",
+     "rattigheter": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "id": "1d83027266de2cfa"
+   },
+   {
+    "kalla": "europeana",
+    "kalla_id": "/1321/https___id_kulturpool_at_337f2866_0c71_4d24_98a1_615328c55bc4_cho",
+    "titel": "Anfangsgründe Der Fechtkunst. Nebst einer Vorrede Von dem Nutzen der Fechtkunst Und den Vorzügen dieser Anweisung. Herausgegeben von Anthon Friedrich Kahn Fechtmeister auf der Georgius Augustus Universität zu Göttingen",
+    "datum": "1739",
+    "referens": "TEXT, 1739",
+    "arkivplats": "Austrian National Library (Austria)",
+    "text": "Anfangsgründe Der Fechtkunst. Nebst einer Vorrede Von dem Nutzen der Fechtkunst Und den Vorzügen dieser Anweisung. Herausgegeben von Anthon Friedrich Kahn Fechtmeister auf der Georgius Augustus Universität zu Göttingen",
+    "url": "https://www.europeana.eu/item/1321/https___id_kulturpool_at_337f2866_0c71_4d24_98a1_615328c55bc4_cho",
+    "bild_url": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fdigital.onb.ac.at%2Frep%2Faccess%2Fthumbnail%2FABO_%252BZ173027002&type=TEXT",
+    "helsida_url": "",
+    "sokord": "Fechtmeister",
+    "begrepp": "eget",
+    "extra": {
+     "sprak": "de",
+     "rattigheter": "http://rightsstatements.org/vocab/NoC-NC/1.0/"
+    },
+    "id": "78f2a68a1e3cf928"
+   },
+   {
+    "kalla": "alvin",
+    "kalla_id": "alvin-porath-palaestra-cr5-23",
+    "titel": "[Bilder i] Porath, Diederich, Palaestra svecana eller den adelige fächtare-konsten, Stockholm [1693]",
+    "datum": "1693",
+    "referens": "Uppsala universitetsbibliotek, Cr. 5:23 (illustrationer av Erik Reitz); Leufstabiblioteket q 67 2",
+    "arkivplats": "Uppsala universitetsbibliotek (Alvin)",
+    "text": "Frontespis och illustrationer av Erik Reitz (ca 1660–1696) till Palaestra svecana, bl.a. 'Emot ett långt läger, i secunda tertia eller qvarta ... framter en stringering uthi qvarta'. Två digitaliserade exemplar ur Leufstabiblioteket.",
+    "url": "https://www.alvin-portal.org/alvin/resultList.jsf?query=Porath&searchType=EXTENDED",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "Porath",
+    "begrepp": "",
+    "extra": {},
+    "id": "797741a1a3202dd8"
+   },
+   {
+    "kalla": "alvin",
+    "kalla_id": "alvin-porath-thunberg-g300v",
+    "titel": "Korrespondens med Carl Peter Thunberg 1822–1823, från Carl Carlsson Porath (1761–1832)",
+    "datum": "1822",
+    "referens": "Uppsala universitetsbibliotek, G 300 v",
+    "arkivplats": "Uppsala universitetsbibliotek (Alvin)",
+    "text": "Brev från Porath, Carl Carlsson, 1761–1832, till Carl Peter Thunberg 1822–1823.",
+    "url": "https://www.alvin-portal.org/alvin/resultList.jsf?query=Porath&searchType=EXTENDED",
+    "bild_url": "",
+    "helsida_url": "",
+    "sokord": "Porath",
+    "begrepp": "",
+    "extra": {},
+    "id": "74ba52bbf56c83fb"
+   }
+  ]
+ }
+}

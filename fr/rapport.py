@@ -20,6 +20,7 @@ from pathlib import Path
 
 import yaml
 
+KALLA_INFO = ("var", "nar", "vem", "vad")
 VIKT = {5: "Mycket stort", 4: "Stort", 3: "Intressant", 2: "Bakgrund", 1: "Brus"}
 
 
@@ -53,6 +54,11 @@ def bygg(rapportfil: Path, traffar: dict[str, dict]):
             grupp.update({"rubrik": g["rubrik"], "vikt": g["vikt"], "forklaring": g.get("forklaring", "").strip(),
                           "hema": (g.get("hema") or "").strip(), "uppfoljning": g.get("uppfoljning", ""),
                           "traffar": ids})  # övriga fält (utdrag, oversattning, kontext, kalltyp ...) följer med
+            if g["vikt"] >= 2:
+                brist = [k for k in ("kalla_info", "oversattning", "kontroll") if not g.get(k)]
+                brist += [f"kalla_info.{k}" for k in KALLA_INFO if g.get("kalla_info") and not g["kalla_info"].get(k)]
+                if brist:
+                    saknas.append((r["id"], g["rubrik"][:40], "saknar " + ", ".join(brist)))
             grupper.append(grupp)
         grupper.sort(key=lambda g: -g["vikt"])
         doc = {k: r.get(k, "") for k in ("titel", "typ", "kalla", "datum", "syfte", "sammanfattning")}

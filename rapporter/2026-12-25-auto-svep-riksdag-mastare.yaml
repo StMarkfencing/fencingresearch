@@ -1,0 +1,179 @@
+rapporter:
+  - id: r-2026-12-25-auto-svep-riksdag-mastare
+    titel: "Självgående varv: pagernas fäktmästare Christopher Porath 1754 till 1762, i borgrätten, i häktet och i riksdagen"
+    typ: sokning
+    kalla: auto-20261225-11
+    bevakningar: [faktmastare-fore-1800, exercitier-universitet, holmgang-envig]
+    datum: "2026-12-25"
+    syfte: "Fäktmästare i ståndsriksdagens protokoll 1627 till 1799, och ett spår därifrån följt vidare i andra källor."
+    sammanfattning: |-
+      De flesta träffarna i riksdagsprotokollen fanns redan i Fyndarkivet. Men i protokollen för juni 1762 stod något vi hade missat: fäktmästaren Borath eller Porath sägs ha undervisat prinsarna. Han är samme Christopher Porath som dömdes för hovpartiets planer 1756. Det var känt att han dömdes, att han var fäktmästare för pagerna och att han senare arbetade i Lund (Tersmeden 2012, s. 66).
+
+      Tre källor ger nu mer om honom. Den 8 april 1754 höll han fäktlektioner med pagerna vid deras examen inför hovets ledning och klagade på att golvet i salen lutade för mycket. Sommaren 1756 satt han redan häktad och dömd när kuppen skulle ske, och bad att få låna en trumpetares sabel för att kunna fly ur landet. I juni 1762 föreslog en friherre på Riddarhuset att han skulle få 600 daler silvermynt om året.
+
+      Två andra spår kom fram. Åren 1726 och 1727 försökte en general få betala en fäktmästare vid sitt regemente med vakanta soldatlöner, men borgarståndet sade nej. Och i ett duellmål från 1750 och 1751 pekas en fäktsal i Stockholm ut som platsen där ryktet om utmaningen spreds.
+    grupper:
+      - rubrik: "1754: Porath ger pagerna fäktlektioner vid deras examen och klagar på golvet"
+        vikt: 4
+        kalltyp: primar
+        traffar: [6e32b6c331988e23]
+        citat: "Porath berättade at golfwet uti Salen wore rätt beswärligt at fäckta på, emedan det dosserade för mycket"
+        oversattning: >-
+          Löjtnanten och fäktmästaren Porath gav en del av de kungliga pagerna lektioner i fäktning; von Qvanten och Hård
+          visade prov på voltigering. Porath berättade att golvet i salen var riktigt besvärligt att fäkta på, eftersom det
+          lutade för mycket; men på Hans Excellens uppmaning lovade Porath att han inte på något sätt skulle försumma pagerna.
+        utdrag: >-
+          9:o Lieutenanten och Fäcktmästaren Porath gaf en del af Kongl. Pagerne Lectioner i fäcktande; von Qvanten och Hård
+          giorde prof uti voltigerande. Porath berättade at golfwet uti Salen wore rätt beswärligt at fäckta på, emedan det
+          dosserade för mycket; men på Hans Excellences föreställning, lofwade Porath, at han icke skulle Pagerne på något sätt
+          negligera.
+        utdrag_kalla: "Nedre borgrättens protokoll 8 april 1754, SE/RA/56113/A I/12, bild A0070671_00163. Läst på bild."
+        kalla_info:
+          vad: "Protokoll från en examen med de kungliga pagerna, bland borgrättens protokoll"
+          nar: "8 april 1754, Stockholm"
+          vem: "Undertecknat av Jacob Schsell [? namnets stavning osäker]"
+          var: "Riksarkivet, Nedre borgrätten, SE/RA/56113/A I/12, bild A0070671_00158 till 00164"
+        kontext: |-
+          Pager var unga adelsmän som tjänade vid hovet och samtidigt fick utbildning. Protokollet räknar upp tre kammarpager, en ridpage och flera pager. Bland dem finns Carl Jacob von Qvanten och Anders Hård, som visade voltigering.
+
+          Examen gick igenom nio punkter: teologi, historia, moral, latin, matematik, franska, teckning, fortifikation och sist fäktning. Pagehovmästaren hette Eureni. Den höga herre som ledde förhöret kallas bara Hans Excellens. Han talar om den döde överstemarskalken Taube som sin företrädare i ämbetet, så han var troligen själv överstemarskalk.
+
+          Att golvet dosserade betyder att det sluttade. Ordet användes annars om sluttande vallar. Protokollet säger inte i vilken byggnad salen låg. Den förra examen nämns som hållen den 23 april 1748.
+        forklaring: "Källan visar en fäktmästare i arbete: han ger lektioner inför publik som en del av ett prov, och han för fram en praktisk klagan om lokalen."
+        hema: "Tersmeden 2012 säger att Porath var fäktmästare för pagerna. Själva lektionen, voltigeringen och golvet nämns inte där. Bildnumret låg som ett öppet spår i Fyndarkivet, med namnet fellästat som Dorath, men sidan var inte läst eller redovisad som fynd."
+        kontroll: >-
+          Belagt: hela protokollet, sju uppslag, är läst på bild. Tolkning: att Porath är Christopher Porath, född 1717, och att Hans
+          Excellens var överstemarskalk. Okontrollerat: protokollförarens namn och var salen låg.
+        uppfoljning: "Leta efter examensprotokollet den 23 april 1748 och överstemarskalken Åkerhielms läsordning från 1744 i samma arkiv."
+      - rubrik: "1756: den häktade fäktmästaren Borath vill låna en sabel för att fly ur landet"
+        vikt: 4
+        kalltyp: primar
+        traffar: [f659b8bcf0afd79a, 1ca596da62762912]
+        citat: "så har han tänkt, så snart han komme på fri fot, begifwa sig ur Riket, och til then ändan at under resan kunna förswara sig, begärdt then nämde Sabelen."
+        oversattning: >-
+          Ernst har också erkänt att han talat med den häktade Borath om detta och frågat om han ville vara med. Borath ska
+          ha visat sig villig och önskat få låna trumpetaren Beritz sabel till det. När Borath hördes om saken
+          berättade han själv att Gabriel Mozelius, Escholin, Christiernin och Ernst ofta gått till honom sedan han fått sin dom och medan
+          han ännu satt häktad vid gamla Kungshuset, och bett honom vara lugn, han skulle slippa ut vid ett uppror som skulle ske. Det
+          hade han naturligtvis varit nöjd med. Men eftersom han alltid trott att deras uppror inte skulle lyckas, hade han tänkt lämna
+          riket så snart han kom på fri fot, och för att kunna försvara sig under resan hade han bett om sabeln.
+        utdrag: >-
+          Jämwäl har Ernst tilstått, at han talt med then i häckte sittande Borath härom, och frågat om han welat wara med? Hwartil Borath
+          skall wist sig willig, och åstundat at thärtil få låna Trompetaren Beritz Sabel. Hwaröfwer Borath då han blifwit
+          hörd, sielf berättat, thet Gabriel Mozelius, Escholin, Christiernin och Ernst ofta gått til honom, sedan han fått sin dom, och
+          medan han ännu war i häckte wid gamla Kongshuset, och bedt honom gifwa sig tilfrids, han skulle slippa ut wid ett upror, som skulle
+          skie, hwarmed han naturligt wis warit nögd; men som han altid trodt, at theras företagande af upror icke skulle lyckas, så har han
+          tänkt, så snart han komme på fri fot, begifwa sig ur Riket, och til then ändan at under resan kunna förswara sig, begärdt then nämde
+          Sabelen.
+        utdrag_kalla: "Riksens höglofl. ständers commissions dom öfwer Eric Brahe, Jacob Gustaf Horn m.fl., tryckt 1756, s. 17. Läst på bild hos KB."
+        kalla_info:
+          vad: "Tryckt dom från den särskilda domstol som ständerna tillsatte vid riksdagen 1755 till 1756"
+          nar: "1756"
+          vem: "Riksens ständers kommission, tryckt på ständernas befallning"
+          var: "Kungliga biblioteket, digitalt på tidningar.kb.se, s. 17. Den andra domen, över Eric Wrangel m.fl. den 5 oktober 1756, finns på samma plats, s. 4 till 6"
+        kontext: |-
+          Hovpartiet ville ge kungen Adolf Fredrik mer makt än ständerna tillät. Kuppen skulle börja med larmtrummor i Stockholm men blev inte av. Ernst är sannolikt löparen Anton Ernst Angel, som står på domens titelsida.
+
+          Domen över Wrangel berättar hur Borath drogs in. Wrangel gav honom pengar till bjudningar där han skulle övertala adelsmän han kände att rösta på Eric Brahe som lantmarskalk. Wrangel visste också att Borath hade tjänat vid Artilleriregementet och hade många vänner där. Därför bad han honom i tysthet ta reda på hur männen tänkte om kungen. Borath svarade att officerarna inte var på kungens sida på det sätt Wrangel menade, men att några gamla underofficerare var missnöjda med sin överste.
+
+          Borath sade också att han inte hade talat med någon om saken. Han pekade ändå ut sergeanten Gustaf Vogel som någon Wrangel kunde lita på.
+        forklaring: "Fäktmästaren var värdefull för kuppmännen eftersom han kände både adelsmän och artillerister. Hans plan efter domen var att ta sig ur landet, och han ville ha en sabel för vägen."
+        hema: "Att Borath dömdes 1756 och köpte röster åt Brahe fanns redan i Fyndarkivet, och straffet finns hos Tersmeden 2012. Nytt i arkivet är samtalen i häktet, sabeln, flyktplanen och tiden vid artilleriet. Två webbsökningar gav inget om detta i samband med fäktning. Historiker som skrivit om 1756 kan ha nämnt det."
+        kontroll: >-
+          Belagt: s. 16 till 18 i domen över Brahe och Horn och s. 4 till 7 i domen över Wrangel är lästa på bild. Uppgifterna är vad
+          Ernst och Borath sade i förhör, och de motsäger varandra om vad sabeln var till för. Tolkning: att Ernst är löparen Angel. Okontrollerat: Boraths egen
+          dom. Den anges till den 4 juni 1756 i Libris men till den 9 juni i en förteckning från 1761, och ingen digital kopia hittades.
+        uppfoljning: "Leta efter ett digitalt exemplar av Boraths egen dom, och efter kommissionens förhörsprotokoll i Riksarkivet."
+      - rubrik: "1762: Porath, som undervisat prinsarna, föreslås få 600 daler silvermynt om året"
+        vikt: 4
+        kalltyp: primar
+        traffar: [c9159b4e064ba605, fcc00f5490abf8e8, 9a6302030f49e9bd, 80d6401064dbef89]
+        citat: "Grönhagen anmälte Fecktmästa[re]n Borath, som undervist printzarne, til någon ihågkomst, hvartil han 600 dhl. s:mt åhrl. föreslog."
+        oversattning: >-
+          Friherre Grönhagen förde fram fäktmästaren Borath, som undervisat prinsarna, till någon belöning, och föreslog 600 daler
+          silvermynt om året. Beslutet: eftersom fäktmästaren Borath inte har tagits upp till någon belöning här, överlämnas saken till Hans
+          Kungliga Majestäts nådiga gottfinnande.
+        utdrag: >-
+          Frh. Grönhagen anmälte Fecktmästa[re]n Borath, som undervist printzarne, til någon ihågkomst, hvartil han 600 dhl. s:mt åhrl.
+          föreslog. [...] 3. Som Fecktmästaren Borath ej til någon belöhning blifvet häri anmäld, så blifver sådant till H. K. M:ts nådige
+          välbehag hemskutit.
+        utdrag_kalla: "Sveriges ridderskaps och adels riksdagsprotokoll 1760 till 1762, 19 juni 1762, i Språkbankens text (Korp, STANDSRIKSDAGEN-ADELSSTANDET)"
+        kalla_info:
+          vad: "Protokoll från adelns möten på Riddarhuset, senare utgivna i tryck"
+          nar: "19 juni 1762. Bondeståndet biföll samma ordning den 21 juni"
+          vem: "Adelsståndets protokollförare. Förslaget kom från friherre C. W. Grönhagen"
+          var: "Utgåvan av adelsståndets protokoll, sökbar i Språkbankens Korp"
+        kontext: |-
+          Ständerna behandlade de kungliga prinsarnas uppfostran och hovstat. Prins Carl nämns vid namn, och bondeståndets protokoll kallar dem arvprinsarna. Vilka av prinsarna Porath undervisade sägs inte. Att den blivande Gustav III var en av dem är möjligt men inte belagt här.
+
+          Sex år tidigare hade ständerna själva dömt fäktmästaren. Grönhagen hade försökt ta upp saken redan i början av juni 1762, i samma stund som man talade om nåd för den fängslade Schechta. Den frågan fick vila.
+
+          Ständerna gav honom inga pengar. De sköt frågan till kungen. Året därpå fick Porath enligt Tersmeden tjänsten som fäktmästare i Lund.
+        forklaring: "Protokollet belägger att en av prinsarnas lärare var fäktmästaren Porath, och att någon ville belöna honom öppet trots domen 1756."
+        hema: "Raderna från bondeståndet fanns redan i Fyndarkivet, men då stod det inte vad frågan gällde. Undervisningen av prinsarna och den föreslagna summan är nya i arkivet och nämns inte i Tersmedens avsnitt om honom (s. 66)."
+        kontroll: >-
+          Belagt: orden står i den digitala texten av de tryckta protokollen. Utgåvan är inte läst på bild. Tolkning: att Borath är samme man
+          som dömdes 1756, vilket stöds av namnet, titeln och tidpunkten. Okontrollerat: om kungen gav honom något.
+        uppfoljning: "Sök i hovstatens räkenskaper och Kungl. Maj:ts beslut 1762 och 1763 efter en pension till Porath, och i prinsarnas hovstat före 1756 efter hans lön."
+      - rubrik: "1727: general vill betala regementets fäktmästare med vakanta soldatlöner, borgarna säger nej"
+        vikt: 3
+        kalltyp: primar
+        traffar: [49666c7a13a66ed3, b12553185c079a6c, 5c6b99a3fb6e6993]
+        citat: "en ingenieurs samt språck- dantz och fäcktmästares betalning för deras beswär med underofficerares och volonteurers underwisning"
+        oversattning: >-
+          Generalmajor Schwerin har ansökt hos Kungl. Maj:t om att en vakant underofficerslön och en vakant menig lön från varje kompani i
+          hans regemente ska få gå till betalning åt en ingenjör och åt en språk-, dans- och fäktmästare för deras besvär med att undervisa
+          underofficerare och volontärer. Borgarståndet förklarade att förslaget är ovanligt och inte går att genomföra, och avslog det helt.
+        utdrag: >-
+          Hos Kongl. Maij:tt hafwer Generalmajoren Schwerin ansökning giordt, att af hwarje compagnie under dess regemente en vacant
+          underofficers och gemens lön må anslås till en ingenieurs samt språck- dantz och fäcktmästares betalning för deras beswär med
+          underofficerares och volonteurers underwisning; men Hans Kongl. Maij:tt har sig i nåder yttrat eij kunna gilla och bifalla ber:de
+          förslag, utan sådant hemstält till Riksens Ständers öfwerläggande. [...] men Borgareståndet utlät sig, att som detta förslaget är
+          owanligt och intet låter ställa sig i wärcket, altså blifwer detsamma aldeles ogillat
+        utdrag_kalla: "Borgarståndets riksdagsprotokoll 28 juli 1727, i Språkbankens text (Korp, STANDSRIKSDAGEN-BORGARSTANDET)"
+        kalla_info:
+          vad: "Protokoll från borgarståndets möten vid riksdagen 1726 till 1727, senare utgivna i tryck"
+          nar: "28 juli 1727. Ärendet var uppe i rådet den 2 maj och hos adeln och prästerna i maj och juni"
+          vem: "Borgarståndets protokollförare. Förslaget kom från generalmajor Schwerin"
+          var: "Utgåvan av borgarståndets protokoll, sökbar i Språkbankens Korp"
+        kontext: |-
+          Registret till riksdagsakterna kallar generalen Filip Bogislaus von Schwerin. Hans regemente låg enligt samma akter bland annat i Göteborg.
+
+          Kungen ville inte godkänna förslaget själv utan lämnade det till ständerna. Adeln skickade det till militiedeputationen, prästerna ville att kungen skulle avgöra och borgarna sade nej. Vad det till slut blev av saken är inte funnet.
+
+          Volontärer var unga män som gick med vid ett regemente för att lära sig yrket och bli befordrade.
+        forklaring: "En överordnad officer såg fäktning som en del av utbildningen för blivande befäl, men borgarna tyckte att det var ovanligt att betala för det."
+        hema: "Det hänger ihop med de fäktvärjor som köptes till kavalleriet 1695 till 1700. Där saknas uppgift om vem som undervisade. Här finns i alla fall ett försök att avlöna en fäktmästare vid ett regemente. Uppgiften fanns inte i Fyndarkivet."
+        kontroll: >-
+          Belagt: tre stånds protokoll återger ärendet i den digitala texten. Utgåvorna är inte lästa på bild. Tolkning: kopplingen till
+          fäktvärjorna på 1690-talet. Okontrollerat: om någon fäktmästare anställdes.
+        uppfoljning: "Läs rådsprotokollet den 2 maj 1727 och Krigskollegiets skrivelse om Schwerins förslag."
+      - rubrik: "1750: duellutmaning i Stockholm, där ryktet sägs ha spritts på fäktsalen"
+        vikt: 3
+        kalltyp: primar
+        traffar: [35aedc55695ac5d7, 54fa06993b8b9298]
+        citat: "at Lieutenanten Willemoth uppå Fäcktsalen här i Staden om den emot Winblad angifne utmaning äfwen skal hafwa ryckte utspridt"
+        oversattning: >-
+          Winblad invände också att löjtnant Willemoth på fäktsalen här i staden skulle ha spritt rykte om den utmaning som Winblad anklagades för.
+        utdrag: >-
+          At ehuruwäl Capitain Winblad anfördt, som skulle Fändricken Ridderborg ej allenast i Landsorterne utspridt det ryckte, at Winblad
+          med Capitainen Hasenkampf duellerat [...] hwarjemte Winblad tillika inwändt, at Lieutenanten Willemoth uppå Fäcktsalen här i Staden
+          om den emot Winblad angifne utmaning äfwen skal hafwa ryckte utspridt
+        utdrag_kalla: "Svea hovrätt, protokoll 19 september 1751, SE/RA/420422/01/A I a 1/151, fol. 91v till 92, bild A0068705_00111. Läst på bild."
+        kalla_info:
+          vad: "Hovrättens protokoll och domarnas omröstning i ett duellmål"
+          nar: "19 september och 3 oktober 1751. Händelsen skedde den 4 och 5 september 1750"
+          vem: "Svea hovrätt. Vice fiskalen Johan Linderstedt åtalade kapten Olof Josua Winblad"
+          var: "Riksarkivet, Svea hovrätt, SE/RA/420422/01/A I a 1/151 (bild A0068705_00111) och A II b/42 (bild 40006498_00362 till 00366)"
+        kontext: |-
+          Winblad var kapten i utländsk tjänst och Johan Christopher Hasenkampf kapten i fransk tjänst. Enligt ett vittne började grälet med något som Hasenkampfs dräng hade sagt om Winblad. Winblad krävde att drängen skulle straffas på hans sätt, annars skulle Hasenkampf själv stå till svars. Winblad sade att saken gällde en värja och en galonerad hatt med plym.
+
+          På kvällen den 4 september 1750 bultade två herrar hårt på Hasenkampfs dörr. Dagen därpå möttes kaptenerna i Stora Kyrkobrinken. Winblad frågade om Hasenkampf var färdig att göra upp. Hasenkampf svarade att han inte var rädd, men inte såg någon heder i att slåss med honom.
+
+          Hovrätten godtog inte Winblads invändning mot vittnena. Den ville döma honom efter duellplakatet från 1682 till två års fängelse, 2 000 daler silvermynt i böter och avbön. Han fick också välja att lämna landet inom sex veckor.
+        forklaring: "Fäktsalen nämns i förbigående som en plats där officerare träffades och där nyheter om dueller gick runt."
+        hema: "Det ger en bild av fäktsalen som mötesplats. En fäktsal i Stockholm vid den här tiden stämmer med att Porath undervisade pagerna, men källan säger inte vems sal det var. Målet fanns inte i Fyndarkivet."
+        kontroll: >-
+          Belagt: bilden med fäktsalen och domarnas omröstning på fem uppslag är lästa på bild. Att Willemoth spred ryktet är Winblads
+          påstående. Okontrollerat: den utfärdade domen och om Winblad lämnade landet.
+        uppfoljning: "Läs vittnesmålen i Stockholms kämnärsrätt hösten 1750. De kan säga vems fäktsalen var."

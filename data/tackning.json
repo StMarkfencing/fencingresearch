@@ -1,0 +1,66 @@
+[
+ {
+  "datum": "2026-12-24",
+  "typ": "svep",
+  "nyckel": "mdz x uppvisning",
+  "traffar": 487,
+  "fynd": 4,
+  "anteckning": "Gent 1613, Breslau 1635 och 1755, München 1568. Latinska fraser gav bara antika gladiatorer och är utbytta. Klopffechter* 1721-1800 slog i taget."
+ },
+ {
+  "datum": "2026-12-24",
+  "typ": "svep",
+  "nyckel": "riksarkivet x mastare",
+  "traffar": 182,
+  "fynd": 6,
+  "anteckning": "Moderna ord gav 3 nya. Tidens stavningar (kallord) gav resten; de 22 nya från det utökade svepet var kända mästare eller brus. Rapport r-2026-12-24-auto-svep-riksarkivet-mastare. Nästa: undervisning med de nya kallorden."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "kedja",
+  "nyckel": "fäktvärjor i Karl XI:s kavalleri",
+  "traffar": 11,
+  "fynd": 5,
+  "anteckning": "Riksregistraturet 1695 till 1700: Livregementet, Rehnskiöld, Strömberg, Ribbing, Ascheberg, Printzsköld. Reglementet 1695 inte funnet digitalt. Rapport r-2026-12-25-auto-kedja-arme-faktvarjor."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "riksdag x mastare",
+  "traffar": 43,
+  "fynd": 5,
+  "anteckning": "Moderna ord gav 8 kända. Tidens stavningar gav Porath 1762 (prinsarnas lärare) och Schwerin 1727. Kedjan: domarna 1756 (KB) och pagernas examen 1754 (Nedre borgrätten). data.riksdagen.se är spärrad från molnet. Rapport r-2026-12-25-auto-svep-riksdag-mastare."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "spår",
+  "nyckel": "exercitier-universitet:e9b2b6bf",
+  "traffar": 14,
+  "fynd": 14,
+  "anteckning": "Aschebergs brev ej digitaliserade; ny källa Kammarkollegiets likvidationsakter gav Charlier och pikspelare vid Rörstrand"
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "kb-tidningar x mastare",
+  "traffar": 149,
+  "fynd": 8,
+  "anteckning": "KB:s index gav 12, Kubhist 137 (en del vaktmästare). Fäktsalar på kaffehus 1740 till 1771, spadron i Göteborg 1804. Ny källa kubhist i motorn. Rapport r-2026-12-25-auto-svep-tidningar-mastare."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "kubhist x mastare",
+  "traffar": 137,
+  "fynd": 0,
+  "anteckning": "Gjort i samma varv som kb-tidningar x mastare, till och med 1819. Fynden är räknade där."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "nb-no x mastare",
+  "traffar": 78,
+  "fynd": 8,
+  "anteckning": "Norska annonser gav mest: Information i Fægtning. Åbo 1764, Christiania 1762 till 1807, Bergen 1793 till 1821. Bilderna på www.nb.no är spärrade, bara ALTO-text läst. Kedjan gav Baumgart och Ehrenspetz 1736 i Göta hovrätt. google-books (429) och archive.org-fulltext hoppades över. Rapport r-2026-12-25-auto-svep-nb-no-mastare."
+ }
+]

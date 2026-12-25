@@ -17,7 +17,15 @@ FASTA = [
     "FSV-VERSER", "FSV-YNGRELAGAR", "FSV-YNGRERELIGIOSPROSA", "FSV-YNGRETANKEBOCKER",
     "DAGBOCKER1700TAL", "FSBBREV1700TAL", "FSBSAKPROSA1700TAL", "FORARBETEN1734", "EKEBLAD",
 ]
-SLUTAR = 1770  # fler korpusar gör sökningen mycket långsam
+SLUTAR = 1770
+
+# Ståndsriksdagens protokoll 1627–1865 (adel, präster, borgare, bönder, bihang,
+# riksdagsakter och beslut), ca 65 miljoner ord. Egen källa "riksdag" i motorn.
+RIKSDAG = [
+    "STANDSRIKSDAGEN-ADELSSTANDET", "STANDSRIKSDAGEN-PRASTESTANDET", "STANDSRIKSDAGEN-BORGARSTANDET",
+    "STANDSRIKSDAGEN-BONDESTANDET", "STANDSRIKSDAGEN-BIHANG", "STANDSRIKSDAGEN-RIKSDAGSAKTER",
+    "STANDSRIKSDAGEN-RIKSDAGSBESLUT",
+]  # fler korpusar gör sökningen mycket långsam
 
 
 def korpusar() -> list[str]:
@@ -73,4 +81,23 @@ def sok(monster: str, max_poster: int = 200, korpus: list[str] | None = None, **
             sokord=monster,
             extra={"korpus": k["corpus"]},
         ))
+    return ut
+
+
+STAND = {
+    "STANDSRIKSDAGEN-ADELSSTANDET": "adelsståndet", "STANDSRIKSDAGEN-PRASTESTANDET": "prästeståndet",
+    "STANDSRIKSDAGEN-BORGARSTANDET": "borgarståndet", "STANDSRIKSDAGEN-BONDESTANDET": "bondeståndet",
+    "STANDSRIKSDAGEN-BIHANG": "bihang", "STANDSRIKSDAGEN-RIKSDAGSAKTER": "riksdagsakter",
+    "STANDSRIKSDAGEN-RIKSDAGSBESLUT": "riksdagsbeslut",
+}
+
+
+def sok_riksdag(monster: str, max_poster: int = 200, **_) -> list[Traff]:
+    """Sök bara i ståndsriksdagens protokoll (snabbt). Ståndet står i referensen."""
+    ut = sok(monster, max_poster=max_poster, korpus=RIKSDAG)
+    for t in ut:
+        stand = STAND.get(t.extra["korpus"], t.extra["korpus"])
+        t.titel = f"Ståndsriksdagens protokoll, {stand} {t.datum[:4]}"
+        t.referens = f"Korp {t.extra['korpus']}, {t.datum[:4]}"
+        t.arkivplats = "Ståndsriksdagens protokoll (Språkbanken Text)"
     return ut
