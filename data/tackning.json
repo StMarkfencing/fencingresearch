@@ -22,5 +22,13 @@
   "traffar": 11,
   "fynd": 5,
   "anteckning": "Riksregistraturet 1695 till 1700: Livregementet, Rehnskiöld, Strömberg, Ribbing, Ascheberg, Printzsköld. Reglementet 1695 inte funnet digitalt. Rapport r-2026-12-25-auto-kedja-arme-faktvarjor."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "riksdag x mastare",
+  "traffar": 43,
+  "fynd": 5,
+  "anteckning": "Moderna ord gav 8 kända. Tidens stavningar gav Porath 1762 (prinsarnas lärare) och Schwerin 1727. Kedjan: domarna 1756 (KB) och pagernas examen 1754 (Nedre borgrätten). data.riksdagen.se är spärrad från molnet. Rapport r-2026-12-25-auto-svep-riksdag-mastare."
  }
 ]

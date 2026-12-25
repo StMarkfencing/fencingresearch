@@ -29,6 +29,8 @@ teman:
     # men "fechtmei*" ger 6 (prövat 2026-12-24). Använd korta stammar i tidens stavning.
     kallord:
       riksarkivet: ["fechtm", "fechtmei", "fechtemest", "fächtm", "fächtem", "fäcktm", "fecktm", "voltigierm", "woltig"]
+      # riksdagsutgåvorna behåller tidens stavning (2026-12-25)
+      riksdag: ["fecktmäst*", "fäcktmäst*", "fechtmest*", "fächtmäst*", "exercitiem*"]
   uppvisning:
     fraga: "Offentliga fäktuppvisningar, prisfäktningar och Fechtschulen, också som nöje eller störning."
     sv: ["fäktarspel", "fächtspel", "fäkta om pris", "kämpaspel", "fäkteskola", "klopffäktare"]
