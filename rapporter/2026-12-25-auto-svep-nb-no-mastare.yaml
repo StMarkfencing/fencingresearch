@@ -21,8 +21,9 @@ rapporter:
     fäktmästare redan på 1760- och 1770-talen. I Åbo dyker Johan Bang upp som akademins fäktmästare 1764.
 
 
-    De norska och danska texterna är maskinlästa och inte kontrollerade på bild, eftersom bildservern www.nb.no är spärrad
-    för körningarna. Vicards fäktbok från 1765 och Lings fäktsal i Lund var redan kända.'
+    De norska och danska citaten lästes först som maskintext och är sedan kontrollerade mot bilderna på nb.no samma dag.
+    Några stavningar rättades då. Av Molbechs text om Ling är bara början läst på bild. Vicards fäktbok från 1765 och
+    Lings fäktsal i Lund var redan kända.'
   grupper:
   - rubrik: '1736: fältskären Baumgart sticker ihjäl en kanslist i Norrköping, och domarna väger in att han inte kunde
       fäkta'
@@ -98,8 +99,9 @@ rapporter:
       i mit Logis hos Hr. Kjøbmand N. C. Schou i Toldbodgaden. Christian Winster, kongl. Svensk Regiments-Auditeur.
 
 
-      9 juni 1807: [...] informeres, som og for dem, der ønskede Information i alle de til Fegtkunsten henhørende Brancher,
-      tiener følgende, at jeg er flyttet [?] til Hr. Sommer, hvor jeg nu har rummeligere Værelse. C. Winster.'
+      9 juni 1807: Saavel for de Herrer som af Undertegnede informeres som og for dem, der ønskede Information i alle
+      de til Fegtkunsten henhørende Brancher, tiener følgende, at jeg er flyttet til Hr. Sommer, hvor jeg nu har rummeligere
+      Værelse. C. Winster.'
     utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Christiania Intelligentssedler 12 maj 1807 s. 5, 15
       maj 1807 s. 6 och 9 juni 1807 s. 6.'
     kalla_info:
@@ -116,9 +118,8 @@ rapporter:
     hema: Nytt namn i arkivet och ett direkt band mellan svensk och norsk fäktning strax före Ling. Sökt 25 december
       2026 i Fyndarkivet, Wiktenauer (Vicard) och på webben. Winster gav inga träffar. Svenska tidningar 1790 till 1829
       söktes också, men ordet vinster dränker namnet.
-    kontroll: 'Belagt i maskinläst text i tre nummer, med samma namnform i alla. Maskinläst text, inte läst på bild:
-      bilderna på nb.no är spärrade för körningen. Uppenbara läsfel är rättade i citatet och osäkra ställen har [?].
-      Okontrollerat: att han verkligen var svensk auditör.'
+    kontroll: 'Belagt: alla tre annonserna är lästa på bild, med samma namnform. Okontrollerat: att han verkligen var
+      svensk auditör.'
     uppfoljning: Sök Winster (Vinster) som auditör i Krigskollegii rullor och i svenska statskalendrar omkring 1800.
     kalltyp: primar
   - rubrik: '1762 till 1775: fäktmästare vid den militära skolan i Christiania, le Clair och Paust, och en tysk mästare
@@ -129,20 +130,20 @@ rapporter:
     - 5529eceeaced1c3e
     - 4e28cc4d4981cea7
     citat: De, som maatte behage at lade sig informere i Fægtningen, kand fra Klokken 6 til 10 om Aftenen faae Information
-      i Huuset hos S[igvard?] Paust, Sprog- og Fegtmester ved den Mathematiske Skole.
-    oversattning: Den som vill få undervisning i fäktning kan få det mellan klockan 6 och 10 på kvällen i huset hos S.
+      i Huuset hos Sigvard Paust, Sprog- og Fegtmester ved den Mathematiske Skole.
+    oversattning: Den som vill få undervisning i fäktning kan få det mellan klockan 6 och 10 på kvällen i huset hos Sigvard
       Paust, språk- och fäktmästare vid den matematiska skolan.
     utdrag: '1762, enligt Hegermann 1796: En Danse- og Fegtmester le Clair antages med 50 Rd. aarlig Løn. Han skulde
       hver Løverdag, saavel Formiddag som Eftermiddag, underviise Skolarerne.
 
 
       6 juli 1774: Her til Staden er ankommen en Tydsk Fægtmester fra Kiøbenhavn; Liebhaverne behager at mælde sig i
-      Sr: Thomas Hanfells Gaard paa Hiørnet af Slotsgaden, hvor de kand bekomme Information efter De nyeste Regler, enten
+      Sr: Thomas Hansells Gaard paa Hiørnet af Slotsgaden, hvor de kand bekomme Information efter De nyeste Regler, enten
       i Deres logis eller hos ham.
 
 
       1 februari 1775: De, som maatte behage at lade sig informere i Fægtningen, kand fra Klokken 6 til 10 om Aftenen
-      faae Information i Huuset hos S[igvard?] Paust, Sprog- og Fegtmester ved den Mathematiske Skole.'
+      faae Information i Huuset hos Sigvard Paust, Sprog- og Fegtmester ved den Mathematiske Skole.'
     utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: D. Hegermann, Den norske militære mathematiske Skoles
       Historie (1796) s. 14; Norske Intelligenssedler 6 juli 1774 s. 4 och 1 februari 1775 s. 4.'
     kalla_info:
@@ -159,22 +160,21 @@ rapporter:
     forklaring: Visar att det gick att lära sig fäkta i Christiania både i officersskolan och privat, med tider och lön.
     hema: Nya namn i arkivet. Sökt 25 december 2026 i Fyndarkivet, Wiktenauer (Vicard) och på webben. Inget hittat om
       Paust eller le Clair som fäktmästare, men norsk litteratur om Krigsskolen är inte genomgången och kan nämna dem.
-    kontroll: 'Belagt i maskinläst text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
-      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Tolkning: att le Clair anställdes 1762, eftersom
-      texten följer på ett svar från maj det året. Pausts förnamn är oläsligt.'
+    kontroll: 'Belagt: läst på bild. Tolkning: att le Clair anställdes 1762, eftersom texten följer på ett svar från
+      maj det året.'
     uppfoljning: Sök den tyske mästarens namn i Köpenhamns Adresseavis våren 1774 och skolans räkenskaper.
     kalltyp: primar
   - rubrik: '1764: Johan Bang, kvartermästare vid Adelsfanan, är fäktmästare vid akademin i Åbo'
     vikt: 3
     traffar:
     - 8e86169cc3d94618
-    citat: Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning [?], Directeur og Organist. Hr. P. Renaut, fransk
-      Sprogmester. Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fegtmester.
-    oversattning: 'Språk- och exercitiemästare: musikern Carl Peter Lenning [?], direktör och organist. P. Renaut, fransk
+    citat: Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning, Directeur og Organist. Hr. P. Renaut, fransk Sprogmester.
+      Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fægtmester.
+    oversattning: 'Språk- och exercitiemästare: musikern Carl Peter Lenning, direktör och organist. P. Renaut, fransk
       språkmästare. Johan Bang, kvartermästare vid Adelsfanan, fäktmästare.'
     utdrag: Sidorna 38 till 41 återger Åbo akademis personal 1764 med hänvisning till Svenska Mercurius för juni 1764.
-      Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning [?], Directeur og Organist. Hr. P. Renaut, fransk Sprogmester.
-      Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fegtmester.
+      Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning, Directeur og Organist. Hr. P. Renaut, fransk Sprogmester.
+      Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fægtmester.
     utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Tale holden i Christiania den 4de Junii 1793, s. 40.'
     kalla_info:
       vad: Ett tryckt tal för ett norskt universitet, med Åbo som förebild
@@ -190,9 +190,7 @@ rapporter:
     forklaring: Fyller en lucka i raden av fäktmästare i Åbo.
     hema: Namnet fanns inte i Fyndarkivet. Sökt i Kubhist, KB:s tidningar, Riksarkivet och på webben utan fler belägg.
       Finländsk universitetslitteratur är inte genomgången.
-    kontroll: 'Belagt i maskinläst text i en senare återgivning. Maskinläst text, inte läst på bild: bilderna på nb.no
-      är spärrade för körningen. Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Okontrollerat: originalet
-      i Svenska Mercurius juni 1764.'
+    kontroll: 'Belagt i en senare återgivning, läst på bild. Okontrollerat: originalet i Svenska Mercurius juni 1764.'
     uppfoljning: Läs Svenska Mercurius juni 1764 och sök Bang i Åbo akademis konsistorieprotokoll.
     kalltyp: primar
   - rubrik: '1793 till 1821: tre fäktskolor annonseras i Bergen'
@@ -206,10 +204,10 @@ rapporter:
       Henrich Poulsen. August Poulsen.'
     oversattning: Vi undertecknade tänker hålla en fäktskola för dem som vill bli undervisade, och ber dem anmäla sig
       så snart som möjligt. Priset kommer vi överens om. Henrich Poulsen, August Poulsen.
-    utdrag: '19 oktober 1793: som agter at lade sig udi Fægtning informere af honette Mands Personer, behager paa forekommende
-      Mandag, og øvrige [?] Dage i Ugen [...] hos Brændeviinsbrænderen Ole [?] Lange paa Torvet sig at henvende, og med
-      mig at accordere. Samme Tid er min Kones Agt at giøre Begyndelse, og fremdeles at continuere med sine Fruentimmer-Informationer.
-      I. Louis Losch
+    utdrag: '19 oktober 1793: som agter at lade sig udi Fægtning informere af honette Mands Personer, behager paa førstkommende
+      Mandag, og øvrige Dage i Ugen, udi min Boepæl hos Brændeviinsbrænderen Hr. Lange paa Torvet sig at henvende, og
+      med mig at accordere. Samme Tid er min Kones Agt at giøre Begyndelse, og fremdeles at continuere med sine Fruentimmer-Informationer.
+      J. Louis Losch
 
 
       11 juni 1808: Da vi Undertegnede agte at holde en Fegteskole for dem, som heri maatte ønske sig informerede; saa
@@ -219,7 +217,7 @@ rapporter:
 
       6 oktober 1821: Da endeel unge Mennesker hersteds have ytret det Ønske at erholde Information i Fegtning, saa have
       Undertegnede bestemt at etablere en Fegteskole her i Byen, der vil tage sin Begyndelse fra næste Maaned af. [...]
-      Bergen den 4de October 1821. F. Ø. [?] Lambrecht. D. [?] Hundere.'
+      Bergen den 4de October 1821. F. E. [?] Lambrecht. D. [?] Hundere.'
     utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Bergens Adressecontoirs Efterretninger 19 oktober 1793
       s. 4, 11 juni 1808 s. 6 och 6 oktober 1821 s. 5.'
     kalla_info:
@@ -236,9 +234,7 @@ rapporter:
       hade bett om det.'
     forklaring: Visar hur en handelsstad utan universitet fick fäktundervisning.
     hema: Namnen fanns inte i Fyndarkivet. Ingen riktad sökning i norsk lokalhistoria är gjord.
-    kontroll: 'Belagt i maskinläst text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
-      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Tolkning: att August Poulsen och August Paulson
-      är samma man.'
+    kontroll: 'Belagt: läst på bild. Tolkning: att August Poulsen och August Paulson är samma man.'
     uppfoljning: Sök fler annonser i Bergen, Trondheim och Christiania med orden Information i Fægtning.
     kalltyp: primar
   - rubrik: 'Holberg minns: fäktmästaren i Köpenhamn var lika ansedd som en professor'
@@ -274,8 +270,7 @@ rapporter:
     forklaring: 'En samtida förklaring till fäktmästarnas nedgång: när duellen försvann, försvann eleverna.'
     hema: Holbergs brev är välkända i litteraturhistorien. Om HEMA-litteraturen har använt stället är inte kontrollerat.
       Det fanns inte i Fyndarkivet.
-    kontroll: 'Belagt i maskinläst tysk text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
-      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Okontrollerat: det danska originalet och dess
+    kontroll: 'Belagt i den tyska utgåvan, läst på bild (s. 38 och 39). Okontrollerat: det danska originalet och dess
       nummer.'
     uppfoljning: Hitta brevet i den danska utgåvan av Epistler och citera originalet.
     kalltyp: primar
@@ -295,14 +290,15 @@ rapporter:
     forklaring: Universitetets gamla hus i Lund hade blivit fäktsal. Elever på sju till arton år övade, undervisningen
       var privat och betald, och Ling undervisade även i Malmö på somrarna.
     hema: Ling är mycket väl känd och boken fritt tillgänglig. Räkna detta som bakgrund.
-    kontroll: Belagt i maskinläst text på nb.no. Början av stycket stämmer med Runebergs text. Inte läst på bild.
+    kontroll: Belagt i maskinläst text på nb.no. Början av stycket stämmer med Runebergs text. Bara början av citatet
+      är läst på bild.
     uppfoljning: ''
     kalltyp: primar
   - rubrik: '1765: Vicards danska fäktbok, redan känd och översatt'
     vikt: 2
     traffar:
     - 87f6bcec32861046
-    citat: Vicard (I. P. [?]) Var 1765 kongelig Fægtemester ved Søcadetacademiet. Lectioner udi Fægtekonsten. Kjøbh.
+    citat: Vicard (J*** P***) Var 1765 kongelig Fægtemester ved Søcadetacademiet. Lectioner udi Fægtekonsten. Kjøbh.
       1765.
     oversattning: Vicard var 1765 kunglig fäktmästare vid Sjökadettakademin. Lektioner i fäktkonsten, Köpenhamn 1765.
     kalla_info:
@@ -314,6 +310,6 @@ rapporter:
     hema: 'Känd: Reinier van Noort har översatt Vicard 1765, von Wintzlebens Fegte-kunst 1756 och de Badas Fäcktare-konsten
       (Lund 1733 till 1742) i Scandinavian Smallsword. De Bada finns i arkivet som fäktmästare i Åbo och Lund och som
       de Marets efterträdare, så boken bör läsas ihop med det spåret.'
-    kontroll: Belagt i maskinläst text. Innehållet i van Noorts bok bygger på förlagets beskrivning, boken är inte läst.
+    kontroll: 'Belagt: läst på bild. Innehållet i van Noorts bok bygger på förlagets beskrivning, boken är inte läst.'
     uppfoljning: Ta reda på var de Badas text finns.
     kalltyp: primar
