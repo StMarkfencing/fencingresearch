@@ -51,7 +51,8 @@ teman:
     fr: ["leçons d'armes", "apprendre à tirer des armes", "fleurets"]
     da: ["lære at fægte", "fægteskolen", "fægtekunst"]
     kallord:
-      riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "rapper", "fächtewärj"]
+      # "florett" ger mest florettband (tyg) i Svea hovrätts räkningar, men riksregistraturets träffar är övningsvapen (2026-12-25)
+      riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "florett", "rapper", "fächtw", "fäktwär", "fäcktwär"]
   bocker:
     fraga: "Fäktböcker och fäkthandskrifter i bouppteckningar, auktionskataloger, boklistor och biblioteksförteckningar."
     sv: ["fäktbok", "fäktebok", "fächtebok", "konsten att fäkta", "fäktarekonst"]
