@@ -89,7 +89,7 @@ Automatiska källor (`-k`):
 | `mdz` | Bayerische Staatsbibliothek, OCR-fulltext | Flera ord = något av dem; `+ord +ord` för och, "fras". Ger bildutsnitt. |
 | `europeana` | Europeiska museer och bibliotek | Mest bilder; årtalsfiltret utesluter poster utan år. |
 | `nb-no` | Norges nasjonalbibliotek, fulltext i böcker och tidningar | Danska och norska stavningar, även böjda former (fegtemesteren). Inga jokertecken. Hitta stället med `nbno.sidtext(id, sida)` och läs citatet på bild: `https://www.nb.no/services/image/resolver/<sid-URN>/pct:x,y,w,h/1000,/0/default.jpg`, med procent räknade ur ALTO-sidans WIDTH och HEIGHT. |
-| `google-books` | Fulltext i alla skannade böcker, även de som bara visas som utdrag | Kräver API-nyckel, annars svar 429. Inga jokertecken: skriv hela stavningar och fraser. Årtalet är den skannade bokens. |
+| `google-books` | Fulltext i alla skannade böcker, även de som bara visas som utdrag | Nyckeln är inlagd i miljön (25 dec 2026). Söks före 1931 tas bara böcker med fri fulltext, och före 1801 läggs ord i tidens stavning till av sig själva (vnd, seyn). Utdraget är OCR: läs sidan på bild innan något kallas belagt, för de flesta gamla tyska tryck finns samma bok i MDZ. Inga jokertecken: skriv hela stavningar och fraser. Årtalet är den skannade bokens. |
 | `archive-org` | Internet Archives katalog | Titel, ämne, beskrivning. Fulltext i en bok: WebFetch på `archive.org/stream/<id>/<id>_djvu.txt`. |
 | `archive-org-text` | Fulltext i alla böcker på archive.org | Inofficiell tjänst; svarade med fel 2026-12-24 och är därför inte prövad med riktiga svar. |
 | `libris`, `ksamsok` | Bibliotek, museer | Libris är lågprio (modern litteratur). |
