@@ -15,6 +15,7 @@ kallor:
   google-books:      {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1700], [1701, 1800], [1801, 1930]]}
   archive-org-text:  {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1800], [1801, 1930]]}
   archive-org:       {sprak: [de, la, fr], jokertecken: true, perioder: [[1450, 1800]]}
+  nb-no:             {sprak: [da], jokertecken: false, perioder: [[1500, 1750], [1751, 1814], [1815, 1850]]}
   europeana:         {sprak: [sv, de, fr, da], jokertecken: true, perioder: [[1400, 1800]]}
   ksamsok:           {sprak: [sv], jokertecken: true, perioder: [[1200, 1850]]}
 

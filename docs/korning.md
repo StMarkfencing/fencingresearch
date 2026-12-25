@@ -88,6 +88,7 @@ Automatiska källor (`-k`):
 | `kubhist` | Svenska tidningar 1645 till 1829 (Språkbanken Kubhist 2), med de 1700-talsnummer som `kb-tidningar` saknar | Tål OCR-fel (ä, ck). `fäktm*` ger mest; välj bort "aktmästare" (vaktmästare). `kubhist.sidbild()` ger IIIF-adressen till sidan: läs alltid på bild, OCR:en är dålig. |
 | `mdz` | Bayerische Staatsbibliothek, OCR-fulltext | Flera ord = något av dem; `+ord +ord` för och, "fras". Ger bildutsnitt. |
 | `europeana` | Europeiska museer och bibliotek | Mest bilder; årtalsfiltret utesluter poster utan år. |
+| `nb-no` | Norges nasjonalbibliotek, fulltext i böcker och tidningar | Danska och norska stavningar. Inga jokertecken. |
 | `google-books` | Fulltext i alla skannade böcker, även de som bara visas som utdrag | Kräver API-nyckel, annars svar 429. Inga jokertecken: skriv hela stavningar och fraser. Årtalet är den skannade bokens. |
 | `archive-org` | Internet Archives katalog | Titel, ämne, beskrivning. Fulltext i en bok: WebFetch på `archive.org/stream/<id>/<id>_djvu.txt`. |
 | `archive-org-text` | Fulltext i alla böcker på archive.org | Inofficiell tjänst; svarade med fel 2026-12-24 och är därför inte prövad med riktiga svar. |

@@ -20,7 +20,7 @@ KORT = {
     "riksarkivet": "Riksarkivet", "korp": "Språkbanken Korp",
     "libris": "Libris", "ksamsok": "K-samsök",
     "riksdag": "Ståndsriksdagens protokoll", "kb-tidningar": "KB, Svenska dagstidningar",
-    "kubhist": "KB, Svenska dagstidningar", "europeana": "Europeana", "mdz": "MDZ, Bayerische Staatsbibliothek", "alvin": "Alvin",
+    "kubhist": "KB, Svenska dagstidningar", "europeana": "Europeana", "mdz": "MDZ, Bayerische Staatsbibliothek", "alvin": "Alvin", "nb-no": "Nasjonalbiblioteket, Oslo",
     "google-books": "Google Books", "archive-org": "Internet Archive", "archive-org-text": "Internet Archive, fulltext",
 }
 
