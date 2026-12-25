@@ -26,7 +26,7 @@ teman:
     de: ["Fechtmeister", "Schirmmeister", "Fechtlehrer", "Fechtmeister in Stockholm", "schwedischer Fechtmeister", "Vorfechter", "Voltigiermeister"]
     la: ["magister digladiandi", "magister artis gladiatoriae", "exercitiorum magister", "academiae lanista"]
     fr: ["maître d'armes", "maître en fait d'armes", "maître d'escrime", "prévôt de salle"]
-    da: ["fægtemester", "fegtemester", "fechtemester"]
+    da: ["fægtemester", "fegtemester", "fegtmester", "fægtmester", "fegtemesteren"]  # "fechtemester" gav 0 (2026-12-25)
     # kallord: extra ord för en enda källa. Riksarkivets index är stammat, så "Fechtmeister*" ger 0 träffar
     # men "fechtmei*" ger 6 (prövat 2026-12-24). Använd korta stammar i tidens stavning.
     kallord:
@@ -55,7 +55,7 @@ teman:
     de: ["Fechtboden", "Fechten gelernt", "Fechtdegen", "Rappier und Dolch", "Fechthandschuh", "Tanzen und Fechten"]
     la: ["ars gladiatoria", "arte digladiatoria", "exercitia equestria et gladiatoria"]
     fr: ["leçons d'armes", "apprendre à tirer des armes", "fleurets"]
-    da: ["lære at fægte", "fægteskolen", "fægtekunst"]
+    da: ["lære at fægte", "fægteskolen", "fægtekunst", "fegtekonst", "fægtesal", "fægtning information", "fegtning information"]  # tidens annonser: "Information i Fægtning"
     kallord:
       # "florett" ger mest florettband (tyg) i Svea hovrätts räkningar, men riksregistraturets träffar är övningsvapen (2026-12-25)
       riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "florett", "rapper", "fächtw", "fäktwär", "fäcktwär"]

@@ -54,5 +54,13 @@
   "traffar": 137,
   "fynd": 0,
   "anteckning": "Gjort i samma varv som kb-tidningar x mastare, till och med 1819. Fynden är räknade där."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "nb-no x mastare",
+  "traffar": 78,
+  "fynd": 8,
+  "anteckning": "Norska annonser gav mest: Information i Fægtning. Åbo 1764, Christiania 1762 till 1807, Bergen 1793 till 1821. Bilderna på www.nb.no är spärrade, bara ALTO-text läst. Kedjan gav Baumgart och Ehrenspetz 1736 i Göta hovrätt. google-books (429) och archive.org-fulltext hoppades över. Rapport r-2026-12-25-auto-svep-nb-no-mastare."
  }
 ]

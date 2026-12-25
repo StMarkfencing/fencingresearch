@@ -1,0 +1,319 @@
+rapporter:
+- id: r-2026-12-25-auto-svep-nb-no-mastare
+  titel: 'Självgående varv: fäktmästare i Norge och Danmark 1762 till 1821 och ett dråpmål i Norrköping 1736'
+  typ: sokning
+  kalla: auto-20261225-17
+  bevakningar:
+  - faktmastare-fore-1800
+  - holmgang-envig
+  - exercitier-universitet
+  datum: '2026-12-25'
+  syfte: Fäktmästare i danska och norska tryck 1500 till 1850, med band till Sverige.
+  sammanfattning: 'Inga äldre fäktgillen eller okända fäktböcker, men flera nya namn. Varvet sökte danska och norska
+    böcker och tidningar i Norges nationalbibliotek 1500 till 1850 och följde sedan ett sidospår till Göta hovrätt.
+
+
+    Det viktigaste fyndet är svenskt. När en fältskär 1736 stack ihjäl en kanslist i Norrköping resonerade en av hovrättens
+    domare om sticket kom i paraden eller i stöten, och tog hänsyn till att mannen inte kunde fäkta. Det är läst på bild.
+
+
+    I Christiania undervisade den svenske regementsauditören Christian Winster i fäktning 1807. Officersskolan där hade
+    fäktmästare redan på 1760- och 1770-talen. I Åbo dyker Johan Bang upp som akademins fäktmästare 1764.
+
+
+    De norska och danska texterna är maskinlästa och inte kontrollerade på bild, eftersom bildservern www.nb.no är spärrad
+    för körningarna. Vicards fäktbok från 1765 och Lings fäktsal i Lund var redan kända.'
+  grupper:
+  - rubrik: '1736: fältskären Baumgart sticker ihjäl en kanslist i Norrköping, och domarna väger in att han inte kunde
+      fäkta'
+    vikt: 4
+    traffar:
+    - 154e4be549c65c44
+    - 741d20004cfbc96a
+    - cff2e957418d0c76
+    - 15577b2e1b54fdf3
+    - 8bec930eff6beaa5
+    - 853f5b49c0ab99b0
+    - 582881cc16f517d1
+    - e28ce9ab09a9a92e
+    - 5aadc263206e95d9
+    citat: hwarwid ock mörcker förefaller huruwida dödsstygnet, som påfölgt, skiedt af Ehrenspets egit trängande på Baumgarts
+      wärja i paraden eller utstötandet, alldenstund Baumgart i fäcktare Konsten ock okunnig är
+    oversattning: Därvid är det också oklart om det dödande stick som följde kom av att Ehrenspetz själv trängde på mot
+      Baumgarts värja när denne parerade eller stötte, eftersom Baumgart också är okunnig i fäktarkonsten.
+    utdrag: 'Assessor Linnerhielms votum, 10 februari 1737, s. 812 till 814: "[...] enär han i slagsmålet blefwit inwefwad
+      [?] han förswarswis stödjande sig emot huswäggen parerat, ock undanfördt, till sit lifs bewarande, Ehrenspetz Hirschfångare,
+      hwarmed han honom ataquerat, och jemwäl warnat Ehrenspets under sielfwa slagsmålet, att han intet skulle gå honom
+      uppå lifwet, dragit sig undan in åt portskiuhlet [...] hwarwid ock mörcker förefaller huruwida dödsstygnet, som
+      påfölgt, skiedt af Ehrenspets egit trängande på Baumgarts wärja i paraden eller utstötandet, alldenstund Baumgart
+      i fäcktare Konsten ock okunnig är, samt Doctoren Hassel med sitt intygande styrcker owissheeten"'
+    utdrag_kalla: Göta hovrätt, Brottmålsprotokoll, Fiskalens division, A II/20, bild 40005352_00414 och 00415. Läst
+      på bild.
+    kalla_info:
+      vad: Hovrättens protokoll med varje domares skriftliga mening, samt en efterlysning från landshövdingen i Gävleborg
+      nar: Efterlysningen 14 januari 1736, protokollen 8 och 10 februari samt 26 mars 1737
+      vem: Göta hovrätt. Det citerade är assessor Olof Linnerhielms mening. Efterlysningen är undertecknad Carl Gustaf
+        Bielcke.
+      var: 'Landsarkivet i Vadstena, SE/VaLA/03825/01/A II/20, bild 40005352_00407 till 00422 och 00470. Efterlysningen:
+        Landsarkivet i Östersund, SE/ÖLA/10867/VOL./44, bild 40010331_00181.'
+    kontext: 'Den 7 januari 1736 var regementsfältskären Liborius Baumgart och extra ordinarie kanslisten Peter Ehrenspetz
+      gäster hos borgmästare Ekebom i Norrköping. Ehrenspetz kallade enligt Linnerhielm Baumgart för Bacchus och stenhuggare,
+      bet av en tobakspipa och spottade på honom och hånade honom på franska. De gick ut. Där anföll Ehrenspetz med hirschfångare,
+      ett kort jaktblankvapen, och Baumgart hade värja.
+
+
+      Domarna beskriver striden så noga att den går att följa. Baumgart stod med ryggen mot husväggen, parerade och förde
+      undan vapnet, ropade att den andre skulle hålla sig från livet och drog sig bakåt mot porten. Ehrenspetz trängde
+      på och fick ett stick som han dog av.
+
+
+      Rådstugurätten i Norrköping dömde Baumgart till döden. Han hade flytt, efterlystes som omkring femtio år med ett
+      ärr över munnen, och kom tillbaka på kunglig lejd. Efter Kungl. Maj:ts brev den 16 mars 1737 slapp han med böter,
+      förlikning och en söndags kyrkoplikt.'
+    forklaring: Ett dråpmål där en domare frågar sig om det dödande sticket var en avsiktlig stöt eller om motståndaren
+      sprang på klingan medan den andre parerade. Bristande fäktkunskap används som skäl för att det var ett olycksfall.
+    hema: Orden paraden och utstötandet i en domstol visar att fäkttermerna var begripliga utanför fäktsalen. Målet är
+      också ett ovanligt tydligt exempel på värja mot kort huggvapen. Sökt i Fyndarkivet och på webben 25 december 2026
+      utan att hitta målet beskrivet. Collstedts avhandling om dueller (Duellanten och rättvisan) är inte genomsökt.
+    kontroll: 'Belagt: citatet, brottets datum, rådstugurättens dom och det slutliga straffet är lästa på bild. Tolkning:
+      att meningen betyder att okunskapen talar för olyckshändelse. Ordet inwefwad är svårläst. Okontrollerat: övriga
+      domares meningar är bara delvis lästa på bild, och kämnärsrättens vittnesförhör är inte uppsökta.'
+    uppfoljning: Läs alla vota (bild 00407 till 00422) och sök kämnärsrättens förhör i Norrköping januari 1736 samt doktor
+      Hassels intyg.
+    kalltyp: primar
+  - rubrik: '1807: den svenske regementsauditören Christian Winster ger fäktlektioner i Christiania'
+    vikt: 4
+    traffar:
+    - 9b412d1774dafc86
+    - 053bf772b826950d
+    - 1f91729f57c65ff5
+    citat: Undertegnede, forsynet med de største Mesteres Beviis om Duelighed, saavel i den theoretiske som practiske
+      Fegtekonst, med alle dertil hørende Brancher, tilbyder sin Tieneste med Information, mod billig Overeenskommelse;
+      i mit Logis hos Hr. Kjøbmand N. C. Schou i Toldbodgaden. Christian Winster, kongl. Svensk Regiments-Auditeur.
+    oversattning: Undertecknad, försedd med de största mästares intyg om skicklighet i såväl den teoretiska som den praktiska
+      fäktkonsten med alla dess grenar, erbjuder undervisning mot en rimlig överenskommelse, i min bostad hos köpman
+      N. C. Schou på Toldbodgaden. Christian Winster, kunglig svensk regementsauditör.
+    utdrag: '12 maj 1807: Undertegnede, forsynet med de største Mesteres Beviis om Duelighed, saavel i den theoretiske
+      som practiske Fegtekonst, med alle dertil hørende Brancher, tilbyder sin Tieneste med Information, mod billig Overeenskommelse;
+      i mit Logis hos Hr. Kjøbmand N. C. Schou i Toldbodgaden. Christian Winster, kongl. Svensk Regiments-Auditeur.
+
+
+      9 juni 1807: [...] informeres, som og for dem, der ønskede Information i alle de til Fegtkunsten henhørende Brancher,
+      tiener følgende, at jeg er flyttet [?] til Hr. Sommer, hvor jeg nu har rummeligere Værelse. C. Winster.'
+    utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Christiania Intelligentssedler 12 maj 1807 s. 5, 15
+      maj 1807 s. 6 och 9 juni 1807 s. 6.'
+    kalla_info:
+      vad: Tre annonser i en stadstidning
+      nar: 12 maj, 15 maj och 9 juni 1807
+      vem: Christian Winster själv
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Christiania Intelligentssedler'
+    kontext: 'Winster säger sig vara svensk regementsauditör, alltså jurist vid ett regemente, och ha intyg från "de
+      största mästare". Samma annons kom två gånger. I juni hade han flyttat till rymligare rum hos herr Sommer.
+
+
+      Vem han hade lärt sig av och varför han var i Norge framgår inte.'
+    forklaring: En svensk militärjurist försörjer sig på fäktlektioner i Norge våren 1807.
+    hema: Nytt namn i arkivet och ett direkt band mellan svensk och norsk fäktning strax före Ling. Sökt 25 december
+      2026 i Fyndarkivet, Wiktenauer (Vicard) och på webben. Winster gav inga träffar. Svenska tidningar 1790 till 1829
+      söktes också, men ordet vinster dränker namnet.
+    kontroll: 'Belagt i maskinläst text i tre nummer, med samma namnform i alla. Maskinläst text, inte läst på bild:
+      bilderna på nb.no är spärrade för körningen. Uppenbara läsfel är rättade i citatet och osäkra ställen har [?].
+      Okontrollerat: att han verkligen var svensk auditör.'
+    uppfoljning: Sök Winster (Vinster) som auditör i Krigskollegii rullor och i svenska statskalendrar omkring 1800.
+    kalltyp: primar
+  - rubrik: '1762 till 1775: fäktmästare vid den militära skolan i Christiania, le Clair och Paust, och en tysk mästare
+      från Köpenhamn'
+    vikt: 4
+    traffar:
+    - db3e767dd3531f25
+    - 5529eceeaced1c3e
+    - 4e28cc4d4981cea7
+    citat: De, som maatte behage at lade sig informere i Fægtningen, kand fra Klokken 6 til 10 om Aftenen faae Information
+      i Huuset hos S[igvard?] Paust, Sprog- og Fegtmester ved den Mathematiske Skole.
+    oversattning: Den som vill få undervisning i fäktning kan få det mellan klockan 6 och 10 på kvällen i huset hos S.
+      Paust, språk- och fäktmästare vid den matematiska skolan.
+    utdrag: '1762, enligt Hegermann 1796: En Danse- og Fegtmester le Clair antages med 50 Rd. aarlig Løn. Han skulde
+      hver Løverdag, saavel Formiddag som Eftermiddag, underviise Skolarerne.
+
+
+      6 juli 1774: Her til Staden er ankommen en Tydsk Fægtmester fra Kiøbenhavn; Liebhaverne behager at mælde sig i
+      Sr: Thomas Hanfells Gaard paa Hiørnet af Slotsgaden, hvor de kand bekomme Information efter De nyeste Regler, enten
+      i Deres logis eller hos ham.
+
+
+      1 februari 1775: De, som maatte behage at lade sig informere i Fægtningen, kand fra Klokken 6 til 10 om Aftenen
+      faae Information i Huuset hos S[igvard?] Paust, Sprog- og Fegtmester ved den Mathematiske Skole.'
+    utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: D. Hegermann, Den norske militære mathematiske Skoles
+      Historie (1796) s. 14; Norske Intelligenssedler 6 juli 1774 s. 4 och 1 februari 1775 s. 4.'
+    kalla_info:
+      vad: En skolhistorik skriven av en officer vid skolan och två tidningsannonser
+      nar: Boken trycktes 1796 och gäller 1762. Annonserna är från 6 juli 1774 och 1 februari 1775.
+      vem: Kapten D. Hegermann, en okänd annonsör 1774 och språk- och fäktmästaren Paust 1775
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: digibok_2009022410002 och Norske Intelligenssedler'
+    kontext: 'Den militära matematiska skolan i Christiania utbildade officerare. Le Clair anställdes som dans- och fäktmästare
+      för 50 riksdaler om året och undervisade hela lördagen, förmiddag och eftermiddag.
+
+
+      Tolv år senare annonserade en tysk fäktmästare från Köpenhamn undervisning "efter de nyaste reglerna", hemma hos
+      eleven eller hos sig. Vintern därpå tog skolans egen mästare Paust emot privatelever om kvällarna.'
+    forklaring: Visar att det gick att lära sig fäkta i Christiania både i officersskolan och privat, med tider och lön.
+    hema: Nya namn i arkivet. Sökt 25 december 2026 i Fyndarkivet, Wiktenauer (Vicard) och på webben. Inget hittat om
+      Paust eller le Clair som fäktmästare, men norsk litteratur om Krigsskolen är inte genomgången och kan nämna dem.
+    kontroll: 'Belagt i maskinläst text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
+      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Tolkning: att le Clair anställdes 1762, eftersom
+      texten följer på ett svar från maj det året. Pausts förnamn är oläsligt.'
+    uppfoljning: Sök den tyske mästarens namn i Köpenhamns Adresseavis våren 1774 och skolans räkenskaper.
+    kalltyp: primar
+  - rubrik: '1764: Johan Bang, kvartermästare vid Adelsfanan, är fäktmästare vid akademin i Åbo'
+    vikt: 3
+    traffar:
+    - 8e86169cc3d94618
+    citat: Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning [?], Directeur og Organist. Hr. P. Renaut, fransk
+      Sprogmester. Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fegtmester.
+    oversattning: 'Språk- och exercitiemästare: musikern Carl Peter Lenning [?], direktör och organist. P. Renaut, fransk
+      språkmästare. Johan Bang, kvartermästare vid Adelsfanan, fäktmästare.'
+    utdrag: Sidorna 38 till 41 återger Åbo akademis personal 1764 med hänvisning till Svenska Mercurius för juni 1764.
+      Sprog- og Exercizmestere. Musikus Hr. Carl Peter Lenning [?], Directeur og Organist. Hr. P. Renaut, fransk Sprogmester.
+      Hr. Johan Bang, Qvarteermester ved Adelsfanen, Fegtmester.
+    utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Tale holden i Christiania den 4de Junii 1793, s. 40.'
+    kalla_info:
+      vad: Ett tryckt tal för ett norskt universitet, med Åbo som förebild
+      nar: Tryckt 1793, uppgiften gäller 1764
+      vem: Talaren framgår inte av de sidor som lästs. Uppgiften är hämtad ur Svenska Mercurius.
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: digibok_2009030313005, s. 40'
+    kontext: 'Talaren ville visa att ett litet universitet var möjligt i Norge och tog Åbo som exempel. Därför trycktes
+      hela personallistan, även fäktmästaren.
+
+
+      Bang hade samtidigt en militär tjänst vid Adelsfanan. I arkivet finns de Bada i Åbo före 1733 och exercitiemästaren
+      Maas, död där 1776.'
+    forklaring: Fyller en lucka i raden av fäktmästare i Åbo.
+    hema: Namnet fanns inte i Fyndarkivet. Sökt i Kubhist, KB:s tidningar, Riksarkivet och på webben utan fler belägg.
+      Finländsk universitetslitteratur är inte genomgången.
+    kontroll: 'Belagt i maskinläst text i en senare återgivning. Maskinläst text, inte läst på bild: bilderna på nb.no
+      är spärrade för körningen. Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Okontrollerat: originalet
+      i Svenska Mercurius juni 1764.'
+    uppfoljning: Läs Svenska Mercurius juni 1764 och sök Bang i Åbo akademis konsistorieprotokoll.
+    kalltyp: primar
+  - rubrik: '1793 till 1821: tre fäktskolor annonseras i Bergen'
+    vikt: 3
+    traffar:
+    - e7da4cf78f5d7abf
+    - 64213d0a71ff2692
+    - 2ef6d453c8dde5c6
+    citat: 'Da vi Undertegnede agte at holde en Fegteskole for dem, som heri maatte ønske sig informerede; saa ønske
+      vi: at de, der i samme ville lade sig informere, jo før jo heller ville melde sig. Prisen bliver nærmere at accordere.
+      Henrich Poulsen. August Poulsen.'
+    oversattning: Vi undertecknade tänker hålla en fäktskola för dem som vill bli undervisade, och ber dem anmäla sig
+      så snart som möjligt. Priset kommer vi överens om. Henrich Poulsen, August Poulsen.
+    utdrag: '19 oktober 1793: som agter at lade sig udi Fægtning informere af honette Mands Personer, behager paa forekommende
+      Mandag, og øvrige [?] Dage i Ugen [...] hos Brændeviinsbrænderen Ole [?] Lange paa Torvet sig at henvende, og med
+      mig at accordere. Samme Tid er min Kones Agt at giøre Begyndelse, og fremdeles at continuere med sine Fruentimmer-Informationer.
+      I. Louis Losch
+
+
+      11 juni 1808: Da vi Undertegnede agte at holde en Fegteskole for dem, som heri maatte ønske sig informerede; saa
+      ønske vi: at de, der i samme ville lade sig informere, jo før jo heller ville melde sig. Prisen bliver nærmere
+      at accordere. Henrich Poulsen. August Poulsen.
+
+
+      6 oktober 1821: Da endeel unge Mennesker hersteds have ytret det Ønske at erholde Information i Fegtning, saa have
+      Undertegnede bestemt at etablere en Fegteskole her i Byen, der vil tage sin Begyndelse fra næste Maaned af. [...]
+      Bergen den 4de October 1821. F. Ø. [?] Lambrecht. D. [?] Hundere.'
+    utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Bergens Adressecontoirs Efterretninger 19 oktober 1793
+      s. 4, 11 juni 1808 s. 6 och 6 oktober 1821 s. 5.'
+    kalla_info:
+      vad: Annonser i stadens tidning
+      nar: 19 oktober 1793, 11 juni 1808 och 6 oktober 1821
+      vem: Louis Losch, Henrich och August Poulsen samt Lambrecht och Hundere
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Bergens Adressecontoirs Efterretninger'
+    kontext: 'Losch undervisade män i fäktning medan hans hustru hade kvinnliga elever. Vad hon lärde ut står inte i
+      den del som gått att läsa.
+
+
+      Bröderna eller släktingarna Poulsen öppnade fäktskola 1808. I augusti samma år annonserade August Paulson dans
+      för vuxna och barn, och fäktning vid sidan av. År 1821 startade två män en fäktskola för att ungdomar i staden
+      hade bett om det.'
+    forklaring: Visar hur en handelsstad utan universitet fick fäktundervisning.
+    hema: Namnen fanns inte i Fyndarkivet. Ingen riktad sökning i norsk lokalhistoria är gjord.
+    kontroll: 'Belagt i maskinläst text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
+      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Tolkning: att August Poulsen och August Paulson
+      är samma man.'
+    uppfoljning: Sök fler annonser i Bergen, Trondheim och Christiania med orden Information i Fægtning.
+    kalltyp: primar
+  - rubrik: 'Holberg minns: fäktmästaren i Köpenhamn var lika ansedd som en professor'
+    vikt: 3
+    traffar:
+    - ec3326dd740ac0a0
+    citat: 'Vor vierzig Jahren war ein Fechtmeister bey hiesiger hohen Schule in eben einem so grossen Ansehen als ein
+      Professor; zum wenigsten hatte er unter unsern Studenten eben so viele, wo nicht mehrere Schüler: Denn ein Student
+      aus Norwegen, welcher die Fechtschule in Copenhagen nicht besuchet, ward als ein Mensch angesehen, welcher seine
+      Zeit auf der Akademie sehr schlecht zugebracht hatte.'
+    oversattning: För fyrtio år sedan hade en fäktmästare vid högskolan här lika stort anseende som en professor. Åtminstone
+      hade han lika många elever bland våra studenter, om inte fler. En student från Norge som inte gått i fäktskolan
+      i Köpenhamn ansågs ha använt sin tid vid akademin mycket dåligt.
+    utdrag: 'Vor vierzig Jahren war ein Fechtmeister bey hiesiger hohen Schule in eben einem so grossen Ansehen als ein
+      Professor; zum wenigsten hatte er unter unsern Studenten eben so viele, wo nicht mehrere Schüler: Denn ein Student
+      aus Norwegen, welcher die Fechtschule in Copenhagen nicht besuchet, ward als ein Mensch angesehen, welcher seine
+      Zeit auf der Akademie sehr schlecht zugebracht hatte. [...] Die Uebungen in Fechten waren damals auch nothwendig.
+      Denn zu der Zeit hatten alle und jede, sowol Alte als Junge, die Gewohnheit, ausserhalb der Stadt mit einander
+      zu duelliren'
+    utdrag_kalla: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: Herrn Ludwigs Freyherrn von Holberg vermischte Briefe,
+      del 2 (1760), femte brevet.'
+    kalla_info:
+      vad: En essä i brevform, tysk översättning av Ludvig Holberg
+      nar: Tryckt 1760. En tysk utgåva finns från 1750 (inte jämförd). Holberg dog 1754.
+      vem: Ludvig Holberg, professor i Köpenhamn, född i Bergen
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: digibok_2013062726001'
+    kontext: 'Holberg träffar en gammal fäktmästare på gatan, fattig och illa klädd, och funderar över varför yrket förlorat
+      sitt värde. Hans svar är att duellerna gått ur modet. Förr var duellplatsen utanför stadsporten, vid Vogelstange,
+      mer känd än universitetets hörsal.
+
+
+      Texten är en skämtsam essä, men skriven av någon som själv kom som norsk student till Köpenhamn i början av 1700-talet.'
+    forklaring: 'En samtida förklaring till fäktmästarnas nedgång: när duellen försvann, försvann eleverna.'
+    hema: Holbergs brev är välkända i litteraturhistorien. Om HEMA-litteraturen har använt stället är inte kontrollerat.
+      Det fanns inte i Fyndarkivet.
+    kontroll: 'Belagt i maskinläst tysk text. Maskinläst text, inte läst på bild: bilderna på nb.no är spärrade för körningen.
+      Uppenbara läsfel är rättade i citatet och osäkra ställen har [?]. Okontrollerat: det danska originalet och dess
+      nummer.'
+    uppfoljning: Hitta brevet i den danska utgåvan av Epistler och citera originalet.
+    kalltyp: primar
+  - rubrik: '1812: Molbech besöker Lings fäktsal i Lund'
+    vikt: 2
+    traffar:
+    - 0d15e53f99fbcbdf
+    citat: Universitetets nærværende Fegtemester, Hr. Ling, har den Fortieneste, at være den første der har indført den
+      gymnastiske Konst i Sverrige, efter at have lagt sig efter den i Kiøbenhavn.
+    oversattning: Universitetets nuvarande fäktmästare, herr Ling, har förtjänsten att vara den förste som infört gymnastiken
+      i Sverige, efter att ha lärt sig den i Köpenhamn.
+    kalla_info:
+      vad: En dansk resebok i brevform
+      nar: Resan 1812, tryckt 1814
+      vem: Christian Molbech
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: digibok_2015061048108, s. 42 och 43. Även på runeberg.org/molbreve/1/0062.html.'
+    forklaring: Universitetets gamla hus i Lund hade blivit fäktsal. Elever på sju till arton år övade, undervisningen
+      var privat och betald, och Ling undervisade även i Malmö på somrarna.
+    hema: Ling är mycket väl känd och boken fritt tillgänglig. Räkna detta som bakgrund.
+    kontroll: Belagt i maskinläst text på nb.no. Början av stycket stämmer med Runebergs text. Inte läst på bild.
+    uppfoljning: ''
+    kalltyp: primar
+  - rubrik: '1765: Vicards danska fäktbok, redan känd och översatt'
+    vikt: 2
+    traffar:
+    - 87f6bcec32861046
+    citat: Vicard (I. P. [?]) Var 1765 kongelig Fægtemester ved Søcadetacademiet. Lectioner udi Fægtekonsten. Kjøbh.
+      1765.
+    oversattning: Vicard var 1765 kunglig fäktmästare vid Sjökadettakademin. Lektioner i fäktkonsten, Köpenhamn 1765.
+    kalla_info:
+      vad: Ett danskt författarlexikon
+      nar: Tryckt 1820, uppgiften gäller 1765
+      vem: Framgår inte av den lästa sidan
+      var: 'Nasjonalbiblioteket i Oslo, digitalt på nb.no: digibok_2021110528001'
+    forklaring: Lexikonet nämner en dansk fäktbok från 1765.
+    hema: 'Känd: Reinier van Noort har översatt Vicard 1765, von Wintzlebens Fegte-kunst 1756 och de Badas Fäcktare-konsten
+      (Lund 1733 till 1742) i Scandinavian Smallsword. De Bada finns i arkivet som fäktmästare i Åbo och Lund och som
+      de Marets efterträdare, så boken bör läsas ihop med det spåret.'
+    kontroll: Belagt i maskinläst text. Innehållet i van Noorts bok bygger på förlagets beskrivning, boken är inte läst.
+    uppfoljning: Ta reda på var de Badas text finns.
+    kalltyp: primar

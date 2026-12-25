@@ -5,11 +5,29 @@ Danmark-Norge före 1814. Citattecken ger fras. Ger textutdrag för de första t
 from __future__ import annotations
 
 import re
+import xml.etree.ElementTree as ET
 
 from . import Traff, hamta
 
 API = "https://api.nb.no/catalog/v1/items"
 NAMN = "nb-no"
+
+
+def sidtext(pid: str, sid: str) -> str:
+    """Hela sidans maskinlästa text (ALTO), ett textblock per stycke. Bilderna ligger på www.nb.no."""
+    rot = ET.fromstring(hamta(f"https://api.nb.no/catalog/v1/metadata/{pid}/altos/{sid}").content)
+    namn = lambda e: e.tag.rsplit("}", 1)[-1]
+    block = []
+    for b in rot.iter():
+        if namn(b) == "TextBlock":
+            rader = [" ".join(o.get("CONTENT", "") for o in r if namn(o) == "String") for r in b if namn(r) == "TextLine"]
+            block.append("\n".join(rader))
+    return "\n\n".join(block)
+
+
+def _runt_traffen(text: str, ordet: str, tecken: int = 350) -> str:
+    i = text.lower().find(ordet.lower())
+    return re.sub(r"\s+", " ", text[max(0, i - tecken):i + tecken]).strip() if i >= 0 else ""
 
 
 def _utdrag(pid: str, monster: str) -> tuple[str, str]:
@@ -20,7 +38,15 @@ def _utdrag(pid: str, monster: str) -> tuple[str, str]:
         return "", ""
     f = d.get("contentFragments") or []
     text = " … ".join(re.sub(r"</?em>", "*", x.get("text", "")).strip() for x in f)
-    return text, (f[0].get("pageid", "") if f else "")
+    sid = f[0].get("pageid", "") if f else ""
+    # Fragmenten är ofta bara själva ordet. Hämta då texten runt träffen ur sidans ALTO.
+    m = re.search(r"\*([^*]+)\*", text)
+    if sid and m and len(text) < 120:
+        try:
+            text = _runt_traffen(sidtext(pid, sid), m.group(1).strip()) or text
+        except Exception:  # verk utan öppen text svarar 401
+            pass
+    return text, sid
 
 
 def sok(monster: str, max_poster: int = 100, fran: int | None = None, till: int | None = None, **_) -> list[Traff]:
