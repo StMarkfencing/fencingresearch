@@ -85,6 +85,7 @@ Automatiska källor (`-k`):
 | `riksdag` | Ståndsriksdagens protokoll 1627–1865 | Snabb. Stavningar: fechtm\*, fächtm\*, fäktm\*, fechtschol\*, fäktskol\*. Registren ger namn och sidor. |
 | `korp` | Fornsvenska, 1700-talsbrev, dagböcker, Kubhist-tidningar till 1770 | Långsam med alla korpusar. |
 | `kb-tidningar` | KB:s tidningar och småtryck från 1645 (data.kb.se) | Jokertecken; årtal skickas till API:t. Bild på hela sidan i `bild_url`. |
+| `kubhist` | Svenska tidningar 1645 till 1829 (Språkbanken Kubhist 2), med de 1700-talsnummer som `kb-tidningar` saknar | Tål OCR-fel (ä, ck). `fäktm*` ger mest; välj bort "aktmästare" (vaktmästare). `kubhist.sidbild()` ger IIIF-adressen till sidan: läs alltid på bild, OCR:en är dålig. |
 | `mdz` | Bayerische Staatsbibliothek, OCR-fulltext | Flera ord = något av dem; `+ord +ord` för och, "fras". Ger bildutsnitt. |
 | `europeana` | Europeiska museer och bibliotek | Mest bilder; årtalsfiltret utesluter poster utan år. |
 | `google-books` | Fulltext i alla skannade böcker, även de som bara visas som utdrag | Kräver API-nyckel, annars svar 429. Inga jokertecken: skriv hela stavningar och fraser. Årtalet är den skannade bokens. |

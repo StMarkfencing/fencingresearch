@@ -1,0 +1,379 @@
+rapporter:
+- id: r-2026-12-25-auto-svep-tidningar-mastare
+  titel: 'Självgående varv: fäktsalar på kaffehus och kringresande fäktmästare i svenska tidningar 1740 till 1804'
+  typ: sokning
+  kalla: auto-20261225-15
+  bevakningar:
+  - faktmastare-fore-1800
+  - exercitier-universitet
+  datum: '2026-12-25'
+  syfte: Fäktmästare i svenska tidningar 1645 till 1850, sökta med tidens stavningar och lästa på bild.
+  sammanfattning: 'KB:s egen sökning gav bara tolv träffar, eftersom den saknar de flesta tidningar från 1700-talet.
+    Samma tidningar finns i Språkbankens korpus, och där gav sökningen 137 träffar, varav en del var vaktmästare.
+    Arton annonser och notiser är lästa på bild.
+
+
+    De viktigaste fynden visar att det gick att lära sig fäkta på kaffehus i Stockholm. Löjtnant von Helfenstein,
+    som just lämnat tjänsten som fäktmästare i Lund, höll fäktsal på kaffehuset Smyrna vid Skeppsbron 1745. På Lafonts
+    kaffehus vid Järntorget undervisade en fransk mästare 1755 och fransmannen Parloup 1764.
+
+
+    I Göteborg erbjöd Joseph de Provans 1804 undervisning med spadron. Nya namn i arkivet är också Louvot, Schutz
+    och Åbomästaren Mejer. Porath, Bille, Maes, Bequer och Helfenstein var redan kända.'
+  grupper:
+  - rubrik: '1740 och 1745: löjtnant von Helfenstein lär ut fäktning i Stockholm, till sist på kaffehuset Smyrna'
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - 8a165128a5f6bce8
+    - 632b037e795a13ed
+    - 39013d0ba03c09bb
+    citat: at wid Skepsbron uti Caffehuset Schmirna en FächtSal warder hållen af Lieutenanten von Helfenstein, som
+      förr har warit wid Academien i Lund.
+    oversattning: Den som tycker om fäktkonsten får härmed veta att löjtnant von Helfenstein, som tidigare har varit
+      vid akademien i Lund, håller en fäktsal på kaffehuset Smyrna vid Skeppsbron.
+    utdrag: 'Posttidningar 1740-07-24: De Herrar/ som wilja informera sig i Fäckte[?] Konsten/ kunna infinna sig
+      på Kingsta gatan uti Herr Erners Caffe-Hus hos Fäcktmästaren kl. 4. eftermiddagarne, då de nöyackteligen skola
+      betiente warda.
+
+
+      Posttidningar 1740-08-11: Det kundgiöres härmed, at eho som åstundar och betarfwar blifwa informerad uti Fäckte-Konsten/
+      kan hafwa tilfälle at blifwa derutinnan wäl betient hos Lieutenanten v. Helfenstein boende uti Yxsmeds Gränden
+      emellan Ny- och Wästerlånggatan uti Huset N:o 6. i Gränden/ eljest Herr Loskes Hus kallat/ hwaräst bemelte
+      Lieutenant altid träffas kl. 12. Förmiddagen och kl. 4. Eftermiddagen.
+
+
+      Posttidningar 1745-09-23: Den som är älskare af Fächtkonsten, warder härmed tilkänna gifwit, at wid Skepsbron
+      uti Caffehuset Schmirna en FächtSal warder hållen af Lieutenanten von Helfenstein, som förr har warit wid
+      Academien i Lund.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1740-07-24, s. 4; Posttidningar
+      1740-08-11, s. 4; Posttidningar 1745-09-23, s. 4. Läst på bild.'
+    kalla_info:
+      vad: Annonser i den officiella tidningen Posttidningar
+      nar: 24 juli och 11 augusti 1740 samt 23 september 1745
+      vem: Fäktmästaren själv eller ett ombud, namnet på insändaren framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1740-07-24, s. 4; Posttidningar 1740-08-11,
+        s. 4; Posttidningar 1745-09-23, s. 4'
+    kontext: 'Tre annonser i Posttidningar hör ihop. Den 24 juli 1740 söker en fäktmästare utan namn elever till
+      Herr Erners kaffehus på "Kingsta gatan", klockan fyra på eftermiddagarna. Den 11 augusti samma år erbjuder
+      löjtnant von Helfenstein undervisning i Yxsmedsgränd i Gamla stan, där han alltid träffas klockan tolv och
+      fyra. Fem år senare håller samma löjtnant fäktsal på kaffehuset Smyrna vid Skeppsbron.
+
+
+      Mellan annonserna var Helfenstein fäktmästare vid universitetet i Lund. Tersmeden berättar att han 1744 klagade
+      på bristerna i fäktboden, att han lämnade obetalda florettklingor efter sig och att han hösten 1745 fick avsked.
+      Då hade han redan lämnat Lund och antogs vara i Stockholm.
+
+
+      Annonsen den 23 september 1745 visar vad han gjorde där. Han hade öppnat eget och använde tiden i Lund som
+      reklam.'
+    forklaring: Visar att man kunde lära sig fäkta på kaffehus i Stockholm på 1740-talet, med namn, plats och tid.
+    hema: 'Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Känt: Helfenstein som fäktmästare i Lund. Annonserna och kaffehuset Smyrna fanns inte i Fyndarkivet
+      och nämns inte i det vi läst hos Tersmeden.'
+    kontroll: 'Belagt: de tre annonserna är lästa på bild. I annonserna från 1740 är kanten av spalten dold av bokryggen,
+      och enstaka bokstäver är ifyllda. Tolkning: att den namnlöse mästaren i juli 1740 är Helfenstein. Okontrollerat:
+      vilken gata Kingsta gatan är. Tersmeden s. 59 och 65 är läst genom en automatisk sammanfattning av PDF:en,
+      inte ordagrant.'
+    uppfoljning: Sök kaffehuset Smyrna och kaffekokaren Erner i Stockholms stadsarkiv, och Helfenstein i kyrkoböckerna
+      i Stockholm efter 1745.
+  - rubrik: '1755 till 1771: franska fäktmästare på Lafonts kaffehus vid Järntorget, Parloup vid namn'
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - af6d225b8f708b67
+    - f5ec25b5a285e051
+    - 1aa468228adbbbfb
+    - 6dd90c0ceae6f1bf
+    citat: Fäcktmästaren Parloup håller Fäckt-Sal ifrån klock. 3 efter-Middagen til klock. 6 om aftonen hos Lafont
+      wid Järn-Torget.
+    oversattning: Fäktmästaren Parloup håller fäktsal från klockan tre på eftermiddagen till sex på kvällen hos
+      Lafont vid Järntorget. De som vill göra honom den äran att besöka honom, eller vill lära sig fäkta, behöver
+      bara säga till.
+    utdrag: 'Posttidningar 1755-11-03: Gifwes härmed tilkänna, at den hit til Staden ankomne Fransyska Fäcktmästaren,
+      som i sin konst äger all bepröfwad wetenskap, ärnar den 21 uti innewarande månad börja, at gifwa publique
+      Lectioner för dem som uti samma Exercitie åstunda någon Information, ifrån kl. 8 til half 12 för middagen
+      på Lafonts Caffehus 2 trappor up, men de som privat åstunda hans underwisning, kunna dertil hos honom utwälja
+      sig wißa timar efter middagen.
+
+
+      Posttidningar 1764-11-12: Franske Fäcktmästaren Parloup, håller Fäcktsal alla [?] e. m. ifrån kl. 2 hos Lafont
+      wid Järntorget, hwilket kundgöres til deras underrättelse, som åstunda underwisning.
+
+
+      Inrikes Tidningar 1764-12-17: Fäcktmästaren Parloup håller Fäckt-Sal ifrån klock. 3 efter-Middagen til klock.
+      6 om aftonen hos Lafont wid Järn-Torget. De, som wilja göra honom den hedern at besöka honom, eller låta underwisa
+      sig i fäcktande, hafwa endast at säga honom til därom.
+
+
+      Dagligt Allehanda 1771-06-26: Herr Parloup underrättar alla dem, som åstunda låta sig informera uti Dansa
+      och Fäckta, at de kunna få Principer hos honom; han håller Sal om morgnar och eftermiddagar; han bor på stora
+      Ny-Gatan i Huset N:o 128, där Segerdals Boklåda är, twå trappor up.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1755-11-03, s. 4; Posttidningar
+      1764-11-12, s. 4; Inrikes Tidningar 1764-12-17, s. 4; Dagligt Allehanda 1771-06-26, s. 4. Läst på bild.'
+    kalla_info:
+      vad: Annonser i tre Stockholmstidningar
+      nar: 3 november 1755, 12 november och 17 december 1764 samt 26 juni 1771
+      vem: Fäktmästaren själv eller ett ombud, namnet på insändaren framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1755-11-03, s. 4; Posttidningar 1764-11-12,
+        s. 4; Inrikes Tidningar 1764-12-17, s. 4; Dagligt Allehanda 1771-06-26, s. 4'
+    kontext: 'I november 1755 börjar en nyanländ fransk fäktmästare ge offentliga lektioner på Lafonts kaffehus,
+      två trappor upp, från åtta till halv tolv på förmiddagen. Den som vill ha privatlektioner får välja tid på
+      eftermiddagen. Annonsen ger inget namn.
+
+
+      Nio år senare, i november och december 1764, håller fransmannen Parloup fäktsal i samma hus. Man kunde komma
+      för att besöka salen, inte bara för att ta lektioner. I juni 1771 annonserar han igen, nu med både dans och
+      fäktning, från sin bostad på Stora Nygatan 128 två trappor upp i huset där Segerdahls boklåda låg.
+
+
+      Lafont var kaffekokare vid Järntorget. Enligt tidningarnas maskinlästa text fanns där också dansundervisning
+      1754 och undervisning i geometri och befästningskonst 1759.'
+    forklaring: Ett kaffehus användes som fäktsal vid minst två tillfällen med nio års mellanrum, och Parloup kan
+      följas i Stockholm i mer än sex år.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Varken Parloup eller Lafonts fäktsal fanns i Fyndarkivet, och webbsökningen gav inget.
+    kontroll: 'Belagt: de fyra annonserna är lästa på bild. Tolkning: att Herr Parloup 1771 är samma person som
+      fäktmästaren 1764. Okontrollerat: om mästaren 1755 var Parloup, och uppgifterna om dans 1754 och geometri
+      1759, som bara är lästa i OCR-text.'
+    uppfoljning: Sök Parloup och Lafont i mantalslängder och i franska reformerta och franska lutherska församlingens
+      böcker i Stockholm.
+  - rubrik: '1804: Joseph de Provans lär ut fäktning med spadron i Göteborg'
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - f1abf6bc45039273
+    citat: Skulle någon af Herrar innom eller utom Staden åstunda att lära fäktkonsten uti spadron, behagade de
+      infinna sig i mitt logis hos Traktör Crohn i Wästra Haga
+    oversattning: Om någon av herrarna i eller utanför staden vill lära sig fäkta med spadron är de välkomna till
+      mitt logi hos krögaren Crohn i Västra Haga. Där träffas jag alla förmiddagar från nio till elva och eftermiddagar
+      från tre till fem. Joseph de Provans, fransk fäktmästare.
+    utdrag: 'Götheborgs Allehanda 1804-03-27: Skulle någon af Herrar innom eller utom Staden åstunda att lära fäktkonsten
+      uti spadron, behagade de infinna sig i mitt logis hos Traktör Crohn i Wästra Haga, hwarest jag träffas alla
+      föremiddagar från kl. 9 till 11 och eftermidd. från kl. 3 till 5. Joseph de Provans, Fransk Fäktmästare.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Götheborgs Allehanda 1804-03-27, s. 4. Läst
+      på bild.'
+    kalla_info:
+      vad: Annons i en lokaltidning
+      nar: 27 mars 1804
+      vem: Joseph de Provans, som undertecknat annonsen
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Götheborgs Allehanda 1804-03-27, s. 4'
+    kontext: 'Spadron är det svenska ordet för engelskans spadroon och franskans espadon: ett lätt vapen för både
+      hugg och stöt, mellan värja och sabel. Annonser om fäktundervisning nämner sällan vapnet, och de andra annonserna
+      i den här genomgången säger bara fäktkonsten.
+
+
+      Fransmannen bodde hos en traktör, det vill säga någon som drev matställe, i Västra Haga utanför Göteborgs
+      vallar. Annonsen är från tre år innan Per Henrik Ling, då fäktmästare i Lund, annonserade om fäktkonst och
+      gymnastik i samma stad 1807.'
+    forklaring: Ett tidigt och tydligt svenskt belägg för att spadron var ett eget ämne som en fransk mästare tog
+      betalt för.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Personen och annonsen fanns inte i Fyndarkivet.
+    kontroll: 'Belagt: annonsen är läst på bild. Tolkning: förklaringen av ordet spadron är allmän vapenkunskap,
+      inte något annonsen säger. Okontrollerat: stavningen av namnet Crohn, och Lings annonser 1807, som bara är
+      lästa i OCR-text.'
+    uppfoljning: Sök spadron och espadron i tidningarna 1790 till 1830 och i arméns reglementen.
+  - rubrik: '1799 och 1800: Åbo akademis fäktmästare Jean Baptiste Mejer ger lektioner i Falun'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 6deefedec8989d2d
+    - c56d9435b889d2d8
+    citat: Underteknad Fäcktmästare wid Kongl. Academien i Åbo, infödd Fransos, som nyligen hit til Staden ankommit
+    oversattning: Undertecknad, fäktmästare vid Kungliga akademien i Åbo och född fransman, har nyligen kommit hit
+      till staden och bor hos handelsmannen Lundborg. Jag får äran att meddela att de herrskap som själva vill lära
+      sig fäkta eller tala franska, eller vill det för sina barn, ska få undervisning med all flit och noggrannhet
+      på billiga villkor. Falun den 15 augusti 1800.
+    utdrag: 'Inrikes Tidningar 1799-08-13: Utpasserade äro: ... den 29 Jul., Fäcktmästaren wid Kongl. Academien
+      i Åbo Johan Babtist Meyer
+
+
+      Fahlu Weckoblad 1800-08-16: Underteknad Fäcktmästare wid Kongl. Academien i Åbo, infödd Fransos, som nyligen
+      hit til Staden ankommit, och Logerar hos Herr Handelsmannen Lundborg, får härmedelst äran avertera de Respective
+      Herrskaper, som antingen sjelfwe eller ock för sine Barn åstunda underwisning i Fäcktare-Konsten och Fransyska
+      språket, skola af mig med all möjelig flit och noggranhet, emot billiga wilkor blifwa underwiste. Fahlun den
+      15 Aug. 1800. Jean Babt. Mejer.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Inrikes Tidningar 1799-08-13, s. 2; Fahlu
+      Weckoblad 1800-08-16, s. 4. Läst på bild.'
+    kalla_info:
+      vad: Resandelista och annons i tidningar
+      nar: 13 augusti 1799 (resan den 29 juli) och 16 augusti 1800
+      vem: '1800: Jean Baptiste Mejer. 1799: tidningens lista, skribenten framgår inte'
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Inrikes Tidningar 1799-08-13, s. 2; Fahlu Weckoblad
+        1800-08-16, s. 4'
+    kontext: 'Den 29 juli 1799 står fäktmästaren vid akademien i Åbo, Johan Babtist Meyer, i listan över resande
+      som har passerat ut. Ett år senare annonserar Jean Babt. Mejer i Falun om lektioner i fäktning och franska.
+      Båda gångerna var det sommar, och han kan ha använt terminsuppehållet för att tjäna extra.
+
+
+      I juni 1803 är akademiens fäktmästare I. B. Meyer från Åbo åter i Stockholm, enligt den maskinlästa texten
+      i Dagligt Allehanda.'
+    forklaring: Ger namn och ursprung på fäktmästaren i Åbo omkring 1800 och visar att också barn i en bruksstad
+      kunde få fäktlektioner.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Namnet fanns inte i Fyndarkivet. Åbo akademis tryckta historia och matriklar är inte kontrollerade och
+      kan mycket väl ha honom.
+    kontroll: 'Belagt: notisen 1799 och annonsen 1800 är lästa på bild. Tolkning: att de två namnformerna är samma
+      person och att resorna gjordes under uppehållet. Okontrollerat: notisen den 20 juni 1803.'
+    uppfoljning: Kontrollera Meyer i Åbo akademis matrikel och konsistorieprotokoll 1790 till 1810.
+  - rubrik: '1746: fäktmästaren Johan Friedrich Schutz kommer till Stockholm med hustru och tre tjänare'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 8c38c88c0411daf0
+    citat: Fäktmästaren Johan Friedrich Schutz med des Hustru och 3:ne domestiquer, samt Lieutenanten Carl Rudolph
+      Schmeling ifr. Åbo
+    oversattning: 'Bland nyligen anlända resande: fäktmästaren Johan Friedrich Schutz med sin hustru och tre tjänare,
+      samt löjtnanten Carl Rudolph Schmeling från Åbo. De bor hos Lars Rebren i Gamla stan, i huset nr 46 i Nygränd.'
+    utdrag: 'Stockholms Weckoblad 1746-07-19: Följande resande äro nyligen hit ankomne. ... Fäktmästaren Johan Friedrich
+      Schutz med des Hustru och 3:ne domestiquer, samt Lieutenanten Carl Rudolph Schmeling ifr. Åbo, log. hos Lars
+      Rebren i Staden och Nygränden huset N:o 46.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Stockholms Weckoblad 1746-07-19, s. 1. Läst
+      på bild.'
+    kalla_info:
+      vad: Lista över resande i ett veckoblad
+      nar: 19 juli 1746
+      vem: Tidningen, skribenten framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Stockholms Weckoblad 1746-07-19, s. 1'
+    kontext: 'Veckobladet skrev upp vilka som kom till Stockholm, varifrån de kom och var de bodde. Schutz reste
+      med tre tjänare, vilket är ovanligt mycket för en fäktmästare. Han bodde i Nygränd nära Skeppsbron.
+
+
+      Det går inte att avgöra om orden "ifrån Åbo" gäller båda männen eller bara löjtnanten. Enligt Tersmeden var
+      Matthias Bille fäktmästare i Åbo 1743 och i Lund från 1745, så platsen i Åbo kan ha varit ledig eller nytillsatt.'
+    forklaring: Ett nytt namn på en fäktmästare i Sverige på 1740-talet.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Namnet fanns inte i Fyndarkivet och nämns inte hos Tersmeden enligt vår genomgång.
+    kontroll: 'Belagt: notisen är läst på bild. Tolkning: att han kan ha haft med Åbo att göra. Okontrollerat: var
+      han var anställd.'
+    uppfoljning: Sök Schutz i Åbo akademis konsistorieprotokoll 1743 till 1750 och i Stockholmstidningarnas resandelistor.
+  - rubrik: '1744 och 1746: kronprinsen besöker fäktskolan i Uppsala, och fäktmästaren Olof Porat leder studenternas
+      marsch'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 759d7c40b98d3300
+    - 0aa6f0dc462731d5
+    citat: begynte de, under Kongl. Academie Fäktmästarens Olof Porats anförande, marchen, med Pistolen på wänstra
+      armen, uti fulkomlig god ordning
+    oversattning: '1744: Sedan Hans Kunglig Höghet hade sett akademiens rid- och fäktskolor och de övningar som
+      visades upp, hölls en disputation på förmiddagen i Gustavianska auditoriet. 1746: Klockan halv fem började
+      de marschen under akademiens fäktmästare Olof Porats befäl, med pistolen på vänster arm och i god ordning,
+      till musik, från borggården ned längs stora Drottninggatan, över torget och upp till akademiens exercitiegård.'
+    utdrag: 'Posttidningar 1744-02-02: Upsala/ den 28. Januari. Sedan Hans Kongl. Höghet besedt denne Academiens
+      Ride- och Fäckte-Scholar, samt de wid samma tilfälle giorde Exercitier, anstäldes äfwen Förmiddagen uti Gustavianska
+      Auditorio, under Professor Ekermans präsidio, en Disputation
+
+
+      Posttidningar 1746-01-30: Kl. half 5. begynte de, under Kongl. Academie Fäktmästarens Olof Porats anförande,
+      marchen, med Pistolen på wänstra armen, uti fulkomlig god ordning, och under klingande spel, ifrån Borggården
+      utföre stora Drotninggatan öfwer torget och up til Academiske Exercitie gården'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1744-02-02, s. 1; Posttidningar
+      1746-01-30, s. 1. Läst på bild.'
+    kalla_info:
+      vad: Nyhetsbrev från Uppsala i Posttidningar
+      nar: 28 januari 1744 och 21 januari 1746, tryckta 2 februari 1744 och 30 januari 1746
+      vem: Framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Posttidningar 1744-02-02, s. 1; Posttidningar 1746-01-30,
+        s. 1'
+    kontext: 'I januari 1744 besökte tronföljaren Uppsala. Tidningen nämner rid- och fäktskolorna först i sin rapport,
+      före disputationen, Linnés samlingar och Celsius observatorium.
+
+
+      Två år senare firade studenterna prins Gustavs födelse, den blivande Gustav III. De samlades nationsvis och
+      tågade i fem divisioner i uniform. Fäktmästaren Olof Porat förde befälet på marschen till exercitiegården,
+      där de ställdes upp i två bataljoner och sköt salvor.'
+    forklaring: Visar fäktmästaren som studenternas marschbefäl och fäktskolan som något man visade upp för kungliga
+      gäster.
+    hema: 'Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Känt: att Olof Porath efterträdde sin far i Uppsala. Besöket och marschen fanns inte i Fyndarkivet.
+      Uppsala universitets historia kan ha beskrivit båda händelserna.'
+    kontroll: 'Belagt: båda artiklarna är lästa på bild. Tolkning: att Hans Kunglig Höghet är tronföljaren Adolf
+      Fredrik. Tidningen säger inte vad som visades i fäktskolan.'
+    uppfoljning: Sök besöket 1744 i universitetets konsistorieprotokoll och i Uppsalabornas dagböcker.
+  - rubrik: '1784 och 1787: fransmannen Louvot och fändrik Porat söker elever i Stockholm'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 3d258f3562111219
+    - 0a03c376a6dbb2ad
+    - 71e1b6764d8a9263
+    citat: Nästa Fredag den 16 Nov. kommer Fändricken Porat at öpna sin Fäckt-Skola uti Huset 2:ne trappor up där
+      Fransyska Lutherska Kyrkan är bredewid Kongl. Myntet.
+    oversattning: '1784: Herr Louvot, fransk fäktmästare, som nyligen har kommit hit, erbjuder sina tjänster till
+      alla som vill lära sig fäkta. Han bor på Svartmangatan mitt emot Börsen och ger lektioner både hemma hos sig
+      och hos eleven. 1787: Nästa fredag den 16 november öppnar fändrik Porat sin fäktskola, två trappor upp i huset
+      där Franska lutherska kyrkan ligger, bredvid Kungliga Myntet.'
+    utdrag: 'Dagligt Allehanda 1784-10-26: Herr Louvot, fransk Fägtmästare, som nyligen hitkommit, ärbiuder sin
+      tjenst til hwem som behagar at lära Fägtare-konsten; han logerar på Swartmangatan midt emot Börsen i huset
+      N:o 80 hos Mathias Westerberg och gifwer Lectioner så wäl hemma hos sig, som hos dem hwilka behaga kalla honom.
+
+
+      Dagligt Allehanda 1784-11-06: Fäktmästaren Louvot, nyligen ankommen från Frankrike, offererar sin tjenst för
+      dem som behaga taga Lectioner af honom; han är boende på Swartmangatan til wänster då man går från Beursen,
+      hos Westerberg i huset N:o 80. Man kan få Lectioner så wäl hemma i deß Logie som hos sig sjelf.
+
+
+      Dagligt Allehanda 1787-11-14: Nästa Fredag den 16 Nov. kommer Fändricken Porat at öpna sin Fäckt-Skola uti
+      Huset 2:ne trappor up där Fransyska Lutherska Kyrkan är bredewid Kongl. Myntet.'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Dagligt Allehanda 1784-10-26, s. 4; Dagligt
+      Allehanda 1784-11-06, s. 4; Dagligt Allehanda 1787-11-14, s. 2. Läst på bild.'
+    kalla_info:
+      vad: Annonser i Dagligt Allehanda
+      nar: 26 oktober och 6 november 1784 samt 14 november 1787
+      vem: Fäktmästarna själva eller ombud, framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Dagligt Allehanda 1784-10-26, s. 4; Dagligt Allehanda
+        1784-11-06, s. 4; Dagligt Allehanda 1787-11-14, s. 2'
+    kontext: 'Louvot bodde hos Mathias Westerberg på Svartmangatan 80 i Gamla stan. Han kom hem till dem som ville
+      det. Den maskinlästa texten i Dagligt Allehanda har en Louvot även i augusti och oktober 1781, också då som
+      nyanländ.
+
+
+      Fändriken Porat kan vara Carl Christopher Porath, som senare blev fäktmästare i Uppsala och dog 1812 vid 47
+      års ålder. Annonsen ger inget förnamn. Fäktskolan öppnade mitt i november, när vintersäsongen i staden började.'
+    forklaring: Två privata fäktlärare med adress. Porats skola visar att släkten också drev fäktskola utanför universiteten.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Louvot och fäktskolan 1787 fanns inte i Fyndarkivet. Där fanns redan Bequer, som öppnade fäktsal vid
+      Slottsbacken 1780.
+    kontroll: 'Belagt: annonserna 1784 och 1787 är lästa på bild. Tolkning: att fändriken är Carl Christopher Porath.
+      Okontrollerat: annonserna 1781, där sidbilden inte gick att hämta, och dödsnotisen 1812 är bara lästa i OCR-text.'
+    uppfoljning: Läs annonserna 1781 på bild och sök fändrik Porat i regementenas rullor 1785 till 1790.
+  - rubrik: '1761 och 1768: Lundamästaren Billes dödsdag och Jacob Maes från Karlstads gymnasium'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - b8067b01b9ef8b35
+    - 5a85ff7d41496cd2
+    citat: Kongl. Gymnasii Exercitiä-Mästaren ifrån Carlstad, Herr Jacob Maes, är nyligen härstädes ankommen, at
+      antaga condition uti Fäkt-konsten och Dansande
+    oversattning: '1761: Löjtnanten och akademifäktmästaren i Lund, Matthias Bille, dog den 25 förra månaden i sitt
+      57:e år. 1768: Exercitiemästaren vid Kungliga gymnasiet i Karlstad, herr Jacob Maes, har nyligen kommit hit
+      till Göteborg för att undervisa i fäktning och dans. Han bor i jungfrurna Säfvedahls hus på Köpmansgatan.'
+    utdrag: 'Inrikes Tidningar 1761-11-09: Lieutenanten och Academie Fäcktmästaren i Lund Matthias Bille död den
+      25 nästledne uti sit 57 år.
+
+
+      Götheborgska Nyheter 1768-09-24: Gifwes härmed tilkänna, at Kongl. Gymnasii Exercitiä-Mästaren ifrån Carlstad,
+      Herr Jacob Maes, är nyligen härstädes ankommen, at antaga condition uti Fäkt-konsten och Dansande: han logerar
+      uti Jungfrurna Säfwedahls hus på Köpmans-gatan'
+    utdrag_kalla: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Inrikes Tidningar 1761-11-09, s. 4; Götheborgska
+      Nyheter 1768-09-24, s. 8. Läst på bild.'
+    kalla_info:
+      vad: Dödsnotis och annons i tidningar
+      nar: 9 november 1761 och 24 september 1768
+      vem: Framgår inte
+      var: 'Kungliga biblioteket, digitalt på tidningar.kb.se: Inrikes Tidningar 1761-11-09, s. 4; Götheborgska
+        Nyheter 1768-09-24, s. 8'
+    kontext: 'Notisen om Bille ger dagen, den 25 oktober 1761, och en ungefärlig ålder: han bör vara född omkring
+      1705.
+
+
+      Maes var exercitiemästare vid ett gymnasium, inte ett universitet. I Fyndarkivet finns redan exercitie- och
+      fäktmästaren Maas, som dog i Åbo 1776 efter att ha varit där en tid. Det är troligen samma man.'
+    forklaring: Kompletterar två kända namn. Uppgiften om Karlstad visar att även gymnasier kunde ha exercitiemästare.
+    hema: Sökt i Fyndarkivet, hos Tersmeden 2012 (Fäktmästarna vid Lunds universitet) och på webben 25 december
+      2026. Båda personerna var kända i Fyndarkivet. Nytt där är dödsdagen, förnamnet Jacob och tiden i Karlstad.
+    kontroll: 'Belagt: båda notiserna är lästa på bild. Tolkning: att Maes och Maas är samma person, och att månaden
+      för Billes död är oktober.'
+    uppfoljning: Sök Maes i Karlstads gymnasiums räkenskaper 1760 till 1768.

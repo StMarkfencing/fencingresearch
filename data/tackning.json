@@ -38,5 +38,21 @@
   "traffar": 14,
   "fynd": 14,
   "anteckning": "Aschebergs brev ej digitaliserade; ny källa Kammarkollegiets likvidationsakter gav Charlier och pikspelare vid Rörstrand"
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "kb-tidningar x mastare",
+  "traffar": 149,
+  "fynd": 8,
+  "anteckning": "KB:s index gav 12, Kubhist 137 (en del vaktmästare). Fäktsalar på kaffehus 1740 till 1771, spadron i Göteborg 1804. Ny källa kubhist i motorn. Rapport r-2026-12-25-auto-svep-tidningar-mastare."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "svep",
+  "nyckel": "kubhist x mastare",
+  "traffar": 137,
+  "fynd": 8,
+  "anteckning": "Gjort i samma varv som kb-tidningar x mastare, till och med 1819."
  }
 ]

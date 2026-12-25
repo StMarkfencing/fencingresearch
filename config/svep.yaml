@@ -10,6 +10,7 @@ kallor:
   riksarkivet:       {sprak: [sv, de, fr, la], jokertecken: true, perioder: [[1500, 1649], [1650, 1699], [1700, 1749], [1750, 1799]]}
   riksdag:           {sprak: [sv], jokertecken: true, perioder: [[1627, 1799]]}
   kb-tidningar:      {sprak: [sv, de, fr], jokertecken: true, perioder: [[1645, 1750], [1751, 1800], [1801, 1850]]}
+  kubhist:           {sprak: [sv], jokertecken: true, perioder: [[1645, 1750], [1751, 1800], [1801, 1829]]}
   mdz:               {sprak: [de, la, fr], jokertecken: true, perioder: [[1450, 1599], [1600, 1650], [1651, 1720], [1721, 1800]]}
   google-books:      {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1700], [1701, 1800], [1801, 1930]]}
   archive-org-text:  {sprak: [sv, de, la, fr, da], jokertecken: false, perioder: [[1500, 1800], [1801, 1930]]}
@@ -30,6 +31,8 @@ teman:
     kallord:
       riksarkivet: ["fechtm", "fechtmei", "fechtemest", "fächtm", "fächtem", "fäcktm", "fecktm", "voltigierm", "woltig"]
       # riksdagsutgåvorna behåller tidens stavning (2026-12-25)
+      # OCR-fel hanteras i källan, så korta stammar räcker (2026-12-25)
+      kubhist: ["fäktmäst*", "fägtmäst*", "fäktsal*", "fäktskol*", "fächtsal*"]
       riksdag: ["fecktmäst*", "fäcktmäst*", "fechtmest*", "fächtmäst*", "exercitiem*"]
   uppvisning:
     fraga: "Offentliga fäktuppvisningar, prisfäktningar och Fechtschulen, också som nöje eller störning."

@@ -18,6 +18,8 @@ kallor:
      beskrivning: "Betaltjänst med färgbilder av kyrkoböcker, domböcker och bouppteckningar. Bra för att följa enskilda fäktmästare."}
   - {id: kb-tidningar, grupp: Bibliotek och text, namn: "KB, Svenska dagstidningar", url: "https://tidningar.kb.se/", automatisk: ja,
      beskrivning: "OCR-lästa tidningar och småtryck från 1645 via data.kb.se (källan kb-tidningar). Jokertecken, årtal, bild på hela sidan. Gav fäktmästarannonser 1763–1780, domen över fäktmästaren Borath 1756 och Palaestra svecana i fulltext."}
+  - {id: kubhist, grupp: Bibliotek och text, namn: "Svenska tidningar 1645 till 1829 (Kubhist 2, Språkbanken)", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
+     beskrivning: "Samma tidningar som KB visar, men med 1700-talsnumren sökbara. Sidorna läses på bild hos KB. Gav fäktsalar på kaffehus i Stockholm 1740 till 1771. Hittad av självgående varv 25 december 2026."}
   - {id: korp, grupp: Bibliotek och text, namn: "Språkbanken Korp", url: "https://spraakbanken.gu.se/korp/", automatisk: ja,
      beskrivning: "Fulltext i fornsvenska texter, 1700-talsbrev och dagböcker samt äldre tidningar (Kubhist)."}
   - {id: libris, grupp: Bibliotek och text, namn: "Libris", url: "https://libris.kb.se/", automatisk: ja,

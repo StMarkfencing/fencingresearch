@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from .kallor import Traff, archiveorg, europeana, googlebooks, kbtidningar, korp, ksamsok, libris, mdz, riksarkivet
+from .kallor import Traff, archiveorg, europeana, googlebooks, kbtidningar, korp, ksamsok, kubhist, libris, mdz, riksarkivet
 
 ROT = Path(__file__).resolve().parent.parent
 KALLOR = {
@@ -22,6 +22,7 @@ KALLOR = {
     "libris": libris.sok,
     "ksamsok": ksamsok.sok,
     "kb-tidningar": kbtidningar.sok,
+    "kubhist": kubhist.sok,
     "europeana": europeana.sok,
     "mdz": mdz.sok,
     "google-books": googlebooks.sok,
