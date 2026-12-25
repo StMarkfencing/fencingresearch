@@ -200,7 +200,7 @@ ge en rapport, utan bilder i artikelns fält `bilder`. Ta dem i samma körning s
    `artiklar/bilder_<artikel>.json` i repot.
 6. Sätt `status: "klar"`, `klar`, `antal` (antal nya bilder). Vid fel `status: "fel"` och `fel`.
 
-Källor som är spärrade från molnet (Alvin, DiVA, Tartu, Doria): öppna sidan i den
+Källor som är spärrade från molnet (Alvin, Tartu, Doria): öppna sidan i den
 inbyggda webbläsaren på Anders dator om den är ansluten. Alvin och Doria har IIIF; hittar du
 IIIF-adressen i sidan, försök med `iiif` från molnet först. Går bilden inte att hämta, lägg
 en post utan `utsnitt`/`helsida` men med `lank` och `bildtext`, och skriv i `fel` vad som
@@ -209,6 +209,24 @@ saknas så att Anders kan spara bilden själv. Kontrollera rättigheterna: Riksa
 
 Bilder till fynd: fyndsidorna visar redan Riksarkivets utsnitt direkt (träffens `bild_url`).
 Behövs en uppladdad kopia, lägg den i fyndets eller rapportgruppens fält `bild`.
+### Uppsala universitets konsistorieprotokoll (DiVA)
+
+Sedan 25 december 2026 går PDF:erna att ladda ner från molnet på `www.diva-portal.org`
+(`uu.diva-portal.org` är fortfarande spärrat):
+
+    curl -sL -o band.pdf "https://www.diva-portal.org/smash/get/diva2:<id>/FULLTEXT01.pdf"
+    pdftotext -layout band.pdf band.txt      # sök; sidbrytning = \f
+    pdftoppm -r 100 -f <pdfsida> -l <pdfsida> -jpeg band.pdf sida    # läs på bild
+
+Band och diva2-id: I (1624–36) 1077219, II (1637–40) 1077220, III (1641–49) 1077224,
+IV (1650–55) 1077226, V (1656–60) 1077227, VI (1661–63) 1077228, VII (1664–66) 1077229,
+VIII (1667–70) 1077230, IX (1671–72) 1077231, X (1673) 1077233, XI (1674–75) 1077234,
+XII (1675–77) 1077236, XIII (1678–79) 1077237, XIV (1680–81) 1077238, XV (1681–82) 1077239,
+XVI (1683–84) 1077240, XVII (1684–85) 1077241, XVIII (1686–87) 1077242, XIX (1688–90) 1077243,
+XX (1691–94) 1077244, XXI (1695–96) 1077245, XXII (1697–99) 1077246.
+Sök på stammarna fächt, fecht, fäckt och fåcht (så läser maskinen ofta ä). PDF-sidan ligger
+noll till tre sidor efter den tryckta. Lägg inte PDF:erna i repot.
+
 ### Kontroller (`typ: "kontroll"`)
 
 Artikelchatten köar en kontroll i stället för att be Anders läsa något. Anders ska aldrig

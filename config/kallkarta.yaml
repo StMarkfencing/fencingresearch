@@ -70,8 +70,8 @@ kallor:
      beskrivning: "Tryckt utgåva i fyra band, PDF i ADA (dspace.ut.ee). Nås inte från molnet men via webbläsaren på Anders dator. Där finns också arkivförteckningen Academia Gustaviana. Academia Gustavo-Carolina. Arhiivifond (2015)."}
   - {id: abo-konsistorium, grupp: Utlandet, namn: "Åbo akademis konsistorieprotokoll (Consistorii academici Aboensis äldre protokoller)", url: "https://www.doria.fi/handle/10024/167652", automatisk: nej,
      beskrivning: "Tryckta 1884–1940, i Doria med PDF och OCR-text (bitstream .pdf.txt). Doria har en Cloudflare-kontroll som Anders klickar i en gång i webbläsaren; OAI-PMH (metadata) fungerar från molnet. Bör nämna fäktmästaren efter 1684 och släkten Porath."}
-  - {id: uu-konsistorium, grupp: Universitet, namn: "Uppsala universitets konsistorieprotokoll från 1624 (tryckta, Sallander)", url: "https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1077219", automatisk: nej,
-     beskrivning: "Akademiska konsistoriets protokoll 1624– (Skrifter rörande Uppsala universitet C:18), fritt som PDF i DiVA och som textkorpus i HistCorp. DiVA nås via webbläsaren på Anders dator. Bör nämna fäktmästaren Johan Weidigh 1638–1663."}
+  - {id: uu-konsistorium, grupp: Universitet, namn: "Uppsala universitets konsistorieprotokoll 1624 till 1699 (tryckta, Sallander)", url: "https://www.diva-portal.org/smash/get/diva2:1077219/FULLTEXT01.pdf", automatisk: delvis,
+     beskrivning: "Akademiska konsistoriets protokoll, 22 band som fria PDF:er i DiVA med maskinläst text. Laddas ner med curl och söks med pdftotext, se docs/korning.md. Innehåller Wedige, Charlier, Grubb, Iller och Brask, och krav på mästarbrev 1671 och 1686."}
   - {id: annerstedt, grupp: Universitet, namn: "Annerstedt, Upsala universitets historia (1877–1914), Runeberg", url: "https://runeberg.org/acuuhi/", automatisk: delvis,
      beskrivning: "OCR-text på Runeberg med personregister. Har Weidigk 1638 (I, s. 285, 321) och Jakob de Charlier (II, s. 350). Hittad av sökningen om Walding 2026-12-04."}
   - {id: hovstat, grupp: Arkiv i Sverige, namn: "Hovstatens räkenskaper 1650–1665 (Kammararkivet)", url: "https://sok.riksarkivet.se/", automatisk: nej,

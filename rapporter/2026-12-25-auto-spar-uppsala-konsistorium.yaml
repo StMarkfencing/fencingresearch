@@ -1,0 +1,213 @@
+rapporter:
+- id: r-2026-12-25-auto-spar-uppsala-konsistorium
+  titel: 'Självgående varv: mästarbrev för fäktmästare i Uppsala 1671 och 1686, ur konsistoriets protokoll'
+  typ: sokning
+  kalla: auto-20261225-19
+  bevakningar:
+  - faktmastare-fore-1800
+  - exercitier-universitet
+  - gillen-fechtschulen
+  datum: '2026-12-25'
+  syfte: Spåret Hans Jacobs efternamn och dödsår, i riksregistraturet, likvidationsakterna och Uppsala universitets tryckta konsistorieprotokoll
+    1624 till 1699.
+  sammanfattning: 'Hans Jacobs efternamn står inte i någon av källorna. Brevet om hans skulder från den 29 november 1679, som redan fanns i Fyndarkivet,
+    kallar honom framliden, så han dog senast då.
+
+
+    Sökandet gav i stället det första belägget i Fyndarkivet för mästarbrev bland fäktmästare i Sverige. År 1671 var Johan Grubb bunden av ett
+    kontrakt med Hans Jacob, som inte ville göra honom fri. År 1686 krävde kanslern att Herman Iller skulle visa mästarbrev eller göra ett offentligt
+    prov innan han kunde anställas. Protokollen nämner inget gille eller skrå.
+
+
+    Alla 22 band av protokollen från 1624 till 1699 är sökta i maskinläst text. De ställen som citeras är lästa på bild av de tryckta sidorna.
+    Många andra träffar, främst från 1673 till 1699, är ännu inte lästa på bild.
+
+
+    Johan Brasks tillträde är nu daterat till kanslerns brev den 5 april 1687. Han var hovfäktmästarens förfäktare. Året var redan känt genom
+    Annerstedt.'
+  grupper:
+  - rubrik: '1671: Grubb är fäktmästare i Uppsala utan mästarbrev, och hans mästare Hans Jacob vill inte göra honom fri'
+    vikt: 5
+    kalltyp: primar
+    traffar:
+    - 4607d64d9a268272
+    citat: fächtemästaren Grubben blifwer af sin mästare i Stockholm Hans Jacob mycket brydder, effter han ännu icke har sitt mästare bref
+    oversattning: Rektor berättade att fäktmästaren Grubb får mycket bekymmer av sin mästare i Stockholm, Hans Jacob, eftersom han ännu inte har
+      sitt mästarbrev. Hans Jacob har brutit kontraktet med honom, gjort honom orätt och gång på gång lovat att göra honom fri utan att hålla
+      det. Grubb ber därför akademien om en rekommendation till fäktmästaren Hans Wilhelm i Köpenhamn, så att han får resa dit över sommaren,
+      lära ut och skaffa sig mästarbrev där, om Hans Jacob inte vill komma överens med honom. Konsistoriet samtycker.
+    utdrag: Ill. Rector proponerade att fächtemästaren Grubben blifwer af sin mästare i Stockholm Hans Jacob mycket brydder, effter han ännu icke
+      har sitt mästare bref, och att Hans Jacob har brutit contractet med honom Grubben, och giort honom orätt, lofwat den ena tijden effter den
+      andra giöra honom frij, men intz effterkommit, begiär för dhen skull af Academien recommendation till Hans Wilhelm fächtem:n i Kiöpenhamn,
+      att han måtte öfwer sommaren få resa dijt och lära uth, och skaffa sig der mästarbref, om Hans Jacob icke will beqwäma sig mot honom. Res:o.
+      Consistorium samtycker detta.
+    utdrag_kalla: Akademiska konsistoriets protokoll IX, s. 78, 3 maj 1671, § 2. Läst på bild av den tryckta sidan.
+    kalla_info:
+      vad: Protokoll från Uppsala universitets styrelse, konsistoriet, i tryckt utgåva
+      nar: Sammanträdet 3 maj 1671
+      vem: Universitetets notarie. Utgivet av Hans Sallander
+      var: Akademiska konsistoriets protokoll IX (1671 till 1672), fri PDF i DiVA, diva2:1077231
+    kontext: 'Hans Jacob hade fått sin kungliga fullmakt som hovfäktmästare den 10 april 1671, mindre än en månad tidigare. Grubb undervisade
+      redan i Uppsala.
+
+
+      Orden är hantverkets ord: en mästare, ett kontrakt, att bli gjord fri och att få ett mästarbrev. Ett brev från en mästare i Köpenhamn dög
+      tydligen också.'
+    forklaring: Protokollet visar att en fäktmästare i Sverige kunde vara bunden till sin egen mästare genom kontrakt och behövde dennes brev,
+      också när han redan hade en tjänst.
+    hema: Inget mästarbrev för fäktmästare fanns tidigare i Fyndarkivet eller i artikeln. Grubb och Hans Jacob var kända var för sig, men inte
+      som lärjunge och mästare. Webbsökning på mästarbrev och Grubb gav inget. Om någon har skrivit om stället i tryck är inte uteslutet.
+    kontroll: 'Belagt: allt i citatet, läst på bild av den tryckta utgåvan. Tolkning: att detta liknar skråets ordning; texten nämner inget skrå
+      eller gille. Tolkning: att Hans Jacob är samma person som Jacob Ihrstein, vars biträde Grubb var enligt Annerstedt. Det blir troligare,
+      men namnet Ihrstein står inte här. Okontrollerat: handskriften, och om Grubb fick något brev i Köpenhamn. Fencing Guild Sources är inte
+      genomsökt.'
+    uppfoljning: Sök Hans Wilhelm, fäktmästare i Köpenhamn 1671. En Hans Wilhelm Eller var fäktmästare vid Sorø till omkring 1665 enligt Sørensen,
+      men att det är samma person är bara en möjlighet.
+  - rubrik: '1686 till 1687: mästarbrev eller offentligt prov krävs, och hovfäktmästaren vill själv välja Uppsalas fäktmästare'
+    vikt: 5
+    kalltyp: primar
+    traffar:
+    - 17c192459fd17288
+    - 64b80c9264765c7a
+    - c64c61f0c4fc7da8
+    - 3f08f623915c9e36
+    - 11e71472a5113e4c
+    citat: att han intet kan antagas för än han wijser sitt mästarebref, eller wijser publique proof
+    oversattning: 'Kanslerns brev om Herman Iller lästes upp: han kan inte antas förrän han visar sitt mästarbrev eller gör ett offentligt prov.'
+    utdrag: '6 oktober 1686: giöra något proof uthi fächtande i Stockholm att man således må wara säker, helst emedan dhen Kongl. fächtmästaren
+      uthi Stockholm prætenderar att honom skall tillkomma dhen rätt att få recommendera någon hijt, antingen af sine disciplar eller förfächtare
+      eller någon annan. … 13 oktober: Han tillfrågades hwaräst han lärdt sin konst, och berättade han, att han först lärdt hoos Le Berge, och
+      sedan hoos Du Boist i Paris. Och sedan hoos een i Ungern. … 27 april 1687: att förfächtaren hoos Kongl. May:ttz fächtmästare manhafftig
+      Johan Brask tillträder dhen tills detta vacante fächtmästare tiensten effter sahl. Grubben'
+    utdrag_kalla: Akademiska konsistoriets protokoll XVIII, s. 230, 234 till 235, 247 till 248, 304 och 353. Lästa på bild av de tryckta sidorna.
+    kalla_info:
+      vad: Protokoll från Uppsala universitets styrelse, konsistoriet, i tryckt utgåva
+      nar: 6 oktober 1686 till 27 april 1687
+      vem: Universitetets notarie. Utgivet av Hans Sallander
+      var: Akademiska konsistoriets protokoll XVIII (1686 till 1687), fri PDF i DiVA, diva2:1077242
+    kontext: 'Johan Grubb hade dött våren 1686 och konsistoriet ville ha Herman Iller efter honom. Kanslern begärde ett prov i Stockholm. Hovfäktmästaren,
+      som protokollet kallar Didrick och utgivaren skriver ut som Porath, hävdade att han hade rätt att föreslå någon av sina lärjungar eller
+      förfäktare. Kanslern sade nej till en sådan rätt.
+
+
+      I Uppsala invände man att ingen där förstod konsten så noga. I februari 1687 föreslog hovfäktmästaren ändå sin egen förfäktare Johan Brask,
+      och kanslerns brev den 5 april gav Brask tjänsten.'
+    forklaring: 'Här syns hur en fäktmästare prövades: papper från en mästare eller ett prov inför publik. Man ser också hovfäktmästarens försök
+      att styra tjänsterna i landet, och att hans kandidat till slut fick platsen. Protokollet anger inte om Iller någonsin gjorde sitt prov.'
+    hema: Att Iller föreslogs 1686 och att Brask kom 1687 fanns redan i artikelns noter genom Annerstedt. Kravet på mästarbrev eller prov, hovfäktmästarens
+      anspråk, Illers lärare och att Brask var Poraths förfäktare är nytt i Fyndarkivet. Webbsökning på Herman Iller gav inget om fäktning.
+    kontroll: 'Belagt: citaten, lästa på bild av den tryckta utgåvan. Tolkning: att Porath i praktiken fick sin vilja fram; protokollet säger
+      inte varför kanslern valde Brask. Okontrollerat: vilka Le Berge och Du Boist var, och kanslerns brev i original. Wiktenauer och Fencing
+      Guild Sources är inte genomsökta på namnen.'
+    uppfoljning: Sök Le Berge och Du Boist bland fäktmästare i Frankrike på 1660- till 1680-talet, och kanslerns brev från november 1686 och 5
+      april 1687.
+  - rubrik: '1668: Uppsalas andre fäktmästare har varit i Kiel i tre år och ändå tagit ut lönen'
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - e285dd33c8b8766f
+    citat: Taltes om den andra fächtmästaren, som har i 3 åhr waret uthi Kijl och lönen nutet här wid Academien
+    oversattning: Man talade om den andre fäktmästaren, som i tre år har varit i Kiel och fått lönen här vid akademien. Det är orimligt och bör
+      tas upp med rikskanslern.
+    utdrag: Taltes om den andra fächtmästaren, som har i 3 åhr waret uthi Kijl och lönen nutet här wid Academien, hwilket är en oskälig ting,
+      och bör ihogkommas, att remonstreras Hans HögGrefl. Excell. R. Cantzler.
+    utdrag_kalla: Akademiska konsistoriets protokoll VIII, s. 185, 18 november 1668, § 5. Läst på bild av den tryckta sidan.
+    kalla_info:
+      vad: Protokoll från Uppsala universitets styrelse, konsistoriet, i tryckt utgåva
+      nar: Sammanträdet 18 november 1668
+      vem: Universitetets notarie. Utgivet av Hans Sallander
+      var: Akademiska konsistoriets protokoll VIII (1667 till 1670), fri PDF i DiVA, diva2:1077230
+    kontext: Universitetet i Kiel grundades 1665, alltså just när mästaren ska ha rest. Punkten före handlar om Johan Grubb, som hade återvänt
+      till Uppsala efter att ha blivit förvisad samma vår.
+    forklaring: Stället förklarar varför Grubb kunde sköta fäktningen i Uppsala medan en annan hade tjänsten.
+    hema: Fanns inte i Fyndarkivet. Annerstedt II:2 s. 350 nämner inte Kiel. Janssens kapitel om Kiels universitet räknar sju fäktmästare där
+      från 1665 men anger inga namn i det vi har läst.
+    kontroll: 'Belagt: vistelsen i Kiel och lönen. Tolkning: att mannen är Jacob Ihrstein, som enligt Annerstedt hade tjänsten 1665 till 1668.
+      Protokollet nämner inget namn. Tolkning: att han undervisade vid universitetet i Kiel. Okontrollerat: Volbehr och Weyls lista över Kiels
+      fäktmästare, som ligger i en bok där vi bara fick fram de första sidorna.'
+    uppfoljning: Läs avsnittet Lehrer der Fechtkunst (s. 169 enligt innehållsförteckningen) i Volbehr och Weyl för namnet på Kiels första fäktmästare.
+  - rubrik: 'Johan Wedige i Uppsala: fönsterkrossning och pistolskott 1642, skolpengar 1647 och intyg 1648'
+    vikt: 4
+    kalltyp: primar
+    traffar:
+    - 0d91c7c013ac54c7
+    - d468aef716031c92
+    - 7e43725a8df1d52f
+    - fbe8e7b9aa983668
+    citat: at the wille komma een mot een, och icke medh steen, uthan medh däijen thet wille han intet försaka
+    oversattning: Han bad dem gå hem, och ville de vara så redliga att de kom en mot en, inte med sten utan med värja, så skulle han inte neka
+      till det.
+    utdrag: Alldenstundh här finnes ingen wissheet om första orsaken och principio til detta osämiande. … Fechtemästaren mister sin pistool medh
+      den han skiöt. Studiosi böta huarthera 12 mk silf:m., betala fönstren dem dhe sönderslagit hafua, och gå in carcerem per duos dies.
+    utdrag_kalla: Akademiska konsistoriets protokoll III, s. 63 och 66 (mars 1642), s. 217 till 218 (30 maj 1647) och s. 277 (18 oktober 1648).
+      Lästa på bild av de tryckta sidorna.
+    kalla_info:
+      vad: Protokoll från Uppsala universitets styrelse, konsistoriet, i tryckt utgåva
+      nar: 29 mars 1642 till 18 oktober 1648
+      vem: Universitetets notarie. Utgivet av Hans Sallander
+      var: Akademiska konsistoriets protokoll III (1641 till 1649), fri PDF i DiVA, diva2:1077224
+    kontext: 'Två tyska studenter, Georg Hejerus och Paul Freyschmit, följde efter fäktmästaren en natt och kastade sten på hans dörr och fönster.
+      Han sköt mot dem med löst krut, enligt egen uppgift. På frågan om han var tysk eller svensk svarade han att han hade varit fem år i Sverige
+      och tjänat kronan, och därför var svensk och höll med svenskarna. Studenterna gav en annan bild: han hade förolämpat dem och följt efter
+      dem med svärdet. Den 6 april slapp de fängelset mot böter.
+
+
+      År 1647 krävde han Lyserus på 73 riksdaler för en elev som han skulle öva i dans och fäktning. Eleven hade varit borta tio veckor, och Wedige
+      slog av åtta riksdaler. Intyget 1648 säger att han på tionde året övade dans, fäktning och voltige, och att eleverna talade väl om honom.'
+    forklaring: 'Protokollen ger vardagen kring Uppsalas första kända exercitiemästare: vad en elev kunde kosta, hur han undervisade i tre ämnen
+      och hur utsatt han var.'
+    hema: Personen, fullmakten 2 april 1638 och hans lönekrav fanns redan i Fyndarkivet. Nattbråket 1642, elevskulden 1647 och intyget 1648 är
+      nya där. Om de är omtalade i litteraturen är inte uttömmande kontrollerat.
+    kontroll: 'Belagt: att parterna sade detta och domen, läst på bild. Vem som började är oklart redan enligt domen. Tolkning: att han kom till
+      Sverige omkring 1637, räknat från hans svar. Okontrollerat: vilken tid de 73 riksdalerna gällde, och vräkningsmålet 1647 på s. 231 till
+      241, som bara är sett i maskinläst text.'
+    uppfoljning: Läs vräkningsmålet mot Petrus Nenzelius 1647, s. 231 till 241, på bild.
+  - rubrik: 'Johan Grubb 1668 till 1670: skottlossning mot vakten, förvisning och intyg om god undervisning'
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 39efdb3f4fc981e6
+    - 7d62b5e375c13cd5
+    - 2f876a8f703d84a9
+    - 12b4ed472a29e757
+    citat: Johan Grubb, som andre gång hafwer upkommet med wredzmod, hafwandes ladde pistoler med kulor, och skutet på cortigardiet, sampt wachten,
+      relegeras
+    oversattning: Johan Grubb, som andra gången har kommit upp i vredesmod med skarpladdade pistoler och skjutit på vaktstugan och vakten, förvisas.
+      Han skiljs från tjänsten och ska vara ute ur staden innan solen gått ned på onsdag.
+    utdrag: '5. Johan Grubb, som andre gång hafwer upkommet med wredzmod, hafwandes ladde pistoler med kulor, och skutet på cortigardiet, sampt
+      wachten, relegeras effter constitut. cap. 23. §. 23. Dhet är sätties från embetet, och förwijses Academien. … 13 april 1670: Om sin fächtare
+      konstz rätta förehållande gifz honom wittnesbörd.'
+    utdrag_kalla: Akademiska konsistoriets protokoll VIII, s. 118, 124, 330 och 365. Lästa på bild av de tryckta sidorna.
+    kalla_info:
+      vad: Protokoll från Uppsala universitets styrelse, konsistoriet, i tryckt utgåva
+      nar: 20 mars 1668 till 30 juni 1670
+      vem: Universitetets notarie. Utgivet av Hans Sallander
+      var: Akademiska konsistoriets protokoll VIII (1667 till 1670), fri PDF i DiVA, diva2:1077230
+    kontext: 'Grubb och Wilhelm Sass hade druckit hos Gideon Rålamb och råkat i slagsmål med vakten. De gick tillbaka för att hämnas, och Grubb
+      tog pistoler från Rålambs vägg.
+
+
+      I november 1668 var han tillbaka. I april 1670 fick han intyg om sin undervisning, och i juni samma år sade professorerna till rikskanslern
+      att en fäktmästare var mycket nödvändig. Rikskanslern svarade att pengarna saknades.'
+    forklaring: Förvisningen blev kort, trots skottlossningen. Tillsammans med protokollet 1671 visar det en mästare som akademien ville behålla.
+    hema: Bråket 1668 är känt i stora drag genom Annerstedt. Detaljerna och intyget 1670 är nya i Fyndarkivet.
+    kontroll: 'Belagt: domen, intyget och samtalet 1670, lästa på bild. Tolkning: att akademien ville behålla honom för undervisningens skull.
+      Okontrollerat: hela målet, s. 116 till 124, där bara två sidor är lästa på bild.'
+    uppfoljning: Läs resten av målet, s. 116 till 124, om det ska användas i en text om bråk kring fäktmästare.
+  - rubrik: '1675: kungen hjälper hovfäktmästaren Hans Jacob att driva in 55 dukater'
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - f58def1ae89264f2
+    citat: Lånth åth een benemdh Johan von Klingenbergh på hans egen gifne obligation 55 Ducater
+    oversattning: Hans Jacob har för tre år sedan lånat ut 55 dukater till en Johan von Klingenberg mot skuldsedel. Överstelöjtnant Frantz Knorring
+      står i borgen, men ingen av dem betalar. Generalguvernören ska se till att fäktmästaren får både kapital och ränta.
+    utdrag_kalla: Riksregistraturet 16 oktober 1675, SE/RA/1112.1/B/418, bild A0038913_00619, fol. 614. Läst på bild.
+    kalla_info:
+      vad: Kungligt brev i kansliets avskriftsbok
+      nar: Stockholm 16 oktober 1675
+      vem: Karl XI:s kansli, till generalguvernör Taube
+      var: Riksarkivet, riksregistraturet, SE/RA/1112.1/B/418, bild A0038913_00619
+    forklaring: Brevet fanns redan i Fyndarkivet, men bara som en rubrik. Nu är innehållet läst. Efternamnet står inte heller här.
+    hema: Bakgrund till hovfäktmästarens ekonomi. Inget om fäktning.
+    kontroll: 'Belagt: lånet, borgensmannen och ordern, läst på bild. Okontrollerat: om han fick betalt.'
