@@ -1,0 +1,199 @@
+rapporter:
+  - id: r-2026-12-25-auto-spar-likvidationsakter
+    titel: "Självgående varv: fäktmästaren och pikspelaren vid Rörstrands riddarakademi 1649 till 1650, och fem mästares löneakter"
+    typ: sokning
+    kalla: auto-20261225-13
+    bevakningar: [exercitier-universitet, faktmastare-fore-1800]
+    datum: "2026-12-25"
+    syfte: "Spåret Aschebergs brev om exercitiemästare till Lund, och därifrån en ny källa: Kammarkollegiets likvidationsakter, där kronans skulder till enskilda anställda räknades ut."
+    sammanfattning: |-
+      Aschebergs brev 1683 till 1684 går inte att läsa på nätet. Skånska generalguvernementets arkiv ligger i Lund, och breven finns inte bland de digitaliserade volymerna. Riksarkivets AI-text gav bara de brev som redan finns i Fyndarkivet.
+
+      Sökandet ledde i stället till en källa som inte har använts här tidigare. Kammarkollegiets likvidationsakter är mappar om enskilda personer som hade lön att fordra av kronan. De saknar AI-text, men arkivförteckningen har personnamn. Tre hovfäktmästare och Uppsalas första kända exercitiemästare har egna akter där.
+
+      Det viktigaste gäller Kristinas riddarakademi på Rörstrand. Tidigare fanns ingen namngiven fäktmästare där, och Charlier var bara en gissning. Hans akt säger nu rakt ut att han stod på akademiens stat 1649 och 1650 med 900 daler om året. I direktörens räkenskaper för samma tid får dessutom en pikspelare 450 daler. Vogels ord från 1650 om fäktning vid Rörstrand var kända sedan tidigare, liksom akademien i sig.
+
+      Akterna rättar och fyller också i liv som vi kände delvis. Aegidius de Charlier var i tjänst redan 1643, inte först 1647, och han hade en son som hette Jacob. Johan Wedige i Uppsala skrev 1649 själv upp sina sex år utan lön. Pierre de Maret begärde lön från Dorpat och Pernau efter 1721. Noelgranges lön går att följa år för år från 1704 till 1726.
+    grupper:
+      - rubrik: "Rörstrands riddarakademi hade en fäktmästare: Aegidius de Charlier, på staten 1649 och 1650"
+        vikt: 5
+        kalltyp: primar
+        traffar: [34e53ae78f987f4e, 81e07629537d82ec]
+        citat: "649. åhr Under Ridder Accademiæ Staten wyd Rörstrand 900. 1650. sammaledes 900."
+        oversattning: >-
+          År 1649 på Riddarakademins stat vid Rörstrand, 900 daler. 1650 likaså 900. I promemorian: från 1643 till och med 1648 har han stått
+          på hovstaten, och 1649 och 1650 på Riddarakademins stat vid Rörstrand. 1651 finns tjänsten inte särskilt upptagen på staten,
+          eftersom Riddarakademin då är utesluten och en del av de anställda förs upp på Riksstallstaten.
+        utdrag: >-
+          Aº: 1643 till 1648 begge inclusive, har han stått på Staten under HoffStaten, och Aº: 1649 och 1650 under Ridder Academie Staten
+          wyd Röd Strand … Aº: 1651. finnes den tiensten fuller intet specialt Uppfördt på Staten, efftersom Ridder Academien då är utsluten
+          och dehls Betiente Uppföres under RyckzStallStaten
+        utdrag_kalla: "Memorial i Charliers likvidationsakt, daterat 16 juli 1696, SE/RA/522/16/18/2, bild A0067576_00276 till 00277. Läst på bild."
+        kalla_info:
+          vad: "Lönekonto och promemoria från en utredning om vad kronan var skyldig den döde fäktmästarens arvingar"
+          nar: "Promemorian 16 juli 1696, renskrivna kontot 27 augusti 1696. Uppgifterna är hämtade ur äldre stater och räkenskapsböcker"
+          vem: "Tjänstemän i Kammarkollegiet. Promemorian är undertecknad med ett namn som troligen ska läsas Teuterström"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/18/2 (Hovet t.o.m. 1680, serie B), bild A0067576_00264 till 00300"
+        kontext: |-
+          Drottning Kristina lät 1649 inrätta en akademi för unga adelsmän på Rörstrand utanför Stockholm. Den levde i ungefär två år. Vogel skrev 1650 att man där övade ridning, fäktning, dans och voltige, men utan att namnge någon lärare.
+
+          Charlier flyttades alltså från hovets stat till akademiens och behöll lönen 900 daler silvermynt. När akademien försvann ur staten 1651 stod han utan bestämd plats, och lönen för 1651 godkändes först efter ett brev från Kristina den 19 december 1653.
+
+          Språkmästaren Jacobus de Puteo hade samma lön på samma stat de här åren. Hans akt bekräftar uppgiften från ett annat håll.
+        forklaring: "Det här är den första källan i Fäktarkivet som namnger en fäktmästare vid riddarakademien. Rapporten den 5 december om fäktmästare i Stockholm nämnde Charlier bara som en gissning."
+        hema: "Akademien och att man fäktades där var känt (Vogel 1650, Sjöstrand 1941, rapporten 9 december). Namnet, lönen och åren är nya i Fyndarkivet. Webbsökning och Wiktenauer gav inget om Charlier vid Rörstrand, men Sjöstrands uppsats går inte att läsa fritt, så namnet kan vara tryckt där."
+        kontroll: >-
+          Belagt: att han stod på akademiens stat 1649 och 1650 med 900 daler, läst på bild på två ställen i akten. Tolkning: att han också
+          undervisade på plats; staten visar anställningen, inte lektionerna. Okontrollerat: själva riddarakademistaten från 1649 till 1650
+          och om Sjöstrand 1941 nämner namnet. Fencing Guild Sources är inte genomsökt.
+        uppfoljning: "Leta efter Riddarakademins stat 1649 till 1650 och Räntekammarboken 26 november 1650, där 7 377 daler betalades till hela personalen."
+      - rubrik: "En pikspelare på Rörstrands stat 1649 till 1650, och räkenskaperna för riddarakademiens hus"
+        vikt: 4
+        kalltyp: primar
+        traffar: [1a6533ed16afbab5, 639a150a74aa7e00, 389316ef2fe84dee]
+        citat: "Pijkspelarenn Bekommitt oppå sin Gagie"
+        oversattning: >-
+          Pikspelaren har fått på sin gage, enligt bokhållaren Nils Anderssons sedel, av befallningsmannen på Svartsjö Lars Larsson: 450
+          daler. Direktören, välborne herr Hans Rothkirch, har fått på sin gage 1 500 daler silvermynt. Till timmerkarlar som har gjort de
+          två posterna på rännarbanan.
+        utdrag: >-
+          Directoren Wällborne H:r Hans Rottkyrk hafwer bekommitt oppå sin Gagie Neml. 1500 d:r S:mt … Pijkspelarenn Bekommitt oppå sin
+          Gagie effter Bookhållerenns Nillß Anderßons Zedell af befaldningzmannen på Swartsiö Larß Larßon. Pänninger 450 … Till
+          Timberkarlar som hafua giordt dhe twå påsterna På Rännarebanen
+        utdrag_kalla: "Räkning för uppbörd och utgift till Rörstrands stat från 16 maj 1649 till 1650, SE/RA/522/16/56/1, bild A0067813_00054 till 00056. Läst på bild."
+        kalla_info:
+          vad: "Direktörens räkenskap över pengar till personal, hästar och byggen vid Rörstrand"
+          nar: "16 maj 1649 till 1650; slutdagen är inte ifylld"
+          vem: "Undertecknad av Hans Rothkirch"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/56/1 (Skolor och universitet t.o.m. 1680, serie A), bild A0067813_00041 till 00057"
+        kontext: |-
+          Att spela med piken var ett eget övningsämne under 1600-talet, där man förde det långa spjutet i bestämda rörelser. Räkenskapen säger inte vad pikspelaren gjorde och inte vad personen hette.
+
+          Han står direkt efter direktören och före fodermarsken, hovslagaren och stallskrivaren. Beloppet 450 daler är en utbetalning på gagen, så hela årslönen kan ha varit högre. Fäktmästaren Charlier finns inte i den här räkenskapen, eftersom hans lön betalades en annan väg.
+
+          Räkenskapen visar också lokalerna. Man byggde två stall, sågade bort bjälkar ur muren i ridhuset, satte upp stolpar på rännarbanan och klistrade papper under taket i stora matsalen. En rännarbana användes för att rida mot en ring eller ett annat mål. Direktören fick foder till tio hästar från den 8 april 1649.
+        forklaring: "Källan visar att vapenutbildningen vid akademien omfattade mer än fäktning med värja: där fanns en lärare för piken och en bana för ringränning."
+        hema: "En pikspelare är inte nämnd tidigare i Fyndarkivet. Rothkirchs roll som direktör och de här räkenskaperna fanns inte heller där. Litteraturen (Rig 2004) uppger sju lärare vid akademien, så pikspelaren kan vara känd i forskningen."
+        kontroll: >-
+          Belagt: posterna om direktören, pikspelaren, ridhuset och rännarbanan. Tolkning: att pikspelaren var lärare. Den stora
+          begynnelsebokstaven är sirlig men har samma form som P i ordet Pänninger på samma sida. Okontrollerat: pikspelarens namn och hela lön.
+        uppfoljning: "Sök pikspelaren i hovstatens räkenskaper och i Riksstallstaten 1651, dit en del av personalen flyttades."
+      - rubrik: "Aegidius de Charlier: hovets ende fäktmästare 1643 till 1670, med obetald lön och en son som hette Jacob"
+        vikt: 4
+        kalltyp: primar
+        traffar: [7e6342dc30a4368c, 63d8d82752e5e1b0, bcc2629927e8e96c]
+        citat: "till dess Sohn Jacob de Charlier"
+        oversattning: >-
+          Kristina 1653: eftersom fäktaren vid vårt hov Charles klagar över att han har tre års lön innestående. Kammarkollegiet 1665:
+          fäktmästaren Aegidius Charliers långliga och oförtrutna tjänst, som han har gjort drottning Kristina i omkring tjugo års tid,
+          som en gammal och trogen tjänare. Kontot 1674: 200 daler betalade till hans son Jacob de Charlier.
+        utdrag: >-
+          effter som fächtaren wijd wårt Håff Charles i underdånigheet beklagar sig, att honom Try åhrs löhn tillbaka står … FechtMestarens
+          Ægidij Charliers longlige och oförtrutne giorde tienster, som han Hennes May:tt Drottningh Christina, … widh pass Tiugu åhrs tijdh
+          … såsom een gammal och trogen tienare
+        utdrag_kalla: "Avskrift av Kristinas brev, Uppsala 19 dec 1653 (bild A0067576_00275), och Kammarkollegiets brev 9 maj 1665 (bild 00284). Läst på bild."
+        kalla_info:
+          vad: "Löneakt med konton, avskrifter av kungliga brev, betalningsorder och Charliers eget kvitto med namnteckning"
+          nar: "Handlingar från 1649 till 1696"
+          vem: "Kammarkollegiet, drottning Kristina och Charlier själv"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/18/2, bild A0067576_00264 till 00300"
+        kontext: |-
+          Lönen gick upp och ner med kronans ekonomi. Den var 450 daler 1643, 900 daler från 1647, 550 daler 1654, 650 daler 1655 till 1660, 300 daler 1661 till 1663 och 450 daler 1664 till 1670. Promemorian från 1696 säger att ingen annan fäktmästare än han fick någon lön under åren 1643 till 1670.
+
+          När resterna reglerades 1665 skulle han få pengar i tre delar, bland annat från krogskatten (tapperiaccisen) och lilla tullen i Kalmar län. På kvittot står att bara hälften betalades. Änkan fick ett nådår på 450 daler 1671. I december 1671 var kronan skyldig arvingarna 2 525 daler, och 1674 gick 2 325 daler av fordran över till en köpman som skrivs Focken.
+        forklaring: "Akten ger hela tjänstetiden för en hovfäktmästare i siffror, något vi inte har för någon annan svensk fäktmästare före 1680."
+        hema: "Redan kända: fullmakten för pagerna i januari 1647, breven 1654 och 1663 till 1664, fattigdomen 1670 och att han var död våren 1671. Nytt: att tjänsten går tillbaka till 1643, löneserien, namnteckningen och sonen Jacob. Rapporten 5 december sade att släktskapen mellan Jacob och Aegidius inte gick att avgöra."
+        kontroll: >-
+          Belagt: löneåren, breven och att Aegidius hade en son Jacob. Tolkning: att sonen är kapten Jacob de Charlier, som blev
+          fäktmästare i Uppsala 1662 till 1663. Namnet och tiden stämmer, men akten säger inte vad sonen arbetade med. Okontrollerat:
+          Kristinas brev i originalregistret från 1653, blad 190.
+        uppfoljning: "Läs Kristinas brev i riksregistraturet december 1653 och sök kaptenen Jacob de Charlier i likvidationsakterna för armén."
+      - rubrik: "Johannes Wedige i Uppsala skriver 1649 själv upp sex års obetald lön"
+        vikt: 4
+        kalltyp: primar
+        traffar: [e081336f95a3354d, 2806b7333e8f858c, 5613202589c31ddd]
+        citat: "Anno 1638, den 2. Aprilis, är iag kallat ok antagen uti tienst"
+        oversattning: >-
+          Den 2 april 1638 blev jag kallad och antagen i tjänst, och som lön lovades jag årligen 300 daler silvermynt, att få en fjärdedel
+          i kvartalet, och till hushyra årligen 30 daler silvermynt. Lönen är betald till den 2 juli 1643, men hushyran bara till påsk
+          1642. Alltså har jag kvar att få två kvartal för 1643 och sedan hela 1644, 1645, 1646, 1647, 1648 och 1649 års lön.
+        utdrag: >-
+          Anno 1638, den 2. Aprilis, är iag kallat ok antagen uti tienst, ok till min Löhn blef mig tilsagt åhrligen 300. Dr: Sylfuer Myndt,
+          hwart fierde dehlß åhr effter quota at bekomma, ok till Hußhyran åhrligen 30. Dr: Sylfuer Myndt.
+        utdrag_kalla: "Johannes Wediges skrivelse, Stockholm 11 augusti 1649, SE/RA/522/16/56/1, bild A0067813_00061. Läst på bild."
+        kalla_info:
+          vad: "Fäktmästarens egen uppställning av sin fordran, med kammarens konto och en avskrift av fullmakten"
+          nar: "11 augusti 1649; kontot är överfört den 22 augusti 1649; fullmakten är från 2 april 1638"
+          vem: "Undertecknad Johannes Wedige"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/56/1, bild A0067813_00058 till 00062"
+        kontext: |-
+          Fullmakten från 1638 gjorde honom till fäkt- och dansmästare i Uppsala. Eleverna skulle betala honom per månad enligt överenskommelse, och kronan lade till 300 daler om året så att avgifterna inte skulle bli för tunga för studenterna.
+
+          Kammarens konto kallar honom Woltizeraren. Lönen kom från olika håll: Räntekammaren, Säters tillmyntning och Upplands ränteri. Från hösten 1643 finns inga betalningar. Den 22 augusti 1649 fördes hela skulden på 1 900 daler över till en person med förnamnet Raphael, elva dagar efter att Wedige skrev sin lista.
+
+          Omslaget är adresserat till Johannes Wedage, fäktmästare i Uppsala.
+        forklaring: "Akten visar hur tjänsten fungerade i praktiken. Han arbetade kvar i sex år utan lön från kronan, så han måste ha levt på elevernas avgifter eller på annat."
+        hema: "Redan kända: fullmakten 1638, brevet om salen i maj 1638 och Kristinas brev 30 juni 1649 om den uteblivna lönen. Nytt: hans egen skrivelse och namnteckning, hushyran, exakt när lönen upphörde och hur skulden reglerades."
+        kontroll: >-
+          Belagt: skrivelsen, kontot och fullmakten är lästa på bild. Tolkning: att han levde på elevernas avgifter. Okontrollerat:
+          efternamnet på den Raphael som tog över skulden är svårläst.
+        uppfoljning: "Sök Wedige i Upplands landsböcker 1641 och 1643, som kontot hänvisar till."
+      - rubrik: "Pierre de Maret begär lön för fäktmästartjänsten i Dorpat och Pernau efter kriget"
+        vikt: 3
+        kalltyp: primar
+        traffar: [62dee7fabf6418e6]
+        citat: "för Fäktmästare Beställningen wid Dorpts och Pernou Academier"
+        oversattning: >-
+          Under de gångna krigsåren från 1700 till 1721 har det hänt mig, som alla andra kungliga tjänstemän, att full lön inte har betalats
+          ut. Därför har jag en fordran för fäktmästartjänsten vid akademierna i Dorpat och Pernau, men jag har ingen säkerhet för den.
+        utdrag: >-
+          Under de framflutne Krigzåhren ifrån åhr 1700 till åhr 1721 är migh äfwen händt hwad alle andre Kongl. May:ts Betiente skiedt, at
+          fulla Lönen icke uthbetalt blifwit och har således jag för Fäktmästare Beställningen wid Dorpts och Pernou Academier någon
+          underdånig fordran, men har däröfwer ingen säkerhet
+        utdrag_kalla: "Odaterad skrivelse till Kammarkollegiet, SE/RA/522/16/58/1, bild A0067816_00031 till 00032. Läst på bild."
+        kalla_info:
+          vad: "Böneskrift om att få sin obetalda lön uträknad"
+          nar: "Odaterad, efter 1721"
+          vem: "Undertecknad Pierre De Maret"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/58/1 (Skolor och universitet efter 1680)"
+        kontext: "Universitetet i Dorpat flyttade till Pernau 1699. De Maret var fäktmästare i Dorpat från 1694 och kom senare till hovet i Stockholm. Han dog den 10 december 1741. Någon uträkning av fordran ligger inte tillsammans med skrivelsen."
+        forklaring: "Han säger själv att han hade tjänsten vid båda akademierna."
+        hema: "Tiden i Dorpat och tjänsten vid hovet var redan kända. Nytt är böneskriften, hans egna ord om Pernau och namnteckningen."
+        kontroll: "Belagt: ordalydelsen och namnteckningen. Tolkning: att skrivelsen är från 1720-talet. Okontrollerat: om han fick några pengar."
+        uppfoljning: "Sök svaret i Kammarkollegiets registratur på 1720-talet."
+      - rubrik: "Hovfäktmästaren Noelgranges lön år för år 1704 till 1726"
+        vikt: 3
+        kalltyp: primar
+        traffar: [d27e504921284be1]
+        citat: "Fächtmästaren Johan Friedrich Noelgrange"
+        oversattning: "Fäktmästaren Johan Friedrich Noelgrange."
+        utdrag: "Fächtmästaren Johan Friedrich Noelgrange"
+        utdrag_kalla: "Rubriken på lönekontot, SE/RA/522/16/19/8, bild A0067594_00274 och 00280. Läst på bild."
+        kalla_info:
+          vad: "Lönekonto och en egen böneskrift om obetald lön"
+          nar: "Böneskriften kom in 7 juli 1727; kontot gäller 1704 till 1726"
+          vem: "Kammarkollegiet och Noelgrange själv"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/19/8 (Hovet efter 1680), bild A0067594_00274 till 00283"
+        kontext: |-
+          Han anställdes genom Karl XII:s resolution i Heilsberg den 9 januari 1704 med 400 daler silvermynt om året. Under kriget betalades ofta bara en del. 1712 fick han ett enda kvartal, 99 daler.
+
+          Kontot räknar 9 166 daler i förtjänad lön och 6 379 daler i utbetald. Själv begärde han drygt 1 782 daler.
+        forklaring: "Kontot visar vad kriget kostade en hovfäktmästare."
+        hema: "Anställningen 1704 fanns redan i Fyndarkivet. Löneserien, böneskriften och namnteckningen är nya där."
+        kontroll: "Belagt: beloppen och datumen, lästa på bild. Okontrollerat: om resten betalades."
+        uppfoljning: "Ingen."
+      - rubrik: "Språkmästaren Jacobus de Puteo på samma Rörstrandsstat som fäktmästaren"
+        vikt: 2
+        kalltyp: primar
+        traffar: [03ddbd8a464252f4]
+        citat: "649 Effter Ridder Accademiens Stat widh Rörstrandh 900"
+        oversattning: "1649 enligt Riddarakademins stat vid Rörstrand, 900 daler."
+        kalla_info:
+          vad: "Lönekonto för läraren i italienska och spanska"
+          nar: "18 september 1656"
+          vem: "Kammarkollegiet"
+          var: "Riksarkivet, Kammarkollegiet, likvidationsakter, SE/RA/522/16/17/1, bild A0067585_00140 till 00144"
+        forklaring: "Kontot bekräftar att akademien hade en egen stat 1649 och 1650. Det nämner också att 7 377 daler betalades till akademiens anställda den 26 november 1650."
+        hema: "Sammanhang till fyndet om Charlier: språkmästaren och fäktmästaren hade lika hög lön."
+        kontroll: "Belagt: kontot är läst på bild."
+        uppfoljning: "Räntekammarboken 1650 bör ha listan över alla anställda."

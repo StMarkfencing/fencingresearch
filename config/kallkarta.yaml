@@ -78,3 +78,5 @@ kallor:
      beskrivning: "Alla fyra stånden plus bihang, riksdagsakter och beslut, ca 65 miljoner ord (källan riksdag). Gav Riddarhusets planerade fäktskola 1633–1640, Poraths ansökningar 1726–1738 och fäktmästaren Borath i 1756 års kupp. Tillagd 2026-12-05."}
   - {id: mdz, grupp: Utlandet, namn: "MDZ, Bayerische Staatsbibliothek (digitale-sammlungen.de)", url: "https://www.digitale-sammlungen.de/", automatisk: ja,
      beskrivning: "Tyska tryck och handskrifter med OCR-fulltext och bildutsnitt (källan mdz). Fechtschulen, Fechtbücher, akademikalendrar och tidningar. Flera ord = något av dem; använd +ord för och, citattecken för fras. Tillagd 2026-12-05."}
+  - {id: likvidationsakter, grupp: Arkiv i Sverige, namn: "Kammarkollegiets likvidationsakter (Riksarkivet)", url: "https://sok.riksarkivet.se/", automatisk: delvis,
+     beskrivning: "SE/RA/522/16, 1500-tal till 1700-tal. Löneakter för enskilda personer som hade pengar att fordra av kronan. Personnamnen söks i förteckningen via data.riksarkivet.se (parametern text); sidorna saknar AI-text och läses på bild. Gav Charlier vid Rörstrand, Wedige, de Maret och Noelgrange. Tillagd 2026-12-25."}

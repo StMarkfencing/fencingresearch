@@ -30,5 +30,13 @@
   "traffar": 43,
   "fynd": 5,
   "anteckning": "Moderna ord gav 8 kända. Tidens stavningar gav Porath 1762 (prinsarnas lärare) och Schwerin 1727. Kedjan: domarna 1756 (KB) och pagernas examen 1754 (Nedre borgrätten). data.riksdagen.se är spärrad från molnet. Rapport r-2026-12-25-auto-svep-riksdag-mastare."
+ },
+ {
+  "datum": "2026-12-25",
+  "typ": "spår",
+  "nyckel": "exercitier-universitet:e9b2b6bf",
+  "traffar": 14,
+  "fynd": 14,
+  "anteckning": "Aschebergs brev ej digitaliserade; ny källa Kammarkollegiets likvidationsakter gav Charlier och pikspelare vid Rörstrand"
  }
 ]
