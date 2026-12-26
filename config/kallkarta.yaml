@@ -24,6 +24,8 @@ kallor:
      beskrivning: "Fulltext i fornsvenska texter, 1700-talsbrev och dagböcker samt äldre tidningar (Kubhist)."}
   - {id: libris, grupp: Bibliotek och text, namn: "Libris", url: "https://libris.kb.se/", automatisk: ja,
      beskrivning: "Alla svenska biblioteks samlingar. Används för att hitta tryck och för att kolla om något redan är publicerat."}
+  - {id: kb-digitalt, grupp: Bibliotek och text, namn: "Kungliga biblioteket: KB Digitalt", url: "https://digitalt.kb.se/", automatisk: delvis,
+     beskrivning: "Skannade böcker, läses på bild via data.kb.se. Carl Gustaf Tessins exemplar av Meyers fäktbok 1570. Hittad av bevakningen fechtbocker 2026-12-26."}
   - {id: alvin, grupp: Bibliotek och text, namn: "Alvin", url: "https://www.alvin-portal.org/", automatisk: delvis,
      beskrivning: "Digitaliserade handskrifter och tryck från Uppsala, Lund, Linköping m.fl. Bot-spärr (Anubis): sök via webbläsaren på Anders dator, en ny flik per sökning (annars staplas sökorden). Bara katalogtext. Har Palaestra svecana med Reitz illustrationer."}
   - {id: saob, grupp: Bibliotek och text, namn: "SAOB, Svenska Akademiens ordbok", url: "https://www.saob.se/", automatisk: delvis,

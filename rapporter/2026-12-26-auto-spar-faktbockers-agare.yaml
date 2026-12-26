@@ -1,0 +1,123 @@
+rapporter:
+- id: r-2026-12-26-auto-spar-faktbockers-agare
+  titel: 'Självgående varv: vem ägde fäktböckerna i Sverige? Meyer 1570 hos riksrådet Bielke och greve Tessin'
+  typ: sokning
+  kalla: auto-20261226-13
+  bevakningar:
+  - fechtbocker
+  - holmgang-envig
+  - sok-systematiskt-efter-forbisedda-kallor
+  datum: '2026-12-26'
+  syfte: Lösa det öppna spåret om vem som ägde Meyer 1570, Fabris 1619 och Schöffer 1620 i svenska bibliotek.
+  sammanfattning: 'Två svenska exemplar av Joachim Meyers fäktbok från 1570 har nu namngivna ägare. Uppsalas exemplar tillhörde riksrådet Hogenskild Bielke, som avrättades 1605. Det är bundet av Hans Düsterbach, bokbindare i Stockholm på 1500-talet. Meyers långa svärd, dussack och rapir fanns alltså i en svensk stormans bibliotek före 1605. Kungliga bibliotekets exemplar tillhörde greve Carl Gustaf Tessin på 1700-talet, och på bakre pärmens insida står en tysk anteckning som troligen säger att boken kostade en daler.
+
+
+    En fäktbok av Pascha från 1667 gick som gåva mellan hovets stallmästare. En anteckning nämner hovstallmästaren Gustaf Hård, känd som Karl XII:s ridlärare, och en annan Carl Reuterkrantz junior. En beridare Carl Reutercrantz stod inför rätta 1697 för ett bråk som redan finns i Fyndarkivet, men det är inte säkert att det är samma man.
+
+
+    Fabris 1619 i Kungliga biblioteket ger inget svenskt spår från den tiden: det kom via en samlare, troligen på 1800-talet. Schöffer 1620 på Skokloster har fått ägarnamnet bortskuret. Att Bielke ägde Meyer är känt i bokhistorisk litteratur sedan länge, men jag har inte hittat det på de HEMA-sidor som gick att läsa.'
+  grupper:
+  - rubrik: Riksrådet Hogenskild Bielke ägde Joachim Meyers fäktbok från 1570
+    vikt: 3
+    kalltyp: primar
+    traffar:
+    - 0215134e03cdd82e
+    citat: Hogenschildt Bielcke f:e
+    oversattning: Hogenskild Bielke, friherre. [Tolkning av f:e]
+    utdrag: 'På främre pärmens insida: "Hogenschildt Bielcke f:e". Ljust kalvskinndband med rikliga blindtryck och spår av spännen. Av Hans Düsterbach. Se: Undorf, Wolfgang, "Hogenskild Bielke''s Library. A Catalogue of the Famous 16th Century Swedish Private Collection" (Uppsala 1995), s. 159 f.'
+    utdrag_kalla: Uppsala universitetsbiblioteks exemplarnotis i Libris, post 26fjrgn73s6f87c. Notiser ur flera fält, återgivna efter varandra.
+    kalla_info:
+      vad: En tryckt tysk fäktbok, med ägarens namn på pärmens insida. Uppgifterna kommer från bibliotekets beskrivning av just det här exemplaret.
+      nar: Boken trycktes 1570. Namnteckningen är odaterad men måste vara från före 1605, då Bielke dog, om han skrev den själv.
+      vem: Joachim Meyer, fäktmästare i Strassburg, skrev boken. Hogenskild Bielke (1538 till 1605) ägde exemplaret.
+      var: Uppsala universitetsbibliotek, samlingen Hogenskild Bielke, nummer 133. Libris säger att exemplaret är digitaliserat.
+    forklaring: 'Meyers bok lär ut långt svärd, dussack, rapir, dolk och stångvapen. Den är en av de viktigaste källorna för dagens HEMA-fäktare.
+
+
+      Bandet är gjort av Hans Düsterbach. Han kallades också Hans von Wittenberg och nämns i tullböckerna 1569. Ett arbete från 1930 säger att han dog i slutet av 1580-talet, och ett från 1925 att han troligen var död 1592. Stämmer det kom boken till Sverige inom ungefär tjugo år från tryckningen.'
+    kontext: 'Bielke satt i riksrådet och hade ett av Sveriges största privata bibliotek på 1500-talet. Han avrättades i Stockholm 1605.
+
+
+      Boken visar att Meyers fäktkonst gick att läsa i Sverige på 1500-talet. Den visar inte att Bielke fäktade efter den eller att någon undervisade ur den.'
+    hema: 'Känt sedan tidigare i bokhistorien: en avhandling från 1941 om militär undervisning nämner Bielkes Meyer, och Undorf beskriver exemplaret 1995. Fyndarkivet hade bara en notis om Meyer i Alvin, utan ägare. Bielke nämns inte på Wiktenauers sida om boken, i Chidesters föreläsning om bokens historia (2024, som räknar 37 kända exemplar) eller i Dupuis artikel om Meyer (Acta Periodica Duellatorum). Alla tre är lästa maskinellt.'
+    kontroll: 'Belagt i bibliotekets beskrivning: namnteckningen, bandet och signumet. Själva boken är inte läst på bild, eftersom Alvin är spärrad härifrån. Tolkning: att boken var i Sverige senast omkring 1590, vilket bygger på bokbindarens dödsår. Okontrollerat: Undorf 1995, avhandlingen 1941 och uppgifterna om Düsterbach är bara lästa som utdrag i Google Books.'
+    uppfoljning: Bläddra igenom Uppsalaexemplaret i Alvin efter understrykningar och anteckningar vid fäktstyckena, och läs Undorf s. 159 f.
+  - rubrik: 'Carl Gustaf Tessins exemplar av Meyer 1570: troligen köpt för en daler'
+    vikt: 3
+    kalltyp: primar
+    bild: /_blob/833d83fb2d16cb9a3b08ae6b1dec0626
+    traffar:
+    - 36c3493365100703
+    citat: Dieses Fechtbuch vmb [?] einen Taller [?]
+    oversattning: Denna fäktbok för [?] en daler [?].
+    utdrag: 'På främre pärmen, i guld: CARL GUSTAF TESSIN. På titelbladet, med bläck: C G Tessin. På bakre pärmens insida, upp och ned: Dieses Fechtbuch vmb [?] einen Taller [?].'
+    utdrag_kalla: Kungliga bibliotekets digitala exemplar, bild 1, 5 och 411. Egen läsning av bilderna.
+    kalla_info:
+      vad: En tryckt tysk fäktbok med ägarens namn på pärmen och titelbladet, och en handskriven anteckning på tyska.
+      nar: Boken trycktes 1570. Anteckningen är odaterad. Tessin levde 1695 till 1770.
+      vem: Joachim Meyer skrev boken. Vem som skrev den tyska anteckningen framgår inte.
+      var: 'Kungliga biblioteket, Stockholm, RAR: 162 B. Fritt på digitalt.kb.se/dark-24113826.'
+    forklaring: 'Tessin var politiker, diplomat och en av Sveriges stora konstsamlare. Bandet är äldre än han: det har pressade figurer och två spännen, och hans namn är tryckt i guld ovanpå ett porträtt i mitten.
+
+
+      På bakre pärmens insida står en rad på tyska, upp och ned. Den ser ut att ange priset, en daler. På ett tomt blad före titeln är en annan rad överstruken så hårt att den inte går att läsa. Den kan ha varit en äldre ägares namn.'
+    kontext: 'En lapp i boken räknar upp blad som saknas i alla tre delarna. Den som använder kopian på nätet bör veta att den inte är komplett.
+
+
+      Alla sidor är genomsedda i liten storlek utan att några anteckningar vid fäktstyckena syntes. Små blyertsmärken kan ha missats.'
+    hema: Den digitala kopian är känd och länkad från Wiktenauer, men sidan säger inte vem som ägt boken. Tessin nämns inte i de HEMA-texter om Meyers bok som har lästs. Prisanteckningen har inte hittats omnämnd någonstans.
+    kontroll: 'Belagt: Tessins namn på pärm och titelblad är läst på bild och stämmer med Libris. Osäkert: orden vmb och Taller i anteckningen är svårlästa. Tolkning: att raden anger ett inköpspris. När och var priset betalades är okänt, och det behöver inte vara Tessin som betalade.'
+    uppfoljning: Sök boken i Tessins bibliotekskataloger, och fråga Kungliga biblioteket om den överstrukna raden går att läsa i UV-ljus.
+  - rubrik: Hovstallmästaren Gustaf Hård gav bort Paschas fäktbok, och Carl Reuterkrantz junior fanns bland de senare ägarna eller givarna
+    vikt: 3
+    kalltyp: primar
+    bild: /_blob/123b01ff323c676d69837711afd16e75
+    traffar:
+    - 2ea69b0cd540ebfc
+    - 801f3bbf95cdd238
+    - 4f705022a5a67426
+    - ea1a8de983b25d4d
+    citat: Denna book är migh förährad af hofvstallmästaren Gustav Hårdh
+    oversattning: Den här boken har jag fått i gåva av hovstallmästaren Gustaf Hård.
+    utdrag: 'Tidigare prov. utklippt från första extrablad. På försätts: "Denna book är migh förährad af hofvstallmästaren Gustav Hårdh" och under det: "Denna book är migh förährad av /.../ Carl Reüterkrantz junior"; samma blad något skadat i nedre kanten.'
+    utdrag_kalla: Kungliga bibliotekets exemplarnotis i Libris, post qv1kb1rw5pxnm3q.
+    kalla_info:
+      vad: En tryckt tysk handbok i fäktning med stöt och hugg, med två handskrivna gåvoanteckningar. Bilden visar en rättegång 1757 om Carl Reuterkrantz arvingar.
+      nar: Boken trycktes 1667. Anteckningarna är odaterade enligt notisen. Hård dog 1714 enligt litteraturen.
+      vem: Johann Georg Pascha skrev boken. Vem som skrev gåvoanteckningarna framgår inte av notisen.
+      var: Kungliga biblioteket, Stockholm, 162 B Fol. Protokollen finns i Riksarkivet.
+    forklaring: 'Gustaf Hård (1654 till 1714) ledde det kungliga stallet och lärde den blivande Karl XII att rida. Boken visar att en fäktbok gavs vidare som gåva bland hovets ryttare.
+
+
+      Namnet Reuterkrantz går att följa i arkiven. I mars 1712 skrev Karl XII från Bender att kammarherren och understallmästaren Carl Reuterkrantz skulle få foder till två hästar när han var i Stockholm, Kungsör eller Strömsholm. I september 1719 svor en beridare Carl G. Reuterkrantz ed till Ulrika Eleonora. Det fanns alltså troligen två Carl Reuterkrantz vid hovstallet samtidigt, vilket kan förklara ordet junior.'
+    kontext: 'Kammarherren Carl var enligt Svea hovrätts protokoll den 17 mars 1757 son till Vendela Hammarskjöld. Hon var gift med Mårten Reutercrantz, som lärde Karl XI att rida. Litteraturen anger att sonen levde 1680 till 1753.
+
+
+      Fyndarkivet har sedan den 22 december målet mot beridaren Carl Reutercrantz, som den 16 juli 1697 red på en gardesfurir och grep efter hans värja. Det är inte avgjort vilken Carl det var.'
+    hema: 'Pascha är välkänd inom HEMA. Gåvoanteckningarna har inte hittats i någon HEMA-text, men sökningen efter just dem var begränsad. De visar vilka som läste fäktböcker i Sverige: hovets ryttare, som själva undervisade unga adelsmän i en av de andra exercitierna.'
+    kontroll: 'Belagt på bild: Reuterkrantz 1712, 1719 och 1757. Belagt i bibliotekets beskrivning, men inte sett på bild: gåvoanteckningarna. Notisen hoppar över några ord före Reüterkrantz, så det är oklart om han gav eller fick boken. Tolkning: att det fanns två män med namnet och att junior är beridaren. Okontrollerat: levnadsåren och uppgifterna om ridlärarna kommer från utdrag ur tryckt litteratur.'
+    uppfoljning: Beställ en bild av försättsbladet från Kungliga biblioteket för att läsa de utelämnade orden, och avgör vilken Carl Reutercrantz som dömdes 1697.
+  - rubrik: Ägare till Schöffer 1620, Fabris 1619 och Poraths Palaestra svecana i svenska bibliotek
+    vikt: 2
+    kalltyp: primar
+    traffar:
+    - 68310494a0e8d9c0
+    - 1a108c28a9560134
+    - 16091e9b4fa1dd8e
+    citat: 'Coyet a Ubsala, dono ampliss: viri dmo C: G: Fredeano.'
+    oversattning: Coyet i Uppsala, som gåva av den högt ansedde mannen herr C. G. Fredeanus [?].
+    kalla_info:
+      vad: Ägaranteckningar och band i tre tryckta fäktböcker.
+      nar: Böckerna trycktes 1619, 1620 och 1693. Anteckningarna är odaterade.
+      vem: Hans Wilhelm Schöffer von Dietz, Salvator Fabris och Diedrich Porath skrev böckerna.
+      var: Skoklosters slott (Schöffer), Kungliga biblioteket (Fabris) och Uppsala universitetsbibliotek, Leufstasamlingen (Porath).
+    forklaring: 'Schöffer 1620 står i Nils Brahes bibliotek på Skokloster. Den äldre ägarens namn är bortskuret, och katalogen undrar om boken är krigsbyte. Där finns också Thibaults stora fäktbok från 1628.
+
+
+      Fabris 1619 i Kungliga biblioteket har samlaren G. Berghmans signatur och priset 262 franc. Den säger alltså inget om vem som läste Fabris i Sverige på 1600-talet.
+
+
+      Ett exemplar av Poraths Palaestra svecana från 1693 tillhörde en Coyet i Uppsala. Andra exemplar bär namnen Christopher (Skokloster) och Jacob Hambræus (Västerås). En tysk fäktbok från 1715 i Linköping har tillhört Wilhelm Fahnhielm.'
+    hema: Böckerna är välkända. Fyndarkivet hade Schöffer och Fabris sedan den 4 december, men utan ägare. Uppgifterna om ägarna är nya där.
+    kontroll: 'Belagt på bild: anteckningen och exlibriset i Fabris. Övriga uppgifter är lästa i Libris exemplarnotiser, inte i böckerna. Tolkning: att G. B-n är samlaren Gustaf Berghman, som enligt en anteckning i ett annat bibliotek testamenterade sina Elzeviertryck till Kungliga biblioteket.'
+    uppfoljning: Ta reda på vilken Coyet det var och om han var elev till fäktmästaren i Uppsala. Fråga Skokloster om bandet kring Schöffer 1620.
