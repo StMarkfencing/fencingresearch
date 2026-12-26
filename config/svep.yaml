@@ -59,6 +59,7 @@ teman:
     da: ["lære at fægte", "fægteskolen", "fægtekunst", "fegtekonst", "fægtesal", "fægtning information", "fegtning information"]  # tidens annonser: "Information i Fægtning"
     kallord:
       # "florett" ger mest florettband (tyg) i Svea hovrätts räkningar, men riksregistraturets träffar är övningsvapen (2026-12-25)
+      # Svepet 2026-12-26: "fächta"/"fächtand" är nästan bara strid, sköldebrev och oanfäktad. Välj bort dem i nya försök.
       riksarkivet: ["fächta", "fechta", "fächtand", "fechtand", "fleurett", "florett", "rapper", "fächtw", "fäktwär", "fäcktwär"]
   bocker:
     fraga: "Fäktböcker och fäkthandskrifter i bouppteckningar, auktionskataloger, boklistor och biblioteksförteckningar."
@@ -74,6 +75,9 @@ teman:
     la: ["duellum", "in arena digladiatoria occisus", "rixa gladiis"]
     fr: ["duel", "coup d'épée", "blessé en faisant des armes"]
     da: ["duel", "slagsmål med kårder"]
+    kallord:
+      # "Bennet et Frölich" 1723: domarna skriver käppfäktandet med i och ä (2026-12-26)
+      riksarkivet: ["kiäppefächt", "käppefächt", "kiäppfächt", "parerat", "parera"]
   brottning:
     fraga: "Brottning, stav, dolk, kämpalekar och annan närkamp som övning."
     sv: ["brottas", "brottning", "ryggkast", "glima", "bältesspänning", "käppfäktning", "sabelfäktning"]

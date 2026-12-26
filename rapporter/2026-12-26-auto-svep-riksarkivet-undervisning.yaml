@@ -1,0 +1,138 @@
+rapporter:
+- id: r-2026-12-26-auto-svep-riksarkivet-undervisning
+  titel: 'Självgående varv: en tvåspråkig fäktbok från Wien 1781, bajonettfäktning i rådet 1712 och en duell med käpp 1723'
+  typ: sokning
+  kalla: auto-20261226-11
+  bevakningar:
+  - fechtbocker
+  - faktmastare-fore-1800
+  - holmgang-envig
+  - sok-systematiskt-efter-forbisedda-kallor
+  datum: '2026-12-26'
+  syfte: Hitta spår av elever, lektioner och övningsvapen i Riksarkivets handskrifter, och fäktmästare i Internet Archive, Europeana och K-samsök.
+  sammanfattning: |-
+    Riksarkivets handskrifter gav inga nya elever eller lektioner. Orden fäkta och fäktande betyder där nästan alltid att slåss i krig, och florett betyder oftast ett slags band. Sökningen gav i stället två andra spår. I mars 1712 fick mekanikern Elfving titeln kapten mechanicus för att han hade uppfinningar för att fäkta med bajonett. Sommaren 1723 dömdes generalmajor Bennet och överste greve Frölich för en duell med käppar och värjor på en gata i Stockholm.
+
+    Det viktigaste fyndet kom från Europeana. Nationalbiblioteket i Prag har en liten fäktbok på franska och tyska av fäktmästaren Vodromont, tryckt i Wien 1781. Den lär ut fäktning med frågor och svar. Ingen fäktlitteratur som nämner den har hittats, men den viktigaste fäktbibliografin, Thimms, gick inte att öppna härifrån.
+
+    Två mindre spår finns också: en fäktmästare "von Stuckhard", kanske Stuttgart, som skrev om alkemi omkring 1605, och Livrustkammarens exemplar av Balthazars fäktbok från 1750.
+  grupper:
+  - rubrik: 'Fäktmästaren Vodromonts lärobok på franska och tyska, Wien 1781'
+    vikt: 4
+    kalltyp: primar
+    traffar: [84bd66aa197bbdec, 1c950b27d0df729d, 4cafb1de525053fd, 4b2c59581e27edd0]
+    citat: 'Academie nouvelle & Leçons du S. Vodromont, Maitre en fait d''armes, 8 Vienne 781. 6 kr.'
+    oversattning: |-
+      Bokannonsen 1782: Ny akademi och lektioner av herr Vodromont, fäktmästare, oktav, Wien 1781, 6 kreuzer.
+
+      Boken, tysk text: Förklaringar som en fäktmästare måste visa sina elever. Fråga. Första ställningen. Hur ska den som vill lära sig fäkta ställa sig? Svar. Han måste framför allt stå mycket stadigt [resten av meningen saknas i utdraget].
+
+      Boken, fransk text: Säg mig namnen på de fyra vanliga paraderna. Svar. Han parerar kvart, ters, kontrakvart och kontraters. Han gör dessutom en falsk parad, halvcirkeln.
+    utdrag: |-
+      Tyska: Erklärungen, Die ein Fechtmeister seinen Scholaren zeigen muß. Frage. Wi[e] Erste Stellung. Die muß sich derjenige, welcher fechten lernen will, stellen? Antw. Er muß vor allem sehr feste stehen, den Oberleib und Kopf ...
+
+      Franska: D. Donnés-moi le nom des quatre parades usitées. R. Il pare la Quarte, la Tiérce, le Contre de Quarte, & le Contre de Tiercé, il pare encore une fausse parade, le demi-cercle ...
+    utdrag_kalla: Google Books, id _IoOe611dngC, maskinläst text ur Prags exemplar. Bara bokstäverna f och långt s, bindestreck och mellanslag är rättade här.
+    kalla_info:
+      vad: En tryckt lärobok i fäktning, oktav (16 cm), omkring 38 sidor enligt Google Books. Franska och tyska, i fyra delar.
+      nar: Wien 1781. Annonserad i München 1782 (Archiv denkwürdiger Ereignisse) och den 28 maj 1783 (Münchner Zeitung).
+      vem: Vodromont, som kallar sig maître en fait d'armes. Förnamnet framgår inte. Boktryckaren framgår inte av katalogen.
+      var: Tjeckiens nationalbibliotek i Prag, 17 H 250. Skannad i Manuscriptorium och Google Books.
+    forklaring: |-
+      Titeln lovar parader och riposter från enkla till dubbla, förklaringar i frågor och svar, och ett sätt att ställa upp en elev och forma honom på kort tid utan minsta trötthet.
+
+      Utdragen visar en undervisning i steg. Eleven ställs först upp, med floretten vid sidan och blicken stolt mot motståndaren. Sedan går han framåt mot mästarens klinga i kvart och ters, och läraren styr handen mjukt. Den fjärde delen övar dubblerade anfall och kontraparader.
+
+      Två bokhandlare i München sålde boken, för 6 och 8 kreuzer. Det var en billig liten skrift.
+    kontext: |-
+      Ordförrådet (kontraparad, halvcirkel, oktav, flankonad, plastrong) är den franska florettskolans. Att samma lektion står på båda språken visar hur fransk fäktning lärdes ut till tysktalande elever.
+
+      Boken trycktes under Josef II:s tid i Wien. Vem Vodromont var har inte gått att få fram. Sökningar på Vodromont, Wodromont, Vodremont och Vaudromont gav inget mer om honom.
+    hema: 'Troligen okänd eller nästan okänd. Fulltextsökning i Google Books gav bara boken själv, ett andra katalogkort och de två annonserna. Webbsökning, även efter Wiktenauer, gav inget. Thimms och Gellis bibliografier har inte kunnat läsas, så boken kan stå där. Fyndet är inte svenskt, men en hel lärobok med lektioner är sällsynt.'
+    kontroll: 'Belagt: de två annonserna är lästa på bild, och titel, ort och år står i Prags katalog. Okontrollerat: texten ur själva boken är maskinläst och har bara setts som korta utdrag, inte på bild. Tolkning: att boken är okänd i fäktlitteraturen.'
+    uppfoljning: Läs hela boken på bild. Värden manuscriptorium.com är spärrad i molnmiljön. Slå upp Vodromont i Thimm 1896 och Gelli 1895 och sök honom i Wiener Zeitung 1775 till 1785.
+  - rubrik: '1712: Elfving får titeln kapten mechanicus för sina uppfinningar att fäkta med bajonett'
+    vikt: 3
+    kalltyp: primar
+    traffar: [bfd53e0afb566827]
+    citat: aldenstund han har någre curieuse inventioner at fächta med bajonetter och a. m.
+    oversattning: |-
+      Leyonstedt föredrog Elfvings ansökan om titel och fullmakt som kapten mechanicus, utan lön, eftersom han har några märkliga uppfinningar för att fäkta med bajonetter med mera. Greve Wrede: Jag har hört sägas att han är en skicklig mekaniker, och den bäste näst efter Polhem. Deras excellenser var ense om att han ska få titeln kapten mechanicus.
+    utdrag: |-
+      Leyonstedt föredrog Elfvings supplique om caracter och fullmacht därpå af Capitain Mechanicus, utan lön: aldenstund han har någre curieuse inventioner at fächta med bajonetter och a. m. Gr: Wrede: Jag har hört sägas at han är en habile Mechanicus och den bäste näst Pålhammar. Deras Excell:r voro ense at han skal få caracter af Capitain Mechanicus.
+    utdrag_kalla: Rådsprotokoll 21 mars 1712, SE/RA/1111/A1/104, bild R0003140_00343, vänster sida. Egen läsning av bilden.
+    kalla_info:
+      vad: Protokoll från det kungliga rådet i Stockholm, som styrde landet medan Karl XII var i Turkiet.
+      nar: 21 mars 1712.
+      vem: Volymen kallas Brauners protokoll i arkivförteckningen och är delvis skriven av Paul Boschart.
+      var: Riksarkivet, SE/RA/1111/A1/104, bild R0003140_00343.
+    forklaring: |-
+      Rådet gav Elfving en officerstitel utan lön. Skälet var hans uppfinningar, och bajonettfäktning är den enda som nämns vid namn.
+
+      Protokollet säger inte vad uppfinningarna var. Det kan ha varit ett nytt sätt att fästa bajonetten, ett nytt vapen eller ett sätt att använda det.
+    kontext: |-
+      Elfving är troligen Birger Elfving (1679 till 1747), lärjunge till Christopher Polhem och senare ägare till bruken Fredshammar och Furudal i Dalarna. Polhem hette Polhammar innan han adlades.
+
+      Året före hade samma råd diskuterat om kavalleriet skulle öva med rapper och floretter. Magnus Stenbock sade nej. Det visar att närstriden med blanka vapen var en levande fråga 1711 och 1712.
+    hema: 'Nytt i Fyndarkivet. Tidiga svenska uppgifter om att fäkta med bajonett är ovanliga. Artikeln om Birger Elfving i Svenskt biografiskt lexikon gick inte att läsa härifrån, så uppgiften kan vara känd där.'
+    kontroll: 'Belagt: hela stycket är läst på bild. Tolkning: att Elfving är Birger Elfving, och att Pålhammar är Polhem. Läsningen av namnen Leyonstedt och Wrede är trolig men inte säker. Okontrollerat: vad uppfinningen gick ut på.'
+    uppfoljning: Sök Elfvings ansökan och fullmakt i riksregistraturet mars och april 1712 och i Krigskollegiets handlingar.
+  - rubrik: '1723: generalmajor Bennet och överste Frölich slåss med käppar och värjor på Nygatan i Stockholm'
+    vikt: 3
+    kalltyp: primar
+    traffar: [d50d711353edc752, 4f4a9607dd9881a0, e3d48aee6d25a564, effd775b9feb3a18]
+    citat: skolandes med sin kiäp först parerat öfwerstens slag och sedan derpå gifwit honom öf:r hufwudet, at han något tumblat
+    oversattning: |-
+      Han ska först ha parerat överstens slag med sin käpp och sedan slagit honom över huvudet, så att han tumlade lite, och hatt och peruk och en liten röd mössa föll i rännstenen. Därefter ska greve Frölich ha dragit sin värja och först stuckit och sedan huggit efter generalmajoren. Men han parerade båda försöken med sin käpp. När han sedan också drog sin värja ska översten ha gått några steg tillbaka. Då stack generalmajoren in sin värja igen, och de skildes åt.
+    utdrag: |-
+      skolandes med sin kiäp först parerat öfwerstens slag och sedan derpå gifwit honom öf:r hufwudet, at han något tumblat samt hatt och peruque jemte en liten röd mössa fullit uti Rennstenen, hwarefter gr: Frölich skall blottat sin wäria, först stuckit och sedan hugget efter mehrbem:te Gen: Maj:n, men han begge tillbuden med sin kiäp af parerat, och när denne altså dragit på sin wäria, skall öfwersten stigit några steg tillbakars, då Gen: Maj:n insatt sin wäria igen och begge derpå skildts åth
+    utdrag_kalla: Svea hovrätt, koncept 31 juli 1723, bild 40006483_00111, vänster sida. Egen läsning av bilden.
+    kalla_info:
+      vad: Hovrättens handlingar i ett duellmål. Citatet är generalmajor Bennets egen version, så som domaren återger den.
+      nar: Slagsmålet var den 25 maj 1723. Domarnas utlåtanden är från 31 juli till augusti 1723.
+      vem: Svea hovrätts ledamöter. Åklagare var advokatfiskalen Nils Wester.
+      var: Riksarkivet, Svea hovrätt, bild 40006483_00109 till 00153 (koncept), 40006352_00131 till 00148 (renskrift, SE/RA/420422/01/A II a/56) och A0068655_00336 (protokollet 22 augusti).
+    forklaring: |-
+      Under riksdagen 1723 grälade de två på Riddarhuset om vem som var mest förtjänt av ett regemente. Tre dagar senare möttes de på Nygatan omkring klockan sju på kvällen och slogs med sina käppar. Sedan drog båda värjan.
+
+      Domarna kallar det ett käppfäktande på öppen gata mitt på ljusa dagen. Vittnena var oense om vem som slog först. Den 22 augusti står det i protokollet att båda hade dömts att mista sina tjänster för "deras begångne duel".
+    kontext: |-
+      Beskrivningen har en tydlig teknik: parera med käppen, slå tillbaka mot huvudet, och parera både stöt och hugg från en värja med samma käpp. Men det är den ena partens berättelse, och den var till för att visa att han bara försvarade sig.
+
+      1711 bad en överstelöjtnant Frölich vid Västgöta kavalleriregemente att soldaterna skulle få öva med rapper och floretter. Om det är samma man som greve Carl Frölich är inte utrett.
+    hema: 'Målet är känt bland rättshistoriker: S. Jägerskiöld behandlar det i Karolinska förbundets årsbok 1963, enligt en hänvisning i Saga och Sed 1968. Det är nytt i Fyndarkivet. Uppgifterna om parader med käpp har inte hittats i fäktlitteraturen och passar temat bråk och fäktkunskap.'
+    kontroll: 'Belagt: Bennets berättelse, domarens ord om käppfäktandet och att de dömdes att mista tjänsterna är lästa på bild. Okontrollerat: Jägerskiölds uppsats är inte läst, och hela domen med övriga straff har inte lästs på bild. Tolkning: att paraderna visar inövad fäktning.'
+    uppfoljning: Läs Frölichs egen version och vittnesmålen (40006483_00112 till 00120), och ta reda på om översten är samma Frölich som 1711.
+  - rubrik: 'Fäktmästaren "von Stuckhard" skriver om alkemi, handskrift i Kassel omkring 1605'
+    vikt: 2
+    kalltyp: primar
+    traffar: [74ba9328297918b8]
+    citat: Abschriften alchemischer Schreiben von Fechtmeister von Stuckhard und Berghauptmann Georg Stange
+    oversattning: Avskrifter av alkemiska skrivelser av fäktmästaren von Stuckhard och bergshövitsmannen Georg Stange. (Titeln är bibliotekets.)
+    kalla_info:
+      vad: En handskrift på 221 blad med avskrifter av brev och texter om alkemi.
+      nar: 1605 enligt Europeana. En annan förteckning anger 1605 till 1616.
+      vem: Delvis skriven av Johann Daniel Mylius och Georg Stange, enligt katalogen.
+      var: Universitetsbiblioteket i Kassel, 2° Ms. chem. 17. Skannad.
+    forklaring: |-
+      Stuckhard kan vara en äldre stavning av Stuttgart. I så fall kan mannen vara fäktmästare vid hertigens hov där.
+
+      Fyndarkivet har sedan tidigare ett dödsfall på fäktboden i Stuttgart 1605, där hovets fäktmästare inte nämns vid namn. Den här handskriften kan ge honom ett namn, men Stuckhard kan också vara ett efternamn.
+    hema: Nytt i Fyndarkivet. Ingen fäktlitteratur som nämner handskriften hittades vid webbsökning.
+    kontroll: 'Belagt: bibliotekets titel, signum och omfång. Tolkning: att Stuckhard är Stuttgart. Okontrollerat: själva handskriften är inte läst.'
+    uppfoljning: Läs bladen med fäktmästarens skrivelser. Värden orka.bibliothek.uni-kassel.de har inte prövats.
+  - rubrik: 'Livrustkammarens exemplar av Balthazars fäktbok, London 1750'
+    vikt: 2
+    kalltyp: primar
+    traffar: [087d7e1dda241521]
+    citat: "La Théorie des armes. Dediée a S.A.R. Monseigneur le Duc de Cumberland. Par le Sr. Balthazar, Maître en fait d'Armes de l'Académie Royale De Mr. Durell."
+    oversattning: Teorin om vapnen. Tillägnad Hans kunglig höghet hertigen av Cumberland. Av herr Balthazar, fäktmästare vid herr Durells kungliga akademi.
+    kalla_info:
+      vad: En tryckt fäktbok på franska.
+      nar: London 1750.
+      vem: Fäktmästaren Balthazar, vid Durells akademi i London.
+      var: Livrustkammaren i Stockholm, Libris 10091664. Skannad av Livrustkammaren på Internet Archive 2018.
+    forklaring: Livrustkammaren har själv lagt ut boken fritt. Vem som ägde exemplaret tidigare framgår inte av posten.
+    hema: Boken är redan offentlig genom Livrustkammaren. Den är ny i Fyndarkivet, där svenska exemplar av fäktböcker samlas.
+    kontroll: 'Belagt: uppgifterna i posten på Internet Archive. Okontrollerat: boken är inte läst, och exemplarets tidigare ägare är inte undersökta.'
+    uppfoljning: Titta efter ägarmärken på de första sidorna.
