@@ -1,0 +1,127 @@
+rapporter:
+- id: r-2026-12-26-auto-kedja-de-bada
+  titel: 'Självgående varv: vem fäktmästaren de Bada var, och hur han sålde halva tjänsten vid hovet'
+  typ: sokning
+  kalla: auto-20261226-09
+  bevakningar:
+  - faktmastare-fore-1800
+  - fechtbocker
+  - exercitier-universitet
+  datum: '2026-12-26'
+  syfte: Följa Emanuel Fredrich de Bada, fäktmästare i Åbo, i Lund och vid hovet, genom alla källor.
+  sammanfattning: |-
+    Emanuel Fredrich de Bada var troligen inte spanjor, som det står i Lunds fäktmästarhistoria från 2012. I sin egen fäktbok kallar han sig Don Emanuel Friedrich de Sommerecourt. Sommerécourt är en ort i Lothringen, och en nederländsk bok beskriver en Fredericq Emanuel Bada du Jardin, född 1696, som kallade sig herre till just Somerecourt. Fadern var kolonel i nederländsk tjänst och hovmästare hos lantgreven av Hessen-Philippsthal. Att det är samma person är en tolkning, men namn och titel stämmer.
+
+    Nedre borgrättens protokoll från 1746 visar hur tjänsten som hovfäktmästare bytte ägare. De Bada skrev den 12 juni 1744 ett kontrakt med löjtnant Christoffer Porath och lämnade över halva lönen och halva inkvarteringen från början av 1745. Den 30 juni 1746 antogs Porath på hela tjänsten.
+
+    Fäktboken är känd och översatt till engelska av Reinier van Noort. Här har den svenska texten lästs på bild. Den säger att studenterna i Lund fick öva med båda händerna, och den nämner Porath i Uppsala och Helfenstein som levande kollegor.
+  grupper:
+  - rubrik: 'De Bada kallar sig de Sommerecourt: fäktmästaren i Lund var troligen en adelsson från Lothringen, inte spanjor'
+    vikt: 4
+    kalltyp: primar
+    bild: /_blob/232be4c437b69f3074e6128e8c84ccc0
+    traffar: [389605866c4fda95, b638b7a4db3992d4, 3968ddc333d47f17, 808b2140bd950b57, 87a6e2915bcae397]
+    citat: Utgifwen af Don EMANUEL FRIEDRICH de Sommerecourt.
+    oversattning: Utgiven av Don Emanuel Friedrich de Sommerecourt. (Texten är på svenska.)
+    utdrag: |-
+      Kort begrep Af de Subtileste Af Fäcktare-Konsten Andre Dehl/ Utgifwen til Nobilessens och den Studerande Ungdomens nytta/ som i framtiden kunna Ampligeras til Militair-Ståndet. Utgifwen af Don EMANUEL FRIEDRICH de Sommerecourt.
+    utdrag_kalla: Titelbladet till andra delen av Kort anledning til de subtileste grep i Fäcktare-Konsten, Kungliga biblioteket, PDF-sida 33. Egen läsning av bilden.
+    kalla_info:
+      vad: Titelbladet till andra delen av en tryckt fäktbok på svenska. Första och tredje delens titelblad har bara namnet Don Emanuel Friedrich.
+      nar: Saknar tryckår. Kungliga biblioteket daterar boken till 1733 till 1742, åren då de Bada var fäktmästare i Lund.
+      vem: Don Emanuel Friedrich de Sommerecourt. Libris för boken till Emanuel Friedrich de Bada.
+      var: Kungliga biblioteket, Krigsväs. Fäktn. 1700-1829 4:o, Libris 2407661. Fri PDF på weburn.kb.se.
+    forklaring: |-
+      I arkiven heter han de Bada. I sin egen bok använder han i stället namnet de Sommerecourt. Franska uppslagsverk från 1700-talet placerar Sommerécourt i Barrois under Lothringen.
+
+      G. 't Hart skriver i en bok om gravarna i Scheveningen (1960) om kolonel Bada du Jardin, som var i nederländsk tjänst och hovmästare hos lantgreven av Hessen-Philippsthal. Hans äldste son hette Fredericq Emanuel, var född 1696 och kallade sig senare Seigneur de Somerecourt, en av faderns titlar. Faderns testamente talar om dödlig sorg ("mortels chagrins"), och det tycks gälla sonen. En annan släktuppgift nämner en Jean Charles François de Bada-Dujardin, herre till Somercourt. Tidskriften Vana Tallinn (2005) säger att fäktmästaren i Åbo var katolik från en familj i Lothringen.
+    kontext: |-
+      Fadern försvarade sig 1702 i en tryckt skrift, Apologie du sieur Bada Dujardain, där Sommerecourt nämns. Om fäktmästaren är sonen var han alltså en titulerad officersson som försörjde sig på att lära ut fäktning.
+
+      Fredrik I, svensk kung 1720 till 1751, kom från huset Hessen-Kassel, som Hessen-Philippsthal är en gren av. Det kan ha hjälpt en man med de kontakterna till en svensk tjänst, men det är bara en möjlighet. Ingen källa som lästs säger det.
+    hema: 'Boken är känd: Reinier van Noort har översatt den (2016 och i Scandinavian Smallsword 2017). Fredrik Tersmeden kallar de Bada spansk kapten (2012, s. 64). Kopplingen till familjen Bada du Jardin har inte hittats i den litteratur som kunnat läsas. Van Noorts inledning gick inte att öppna härifrån, så han kan ha tagit upp namnet Sommerecourt.'
+    kontroll: 'Belagt: namnet de Sommerecourt är läst på bild i boken. Tolkning: att fäktmästaren är sonen Fredericq Emanuel, född 1696. Det bygger på att förnamn, släktnamn och titel stämmer, ingen källa säger det rakt ut. Okontrollerat: uppgifterna ur de moderna böckerna och ur skriften från 1702 är bara lästa som utdrag i Google Books.'
+    uppfoljning: Läs 't Hart 1960 och skriften från 1702 i helhet, och sök Emanuel Bada i Hessen-Philippsthals och Haags arkiv 1710 till 1730.
+  - rubrik: '1744 till 1746: hovfäktmästaren de Bada lämnar över halva lönen till Christoffer Porath genom ett kontrakt'
+    vikt: 4
+    kalltyp: primar
+    bild: /_blob/ca8030304505607f9803b18f78682295
+    traffar: [c5296c84a26a0ffd, d1cca7803850709b]
+    citat: dem emellan d. 12. Junii 1744. slutne öfwerenskommande och Contract befinnes, at de Bada til Porath afstått sin halfwa lön och Inqwartering ifrån 1745. års början och framdeles
+    oversattning: |-
+      Fäktmästaren kapten Emanuel Fredrich de Bada har på egen begäran fått avsked, och löjtnant Christoffer Porath är antagen i stället den 30 juni. Av överenskommelsen och kontraktet mellan dem den 12 juni 1744 framgår att de Bada har avstått halva sin lön och inkvartering till Porath från början av 1745 och framåt. Poraths fullmakt ger honom hela lönen först från början av nästa år. Därför har han egentligen bara rätt till tre månaders inkvartering den här gången. Rätten för ändå upp Porath ensam på listan, men hovkvartermästare Asp ska hålla inne hälften för de Badas räkning tills han fått säkert besked om vad de har kommit överens om.
+    utdrag: |-
+      Fäktmästaren Hr Capitein Emanuel Fredrich de Bada har efter begäran undfått dimission, och i stället är Lieutenanten Hr Christoffer Porath antagen d. 30. Junii. Och ehuruwäl af det dem emellan d. 12. Junii 1744. slutne öfwerenskommande och Contract befinnes, at de Bada til Porath afstått sin halfwa lön och Inqwartering ifrån 1745. års början och framdeles: hwarförutan Poraths Fullmakt ej begynner med hela lönens åtniutande, förr än ifrån nästkommande års början; så at i anledning deraf Porath ej är berättigad til mer än trenne månaders inqwarterings bekommande denne gången; Så fant likwäl Rätten för godt honom Porath ensam på Listan at upföra; doch så at Hr Håfqwartermästaren Asp anmodades, til at deraf innehålla hälfften för de Badas Räkning, til deß han om deras närmare öfwerenskommande fått tilförlåtelig kunskap och underrättelse.
+    utdrag_kalla: Nedre borgrätten, protokoll i renskrift 25 augusti 1746, SE/RA/56113/A I/6, s. 2138, bild A0070665_00193 till 00194. Egen läsning av bilderna.
+    kalla_info:
+      vad: Protokoll från hovets domstol, Nedre borgrätten, där rätten går igenom vilka hovbetjänte som ska få inkvartering.
+      nar: 25 augusti 1746. Kontraktet som nämns är från 12 juni 1744.
+      vem: Förd av rätten. Närvarande var bland andra kammarherren baron Lindehielm och hovauditören Frotzig.
+      var: Riksarkivet, SE/RA/56113/A I/6, bild A0070665_00193 och A0070665_00194.
+    forklaring: |-
+      Porath hade alltså halva lönen redan från 1745, mer än ett år innan han fick tjänsten. De Bada hade varit hovfäktmästare sedan den 28 maj 1742.
+
+      Det passar ihop med Lund. Tersmeden skriver att de Bada tre år efter flytten 1742 bad att få tillbaka sin gamla tjänst där, och att universitetet sade nej.
+    kontext: |-
+      Enligt Tersmeden var Christoffer Porath, född 1717, son till fäktmästaren i Uppsala med samma namn. Han undervisade pagerna vid hovet, dömdes efter kuppförsöket 1756 och blev fäktmästare i Lund 1763. Protokollet säger bara löjtnanten Christoffer Porath, så att det är han är en tolkning.
+
+      Protokollet säger inte vad de Bada fick i utbyte för halva lönen, eller vart han tog vägen sedan.
+    hema: 'Nytt i Fyndarkivet, som tidigare bara hade de Badas anställning 1742 och Porath vid pagernas examen 1754. Protokollet har inte hittats i Tersmedens uppsats eller vid webbsökning. Det är ett konkret exempel på hur en fäktmästare fick en tjänst: genom ett privat avtal med den som hade den. Det passar artikeln om fäktmästarnas anställningar.'
+    kontroll: 'Belagt: hela stycket är läst på bild. Tolkning: att Porath är mannen som senare kom till Lund, och att avtalet förklarar varför de Bada sökte sig tillbaka. Okontrollerat: uppgifterna om Lund kommer från Tersmeden, inte från konsistorieprotokollen.'
+    uppfoljning: Sök kontraktet från 12 juni 1744 och Poraths fullmakt från 30 juni 1746 i hovstatens och riksregistraturets handlingar.
+  - rubrik: 'De Badas fäktbok: studenterna i Lund övar med båda händerna, och Porath och Helfenstein beröms som kollegor'
+    vikt: 3
+    kalltyp: primar
+    bild: /_blob/f69d1d04515ab96df473e8e854e70d84
+    traffar: [330acf50896faada, 793325cdd65ddd56]
+    citat: Alt hwad man kan giöra med den högra handen, kan man ock giöra med den wänstra; derföre Informerar jag alla mina Cavallierer, som frequentera Kongelige Feckt-Sahlen i Lund strax med bägge händerna.
+    oversattning: |-
+      Allt man kan göra med höger hand kan man också göra med vänster. Därför undervisar jag genast alla mina kavaljerer som besöker den kungliga fäktsalen i Lund med båda händerna.
+
+      Här nere övas de i hur de ska kunna göra passader i fält mot piken, och även mot musköten med bajonett, när man ska äntra [gå till anfall?].
+
+      En berömd fäktmästare vid namn d'Helffenstein använder mycket den stöten.
+
+      Den sköna kvarten, som jag gillar mycket, nämligen quart coupé, på det sätt som kapten Borath, nuvarande fäktmästare vid kungliga akademien i Uppsala, har fulländat.
+    utdrag: |-
+      S. 6: Nu til at komma til then skiöna quart, som jag Approberar mycket, nemligen quart Coupe, uppå thet sättet Capitain Borath, (*) nu warande Kongl. Accademie Fecktmästare i Upsala har perfectionerad
+
+      S. 26: En berömmelig Fäcktmästare d' Helffenstein benämnd, brukar mycket den stöten.
+
+      Cap. XIX. Alt hwad man kan giöra med den högra handen, kan man ock giöra med den wänstra; derföre Informerar jag alla mina Cavallierer, som frequentera Kongelige Feckt-Sahlen i Lund strax med bägge händerna.
+
+      Här nedre blifwa de exercerade, huru de skola kunna giöra Passadrer in Felt mot Piquen, äfwen och Musqueten som hafwer Bayenetten när man skall äntra.
+    utdrag_kalla: Kort anledning til de subtileste grep i Fäcktare-Konsten, s. 6 och 26, Kungliga biblioteket, PDF-sida 24 och 44. Egen läsning av bilderna.
+    kalla_info:
+      vad: En tryckt fäktbok på svenska i tre delar, 31 numrerade sidor, med cirkelfigurer för fotarbetet.
+      nar: Saknar tryckår. Skriven medan författaren var fäktmästare i Lund, alltså 1733 till 1742.
+      vem: Emanuel Friedrich de Bada, som skriver att han kan svenska språket "ganska litet".
+      var: Kungliga biblioteket, Krigsväs. Fäktn. 1700-1829 4:o, Libris 2407661. Fri PDF på weburn.kb.se.
+    forklaring: |-
+      Boken handlar mest om stötfäktning med lätt värja, men också om hugg, om strid i ojämn mark och om hur en ensam man ska klara sig mot flera.
+
+      De två kollegorna gör att boken går att knyta till andra fynd. Kapten Borath är Christoffer Porath den yngre, som gick från Lund till Uppsala 1733. D'Helffenstein är troligen den löjtnant von Helfenstein som höll fäktsal i Stockholm 1740, efterträdde de Bada i Lund 1742 och sedan flyttade till kaffehuset Smyrna.
+    kontext: |-
+      Quart coupé är en stöt i kvart där klingan förs förbi motståndarens klinga vid spetsen. De Bada skriver att stöten länge funnits i Italien men inte varit så känd här.
+
+      Han jämför med italienska, spanska, portugisiska och franska fäktsalar. Säljtexten till van Noorts översättning säger att stilen kan bygga på den spanska skolan.
+    hema: 'Boken är känd och översatt av Reinier van Noort. Det nya för Fyndarkivet är den lästa svenska texten och att den visar att fäktmästarna kände till varandras teknik. Helfenstein beskrevs hittills som nästan okänd (Tersmeden 2012, s. 65), men här kallas han berömd innan han fick tjänsten i Lund.'
+    kontroll: 'Belagt: citaten är lästa på bild. Tolkning: att d''Helffenstein är löjtnanten i Stockholm och Lund, och att Borath är Christoffer Porath den yngre. Okontrollerat: tryckår och tryckort, som boken inte anger.'
+    uppfoljning: Jämför trycket med van Noorts inledning när den går att läsa.
+  - rubrik: 'De Bada i Åbo och Lund: spår i protokoll, räkenskaper och modern litteratur'
+    vikt: 2
+    kalltyp: litteratur
+    traffar: [e86551d23a68f1d4, 689b13c9eb1fa5ee, a9b5295f33a5c639]
+    oversattning: Källorna är på modern svenska och engelska. Vallinkoski skriver att de Badas avgift till biblioteket i Åbo drogs in med hjälp av universitetet i Lund, eftersom han hade flyttat till Sverige.
+    kalla_info:
+      vad: Registret till Åbo universitets tryckta protokoll, en bok om universitetsbiblioteket i Åbo och en uppsats om Lunds fäktmästare.
+      nar: Tryckta 1948, 1975 och 2012. De handlar om 1720- till 1740-talen.
+      vem: Registrets utgivare framgår inte av utdraget. De andra två är skrivna av J. Vallinkoski och Fredrik Tersmeden.
+      var: Tersmeden finns fritt i Lunds universitets arkiv LUP. De andra två visas bara som utdrag i Google Books.
+    forklaring: |-
+      Registret till Åbos protokoll har de Bada som kapten och fäktmästare på sidorna 386, 475 och 489. Tersmeden skriver att han var både fäkt- och dansmästare där.
+
+      I Lund anklagade han 1736 en kapten Roijér för mordförsök och för att ha försökt våldta hans hustru, efter en fest på Arendala gods. Han kunde inte styrka det, skyllde på att han inte förstod svenska och fick betala motpartens advokat.
+    hema: Redan publicerat. Tas med för att sidnumren visar vägen till protokollen i Åbo, där hans ursprung och ed kan stå.
+    kontroll: 'Belagt: Tersmedens text är läst i sin helhet i de berörda delarna. Okontrollerat: Åboprotokollen och Vallinkoski är bara lästa som utdrag, och Lunds konsistorieprotokoll är inte lästa.'
+    uppfoljning: Läs Åbo konsistorieprotokoll s. 386, 475 och 489 i bandet från 1726 och framåt (Doria).

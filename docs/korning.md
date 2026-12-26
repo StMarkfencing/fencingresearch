@@ -239,6 +239,13 @@ XX (1691–94) 1077244, XXI (1695–96) 1077245, XXII (1697–99) 1077246.
 Sök på stammarna fächt, fecht, fäckt och fåcht (så läser maskinen ofta ä). PDF-sidan ligger
 noll till tre sidor efter den tryckta. Lägg inte PDF:erna i repot.
 
+### Fria böcker hos Kungliga biblioteket (weburn.kb.se)
+
+Provat 26 december 2026: äldre svenska tryck som KB har skannat går att ladda ner som PDF från
+molnet, till exempel de Badas fäktbok `https://weburn.kb.se/eod/9700/NLS14A019700.pdf`. OCR-texten är
+oanvändbar för frakturstil, så gör om sidorna till bilder med `pdftoppm` och läs dem. Länken till
+boken står i Libris-posten (fältet `free` i `https://libris.kb.se/xsearch?query=<ord>&format=json`).
+
 ### Kontroller (`typ: "kontroll"`)
 
 Artikelchatten köar en kontroll i stället för att be Anders läsa något. Anders ska aldrig
