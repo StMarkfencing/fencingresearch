@@ -64,6 +64,8 @@ kallor:
      beskrivning: "Fechtschulbriefe, Marxbrüder och Federfechter. Svenska provinser i Pommern och Bremen-Verden. MDZ söks automatiskt (källan mdz). DDB och Archivportal-D har bot-spärr och API-nyckel: sök via webbläsaren."}
   - {id: europeana, grupp: Utlandet, namn: "Europeana", url: "https://www.europeana.eu/", automatisk: ja,
      beskrivning: "Samlad sökning i europeiska museer och bibliotek (källan europeana, öppen demonyckel eller EUROPEANA_KEY). Mest bilder och tryck; årtalsfiltret utesluter poster utan år."}
+  - {id: manuscriptorium, grupp: Utlandet, namn: "Tjeckiens nationalbibliotek: Manuscriptorium", url: "https://www.manuscriptorium.com/", automatisk: delvis,
+     beskrivning: "Skannade handskrifter och gamla tryck från Prag och Centraleuropa. Titlarna söks genom Europeana, men sidbilderna (imagines.manuscriptorium.com) är spärrade från molnet. Vodromonts fäktbok, Wien 1781 (17 H 250). Hittad av bevakningen fechtbocker 2026-12-26."}
   - {id: google-books, grupp: Internet i stort, namn: "Google Books, Internet Archive och HathiTrust", url: "https://books.google.com/", automatisk: delvis,
      beskrivning: "Äldre lokalhistoria, matriklar och tryckta källutgåvor där fäktmästare kan nämnas i förbigående."}
   - {id: tartu-senat, grupp: Utlandet, namn: "Tartu: Academia Gustavianas senatsprotokoll 1632–1656 (Tering)", url: "https://dspace.ut.ee/", automatisk: nej,
