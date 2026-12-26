@@ -34,3 +34,23 @@ def sok(monster: str, max_poster: int = 50, **_) -> list[Traff]:
             extra={"digitaliserad": bool(lank), "sprak": _s(r.get("language"))},
         ))
     return ut
+
+
+EXEMPLARFALT = ("custodialHistory", "hasNote", "marc:hasBindingInformation", "immediateAcquisition",
+                "contribution", "physicalLocation", "shelfControlNumber", "hasComponent")
+
+
+def exemplar(post_id: str) -> list[dict]:
+    """Bibliotekens uppgifter om sina egna exemplar av en bok: tidigare ägare, band och signum.
+    post_id är Libris nya id (libris.kb.se/<id>). Sökresultatet utelämnar ägarnotisen
+    (custodialHistory), därför hämtas varje exemplarpost för sig."""
+    ld = {"Accept": "application/ld+json"}
+    svar = hamta("https://libris.kb.se/find.jsonld", headers=ld,
+                 params={"itemOf.@id": f"https://libris.kb.se/{post_id}#it", "@type": "Item", "_limit": 50}).json()
+    ut = []
+    for x in svar.get("items", []):
+        graf = hamta(x["@id"].split("#")[0], headers=ld).json().get("@graph", [])
+        e = next((n for n in graf if n.get("@id") == x["@id"]), {})
+        ut.append({"bibliotek": x["heldBy"]["@id"].rsplit("/", 1)[-1], "id": x["@id"].split("#")[0],
+                   **{k: e[k] for k in EXEMPLARFALT if k in e}})
+    return ut

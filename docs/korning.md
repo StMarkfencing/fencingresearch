@@ -246,6 +246,19 @@ molnet, till exempel de Badas fäktbok `https://weburn.kb.se/eod/9700/NLS14A0197
 oanvändbar för frakturstil, så gör om sidorna till bilder med `pdftoppm` och läs dem. Länken till
 boken står i Libris-posten (fältet `free` i `https://libris.kb.se/xsearch?query=<ord>&format=json`).
 
+### Vem ägde boken: exemplaruppgifter i Libris och KB:s bilder
+
+Provat 26 december 2026. Biblioteken beskriver ofta sina egna exemplar av gamla böcker: ägarens namn,
+band och gåvoanteckningar. Sidan libris.kb.se är spärrad för webbläsaren härifrån, men öppna data fungerar:
+
+    python -c "from fr.kallor.libris import exemplar; print(exemplar('r82rbxv30x7rzrq'))"   # Meyer 1570
+
+Post-id:t fås med `https://libris.kb.se/find.jsonld?q=<ord>&@type=Instance`. Ägarnotisen ligger i `custodialHistory`.
+Böcker i KB Digitalt läses på bild via `https://data.kb.se/iiif/3/<dark-id>%2FJP2000%2F<nummer>_0001.jp2/full/1200,/0/default.jpg`.
+Nummret står i sidans bildadress: hämta `https://digitalt.kb.se/<dark-id>` med WebFetch (curl är spärrat).
+Skriv inte `^` i storleken okodat: då svarar servern med KB:s logotyp i stället för sidan. Titta alltid på pärmarnas insidor och de tomma bladen
+först och sist, även upp och ned.
+
 ### Kontroller (`typ: "kontroll"`)
 
 Artikelchatten köar en kontroll i stället för att be Anders läsa något. Anders ska aldrig
