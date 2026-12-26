@@ -15,7 +15,7 @@ rapporter:
 
     Det viktigaste fyndet kom från Europeana. Nationalbiblioteket i Prag har en liten fäktbok på franska och tyska av fäktmästaren Vodromont, tryckt i Wien 1781. Den lär ut fäktning med frågor och svar. Ingen fäktlitteratur som nämner den har hittats, men den viktigaste fäktbibliografin, Thimms, gick inte att öppna härifrån.
 
-    Två mindre spår finns också: en fäktmästare "von Stuckhard", kanske Stuttgart, som skrev om alkemi omkring 1605, och Livrustkammarens exemplar av Balthazars fäktbok från 1750.
+    Två mindre spår finns också: en fäktmästare "von Stuckhard", kanske Stuttgart, som skrev om alkemi omkring 1605 (sedd redan den 5 december men då bortsorterad), och Livrustkammarens exemplar av Balthazars fäktbok från 1750.
   grupper:
   - rubrik: 'Fäktmästaren Vodromonts lärobok på franska och tyska, Wien 1781'
     vikt: 4
@@ -118,7 +118,7 @@ rapporter:
       Stuckhard kan vara en äldre stavning av Stuttgart. I så fall kan mannen vara fäktmästare vid hertigens hov där.
 
       Fyndarkivet har sedan tidigare ett dödsfall på fäktboden i Stuttgart 1605, där hovets fäktmästare inte nämns vid namn. Den här handskriften kan ge honom ett namn, men Stuckhard kan också vara ett efternamn.
-    hema: Nytt i Fyndarkivet. Ingen fäktlitteratur som nämner handskriften hittades vid webbsökning.
+    hema: 'Inte ny: handskriften kom fram redan den 5 december och sorterades då bort som brus utan svensk koppling. Kopplingen till dödsfallet i Stuttgart 1605, som hittades först den 10 december, är ny. Ingen fäktlitteratur som nämner handskriften hittades vid webbsökning.'
     kontroll: 'Belagt: bibliotekets titel, signum och omfång. Tolkning: att Stuckhard är Stuttgart. Okontrollerat: själva handskriften är inte läst.'
     uppfoljning: Läs bladen med fäktmästarens skrivelser. Värden orka.bibliothek.uni-kassel.de har inte prövats.
   - rubrik: 'Livrustkammarens exemplar av Balthazars fäktbok, London 1750'
